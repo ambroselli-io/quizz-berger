@@ -37,4 +37,35 @@ describe("/quizz-feedback", () => {
     expect((await api().put("/quizz-feedback/inconnu").send({ rating: 2 })).status).toBe(404);
     expect(await prisma.quizzFeedback.count()).toBe(0);
   });
+
+  describe("GET /quizz-feedback/stats", () => {
+    it("is reserved to admins", async () => {
+      const user = await signup("curieux");
+      expect((await api().get("/quizz-feedback/stats").set(bearer(user.token))).status).toBe(401);
+    });
+
+    it("counts the ratings on a 1-5 scale and lists the comments", async () => {
+      const admin = await signup("admin");
+      await prisma.user.update({ where: { id: admin.id }, data: { isAdmin: true } });
+      await api().post("/quizz-feedback").send({ rating: 4, answersCount: 200 });
+      await api().post("/quizz-feedback").send({ rating: 1, answersCount: 10, comment: "Trop long" });
+
+      const res = await api().get("/quizz-feedback/stats").set(bearer(admin.token));
+
+      expect(res.status).toBe(200);
+      expect(res.body.data.totals).toEqual({ count: 2, average: 3.5, comments: 1, positive: 1 });
+      expect(res.body.data.ratings).toEqual([
+        { rating: 1, count: 1 },
+        { rating: 4, count: 1 },
+      ]);
+      expect(res.body.data.byAnswers).toEqual([
+        { bracket: 0, count: 1, average: 2 },
+        { bracket: 4, count: 1, average: 5 },
+      ]);
+      expect(res.body.data.comments).toMatchObject([{ rating: 2, comment: "Trop long", answersCount: 10, pseudo: null }]);
+
+      const future = await api().get("/quizz-feedback/stats").query({ from: "2999-01-01", to: "2999-01-02" }).set(bearer(admin.token));
+      expect(future.body.data.totals.count).toBe(0);
+    });
+  });
 });

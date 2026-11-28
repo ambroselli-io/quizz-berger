@@ -1,6 +1,6 @@
 import express from "express";
 import passport from "passport";
-import type { User } from "@prisma/client";
+import { Prisma, type User } from "@prisma/client";
 import prisma from "~/prisma";
 import { catchErrors } from "~/utils/error";
 import { quizzFeedbackLimiter } from "~/utils/rate-limit";
@@ -64,6 +64,59 @@ router.put(
       return;
     }
     res.status(200).send({ ok: true });
+  }),
+);
+
+const DAY = /^\d{4}-\d{2}-\d{2}$/;
+const parisDay = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Paris" });
+const local = Prisma.sql`(f."createdAt" AT TIME ZONE 'UTC' AT TIME ZONE 'Europe/Paris')`;
+
+// Dashboard of /avis (admin). Without `from`, it covers everything since the first rating.
+router.get(
+  "/stats",
+  passport.authenticate("admin", { session: false }),
+  catchErrors(async (req: express.Request, res: express.Response) => {
+    const from = DAY.test(String(req.query.from)) ? String(req.query.from) : null;
+    const to = DAY.test(String(req.query.to)) ? String(req.query.to) : parisDay.format(new Date());
+    const filters = [Prisma.sql`f."createdAt" < ((${to}::date + 1)::timestamp AT TIME ZONE 'Europe/Paris' AT TIME ZONE 'UTC')`];
+    if (from) filters.push(Prisma.sql`f."createdAt" >= (${from}::date::timestamp AT TIME ZONE 'Europe/Paris' AT TIME ZONE 'UTC')`);
+    const where = Prisma.join(filters, " AND ");
+    const bucket =
+      from && from === to ? Prisma.sql`to_char(date_trunc('hour', ${local}), 'YYYY-MM-DD HH24:00')` : Prisma.sql`to_char(${local}, 'YYYY-MM-DD')`;
+    const answersBracket = Prisma.sql`CASE
+      WHEN f."answersCount" < 20 THEN 0 WHEN f."answersCount" < 50 THEN 1 WHEN f."answersCount" < 100 THEN 2
+      WHEN f."answersCount" < 200 THEN 3 ELSE 4 END`;
+
+    type Row = Record<string, string | number | null>;
+    const [[totals], ratings, timeline, byAnswers, byPlatform, comments, [first]] = await Promise.all([
+      prisma.$queryRaw<Row[]>`
+        SELECT COUNT(*)::int AS "count", ROUND(AVG(f."rating") + 1, 2)::float AS "average",
+          (COUNT(*) FILTER (WHERE f."comment" IS NOT NULL))::int AS "comments",
+          (COUNT(*) FILTER (WHERE f."rating" >= 3))::int AS "positive"
+        FROM "QuizzFeedback" f WHERE ${where}`,
+      prisma.$queryRaw<Row[]>`
+        SELECT f."rating" AS "rating", COUNT(*)::int AS "count" FROM "QuizzFeedback" f WHERE ${where} GROUP BY 1 ORDER BY 1`,
+      prisma.$queryRaw<Row[]>`
+        SELECT ${bucket} AS "bucket", COUNT(*)::int AS "count", ROUND(AVG(f."rating") + 1, 2)::float AS "average"
+        FROM "QuizzFeedback" f WHERE ${where} GROUP BY 1 ORDER BY 1`,
+      prisma.$queryRaw<Row[]>`
+        SELECT ${answersBracket} AS "bracket", COUNT(*)::int AS "count", ROUND(AVG(f."rating") + 1, 2)::float AS "average"
+        FROM "QuizzFeedback" f WHERE ${where} GROUP BY 1 ORDER BY 1`,
+      prisma.$queryRaw<Row[]>`
+        SELECT COALESCE(u."platform", 'inconnu') AS "name", COUNT(*)::int AS "count", ROUND(AVG(f."rating") + 1, 2)::float AS "average"
+        FROM "QuizzFeedback" f LEFT JOIN "User" u ON u."id" = f."userId" WHERE ${where} GROUP BY 1 ORDER BY 2 DESC`,
+      prisma.$queryRaw<Row[]>`
+        SELECT f."id", to_char(${local}, 'YYYY-MM-DD HH24:MI') AS "date", f."rating" + 1 AS "rating", f."comment",
+          f."answersCount", u."pseudo"
+        FROM "QuizzFeedback" f LEFT JOIN "User" u ON u."id" = f."userId"
+        WHERE ${where} AND f."comment" IS NOT NULL ORDER BY f."createdAt" DESC LIMIT 300`,
+      prisma.$queryRaw<Row[]>`SELECT to_char(MIN(${local}), 'YYYY-MM-DD') AS "day" FROM "QuizzFeedback" f`,
+    ]);
+
+    res.status(200).send({
+      ok: true,
+      data: { from, to, firstDay: first?.day ?? null, totals, ratings, timeline, byAnswers, byPlatform, comments },
+    });
   }),
 );
 
