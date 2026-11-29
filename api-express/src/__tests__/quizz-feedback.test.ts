@@ -31,10 +31,12 @@ describe("/quizz-feedback", () => {
     expect(saved).toMatchObject({ rating: 2, comment: "Trop de questions" });
   });
 
-  it("keeps only the known answers to \"Qu'est-ce qui vous a manqué ?\"", async () => {
+  it('keeps only the known answers to "Qu\'est-ce qui vous a manqué ?"', async () => {
     const { body } = await api().post("/quizz-feedback").send({ rating: 1 });
 
-    await api().put(`/quizz-feedback/${body.data.id}`).send({ missing: ["trop-de-candidats", "inconnu", "questions"] });
+    await api()
+      .put(`/quizz-feedback/${body.data.id}`)
+      .send({ missing: ["trop-de-candidats", "inconnu", "questions"] });
     expect((await api().put(`/quizz-feedback/${body.data.id}`).send({ missing: "questions" })).status).toBe(400);
 
     const saved = await prisma.quizzFeedback.findUniqueOrThrow({ where: { id: body.data.id } });
@@ -59,7 +61,9 @@ describe("/quizz-feedback", () => {
       await prisma.user.update({ where: { id: admin.id }, data: { isAdmin: true } });
       await api().post("/quizz-feedback").send({ rating: 4, answersCount: 200 });
       const { body } = await api().post("/quizz-feedback").send({ rating: 1, answersCount: 10, comment: "Trop long" });
-      await api().put(`/quizz-feedback/${body.data.id}`).send({ missing: ["impartialite", "autre"] });
+      await api()
+        .put(`/quizz-feedback/${body.data.id}`)
+        .send({ missing: ["impartialite", "autre"] });
 
       const res = await api().get("/quizz-feedback/stats").set(bearer(admin.token));
 

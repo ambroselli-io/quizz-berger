@@ -23,11 +23,9 @@ const optionalUser = (req: express.Request, res: express.Response, next: express
 const parseRating = (value: unknown) =>
   Number.isInteger(value) && (value as number) >= 0 && (value as number) <= MAX_RATING ? (value as number) : null;
 
-const parseMissing = (value: unknown) =>
-  Array.isArray(value) ? MISSING_KEYS.filter((key) => value.includes(key)) : null;
+const parseMissing = (value: unknown) => (Array.isArray(value) ? MISSING_KEYS.filter((key) => value.includes(key)) : null);
 
-const parseComment = (value: unknown) =>
-  typeof value === "string" && value.trim() ? value.trim().slice(0, MAX_COMMENT_LENGTH) : null;
+const parseComment = (value: unknown) => (typeof value === "string" && value.trim() ? value.trim().slice(0, MAX_COMMENT_LENGTH) : null);
 
 router.post(
   "/",

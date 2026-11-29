@@ -275,7 +275,9 @@ export async function generateQuestionOgImage({
         }}
       >
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "12px" }}>
-          <div style={{ display: "flex", fontSize: "17px", fontWeight: 700, letterSpacing: "1.5px", color: "#6b7280", maxWidth: "800px", ...oneLine }}>
+          <div
+            style={{ display: "flex", fontSize: "17px", fontWeight: 700, letterSpacing: "1.5px", color: "#6b7280", maxWidth: "800px", ...oneLine }}
+          >
             {themeName.toUpperCase()}
           </div>
           <div
