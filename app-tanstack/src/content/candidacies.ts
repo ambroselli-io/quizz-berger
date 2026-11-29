@@ -2177,7 +2177,7 @@ export const candidacies: Candidacy[] = [
     status: 'potential',
     movement: 'Parti socialiste',
     summary:
-      "François Hollande, président de la République de 2012 à 2017, ne participe pas à la primaire socialiste d'octobre. Il a publié le livre Unir et avait fixé sa décision au mois de décembre, en assurant qu'il « n'y aura qu'une seule candidature de la gauche sociale-démocrate ». Après la victoire de Raphaël Glucksmann à cette primaire, il poursuit sa campagne et, selon son entourage, repousse sa décision à janvier 2027, le paysage n'étant « pas encore dégagé ».",
+      "François Hollande, président de la République de 2012 à 2017, ne participe pas à la primaire socialiste d'octobre. Il a publié le livre Unir et avait fixé sa décision au mois de décembre, en assurant qu'il « n'y aura qu'une seule candidature de la gauche sociale-démocrate ». Après la victoire de Raphaël Glucksmann à cette primaire, il poursuit ses déplacements, ouvre un local de campagne et repousse sa décision : le 28 novembre, il se donne jusqu'en février pour dévoiler ses intentions.",
     events: [
       {
         date: '2026-09-02',
@@ -2200,6 +2200,18 @@ export const candidacies: Candidacy[] = [
             label: 'France 24 (AFP)',
             url: 'https://www.france24.com/fr/info-en-continu/20261104-pr%C3%A9sidentielle-hollande-ne-l%C3%A2che-rien-malgr%C3%A9-la-victoire-de-glucksmann',
             date: '2026-11-04',
+          },
+        ],
+      },
+      {
+        date: '2026-11-28',
+        type: 'step',
+        label: "Il se donne jusqu'en février pour dévoiler ses intentions, entre une candidature et un soutien à Raphaël Glucksmann.",
+        sources: [
+          {
+            label: 'franceinfo',
+            url: 'https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html',
+            date: '2026-11-28',
           },
         ],
       },
