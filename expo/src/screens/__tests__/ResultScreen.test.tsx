@@ -87,11 +87,32 @@ describe('ResultScreen feedback', () => {
     expect(JSON.parse(storage.getString(QUIZZ_FEEDBACK_STORAGE_KEY)!)).toMatchObject({ rating: 3, sent: true });
   });
 
+  it('asks what was missing below 4/5, and saves each tick', async () => {
+    await render(<ResultScreen />);
+    const user = userEvent.setup();
+
+    await user.press((await screen.findAllByText('Mitigé'))[0]);
+    expect(screen.getAllByText("Qu'est-ce qui vous a manqué ?").length).toBeGreaterThan(0);
+    expect(screen.queryByPlaceholderText('Dites-nous en plus !')).not.toBeOnTheScreen();
+
+    await user.press(screen.getAllByText('Trop de candidats')[0]);
+    expect(API.put).toHaveBeenLastCalledWith({ path: '/quizz-feedback/fb-1', body: { missing: ['trop-de-candidats'] } });
+
+    await user.press(screen.getAllByText('Envoyer mon avis')[0]);
+    expect(API.post).toHaveBeenCalledWith(
+      expect.objectContaining({
+        path: '/feedback',
+        body: expect.objectContaining({ text: expect.stringContaining('Ce qui a manqué : Trop de candidats') }),
+      }),
+    );
+  });
+
   it('asks for an email before sending a comment', async () => {
     await render(<ResultScreen />);
     const user = userEvent.setup();
 
     await user.press((await screen.findAllByText('Mitigé'))[0]);
+    await user.press(screen.getAllByText('Autre')[0]);
     await user.type(screen.getAllByPlaceholderText('Dites-nous en plus\u00a0!')[0], 'Trop long');
     await user.press(screen.getAllByText('Envoyer mon avis')[0]);
 

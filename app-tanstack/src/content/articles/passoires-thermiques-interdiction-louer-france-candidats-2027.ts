@@ -45,7 +45,7 @@ export const article: Article = {
 <p>Les associations de locataires voient le vote à l'inverse. Manuel Domergue, directeur des études de la Fondation pour le logement, parle d'${ext(EXPRESS, "« une catastrophe pour les locataires »")}. Damien Barbosa, du collectif Rénovons, reproche aux députés de favoriser les propriétaires au détriment des ménages modestes, plus exposés aux factures de chauffage l'hiver et aux fortes chaleurs l'été.</p>
 
 <h3>3. Interdire ou inciter</h3>
-<p>Le RN veut faire du DPE un simple outil d'information, et ${ext(NP, "l'exposé de son amendement")} préfère « l'incitation, l'accompagnement et l'innovation » à l'interdiction. Les écologistes, qui voulaient supprimer jusqu'aux sursis prévus par le gouvernement, refusent ${ext(NP, "« que la crise du logement serve de prétexte à ce recul à la fois climatique et social »")}. La question de l'argent public pour les travaux reste ouverte des deux côtés : le quiz la pose séparément, dans <a href="/question-politique/que-faire-face-aux-logements-insalubres-et-aux-passoires-thermiques">que faire face aux logements insalubres et aux passoires thermiques ?</a></p>
+<p>Le RN veut faire du DPE un simple outil d'information, et ${ext(NP, "l'exposé de son amendement")} préfère « l'incitation, l'accompagnement et l'innovation » à l'interdiction. Les écologistes, qui voulaient supprimer jusqu'aux sursis prévus par le gouvernement, refusent ${ext(NP, "« que la crise du logement serve de prétexte à ce recul à la fois climatique et social »")}. La question de l'argent public pour les travaux reste ouverte des deux côtés : le quiz la pose séparément, dans <a href="/question-politique/quelle-aide-publique-pour-renover-les-logements-insalubres-et-les-passoires-thermiques">que faire face aux logements insalubres et aux passoires thermiques ?</a></p>
 
 <h2>Les positions des ${candidatesCount} candidats à la présidentielle 2027</h2>
 <p>Le quiz pose la question telle quelle : <a href="/question-politique/que-faire-de-l-interdiction-de-louer-les-passoires-thermiques-g-depuis-2025-f-en-2028-e-en-2034">que faire de l'interdiction de louer les passoires thermiques ?</a> Les positions ci-dessous viennent des réponses au quiz, établies à partir des prises de position publiques de chaque candidat. Peu d'entre eux ont commenté le vote du 17 novembre ; nous le signalons quand c'est le cas.</p>
@@ -115,7 +115,7 @@ export const article: Article = {
 <h2>Pour aller plus loin</h2>
 <ul>
 <li><a href="/question-politique/que-faire-de-l-interdiction-de-louer-les-passoires-thermiques-g-depuis-2025-f-en-2028-e-en-2034">La question du quiz sur l'interdiction de louer les passoires thermiques</a></li>
-<li><a href="/question-politique/que-faire-face-aux-logements-insalubres-et-aux-passoires-thermiques">Logements insalubres et passoires thermiques : qui doit payer les travaux ?</a></li>
+<li><a href="/question-politique/quelle-aide-publique-pour-renover-les-logements-insalubres-et-les-passoires-thermiques">Logements insalubres et passoires thermiques : qui doit payer les travaux ?</a></li>
 <li><a href="/question-politique/que-pensez-vous-de-l-encadrement-des-loyers">Que pensez-vous de l'encadrement des loyers ?</a></li>
 <li><a href="/blog/programme-edouard-philippe-presidentielle-2027">Le programme d'Édouard Philippe pour 2027</a></li>
 <li><a href="/theme/logement">Toutes les questions du thème logement</a></li>

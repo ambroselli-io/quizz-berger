@@ -11,6 +11,8 @@ const router = express.Router();
 
 const MAX_RATING = 4;
 const MAX_COMMENT_LENGTH = 2000;
+// "Qu'est-ce qui vous a manqué ?" (below 4/5). Same keys as MISSING in app-tanstack and expo QuizzFeedback.tsx.
+const MISSING_KEYS = ["questions", "impartialite", "trop-de-candidats", "convictions", "correspondance", "autre"];
 
 const optionalUser = (req: express.Request, res: express.Response, next: express.NextFunction) =>
   passport.authenticate("user", { session: false }, (_err: unknown, user: User | false) => {
@@ -20,6 +22,9 @@ const optionalUser = (req: express.Request, res: express.Response, next: express
 
 const parseRating = (value: unknown) =>
   Number.isInteger(value) && (value as number) >= 0 && (value as number) <= MAX_RATING ? (value as number) : null;
+
+const parseMissing = (value: unknown) =>
+  Array.isArray(value) ? MISSING_KEYS.filter((key) => value.includes(key)) : null;
 
 const parseComment = (value: unknown) =>
   typeof value === "string" && value.trim() ? value.trim().slice(0, MAX_COMMENT_LENGTH) : null;
@@ -48,7 +53,7 @@ router.put(
   "/:id",
   quizzFeedbackLimiter,
   catchErrors(async (req: express.Request, res: express.Response) => {
-    const data: { rating?: number; comment?: string | null } = {};
+    const data: { rating?: number; comment?: string | null; missing?: string[] } = {};
     if (req.body.rating !== undefined) {
       const rating = parseRating(req.body.rating);
       if (rating === null) {
@@ -58,6 +63,14 @@ router.put(
       data.rating = rating;
     }
     if (req.body.comment !== undefined) data.comment = parseComment(req.body.comment);
+    if (req.body.missing !== undefined) {
+      const missing = parseMissing(req.body.missing);
+      if (missing === null) {
+        res.status(400).send({ ok: false, error: "missing must be an array" });
+        return;
+      }
+      data.missing = missing;
+    }
     const { count } = await prisma.quizzFeedback.updateMany({ where: { id: String(req.params.id) }, data });
     if (!count) {
       res.status(404).send({ ok: false, error: "feedback not found" });
@@ -88,7 +101,7 @@ router.get(
       WHEN f."answersCount" < 200 THEN 3 ELSE 4 END`;
 
     type Row = Record<string, string | number | null>;
-    const [[totals], ratings, timeline, byAnswers, byPlatform, comments, [first]] = await Promise.all([
+    const [[totals], ratings, timeline, byAnswers, byPlatform, missing, comments, [first]] = await Promise.all([
       prisma.$queryRaw<Row[]>`
         SELECT COUNT(*)::int AS "count", ROUND(AVG(f."rating") + 1, 2)::float AS "average",
           (COUNT(*) FILTER (WHERE f."comment" IS NOT NULL))::int AS "comments",
@@ -106,8 +119,12 @@ router.get(
         SELECT COALESCE(u."platform", 'inconnu') AS "name", COUNT(*)::int AS "count", ROUND(AVG(f."rating") + 1, 2)::float AS "average"
         FROM "QuizzFeedback" f LEFT JOIN "User" u ON u."id" = f."userId" WHERE ${where} GROUP BY 1 ORDER BY 2 DESC`,
       prisma.$queryRaw<Row[]>`
+        SELECT m AS "key", COUNT(*)::int AS "count",
+          (SELECT COUNT(*)::int FROM "QuizzFeedback" f WHERE ${where} AND cardinality(f."missing") > 0) AS "answered"
+        FROM "QuizzFeedback" f, unnest(f."missing") m WHERE ${where} GROUP BY 1 ORDER BY 2 DESC`,
+      prisma.$queryRaw<Row[]>`
         SELECT f."id", to_char(${local}, 'YYYY-MM-DD HH24:MI') AS "date", f."rating" + 1 AS "rating", f."comment",
-          f."answersCount", u."pseudo"
+          f."missing", f."answersCount", u."pseudo"
         FROM "QuizzFeedback" f LEFT JOIN "User" u ON u."id" = f."userId"
         WHERE ${where} AND f."comment" IS NOT NULL ORDER BY f."createdAt" DESC LIMIT 300`,
       prisma.$queryRaw<Row[]>`SELECT to_char(MIN(${local}), 'YYYY-MM-DD') AS "day" FROM "QuizzFeedback" f`,
@@ -115,7 +132,7 @@ router.get(
 
     res.status(200).send({
       ok: true,
-      data: { from, to, firstDay: first?.day ?? null, totals, ratings, timeline, byAnswers, byPlatform, comments },
+      data: { from, to, firstDay: first?.day ?? null, totals, ratings, timeline, byAnswers, byPlatform, missing, comments },
     });
   }),
 );

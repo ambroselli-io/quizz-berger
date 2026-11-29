@@ -354,7 +354,7 @@ question-2027-log-03: Que pensez-vous des locations touristiques type Airbnb ?
 question-2027-log-04: Équilibre territorial : que doit faire l'État pour les zones rurales ?
 [2] Politiques actives : maintenir les services publics et attirer des emplois
 
-question-2027-log-05: Que faire face aux logements insalubres et aux passoires thermiques ?
+question-2027-log-05: Quelle aide publique pour rénover les logements insalubres et les passoires thermiques ?
 [1] Quelques incitations fiscales
 
 question-2027-log-13: Que faire de l'interdiction de louer les passoires thermiques (G depuis 2025, F en 2028, E en 2034) ?

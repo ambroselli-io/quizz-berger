@@ -29,6 +29,8 @@ const REDIRECTS = [
   // Reworded on 22 Nov 2026: APL only (the PTZ got its own question), télétravail only.
   ['/question-politique/que-faire-des-aides-au-logement-pour-les-menages-apl-pret-a-taux-zero', '/question-politique/que-faire-des-aides-personnelles-au-logement-apl'],
   ['/question-politique/quel-est-votre-avis-sur-le-teletravail-et-les-nouvelles-formes-de-travail', '/question-politique/quel-est-votre-avis-sur-le-teletravail'],
+  // Reworded on 29 Nov 2026: the answers only measure public funding (obligations are in log-13).
+  ['/question-politique/que-faire-face-aux-logements-insalubres-et-aux-passoires-thermiques', '/question-politique/quelle-aide-publique-pour-renover-les-logements-insalubres-et-les-passoires-thermiques'],
   // "Comment réduire le chômage en France ?" was split into three questions; this article covers the three angles.
   ['/question-politique/comment-reduire-le-chomage-en-france', '/blog/hausse-chomage-france-candidats-2027'],
 

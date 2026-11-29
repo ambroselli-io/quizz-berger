@@ -31,6 +31,16 @@ describe("/quizz-feedback", () => {
     expect(saved).toMatchObject({ rating: 2, comment: "Trop de questions" });
   });
 
+  it("keeps only the known answers to \"Qu'est-ce qui vous a manqué ?\"", async () => {
+    const { body } = await api().post("/quizz-feedback").send({ rating: 1 });
+
+    await api().put(`/quizz-feedback/${body.data.id}`).send({ missing: ["trop-de-candidats", "inconnu", "questions"] });
+    expect((await api().put(`/quizz-feedback/${body.data.id}`).send({ missing: "questions" })).status).toBe(400);
+
+    const saved = await prisma.quizzFeedback.findUniqueOrThrow({ where: { id: body.data.id } });
+    expect(saved.missing).toEqual(["questions", "trop-de-candidats"]);
+  });
+
   it("refuses a rating outside 0-4 and an unknown id", async () => {
     expect((await api().post("/quizz-feedback").send({ rating: 5 })).status).toBe(400);
     expect((await api().post("/quizz-feedback").send({ rating: "3" })).status).toBe(400);
@@ -48,7 +58,8 @@ describe("/quizz-feedback", () => {
       const admin = await signup("admin");
       await prisma.user.update({ where: { id: admin.id }, data: { isAdmin: true } });
       await api().post("/quizz-feedback").send({ rating: 4, answersCount: 200 });
-      await api().post("/quizz-feedback").send({ rating: 1, answersCount: 10, comment: "Trop long" });
+      const { body } = await api().post("/quizz-feedback").send({ rating: 1, answersCount: 10, comment: "Trop long" });
+      await api().put(`/quizz-feedback/${body.data.id}`).send({ missing: ["impartialite", "autre"] });
 
       const res = await api().get("/quizz-feedback/stats").set(bearer(admin.token));
 
@@ -62,7 +73,15 @@ describe("/quizz-feedback", () => {
         { bracket: 0, count: 1, average: 2 },
         { bracket: 4, count: 1, average: 5 },
       ]);
-      expect(res.body.data.comments).toMatchObject([{ rating: 2, comment: "Trop long", answersCount: 10, pseudo: null }]);
+      expect(res.body.data.missing).toEqual(
+        expect.arrayContaining([
+          { key: "impartialite", count: 1, answered: 1 },
+          { key: "autre", count: 1, answered: 1 },
+        ]),
+      );
+      expect(res.body.data.comments).toMatchObject([
+        { rating: 2, comment: "Trop long", missing: ["impartialite", "autre"], answersCount: 10, pseudo: null },
+      ]);
 
       const future = await api().get("/quizz-feedback/stats").query({ from: "2999-01-01", to: "2999-01-02" }).set(bearer(admin.token));
       expect(future.body.data.totals.count).toBe(0);

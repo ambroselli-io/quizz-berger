@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Heart, Megaphone, Newspaper } from 'lucide-react';
+import { Check, Heart, Megaphone, Newspaper } from 'lucide-react';
 import API from '@app/services/api';
 import useUser from '@app/hooks/useUser';
 import { DONATION_URL } from '@app/content/chat-modes';
@@ -8,6 +8,15 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } f
 
 export const RATINGS = ['Pas du tout', 'Plutôt pas', 'Mitigé', 'Plutôt oui', "Carrément, j'ai adoré\u00a0!"];
 const LIKED_FROM = 3;
+// Asked below 4/5 instead of the open comment. Same keys as MISSING_KEYS in api-express controllers/quizz-feedback.ts.
+export const MISSING = [
+  { key: 'questions', label: 'La qualité des questions ou des réponses' },
+  { key: 'impartialite', label: 'Pas assez impartial' },
+  { key: 'trop-de-candidats', label: 'Trop de candidats' },
+  { key: 'convictions', label: 'Il manque des questions qui suivent mes convictions' },
+  { key: 'correspondance', label: 'Je ne me reconnais pas dans la correspondance avec les candidats' },
+  { key: 'autre', label: 'Autre' },
+];
 const SITE_URL = 'https://www.quizz-du-berger.com';
 const SHARE_TEXT = "J'ai fait le Quizz du Berger\u00a0: à quel candidat de 2027 ressemblent vraiment vos idées\u00a0?";
 
@@ -35,6 +44,7 @@ const SHARE_LINKS = [
 const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) => {
   const { user } = useUser();
   const [comment, setComment] = useState('');
+  const [missing, setMissing] = useState<string[]>([]);
   const [isSending, setIsSending] = useState(false);
   const [showNetworks, setShowNetworks] = useState(false);
   const [showMedia, setShowMedia] = useState(false);
@@ -53,9 +63,11 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
   const creating = useRef<Promise<string | null> | null>(null);
   const onRate = async (rating: number) => {
     setState({ ...state, rating });
+    const clearMissing = rating >= LIKED_FROM && missing.length > 0;
+    if (clearMissing) setMissing([]);
     const id = state.id ?? (await creating.current);
     if (id) {
-      API.put({ path: `/quizz-feedback/${id}`, body: { rating } });
+      API.put({ path: `/quizz-feedback/${id}`, body: clearMissing ? { rating, missing: [] } : { rating } });
       return;
     }
     creating.current = API.post({ path: '/quizz-feedback', body: { rating, answersCount } }).then((res) =>
@@ -65,14 +77,26 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
     if (newId) update({ rating, sent: false, id: newId });
   };
 
+  const toggleMissing = async (key: string) => {
+    const next = missing.includes(key) ? missing.filter((k) => k !== key) : [...missing, key];
+    setMissing(next);
+    const id = state.id ?? (await creating.current);
+    if (id) API.put({ path: `/quizz-feedback/${id}`, body: { missing: next } });
+  };
+
+  const liked = state.rating !== null && state.rating >= LIKED_FROM;
+  const showComment = liked || missing.includes('autre');
+
   const feedbackMail = (text: string, contactEmail?: string) => {
     if (state.rating === null) return;
+    const missingLabels = MISSING.filter(({ key }) => missing.includes(key)).map(({ label }) => label);
     return API.post({
       path: '/feedback',
       body: {
         subject: `Quizz du Berger : avis sur le quiz (${state.rating + 1}/5 - ${RATINGS[state.rating]})${contactEmail ? ` - ${contactEmail}` : ''}`,
         text: [
           `Note : ${state.rating + 1}/5 - ${RATINGS[state.rating]}`,
+          ...(liked ? [] : [`Ce qui a manqué : ${missingLabels.join(', ') || '(rien de coché)'}`]),
           `Utilisateur : ${user?.pseudo ?? user?._id ?? '(anonyme)'}`,
           `Questions répondues : ${answersCount}`,
           `Email : ${contactEmail ?? '(pas encore donné)'}`,
@@ -91,7 +115,7 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
 
   const sendRating = async () => {
     if (state.rating === null) return;
-    const text = comment.trim();
+    const text = showComment ? comment.trim() : '';
     if (!text) {
       setIsSending(true);
       await feedbackMail('(pas de commentaire)');
@@ -113,7 +137,7 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
     const contactEmail = email.trim();
     if (!contactEmail.includes('@')) return;
     setIsSending(true);
-    await feedbackMail(comment.trim(), contactEmail);
+    await feedbackMail(showComment ? comment.trim() : '', contactEmail);
     setIsSending(false);
     setAskEmail(false);
     markSent();
@@ -169,8 +193,6 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
     setShowNetworks(true);
   };
 
-  const liked = state.rating !== null && state.rating >= LIKED_FROM;
-
   return (
     <div className="mx-auto flex max-w-[700px] flex-col items-center text-center">
       <h2 ref={titleRef} className="mb-1 scroll-mt-24 font-[Merriweather] text-2xl font-bold text-quizz-dark">
@@ -196,14 +218,45 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
                 </button>
                 {state.rating === index && (
                   <div className="mb-2 flex w-full flex-col gap-2">
-                    <textarea
-                      value={comment}
-                      onChange={(e) => setComment(e.target.value)}
-                      rows={3}
-                      maxLength={2000}
-                      placeholder={'Dites-nous en plus\u00a0!'}
-                      className="w-full rounded-lg border border-gray-300 px-3 py-2 text-base focus:border-quizz-dark focus:outline-none"
-                    />
+                    {!liked && (
+                      <fieldset className="mt-2 flex flex-col gap-1.5 text-left">
+                        <legend className="mb-2 font-semibold text-quizz-dark">Qu'est-ce qui vous a manqué&nbsp;?</legend>
+                        {MISSING.map(({ key, label }) => {
+                          const checked = missing.includes(key);
+                          return (
+                            <button
+                              key={key}
+                              type="button"
+                              role="checkbox"
+                              aria-checked={checked}
+                              onClick={() => toggleMissing(key)}
+                              className={`flex w-full cursor-pointer items-center gap-3 rounded-lg border px-3 py-2 text-left text-base ${
+                                checked ? 'border-quizz-dark bg-gray-50' : 'border-gray-200 bg-white hover:border-gray-400'
+                              }`}
+                            >
+                              <span
+                                className={`flex size-5 shrink-0 items-center justify-center rounded border ${
+                                  checked ? 'border-quizz-dark bg-quizz-dark text-white' : 'border-gray-400'
+                                }`}
+                              >
+                                {checked && <Check size={14} strokeWidth={3} />}
+                              </span>
+                              {label}
+                            </button>
+                          );
+                        })}
+                      </fieldset>
+                    )}
+                    {showComment && (
+                      <textarea
+                        value={comment}
+                        onChange={(e) => setComment(e.target.value)}
+                        rows={3}
+                        maxLength={2000}
+                        placeholder={'Dites-nous en plus\u00a0!'}
+                        className="w-full rounded-lg border border-gray-300 px-3 py-2 text-base focus:border-quizz-dark focus:outline-none"
+                      />
+                    )}
                     <button
                       type="button"
                       disabled={isSending}

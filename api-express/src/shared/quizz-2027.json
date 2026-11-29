@@ -2077,10 +2077,10 @@
       },
       {
         "_id": "question-2027-log-05",
-        "fr": "Que faire face aux logements insalubres et aux passoires thermiques ?",
+        "fr": "Quelle aide publique pour rénover les logements insalubres et les passoires thermiques ?",
         "help": "https://fr.wikipedia.org/wiki/Passoire_thermique",
         "answers": [
-          "Rien : c'est aux propriétaires de payer leurs travaux",
+          "Aucune : c'est aux propriétaires de payer leurs travaux",
           "Quelques incitations fiscales",
           "Des aides importantes, comme MaPrimeRénov' aujourd'hui",
           "Un financement public massif, jusqu'à prendre en charge la plupart des travaux",

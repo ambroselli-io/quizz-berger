@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Bar, BarChart, CartesianGrid, ComposedChart, Legend, Line, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import API from '@app/services/api';
+import { MISSING } from '@app/components/result/QuizzFeedback';
 
 interface AvisData {
   from: string | null;
@@ -11,7 +12,16 @@ interface AvisData {
   timeline: { bucket: string; count: number; average: number }[];
   byAnswers: { bracket: number; count: number; average: number }[];
   byPlatform: { name: string; count: number; average: number }[];
-  comments: { id: string; date: string; rating: number; comment: string; answersCount: number; pseudo: string | null }[];
+  missing: { key: string; count: number; answered: number }[];
+  comments: {
+    id: string;
+    date: string;
+    rating: number;
+    comment: string;
+    missing: string[];
+    answersCount: number;
+    pseudo: string | null;
+  }[];
 }
 
 // Same order as RATINGS in components/result/QuizzFeedback.tsx, shown on 1-5 like the notification e-mail.
@@ -38,6 +48,8 @@ const PRESETS: { label: string; days: number | null; single?: boolean }[] = [
   { label: '30 jours', days: 29 },
   { label: '90 jours', days: 89 },
 ];
+
+const missingLabel = (key: string) => MISSING.find((m) => m.key === key)?.label ?? key;
 
 const formatCount = (n: number) => n.toLocaleString('fr-FR');
 const formatAverage = (n: number | null) => (n === null ? '–' : n.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
@@ -183,6 +195,32 @@ export default function Avis() {
           </section>
         </div>
 
+        <section className="flex flex-col gap-3 rounded-xl border border-gray-200 p-4">
+          <h2 className="font-bold">
+            Qu'est-ce qui vous a manqué&nbsp;? <span className="font-normal text-gray-500">(notes 1 à 3, plusieurs choix possibles)</span>
+          </h2>
+          {data.missing.length ? (
+            <ul className="flex flex-col gap-1">
+              {data.missing.map((row) => (
+                <li key={row.key} className="relative">
+                  <div className="absolute inset-y-0 left-0 rounded bg-quizz-dark opacity-15" style={{ width: `${(row.count / row.answered) * 100}%` }} />
+                  <div className="relative flex items-center justify-between gap-4 px-2 py-1.5 text-sm">
+                    <span>{missingLabel(row.key)}</span>
+                    <span className="shrink-0 tabular-nums">
+                      {formatCount(row.count)} <span className="text-gray-400">· {percent(row.count, row.answered)}</span>
+                    </span>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="py-6 text-center text-sm text-gray-400">Aucune réponse sur la période</p>
+          )}
+          {data.missing.length > 0 && (
+            <p className="text-xs text-gray-400">Sur {formatCount(data.missing[0].answered)} avis qui ont coché au moins une case.</p>
+          )}
+        </section>
+
         <div className="h-72 w-full">
           <ResponsiveContainer width="100%" height="100%">
             <ComposedChart data={data.timeline} margin={{ top: 10, right: 0, left: -10, bottom: 0 }}>
@@ -240,6 +278,15 @@ export default function Avis() {
                       </a>
                     )}
                   </div>
+                  {c.missing.length > 0 && (
+                    <div className="mt-2 flex flex-wrap gap-1">
+                      {c.missing.map((key) => (
+                        <span key={key} className="rounded-full bg-gray-100 px-2 py-0.5 text-xs text-gray-700">
+                          {missingLabel(key)}
+                        </span>
+                      ))}
+                    </div>
+                  )}
                   <p className="mt-2 text-sm whitespace-pre-wrap">{c.comment}</p>
                 </li>
               ))}
