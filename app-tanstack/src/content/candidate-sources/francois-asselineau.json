@@ -1,0 +1,1768 @@
+{
+  "candidate": "francois-asselineau",
+  "updatedAt": "2026-11-30",
+  "positions": {
+    "question-2027-ae-01": {
+      "answerIndex": 4,
+      "note": "Arrêt total et immédiat des versements à l'Ukraine (2026) ; le rôle de médiateur vient du programme 2022 (« garante du dialogue »).",
+      "sources": [
+        {
+          "url": "https://upr.fr/analyses/zelensky-veut-racketter-21-milliards-deuros-aux-francais-en-2027",
+          "title": "Zelensky veut racketter 21 milliards d'euros aux Français en 2027",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-11-26",
+          "kind": "communique",
+          "quote": "l'arrêt total et immédiat de tout versement financier français à destination de l'Ukraine dès son éventuelle élection à l'Élysée"
+        },
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "La France retrouvera sa fonction de garante du dialogue, de la paix et de la coopération entre les puissances occidentales et les puissances émergentes."
+        }
+      ]
+    },
+    "question-2027-ae-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://upr.fr/universites/la-france-face-au-basculement-du-monde-vers-lasie-table-ronde-n2",
+          "title": "La France face au basculement du monde vers l'Asie – Table ronde n°2",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-10-23",
+          "kind": "declaration",
+          "quote": "François Asselineau a rappelé que le programme de l'UPR prévoit la sortie de l'Union européenne par l'article 50 du traité sur l'Union européenne et la sortie de l'OTAN par l'article 13 du traité de l'Atlantique Nord."
+        },
+        {
+          "url": "https://upr.fr/analyses/la-france-disparait-de-la-scene-internationale",
+          "title": "La France disparaît de la scène internationale",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-11-18",
+          "kind": "communique",
+          "quote": "Notre pays ne pourra retrouver son rang, son influence et son rayonnement international qu'en se libérant de l'Union européenne, de l'euro et de l'OTAN."
+        }
+      ]
+    },
+    "question-2027-ae-04": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://upr.fr/analyses/le-vol-de-lelection-presidentielle-2027-par-les-oligarques",
+          "title": "Le vol de l'élection présidentielle 2027 par les oligarques",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-11-22",
+          "kind": "communique",
+          "quote": "la libération de la France de l'Union européenne et de l'euro par l'application de l'article 50 du Traité sur l'Union européenne (TUE)"
+        },
+        {
+          "url": "https://upr.fr/universites/la-france-face-au-basculement-du-monde-vers-lasie-table-ronde-n2",
+          "title": "La France face au basculement du monde vers l'Asie – Table ronde n°2",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-10-23",
+          "kind": "declaration",
+          "quote": "François Asselineau a rappelé que le programme de l'UPR prévoit la sortie de l'Union européenne par l'article 50 du traité sur l'Union européenne"
+        }
+      ]
+    },
+    "question-2027-ae-05": {
+      "answerIndex": 0,
+      "note": "Position déduite : défense strictement nationale et sortie de l'OTAN et de l'UE, sans mention explicite d'une armée européenne.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Notre appartenance à l'OTAN menace notre indépendance stratégique et notre industrie militaire. La France doit pouvoir assurer sa propre défense."
+        }
+      ]
+    },
+    "question-2027-ae-06": {
+      "answerIndex": 2,
+      "note": "Le programme 2022 (rapprochement avec les BRICS, fin de toute ingérence) penche vers « partenaire incontournable », mais il date de 2022 : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous rapprocherons la France des BRICS (groupe des nouvelles puissances : Brésil, Russie, Inde, Chine et Afrique du Sud), en sollicitant dans un premier temps un siège d'observateur"
+        }
+      ]
+    },
+    "question-2027-ae-07": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous romprons avec les méthodes de la « Françafrique »"
+        }
+      ]
+    },
+    "question-2027-ae-11": {
+      "answerIndex": 4,
+      "note": "Le programme 2022, antérieur à l'intervention américaine, pose le principe de non-ingérence et cite le Venezuela parmi les sanctions « dictées par les États-Unis ».",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous cesserons donc toute ingérence dans les affaires intérieures des autres États […] Nous mettrons un terme aux politiques actuelles de sanction, dictées par les États-Unis pour des motifs politiques, inefficaces, contreproductives et discriminatoires (Fédération de Russie, Birmanie, Venezuela"
+        }
+      ]
+    },
+    "question-2027-ae-12": {
+      "answerIndex": 2,
+      "note": "Le programme 2022 (sortie de l'OTAN, rapprochement avec les BRICS, « puissance d'équilibre ») est hostile à une autonomie « européenne » et penche vers la réponse 3, mais il date de 2022 : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous ferons de la France indépendante et souveraine une puissance internationale d'équilibre. La France retrouvera sa voix singulière dans le monde, celle d'un État souverain faisant le lien entre le monde latin et germanique, entre le Nord et le Sud, entre l'Ouest et l'Est."
+        }
+      ]
+    },
+    "question-2027-ae-13": {
+      "answerIndex": 3,
+      "note": "Pas de prise de position sur les attaques hybrides elles-mêmes ; refus de l'escalade et fin des sanctions contre la Russie.",
+      "sources": [
+        {
+          "url": "https://upr.fr/analyses/simulation-dune-frappe-nucleaire-franco-britannique-contre-la-russie",
+          "title": "Simulation d'une frappe nucléaire franco-britannique contre la Russie",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-10-25",
+          "kind": "communique",
+          "quote": "l'exécutif engage le pays dans une logique d'escalade vis-à-vis d'une puissance nucléaire majeure"
+        },
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous mettrons un terme aux politiques actuelles de sanction, dictées par les États-Unis pour des motifs politiques, inefficaces, contreproductives et discriminatoires (Fédération de Russie"
+        }
+      ]
+    },
+    "question-2027-ae-15": {
+      "answerIndex": 2,
+      "note": "Dissuasion nationale renforcée (budget défense à 3 % du PIB) et critique du groupe de pilotage nucléaire franco-britannique.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "il est indispensable de donner les moyens nécessaires à notre force de dissuasion et à son exercice dans de bonnes conditions"
+        },
+        {
+          "url": "https://upr.fr/analyses/simulation-dune-frappe-nucleaire-franco-britannique-contre-la-russie",
+          "title": "Simulation d'une frappe nucléaire franco-britannique contre la Russie",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-10-25",
+          "kind": "communique",
+          "quote": "un « Groupe de pilotage nucléaire franco-britannique », un organe de concertation stratégique mis en place sans que les citoyens français et britanniques n'en aient été informés des implications ultimes"
+        }
+      ]
+    },
+    "question-2027-agri-01": {
+      "answerIndex": 2,
+      "note": "Programme 2022 (aucun programme 2027 publié) : interdiction des pesticides dangereux comme le glyphosate sans perte de revenu, entre les réponses 1 et 2 ; réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous interdirons les pesticides dangereux pour la santé humaine et la biodiversité tels le glyphosate, en nous assurant qu’il n’y ait pas de perte de revenus pour les agriculteurs."
+        }
+      ]
+    },
+    "question-2027-agri-03": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Ainsi, sera mise en place une exemption pure et simple de TVA sur les denrées alimentaires vendues en circuit court ou coopératif, ainsi que sur les produits français issus de l’agriculture biologique ou de permaculture."
+        }
+      ]
+    },
+    "question-2027-agri-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Les revenus des agriculteurs, actuellement garantis par la Politique agricole commune de l’Union européenne, seront garantis par une Politique agricole nationale, laquelle accompagnera la transition vers une agriculture durable et vers l’autosuffisance alimentaire."
+        }
+      ]
+    },
+    "question-2027-agri-05": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 3,
+      "note": "Le dernier programme publié (2022, le programme 2027 n'est pas encore sorti) prévoit d'interdire les élevages en batterie et industriels, ce qui correspond à « interdire l'élevage intensif » et non au maintien du cadre actuel.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Ainsi, la nouvelle politique agricole nationale favorisera les exploitations élevant les animaux en plein air. Nous interdirons les élevages en batterie et industriels de type « ferme de 1 000 vaches »."
+        }
+      ]
+    },
+    "question-2027-climat-01": {
+      "answerIndex": 2,
+      "note": "Refus de « l'écologie punitive », la priorité étant de sortir de la mondialisation : transition sans pénaliser les ménages.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "La mondialisation sauvage est la première responsable du dérèglement climatique. En sortir sera bien plus efficace que n’importe quelle mesure d’écologie punitive."
+        }
+      ]
+    },
+    "question-2027-corr-01": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous interdirons le recours par l’État et les collectivités locales aux sociétés de conseil privées lorsque les services de l’administration peuvent remplir le même rôle"
+        }
+      ]
+    },
+    "question-2027-corr-02": {
+      "answerIndex": 1,
+      "note": "Le programme 2017 prévoyait d’interdire le lobbying (réponse « interdire »), mais le programme 2022 n’en parle plus : source trop ancienne pour changer la réponse actuelle, à revoir avec le programme 2027.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2017",
+          "title": "Programme 2017",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2017",
+          "kind": "programme",
+          "quote": "Interdire les activités de lobbying et de trafic d’influence. Rendre illégales les entreprises de lobbying et de trafic d’influence"
+        }
+      ]
+    },
+    "question-2027-corr-04": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous créerons une Commission de contrôle des conflits d’intérêts des élus et hauts-fonctionnaires, dotées de pouvoir d’injonction pour faire cesser toutes les situations de prise illégale d’intérêt et de trafic d’influence."
+        }
+      ]
+    },
+    "question-2027-corr-05": {
+      "answerIndex": 1,
+      "note": "Le programme 2017 veut un financement public proportionnel aux voix, sans parler des dons privés : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2017",
+          "title": "Programme 2017",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2017",
+          "kind": "programme",
+          "quote": "Instaurer l’équité du financement public des activités politiques. Ce financement sera strictement proportionnel aux voix reçues à chaque élection, décomptées dès la première voix."
+        }
+      ]
+    },
+    "question-2027-corr-06": {
+      "answerIndex": 2,
+      "note": "Le programme 2017 demandait l’inéligibilité à vie des élus condamnés (réponse « inéligibilité à vie »), mais rien de plus récent : réponse actuelle conservée, à revoir avec le programme 2027.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2017",
+          "title": "Programme 2017",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2017",
+          "kind": "programme",
+          "quote": "Réformer le statut de l’élu, avec interdiction du cumul des mandats fixée par une loi organique et inéligibilité à vie pour les élus condamnés."
+        }
+      ]
+    },
+    "question-2027-cult-01": {
+      "answerIndex": 1,
+      "note": "Le programme 2022 augmente le budget de la Culture mais le fléchage porte sur le patrimoine ; réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Par réallocation interne et augmentation du budget du ministère de la Culture, nous multiplierons progressivement par 10 les fonds destinés aux grands projets de restauration historique"
+        }
+      ]
+    },
+    "question-2027-cult-02": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous investirons massivement pour sauver le patrimoine national, répartirons mieux les biens culturels dans les territoires"
+        }
+      ]
+    },
+    "question-2027-cult-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Paris concentre actuellement le plus grand nombre de collections d’oeuvres d’art et de réserves du patrimoine national. Or ces biens culturels n’appartiennent pas seulement aux Parisiens mais à tout le peuple français."
+        }
+      ]
+    },
+    "question-2027-immi-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous ferons respecter nos frontières dès la première année du quinquennat, en donnant un coup d’arrêt à l’immigration subie."
+        }
+      ]
+    },
+    "question-2027-immi-02": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Pour que les conditions de cette assimilation soient remplies, il est nécessaire que le niveau d’immigration soit soutenable économiquement et socialement. Tel n’est plus le cas depuis plusieurs années."
+        }
+      ]
+    },
+    "question-2027-immi-03b": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "nous nous retirerons de l’Espace Schengen et établirons des contrôles à toutes les frontières, en tenant compte des accommodements nécessaires, par exemple pour les travailleurs frontaliers."
+        }
+      ]
+    },
+    "question-2027-immi-05": {
+      "answerIndex": 2,
+      "note": "Le programme vise l’exécution des OQTF sans parler de régularisation : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Notre objectif sera de porter à 75% minimum le taux effectif des expulsions, alors que ce taux est actuellement dérisoire (moins de 20%)."
+        }
+      ]
+    },
+    "question-2027-immi-07": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "ne doivent intégrer la communauté nationale par naturalisation que les personnes manifestant une claire volonté d’assimilation"
+        }
+      ]
+    },
+    "question-2027-immi-08": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "L’immense majorité des Français, y compris des Français d’origine immigrée, souhaitent que la France reste la France et préserve les valeurs chères aux Français de laïcité, d’égalité des sexes et de liberté religieuse"
+        }
+      ]
+    },
+    "question-2027-immi-09": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Permettre aux préfets de systématiser le prononcé de décisions d’éloignement du territoire français à l’encontre des étrangers reconnus coupables d’infractions criminelles ou délictuelles, et supprimer la plus grande partie des dérogations"
+        }
+      ]
+    },
+    "question-2027-immi-11": {
+      "answerIndex": 3,
+      "note": "Le programme renvoie la réforme du droit du sol à un référendum sans dire laquelle : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Un référendum organisé avant la fin de l’année 2022 demandera notamment aux Français de trancher : • La politique de regroupement familial ; • Les modifications à apporter au droit du sol"
+        }
+      ]
+    },
+    "question-2027-dep-01": {
+      "answerIndex": 1,
+      "note": "Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "nous encouragerons les Français à une pratique de santé préventive, en consolidant l’Assurance Maladie et mettant fin aux déremboursements."
+        },
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous organiserons un référendum pour inscrire dans la Constitution le principe de propriété nationale des grands services publics, et pour interdire la privatisation de la Sécurité sociale […]"
+        }
+      ]
+    },
+    "question-2027-dep-02": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Le programme 2022 prévoit de réduire les dépenses somptuaires de l’État et de baisser de 30 % les frais de fonctionnement de l’exécutif, pas un simple statu quo avec transparence. Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous réduirons les dépenses somptuaires de l’État et le mille-feuilles administratif et territorial qui coûtent des sommes considérables aux Français."
+        },
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Réduction des frais de fonctionnement et de déplacement du président de la République et du gouvernement de 30 % (42 millions d’euros)"
+        }
+      ]
+    },
+    "question-2027-dep-03": {
+      "answerIndex": 3,
+      "note": "La liste des renationalisations est longue (énergie, eau, transports, Poste) et pourrait tirer vers la réponse 4, mais rien sur la planification du logement ou des banques en 2022 : réponse actuelle conservée. Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous renationaliserons ou cesserons le processus de privatisation rampante et de dégradation de la qualité de service de plusieurs grandes entreprises, en particulier : • des sociétés de production et de distribution de gaz ; • des réseaux d’adduction d’eau ; • d’EDF […]"
+        }
+      ]
+    },
+    "question-2027-dep-04": {
+      "answerIndex": 3,
+      "note": "La source porte sur le financement de la dette (épargne nationale) et son coût, pas sur un choix entre rigueur et investissement : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/drp/reunion-publique-en-charente-retrouvons-notre-liberte-et-lindependance-de-la-france",
+          "title": "Réunion publique en Charente : retrouvons notre liberté et l’indépendance de la France !",
+          "publisher": "UPR",
+          "date": "2026-11-01",
+          "kind": "declaration",
+          "quote": "Il propose de renationaliser progressivement la dette en réservant aux épargnants français une part des émissions, comme au Japon, ce que les traités européens, qui garantissent la libre circulation des capitaux, interdisent."
+        },
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Les investissements et le renouveau des services publics seront favorisés par une politique plus audacieuse de crédit public."
+        }
+      ]
+    },
+    "question-2027-dep-05": {
+      "answerIndex": 1,
+      "note": "Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Les investissements et le renouveau des services publics seront favorisés par une politique plus audacieuse de crédit public. La Banque de France soutiendra cet effort par une politique monétaire plus agile."
+        }
+      ]
+    },
+    "question-2027-dep-06": {
+      "answerIndex": 3,
+      "note": "Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "La France doit redevenir un modèle d’innovation pour le monde. Pour cela, l’État doit reprendre son rôle d’acteur stratégique dans les investissements d’avenir."
+        }
+      ]
+    },
+    "question-2027-dep-07": {
+      "answerIndex": 3,
+      "note": "Hausses ciblées (allocations familiales, AAH) mais aussi lutte contre la fraude et sanction de l’inactivité : entre « mieux cibler » et « augmenter », réponse actuelle conservée. Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "nous donnerons accès aux allocations familiales dès le premier enfant à charge, revaloriserons de 10% le montant des allocations versées pour le deuxième enfant, et de 15% le montant des allocations versées pour le troisième enfant."
+        },
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "nous revaloriserons de 20% l’allocation adulte handicapé (AAH), actuellement inférieure au seuil de pauvreté"
+        }
+      ]
+    },
+    "question-2027-dep-08": {
+      "answerIndex": 3,
+      "note": "Alignement des salaires publics sur une hausse du SMIC de 24 % sur le quinquennat. Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Dans le secteur public, c’est l’échelle des rémunérations et, en priorité, celle des fonctionnaires de terrain (personnel hospitalier, policiers et gendarmes, militaires, enseignants) qui sera revue pour s’aligner sur cette augmentation générale du pouvoir d’achat."
+        }
+      ]
+    },
+    "question-2027-dep-09": {
+      "answerIndex": 4,
+      "note": "Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Pour réinvestir dans l’hôpital, il faut nous libérer des contraintes budgétaires de l’UE et l’euro."
+        }
+      ]
+    },
+    "question-2027-eco-01": {
+      "answerIndex": 1,
+      "note": "Dénonce l’absence de protection douanière sans prôner l’autarcie : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/analyses/les-chiffres-du-pib-10-ans-dechecs-de-macron",
+          "title": "Les chiffres du PIB : 10 ans d'échecs de Macron",
+          "publisher": "UPR",
+          "date": "2026-11-27",
+          "kind": "communique",
+          "quote": "L’absence de protection douanière : l’ouverture commerciale imposée par la Commission européenne face à des pays pratiquant de très bas coûts salariaux."
+        }
+      ]
+    },
+    "question-2027-eco-02": {
+      "answerIndex": 0,
+      "note": "Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous diminuerons l’empreinte écologique de la France par une relocalisation massive de la production industrielle"
+        },
+        {
+          "url": "https://upr.fr/analyses/les-chiffres-du-pib-10-ans-dechecs-de-macron",
+          "title": "Les chiffres du PIB : 10 ans d'échecs de Macron",
+          "publisher": "UPR",
+          "date": "2026-11-27",
+          "kind": "communique",
+          "quote": "L’absence de protection douanière : l’ouverture commerciale imposée par la Commission européenne face à des pays pratiquant de très bas coûts salariaux."
+        }
+      ]
+    },
+    "question-2027-eco-03b": {
+      "answerIndex": 3,
+      "note": "Liste large de renationalisations (EDF sans le projet Hercule, Enedis, La Poste, autoroutes, SNCF, RATP, eau), sans monopole public généralisé affirmé : réponse actuelle conservée. Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous renationaliserons ou cesserons le processus de privatisation rampante et de dégradation de la qualité de service de plusieurs grandes entreprises […] d’EDF (où nous mettrons fin au projet « Hercule » de démembrement imposé par la Commission européenne) […] de La Poste […] des concessionnaires d’autoroutes"
+        }
+      ]
+    },
+    "question-2027-eco-04": {
+      "answerIndex": 1,
+      "note": "L’État investisseur et actionnaire (pôle pharmaceutique public avec des laboratoires nationalisés). Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "par regroupement d’institutions publiques de recherche et de laboratoires privés totalement ou partiellement nationalisés, à la création d’un grand pôle public national"
+        },
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "l’État doit reprendre son rôle d’acteur stratégique dans les investissements d’avenir."
+        }
+      ]
+    },
+    "question-2027-eco-05": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Il décrit des délocalisations massives et un essoufflement économique profond, pas un simple recul dans certains secteurs.",
+      "sources": [
+        {
+          "url": "https://upr.fr/analyses/les-chiffres-du-pib-10-ans-dechecs-de-macron",
+          "title": "Les chiffres du PIB : 10 ans d'échecs de Macron",
+          "publisher": "UPR",
+          "date": "2026-11-27",
+          "kind": "communique",
+          "quote": "Les délocalisations industrielles : la libre circulation des capitaux, inscrite dans les traités européens, a permis les délocalisations massives, c’est-à-dire la perte des capacités de production hors du territoire national."
+        },
+        {
+          "url": "https://upr.fr/analyses/les-chiffres-du-pib-10-ans-dechecs-de-macron",
+          "title": "Les chiffres du PIB : 10 ans d'échecs de Macron",
+          "publisher": "UPR",
+          "date": "2026-11-27",
+          "kind": "communique",
+          "quote": "C’est le symptôme d’un essoufflement économique profond imputable aux règles commerciales et monétaires européennes"
+        }
+      ]
+    },
+    "question-2027-eco-07": {
+      "answerIndex": 3,
+      "note": "Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous diminuerons l’empreinte écologique de la France par une relocalisation massive de la production industrielle"
+        }
+      ]
+    },
+    "question-2027-fin-01": {
+      "answerIndex": 3,
+      "note": "Recadrer la finance par le contrôle des capitaux et la taxation des transactions spéculatives ; pas de reprise en main directe de la finance (nationalisation des banques) dans le programme 2022 : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/analyses/le-vol-de-lelection-presidentielle-2027-par-les-oligarques",
+          "title": "Le vol de l'élection présidentielle 2027 par les oligarques",
+          "publisher": "UPR",
+          "date": "2026-11-22",
+          "kind": "communique",
+          "quote": "le rétablissement du contrôle des mouvements de capitaux. La suppression de ce contrôle est à l’origine des délocalisations industrielles, de l’évasion fiscale et de la concentration des richesses."
+        },
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "afin de rééquilibrer le poids du capital par rapport à celui du travail, et s’assurer que le monde de la finance n’échappe pas à l’effort collectif de redressement national."
+        }
+      ]
+    },
+    "question-2027-fin-02": {
+      "answerIndex": 1,
+      "note": "Taxer toutes les transactions spéculatives, sans interdiction des dérivés : réponse actuelle conservée. Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "À une réforme du dispositif de taxe sur les transactions financières pour soumettre à cet impôt l’ensemble des transactions financières spéculatives réalisées en France, quelle que soit la nationalité de l’opérateur"
+        }
+      ]
+    },
+    "question-2027-fin-04": {
+      "answerIndex": 0,
+      "note": "Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Ni François Asselineau, ni les membres du gouvernement, ne participeront au Forum économique mondial de Davos, de même qu’à une quelconque structure visant à abaisser le rang des États-nations au rang de simples structures privées."
+        }
+      ]
+    },
+    "question-2027-fin-05": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Le programme baisse les droits de succession sous 300 000 € par héritier, ce qui correspond à « les alléger pour les patrimoines modestes et moyens ». Programme présidentiel 2022, le plus récent publié (le programme 2027 est annoncé « en cours d’élaboration » sur upr.fr).",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022 : Notre programme de libération nationale pour 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Attachés à favoriser la transmission entre les générations, nous diminuerons de 5 points l’ensemble des droits de succession en dessous d’une valeur de 300 000 € par héritier."
+        }
+      ]
+    },
+    "question-2027-gouv-01": {
+      "answerIndex": 3,
+      "note": "Le programme garde la Ve République en rétablissant le septennat, avec RIC et proportionnelle partielle, sans rééquilibrage net vers le Parlement : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Rétablir le septennat pour le mandat du Président de la République, et passer la durée du mandat des députés de 5 à 4 ans, de sorte à assurer à la fois la stabilité de l’État et l’existence d’une vie démocratique nationale pendant le mandat présidentiel."
+        }
+      ]
+    },
+    "question-2027-gouv-03": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Le dernier programme publié (2022) propose une proportionnelle partielle, pas intégrale.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Introduire un système de proportionnelle partielle aux élections législatives"
+        }
+      ]
+    },
+    "question-2027-gouv-04": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous proposerons aux Français d’adopter le référendum d’initiative citoyenne et démocratiserons les institutions."
+        },
+        {
+          "url": "https://upr.fr/notre-programme/programme-2017",
+          "title": "Programme 2017",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2017",
+          "kind": "programme",
+          "quote": "L’instauration des référendums d’initiative populaire (RIP) ou citoyenne (RIC) en toute matière (constituant, abrogatoire, révocatoire, législatif)."
+        }
+      ]
+    },
+    "question-2027-gouv-05": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous prendrons des mesures d’allègement des strates administratives qui font peser un fardeau considérable sur le dos des Français."
+        }
+      ]
+    },
+    "question-2027-gouv-06": {
+      "answerIndex": 3,
+      "note": "Le programme veut à la fois restaurer l’autorité de l’État et interdire la surveillance généralisée : position partagée entre deux réponses, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "la restauration de l’autorité de l’État, mais également la reprise du contrôle de nos frontières, seront des facteurs décisifs qui contribueront au retour à la sécurité"
+        },
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Étymologiquement, la France est « le pays des Hommes libres. » Elle se doit d’être à la pointe du refus de la société de la surveillance."
+        }
+      ]
+    },
+    "question-2027-gouv-07b": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Une baisse de 35 % est plus proche d’« environ un quart » que d’une division par deux.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Réduire de 35% le nombre de parlementaires en portant le nombre de députés de 577 à 500 et le nombre de sénateurs de 348 à environ 100"
+        }
+      ]
+    },
+    "question-2027-gouv-08": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (Union populaire républicaine)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Les institutions de la Cinquième République ont été dénaturées par de nombreuses révisions successives, qui ont été menées sans consultation du peuple. Elles apparaissent aujourd’hui comme à bout de souffle et incapables de répondre aux aspirations démocratiques du XXle siècle."
+        }
+      ]
+    },
+    "question-2027-log-04": {
+      "answerIndex": 2,
+      "note": "Le programme 2022 (pas encore de programme 2027) prévoit des obligations de service public exigeantes dans les zones rurales et la hausse des dotations aux petites communes : politique active de maintien des services publics.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous soutiendrons un développement équilibré du territoire, en rétablissant des obligations de service public exigeantes dans les zones rurales."
+        }
+      ]
+    },
+    "question-2027-log-09": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Le programme 2022 prévoit 80 000 logements supplémentaires par an en programmes sociaux, soit une construction massive de logements sociaux plutôt qu'un statu quo.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "80 000 logements par an seront mis en chantier en supplément de ceux déjà prévus […] Il s’agira de programmes sociaux dont une part significative sera vendue en dispositifs d’accession à la propriété."
+        }
+      ]
+    },
+    "question-2027-log-07": {
+      "answerIndex": 3,
+      "note": "Le programme parle d'« inflation excessive » des prix qui empêche les ménages modestes d'acheter ou de louer en centre-ville ; cela se situe entre « trop élevés » et « déconnectés des revenus », on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous lutterons également contre les abus spéculatifs qui empêchent de plus en plus les ménages modestes d’acheter ou de louer des biens dans le centre des grandes villes […] l’État cassera l’inflation excessive des prix de l’immobilier."
+        },
+        {
+          "url": "https://upr.fr/analyses/le-suicide-demographique-de-la-france",
+          "title": "Le suicide démographique de la France",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-10-11",
+          "kind": "communique",
+          "quote": "La crise du logement : identifiée comme le premier frein par 54 % des couples. L’augmentation des prix immobiliers contraint de nombreux jeunes ménages à reporter leur projet d’enfant par manque d’espace."
+        }
+      ]
+    },
+    "question-2027-log-12": {
+      "answerIndex": 3,
+      "note": "Le programme 2022 veut encourager l'accession à la propriété via des programmes sociaux vendus en accession, sans détailler le prêt à taux zéro ni les frais de notaire : on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous construirons 80.000 logements supplémentaires par an et encouragerons les Français à accéder à la propriété."
+        }
+      ]
+    },
+    "question-2027-num-03": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 1,
+      "note": "Le dernier programme publié (2022) propose d'interdire dans la Constitution toute surveillance généralisée de la population, ce qui correspond à l'interdiction de la surveillance de masse.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "De même, nous proposerons l’interdiction constitutionnelle de toute surveillance généralisée de la population, par QR code, Passe sanitaire ou vaccinal , Digital ID Wallet etc."
+        }
+      ]
+    },
+    "question-2027-pol-02": {
+      "answerIndex": 1,
+      "note": "Programme 2022 (aucun programme 2027 publié) : constate la croissance de l'insécurité et appelle à un fort investissement de l'État.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "La croissance de l’insécurité ne se combat pas avec des formules à l’emporte-pièces et des incantations, mais avec des mesures concrètes et précises qui nécessitent un fort investissement de l’État."
+        }
+      ]
+    },
+    "question-2027-pol-03": {
+      "answerIndex": 0,
+      "note": "Ambigu entre « trop laxiste » et « manque de moyens » : le programme 2022 hausse le budget de la justice de 20 % pour que toute condamnation soit exécutée ; réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous augmenterons de 20% le budget de la justice et de 20% le budget de la police pour renforcer la chaîne pénale, afin que toute condamnation prononcée soit exécutée."
+        }
+      ]
+    },
+    "question-2027-pol-04": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Le programme 2022 combine peines planchers et prison courte pour les violents avec des TIG pour réinsérer les auteurs de délits non violents : plutôt répressif avec alternatives ciblées.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "nous systématiserons le recours aux peines de travail d’intérêt général, à encadrement civil ou militaire, pour sanctionner et réinsérer les auteurs de délits non-violents. […] Nous rétablirons des peines planchers pour les auteurs récidivistes de ces mêmes infractions"
+        }
+      ]
+    },
+    "question-2027-pol-05": {
+      "answerIndex": 1,
+      "note": "Programme 2022 centré sur le renseignement et la perpétuité incompressible ; il prévoit aussi des expulsions d'étrangers condamnés et l'interdiction du financement étranger des cultes.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "il sera nécessaire de reconstituer un grand service de renseignement intérieur centré sur l’analyse de terrain […] Nous introduirons dans notre droit pénal la peine de perpétuité incompressible pour les auteurs de crimes terroristes."
+        }
+      ]
+    },
+    "question-2027-pol-15": {
+      "answerIndex": 1,
+      "note": "Proposition formulée dans le contexte sanitaire : seuls des couvre-feux limités dans le temps et l'espace seraient permis, ce qui exclut les mesures généralisées.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "nous proposerons l’interdiction de toute mesure de confinement ou de couvre-feu qui ne soit pas strictement limitée dans le temps et dans l’espace."
+        }
+      ]
+    },
+    "question-2027-fisc-01": {
+      "answerIndex": 3,
+      "note": "Deux nouvelles tranches pour les très hauts revenus et un impôt exceptionnel sur les très grandes fortunes : hausse ciblée. Seul programme publié (2022) ; le programme 2027 de l'UPR est annoncé « en cours d'élaboration ».",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "À la création de deux nouvelles tranches d’imposition pour les très hauts revenus (supérieurs à 250 000 € et 500 000 € par an), ainsi que d’un impôt exceptionnel de solidarité pour les quelques dizaines de très grandes fortunes s’étant accrues pendant la crise de la Covid-19."
+        }
+      ]
+    },
+    "question-2027-fisc-02": {
+      "answerIndex": 1,
+      "note": "Il dénonce « l'écrasement fiscal » des classes moyennes mais propose surtout de mieux répartir l'impôt et n'envisage une baisse qu'après un plan d'économies : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous mettrons fin à l’écrasement fiscal des classes moyennes en favorisant la contribution universelle et proportionnelle de tous les ménages à l’effort fiscal"
+        }
+      ]
+    },
+    "question-2027-fisc-03": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 1,
+      "note": "Le programme demande une contribution de chaque ménage à l'impôt sur le revenu, même symbolique pour les plus modestes : c'est mot pour mot la réponse 3.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "À la mise en oeuvre d’une contribution de chaque ménage, même symbolique dans le cas des plus modestes, à l’impôt sur le revenu"
+        }
+      ]
+    },
+    "question-2027-fisc-04": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Il veut rétablir immédiatement le contrôle des changes et des mouvements de capitaux contre l'évasion fiscale, ce qui correspond à la réponse 0, et le répète en 2026.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous porterons un coup d’arrêt à l’évasion fiscale et aux délocalisations en établissant immédiatement un contrôle des changes et des mouvements de capitaux."
+        },
+        {
+          "url": "https://upr.fr/analyses/appauvrissement-des-francais-les-coupables-sont-lue-et-leuro",
+          "title": "Appauvrissement des Français : les coupables sont l'UE et l'euro !",
+          "publisher": "UPR",
+          "date": "2026-11-08",
+          "kind": "communique",
+          "quote": "Cette libre circulation des capitaux a fait chuter la part de l’industrie française dans le PIB de 30 % en 1979 à 9 % en 2026. Elle a également fait bondir l’évasion fiscale"
+        }
+      ]
+    },
+    "question-2027-fisc-06": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Il veut soumettre à la taxe l'ensemble des transactions financières spéculatives réalisées en France, quel que soit l'opérateur : bien plus qu'un léger élargissement.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "À une réforme du dispositif de taxe sur les transactions financières pour soumettre à cet impôt l’ensemble des transactions financières spéculatives réalisées en France, quelle que soit la nationalité de l’opérateur"
+        }
+      ]
+    },
+    "question-2027-fisc-10": {
+      "answerIndex": 1,
+      "note": "Il veut mettre fin à la double taxation des carburants (baisse) et ne propose qu'une écotaxe sur les poids lourds étrangers : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "À la baisse de la TVA sur une large gamme de produits de consommation courante, et à la fin de la double-taxation des carburants (TVA payée sur les prix déjà augmentés par la TICPE)"
+        }
+      ]
+    },
+    "question-2027-fisc-11": {
+      "answerIndex": 1,
+      "note": "TVA supprimée, mais seulement sur l'alimentation bio et en circuit court : la mesure est forte mais ciblée, entre les réponses 1 et 3, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "sera mise en place une exemption pure et simple de TVA sur les denrées alimentaires vendues en circuit court ou coopératif, ainsi que sur les produits français issus de l’agriculture biologique ou de permaculture"
+        }
+      ]
+    },
+    "question-2027-fisc-12": {
+      "answerIndex": 1,
+      "note": "Il taxe davantage le très grand luxe par la TVA, sans lien explicite avec la pollution ni niveau précis : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "À la hausse de la TVA sur les produits de très grand luxe"
+        }
+      ]
+    },
+    "question-2027-fisc-08": {
+      "answerIndex": 1,
+      "note": "Moins de charges pour les PME, suppression du CICE pour les très grandes entreprises : c'est le rééquilibrage de la réponse 1.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous diminuerons les charges patronales de 50% pour les petites et moyennes entreprises […] Pour les très grandes entreprises en revanche, nous supprimerons le CICE, qui ne bénéficie qu’aux actionnaires"
+        }
+      ]
+    },
+    "question-2027-pa-01": {
+      "answerIndex": 4,
+      "note": "En novembre 2026, l'UPR attribue la baisse du niveau de vie à l'UE et à l'euro et juge tout redressement impossible sans en sortir.",
+      "sources": [
+        {
+          "url": "https://upr.fr/analyses/appauvrissement-des-francais-les-coupables-sont-lue-et-leuro",
+          "title": "Appauvrissement des Français : les coupables sont l'UE et l'euro !",
+          "publisher": "UPR",
+          "date": "2026-11-08",
+          "kind": "communique",
+          "quote": "il est impossible de redresser durablement le niveau de vie des Français tant que la France restera dans l’Union européenne, qui est structurellement appauvrissante pour notre pays et ses habitants"
+        }
+      ]
+    },
+    "question-2027-pa-02b": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "les tarifs de l’électricité et du gaz seront gelés pendant au moins les deux premières années du mandat"
+        }
+      ]
+    },
+    "question-2027-pa-03": {
+      "answerIndex": 1,
+      "note": "Encadrement renforcé des prix des trains pour les rendre accessibles à tous, sans gratuité.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Renforçant l’encadrement des prix des lignes de TCV et Intercités pour permettre l’accès au transport propre par tous"
+        }
+      ]
+    },
+    "question-2027-pa-04": {
+      "answerIndex": 2,
+      "note": "Seul texte trouvé (programme 2017) : réglementer les marges de la filière alimentaire.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2017",
+          "title": "Programme 2017",
+          "publisher": "UPR",
+          "date": "2017",
+          "kind": "programme",
+          "quote": "Réguler les spéculations sur les produits alimentaires à destination de l’homme et des animaux en réglementant les marges de la filière."
+        }
+      ]
+    },
+    "question-2027-pa-05": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous augmenterons le SMIC brut de +24% sur le quinquennat"
+        }
+      ]
+    },
+    "question-2027-pa-06": {
+      "answerIndex": 3,
+      "note": "Fin de la TVA payée sur la TICPE : une baisse durable de la taxation des carburants.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "à la fin de la double-taxation des carburants (TVA payée sur les prix déjà augmentés par la TICPE)"
+        }
+      ]
+    },
+    "question-2027-edu-01b": {
+      "answerIndex": 1,
+      "note": "Pas de chiffre sur le budget de l'Éducation nationale, mais une revalorisation des salaires des enseignants : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "c’est l’échelle des rémunérations et, en priorité, celle des fonctionnaires de terrain (personnel hospitalier, policiers et gendarmes, militaires, enseignants) qui sera revue pour s’aligner sur cette augmentation générale du pouvoir d’achat"
+        }
+      ]
+    },
+    "question-2027-edu-02": {
+      "answerIndex": 1,
+      "note": "L'école « doit redevenir » un lieu d'égalité des chances et de promotion sociale : elle ne l'est plus assez, sans plaider une refonte égalitaire. Réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "L’école doit redevenir le lieu où l’ensemble des enfants de la République, quels que soient leur origine et leur milieu, doivent disposer des mêmes chances de réussite et de promotion sociale."
+        }
+      ]
+    },
+    "question-2027-edu-03": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Le programme réduit les écrans aux seuls cours où ils sont strictement nécessaires : une limitation drastique, pas un usage modéré.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Le rôle des écrans sera très réduit et limité aux seuls cours pour lesquels ils sont strictement nécessaires."
+        }
+      ]
+    },
+    "question-2027-edu-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous redonnerons à la recherche française les moyens de rivaliser avec les grandes puissances scientifiques du monde, en augmentant pour cela son budget de 50% sur le quinquennat."
+        }
+      ]
+    },
+    "question-2027-edu-08": {
+      "answerIndex": 1,
+      "note": "Des « vêtements neutres » favorisés, ni uniforme ni obligation : entre les réponses 1 et 2, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Le port de vêtements neutres pour les élèves sera favorisé"
+        }
+      ]
+    },
+    "question-2027-san-01": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous augmenterons de 15% le budget de l’hôpital public dès le premier budget voté sous le quinquennat, car il est urgent de mettre fin à l’état de sous-investissement et de tension chroniques qui a été éclatant lors de la crise de la Covid-19."
+        }
+      ]
+    },
+    "question-2027-san-02": {
+      "answerIndex": 0,
+      "note": "Hausse générale de 24 % sur le quinquennat, alignée sur le SMIC, avec le personnel hospitalier en priorité.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Dans le secteur public, c’est l’échelle des rémunérations et, en priorité, celle des fonctionnaires de terrain (personnel hospitalier, policiers et gendarmes, militaires, enseignants) qui sera revue pour s’aligner sur cette augmentation générale du pouvoir d’achat."
+        }
+      ]
+    },
+    "question-2027-san-03b": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "nous dresserons une cartographie des déserts médicaux pour lesquels les médecins bénéficieront d’une majoration de 20% sur les actes qu’ils réaliseront, prise en charge par la Sécurité sociale."
+        }
+      ]
+    },
+    "question-2027-san-04": {
+      "answerIndex": 1,
+      "note": "La « liberté vaccinale » du programme 2022 se place entre un choix totalement libre et l'incitation sans contrainte : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "réaffirmant par la loi les grands principes de l’éthique médicale : • Liberté de prescription des médecins ; • Protection du secret médical ; • Protection du consentement éclairé des patients et de la liberté vaccinale."
+        }
+      ]
+    },
+    "question-2027-san-05": {
+      "answerIndex": 3,
+      "note": "Fin des déremboursements, sans promesse de gratuité totale.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "nous encouragerons les Français à une pratique de santé préventive, en consolidant l’Assurance Maladie et mettant fin aux déremboursements."
+        }
+      ]
+    },
+    "question-2027-san-07b": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Le programme 2022 veut encourager activement la prévention, au-delà du seul remboursement.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Pour contribuer à décharger l’hôpital et prévenir les pathologies évitables, nous encouragerons les Français à une pratique de santé préventive, en consolidant l’Assurance Maladie et mettant fin aux déremboursements."
+        }
+      ]
+    },
+    "question-2027-san-08": {
+      "answerIndex": 4,
+      "previousAnswerIndex": 1,
+      "note": "Le programme 2022 crée un grand pôle public du médicament, avec des laboratoires nationalisés.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous rouvrirons 30 000 lits dans l’hôpital public durant le quinquennat et créerons un grand pôle public et transparent de recherche médicale et de production de médicaments en France."
+        }
+      ]
+    },
+    "question-2027-soc-01": {
+      "answerIndex": 2,
+      "note": "Le programme 2022 récompense l'égalité salariale femmes-hommes par un abattement de charges et insiste sur la protection des femmes victimes de violences.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Égalité salariale : Les entreprises scrupuleusement respectueuses de l’égalité des salaires entre les hommes et les femmes, à postes égaux et carrières égales, se verront récompensées par un abattement supplémentaire de 5% de charges et ce quelle que soit leur taille."
+        }
+      ]
+    },
+    "question-2027-soc-03": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Le programme 2022 veut assumer la tradition chrétienne à côté de la tradition laïque et inscrire cette « double tradition » dans la Constitution par référendum.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "assumer toutes les traditions qui ont construit la France : la tradition laïque […] mais aussi la tradition chrétienne qui a façonné la société française pendant 1 500 ans […] Un référendum sera organisé si nécessaire pour inscrire cette double tradition dans notre Constitution"
+        }
+      ]
+    },
+    "question-2027-soc-08": {
+      "answerIndex": 2,
+      "note": "Plan handicap du programme 2022 (AAH +20 % et déconjugalisée, quota d'emplois porté à 7 %, accessibilité « massive ») : entre « faire beaucoup plus » et « priorité nationale », on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "nous revaloriserons de 20% l’allocation adulte handicapé (AAH), actuellement inférieure au seuil de pauvreté, et nous la dé-conjugaliserons […] Nous continuerons de rendre la société plus accessible aux personnes en situation de handicap, par le déploiement massif de dispositifs adaptés"
+        }
+      ]
+    },
+    "question-2027-soc-09": {
+      "answerIndex": 2,
+      "note": "Le programme 2022 mise sur le maintien à domicile, le contrôle des EHPAD et les aidants, sans chiffrer de moyens : entre « mieux contrôler » et « plus de moyens », on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "notre politique de la dépendance favorisera le maintien à domicile de ces personnes tant que celui-ci est possible, et nous veillerons à ce que les EPHAD ne pratiquent pas d’économies au détriment de la santé ou de la dignité de leurs résidents. La surveillance des EPHAD sera renforcée"
+        }
+      ]
+    },
+    "question-2027-trav-01": {
+      "answerIndex": 1,
+      "note": "Le programme 2022 arrête les réformes des retraites, quand l'âge légal était de 62 ans ; aucun âge chiffré pour 2027.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous mettrons fin au processus de réforme – par le bas – des retraites, car le rebond d’activité que favorisera notre programme économique créera la richesse suffisante pour assurer l’équilibre du système de retraites dans un avenir prévisible."
+        }
+      ]
+    },
+    "question-2027-trav-12": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous proposerons ainsi aux Français d’inscrire dans la Constitution le principe selon lequel le régime général de retraites se fait par répartition."
+        }
+      ]
+    },
+    "question-2027-trav-09": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 1,
+      "note": "Le programme 2022 veut sanctionner l'inactivité choisie et supprimer l'allocation après deux refus d'offre, un durcissement et non un retour aux droits d'avant.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "nous passerons d’une politique de résorption du chômage subi à une politique de sanction de l’inactivité choisie."
+        },
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Ainsi, les allocations-chômage pourront être supprimées après deux refus de propositions d’embauche correspondant aux critères géographiques du demandeur d’emploi."
+        }
+      ]
+    },
+    "question-2027-trav-05": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "SMIC +24 % sur le quinquennat (+4,4 % par an), bien au-delà d'une simple indexation sur l'inflation.",
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Nous augmenterons le SMIC brut de +24% sur le quinquennat (soit une moyenne de +4,4% par an cumulés sur 5 ans)"
+        }
+      ]
+    },
+    "question-2027-trav-07": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "La loi imposera donc que le montant des pensions soit systématiquement réévalué, chaque année, d’un niveau au moins égal au taux d’inflation"
+        }
+      ]
+    },
+    "question-2027-ue-01": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://upr.fr/medias/article-de-rtl-francois-asselineau-invite-de-sam-zirah-01-11-2026",
+          "title": "Article de RTL : François Asselineau invité de Sam Zirah – 01/11/2026",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-11-02",
+          "kind": "interview",
+          "quote": "L'urgence du Frexit : pourquoi se libérer de l'UE, de l'euro et de l'OTAN demeure le prérequis indispensable pour redonner aux Français la maîtrise de leurs lois, de leur économie et de leur destin."
+        },
+        {
+          "url": "https://upr.fr/analyses/appauvrissement-des-francais-les-coupables-sont-lue-et-leuro",
+          "title": "Appauvrissement des Français : les coupables sont l'UE et l'euro !",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-11-08",
+          "kind": "communique",
+          "quote": "il est impossible de redresser durablement le niveau de vie des Français tant que la France restera dans l'Union européenne"
+        }
+      ]
+    },
+    "question-2027-ue-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://upr.fr/drp/reunion-publique-en-charente-retrouvons-notre-liberte-et-lindependance-de-la-france",
+          "title": "Réunion publique en Charente : retrouvons notre liberté et l'indépendance de la France !",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-11-01",
+          "kind": "declaration",
+          "quote": "il a observé que la plupart des candidats défendent une construction européenne à laquelle ont été transférés l'essentiel des pouvoirs de décision"
+        }
+      ]
+    },
+    "question-2027-ue-04": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://upr.fr/analyses/appauvrissement-des-francais-les-coupables-sont-lue-et-leuro",
+          "title": "Appauvrissement des Français : les coupables sont l'UE et l'euro !",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-11-08",
+          "kind": "communique",
+          "quote": "les coûts monstrueux découlant des normes européennes et de la corruption dans toutes les institutions européennes"
+        },
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Contrairement aux promesses, l'UE n'a jamais été capable de tenir tête au lobby des géants du net."
+        }
+      ]
+    },
+    "question-2027-ue-05": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://upr.fr/analyses/le-vol-de-lelection-presidentielle-2027-par-les-oligarques",
+          "title": "Le vol de l'élection présidentielle 2027 par les oligarques",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-11-22",
+          "kind": "communique",
+          "quote": "la libération de la France de l'Union européenne et de l'euro par l'application de l'article 50"
+        },
+        {
+          "url": "https://upr.fr/analyses/appauvrissement-des-francais-les-coupables-sont-lue-et-leuro",
+          "title": "Appauvrissement des Français : les coupables sont l'UE et l'euro !",
+          "publisher": "UPR (upr.fr)",
+          "date": "2026-11-08",
+          "kind": "communique",
+          "quote": "un taux de change de l'euro excessif pour la compétitivité intrinsèque de l'économie française (alors qu'il favorise l'économie allemande)"
+        }
+      ]
+    },
+    "question-2027-ue-06": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://upr.fr/notre-programme/programme-2022",
+          "title": "Programme 2022",
+          "publisher": "UPR (upr.fr)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "nous nous retirerons de l'Espace Schengen et établirons des contrôles à toutes les frontières"
+        }
+      ]
+    }
+  },
+  "unsourced": [
+    "question-2027-ae-03",
+    "question-2027-ae-08",
+    "question-2027-ae-09",
+    "question-2027-ae-10b",
+    "question-2027-ae-14",
+    "question-2027-agri-02b",
+    "question-2027-climat-02",
+    "question-2027-climat-03",
+    "question-2027-climat-04",
+    "question-2027-climat-05",
+    "question-2027-climat-06",
+    "question-2027-climat-07b",
+    "question-2027-climat-08",
+    "question-2027-corr-03",
+    "question-2027-cult-03",
+    "question-2027-cult-05",
+    "question-2027-cult-06",
+    "question-2027-immi-04",
+    "question-2027-immi-10",
+    "question-2027-fin-03",
+    "question-2027-fin-06",
+    "question-2027-gouv-02b",
+    "question-2027-gouv-09",
+    "question-2027-ia-03",
+    "question-2027-ia-01",
+    "question-2027-ia-02",
+    "question-2027-ia-04",
+    "question-2027-ia-05",
+    "question-2027-ia-06",
+    "question-2027-ia-07",
+    "question-2027-ia-08",
+    "question-2027-ia-09b",
+    "question-2027-ia-10",
+    "question-2027-ia-11",
+    "question-2027-ia-12",
+    "question-2027-ia-13",
+    "question-2027-ia-14",
+    "question-2027-ia-15",
+    "question-2027-ia-16",
+    "question-2027-ia-17",
+    "question-2027-ia-18",
+    "question-2027-ia-19",
+    "question-2027-log-02b",
+    "question-2027-log-03",
+    "question-2027-log-05",
+    "question-2027-log-13",
+    "question-2027-log-08",
+    "question-2027-log-10",
+    "question-2027-log-11",
+    "question-2027-log-14",
+    "question-2027-num-01",
+    "question-2027-num-02",
+    "question-2027-num-04",
+    "question-2027-num-05",
+    "question-2027-pol-01",
+    "question-2027-pol-06",
+    "question-2027-pol-07",
+    "question-2027-pol-17",
+    "question-2027-pol-09",
+    "question-2027-pol-10",
+    "question-2027-pol-11",
+    "question-2027-pol-12",
+    "question-2027-pol-13",
+    "question-2027-pol-14",
+    "question-2027-pol-19",
+    "question-2027-pol-18",
+    "question-2027-pol-16",
+    "question-2027-fisc-05",
+    "question-2027-fisc-09",
+    "question-2027-edu-05",
+    "question-2027-edu-06",
+    "question-2027-edu-07",
+    "question-2027-san-09",
+    "question-2027-san-06",
+    "question-2027-soc-02",
+    "question-2027-soc-04",
+    "question-2027-soc-05b",
+    "question-2027-soc-06",
+    "question-2027-soc-07",
+    "question-2027-soc-10c",
+    "question-2027-soc-10b",
+    "question-2027-trav-15",
+    "question-2027-trav-16",
+    "question-2027-trav-17",
+    "question-2027-trav-02",
+    "question-2027-trav-10",
+    "question-2027-trav-11",
+    "question-2027-trav-13",
+    "question-2027-trav-04",
+    "question-2027-trav-06b",
+    "question-2027-trav-08b",
+    "question-2027-trav-14"
+  ]
+}

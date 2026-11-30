@@ -8,7 +8,7 @@ question-2027-ae-01: Que devrait faire la France face à la guerre en Ukraine ?
 [2] Soutenir l'Ukraine mais pousser activement pour des négociations de paix
 
 question-2027-ae-02: Quel avenir pour la relation entre la France et l'OTAN ?
-[1] Sortir du commandement intégré de l'OTAN, garder le reste
+[0] Sortir complètement de l'OTAN
 
 question-2027-ae-03: Quelle présence militaire française en Afrique ?
 [2] Réduire notre présence militaire mais en garder une
@@ -17,7 +17,7 @@ question-2027-ae-04: Comment voyez-vous l'avenir de la construction européenne 
 [3] Renégocier les traités pour que la France récupère une partie de sa souveraineté
 
 question-2027-ae-05: Que pensez-vous d'une armée européenne commune ?
-[0] Chaque pays doit garder son armée indépendante, point final
+[1] On peut coopérer sur certaines missions, mais chacun garde le commandement de ses troupes
 
 question-2027-ae-06: Face à la montée en puissance de la Chine, que doit faire la France ?
 [2] Relations pragmatiques : commerce maintenu, distance politique
@@ -44,10 +44,10 @@ question-2027-ae-13: Comment la France devrait-elle réagir face aux attaques hy
 [2] Combiner un renforcement défensif avec un dialogue diplomatique pour désamorcer les tensions
 
 question-2027-ae-14: Taïwan se gouverne de façon autonome, mais la Chine la revendique comme une partie de son territoire. Quelle doit être la position de la France ?
-[3] Considérer Taïwan comme une affaire intérieure chinoise et ne pas s'en mêler
+[2] Défendre le statu quo : ni indépendance proclamée, ni réunification imposée par la force
 
 question-2027-ae-15: Comment la dissuasion nucléaire française devrait-elle évoluer ?
-[2] Maintenir la dissuasion strictement nationale, sans l'étendre ni la réduire
+[1] Engager un désarmement multilatéral négocié (TNP, traité TIAN), en gardant l'arsenal tant qu'il n'est pas encadré
 
 
 Agriculture et alimentation:
@@ -57,7 +57,7 @@ question-2027-agri-01: Que pensez-vous de l'utilisation des pesticides dans l'ag
 [1] Il faut en sortir progressivement, sans mettre en danger la production alimentaire
 
 question-2027-agri-02b: Comment la France devrait-elle gérer la crise de l'eau et les sécheresses ?
-[1] Mieux partager l'eau entre les usages, recycler les eaux usées, et appliquer des restrictions plus strictes pendant les sécheresses
+[2] Économiser l'eau, mais aussi construire des retenues là où elles sont utiles
 
 question-2027-agri-03: Quelle place pour l'agriculture biologique en France ?
 [2] Il faut développer le bio progressivement, en aidant les agriculteurs à faire la transition
@@ -79,7 +79,7 @@ question-2027-climat-02: Que pensez-vous de l'énergie nucléaire ?
 [0] Construire massivement de nouvelles centrales nucléaires
 
 question-2027-climat-03: Que pensez-vous des énergies renouvelables (éoliennes, panneaux solaires) ?
-[2] C'est un bon complément au nucléaire, il faut continuer à les développer raisonnablement
+[3] Il faut accélérer massivement leur déploiement, on est en retard
 
 question-2027-climat-04: Que pensez-vous de la voiture individuelle ?
 [2] Réduire la voiture en ville, la garder là où il n'y a pas d'alternative
@@ -157,7 +157,7 @@ question-2027-immi-04: Que pensez-vous du droit de vote des étrangers résidant
 [2] Ouvrir le vote aux municipales à tous les étrangers résidents, après un certain temps de résidence
 
 question-2027-immi-05: Faut-il régulariser les personnes étrangères en situation irrégulière ?
-[0] Oui, massivement, sans condition particulière
+[1] Oui, pour celles qui travaillent et sont installées depuis longtemps
 
 question-2027-immi-07: Que pensez-vous de l'immigration et de la mixité culturelle ?
 [2] Elle a des effets positifs et des effets négatifs, selon les situations
@@ -179,7 +179,7 @@ Dépenses et dette publiques:
 
 
 question-2027-dep-01: Que pensez-vous de la Sécurité Sociale et de son financement ?
-[1] Il faut augmenter les remboursements, trop de gens renoncent à se soigner
+[0] La Sécu devrait tout rembourser à 100%, c'est un droit fondamental
 
 question-2027-dep-02: Que penser des frais de fonctionnement de l'État (voitures officielles, frais de représentation, train de vie des ministères) ?
 [1] Il faut supprimer les dépenses somptuaires et garder le strict nécessaire
@@ -194,7 +194,7 @@ question-2027-dep-05: La France devrait-elle viser un budget à l'équilibre ?
 [1] On peut être en déficit tant que c'est raisonnable et que ça finance des investissements utiles
 
 question-2027-dep-06: Que devrait faire l'État avec ses dépenses d'investissement (infrastructures, transition écologique, recherche, numérique) ?
-[3] Il faut investir davantage, même si ça creuse la dette, car ça prépare l'avenir
+[4] Il faut un plan d'investissement massif : climat, transports, énergie, on a une génération de retard
 
 question-2027-dep-07: Que devrait faire l'État avec les aides sociales (RSA, allocations familiales, aides au logement, minima sociaux) ?
 [4] Il faut une hausse massive et créer de nouveaux droits sociaux pour que personne ne vive dans la précarité
@@ -232,7 +232,7 @@ Finance:
 
 
 question-2027-fin-01: Quel rôle la finance joue-t-elle dans notre société ?
-[3] La finance a pris trop de pouvoir dans nos sociétés, il faut sérieusement la recadrer
+[4] La finance est le domaine le plus injuste du capitalisme, il faut reprendre le contrôle dessus
 
 question-2027-fin-02: La spéculation financière consiste à parier sur la hausse ou la baisse d'un prix (action, devise, matière première) pour gagner de l'argent sur cette variation, plutôt que sur les revenus de l'actif. Faut-il l'encadrer davantage ?
 [1] Oui, avec l'encadrement le plus strict possible
@@ -303,7 +303,7 @@ question-2027-ia-06: Si l'IA sait faire la plupart des métiers qualifiés, quel
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-07: Si l'IA supprime beaucoup d'emplois, quel revenu verser à tout le monde, sans condition ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[0] Aucun
 
 question-2027-ia-08: Quel sera l'effet de l'IA sur les inégalités ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -408,7 +408,7 @@ question-2027-pol-01: Que pensez-vous des violences policières ?
 [3] Un vrai problème dans les pratiques, à réformer
 
 question-2027-pol-02: La France est-elle un pays sûr ?
-[3] On est globalement en sécurité en France, il ne faut pas exagérer le problème
+[1] Il y a de vrais problèmes d'insécurité dans certains territoires, l'État doit agir plus fermement
 
 question-2027-pol-03: Que pensez-vous de la justice en France ?
 [3] Trop sévère avec les petits délits, trop laxiste avec les puissants
@@ -463,7 +463,7 @@ Politique fiscale:
 
 
 question-2027-fisc-01: Que pensez-vous des impôts payés par les 1 % les plus aisés ?
-[3] Il faut les augmenter un peu
+[4] Il faut les augmenter fortement
 
 question-2027-fisc-02: Que pensez-vous des impôts sur la classe moyenne ?
 [0] Il faut beaucoup les diminuer, la classe moyenne est étranglée
@@ -475,7 +475,7 @@ question-2027-fisc-04: Que pensez-vous de l'évasion fiscale des multinationales
 [1] Il faut sanctionner durement les entreprises qui trichent, avec de grosses amendes
 
 question-2027-fisc-05: Faut-il rétablir l'ISF (Impôt de Solidarité sur la Fortune) ?
-[1] Oui, il faut rétablir l'ISF tel qu'il existait avant 2018
+[0] Oui, et même l'élargir : il faut taxer la fortune pour financer les services publics
 
 question-2027-fisc-06: Que pensez-vous d'une taxe sur les transactions financières ?
 [1] Élargir un peu la taxe actuelle, limitée aux achats d'actions des grandes entreprises françaises
@@ -556,13 +556,13 @@ question-2027-san-02: Que pensez-vous de la rémunération du personnel soignant
 [0] Les revaloriser massivement
 
 question-2027-san-03b: Que pensez-vous des déserts médicaux ?
-[2] Des aides financières pour s'installer en zone sous-dotée
+[3] Réguler l'installation : en zone bien dotée, un médecin s'installe seulement à la place d'un médecin qui part
 
 question-2027-san-04: Que pensez-vous de la vaccination obligatoire ?
 [2] Certains vaccins essentiels doivent rester obligatoires, c'est une question de santé publique
 
 question-2027-san-05: Que pensez-vous du remboursement des soins médicaux ?
-[3] Il faudrait réduire ce qui reste à la charge des patients, sans aller jusqu'à la gratuité totale
+[4] Tous les soins devraient être entièrement gratuits, sans exception
 
 question-2027-san-09: Lunettes, soins dentaires, appareils auditifs, psychologue : ces soins restent chers pour beaucoup. Faut-il mieux les rembourser ?
 [3] La Sécurité sociale devrait les prendre entièrement en charge, sans passer par les mutuelles
@@ -645,7 +645,7 @@ question-2027-trav-11: Faut-il baisser les cotisations payées par les grandes e
 [0] Non, il faut les augmenter : elles financent la sécurité sociale et les retraites, qui en ont besoin, peu importe l'impact sur l'embauche
 
 question-2027-trav-13: Faut-il baisser les cotisations payées par les petites et moyennes entreprises (PME) pour favoriser l'embauche ?
-[2] Il faut garder le niveau actuel, avec les allègements ciblés sur les bas salaires pour favoriser l'embauche
+[1] Non, il faut garder le niveau actuel, sans les allègements sur les bas salaires : ils n'aident pas l'embauche et bloquent la progression des salaires
 
 question-2027-trav-04: Que pensez-vous du RSA conditionné à des heures d'activité ?
 [1] Le RSA doit rester un droit, sans contrepartie d'activité

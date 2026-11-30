@@ -48,6 +48,7 @@ function buildUrls(): SitemapUrl[] {
   urls.push({ loc: '/communique/2022-03-26', priority: '0.3', changefreq: 'yearly' });
   urls.push({ loc: '/confidentialite', priority: '0.2', changefreq: 'yearly' });
   urls.push({ loc: '/qui-sommes-nous', priority: '0.3', changefreq: 'yearly' });
+  urls.push({ loc: '/methodologie', priority: '0.6', changefreq: 'monthly' });
   urls.push({ loc: '/contact', priority: '0.3', changefreq: 'yearly' });
   urls.push({ loc: '/ia', priority: '0.6', changefreq: 'monthly' });
   urls.push({ loc: '/soutenir', priority: '0.4', changefreq: 'weekly' });
@@ -165,7 +166,8 @@ function generateLlmsTxt(): string {
     link('/comparateur-programmes-2027', 'Comparateur de programmes 2027', 'les positions de tous les candidats sur une même question'),
     link('/qui-est-candidat-2027', 'Qui est candidat en 2027', 'candidatures déclarées, retirées et pressenties, avec leurs dates et leurs sources'),
     link('/sondages-presidentielle-2027', 'Sondages présidentielle 2027', 'moyennes mensuelles du premier tour, données ouvertes MieuxVoter'),
-    link('/qui-sommes-nous', 'Qui sommes-nous', 'méthode, auteurs et neutralité du quizz'),
+    link('/methodologie', 'Méthodologie', 'origine des questions, sources des positions des candidats, calcul du score, limites du test'),
+    link('/qui-sommes-nous', 'Qui sommes-nous', 'auteurs, indépendance et neutralité du quizz'),
     '',
     `## Les ${candidatesCount} candidats`,
     ...candidateSlugMap.map((c) =>

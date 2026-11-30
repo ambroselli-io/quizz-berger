@@ -10,6 +10,7 @@ import useCandidates from '@app/hooks/useCandidates';
 import useFriends from '@app/hooks/useFriends';
 import type { Candidate, QuizzQuestion, QuizzTheme } from '@app/types/quizz';
 import { readableTextColor } from '@app/utils/contrast';
+import { candidateSlugMap } from '@app/utils/seo-light';
 
 const API_URL = import.meta.env.DEV ? 'http://localhost:5179' : 'https://api.quizz-du-berger.com';
 
@@ -207,9 +208,9 @@ export default function AllQuestions() {
                 <br />
                 Cliquez{' '}
                 <b>
-                  <Link to={`/result/${candidateAnswers?.pseudo}`}>ici</Link>
+                  <Link to={`/candidat/${candidateSlugMap.find((c) => c.pseudo === candidateAnswers?.pseudo)?.slug ?? ''}`}>ici</Link>
                 </b>{' '}
-                pour voir le graphique des ses résultats.
+                pour voir sa fiche, avec les sources de ses positions.
                 {seeAllLink && (
                   <>
                     <br />

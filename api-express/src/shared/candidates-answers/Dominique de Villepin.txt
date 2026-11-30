@@ -26,7 +26,7 @@ question-2027-ae-07: Quel rôle économique la France doit-elle jouer en Afrique
 [2] Réduire notre influence et les liens privilégiés hérités du passé, tout en gardant des partenariats
 
 question-2027-ae-08: Dans le conflit Israël / Palestine, où vous situez-vous ?
-[2] Position d'équilibre : les deux camps ont leur part de responsabilité
+[3] Plutôt du côté des Palestiniens, victimes d'une occupation et d'une politique militaire écrasante
 
 question-2027-ae-09: Que devrait faire la France face au conflit Israël / Palestine ?
 [3] Faire pression sur Israël (sanctions, embargo militaire, résolutions ONU)
@@ -47,7 +47,7 @@ question-2027-ae-14: Taïwan se gouverne de façon autonome, mais la Chine la re
 [2] Défendre le statu quo : ni indépendance proclamée, ni réunification imposée par la force
 
 question-2027-ae-15: Comment la dissuasion nucléaire française devrait-elle évoluer ?
-[2] Maintenir la dissuasion strictement nationale, sans l'étendre ni la réduire
+[3] Étendre la protection de la dissuasion française à des partenaires européens, sans partager la décision finale
 
 
 Agriculture et alimentation:
@@ -79,7 +79,7 @@ question-2027-climat-02: Que pensez-vous de l'énergie nucléaire ?
 [1] Maintenir et développer modérément le parc existant
 
 question-2027-climat-03: Que pensez-vous des énergies renouvelables (éoliennes, panneaux solaires) ?
-[2] C'est un bon complément au nucléaire, il faut continuer à les développer raisonnablement
+[3] Il faut accélérer massivement leur déploiement, on est en retard
 
 question-2027-climat-04: Que pensez-vous de la voiture individuelle ?
 [1] Réduire nettement la place de la voiture partout (zones à faibles émissions, fin des voitures thermiques neuves en 2035)
@@ -129,7 +129,7 @@ question-2027-cult-02: Que pensez-vous du budget pour la préservation du patrim
 [4] Il faut beaucoup l'augmenter, notre patrimoine est notre identité
 
 question-2027-cult-03: Que pensez-vous du pass Culture ?
-[3] C'est une bonne idée, on pourrait même l'étendre à d'autres tranches d'âge
+[0] Il faut le supprimer, c'est du gaspillage d'argent public
 
 question-2027-cult-04: Y a-t-il des inégalités d'accès à la culture en France ?
 [3] Oui, clairement, les classes populaires et les zones rurales sont défavorisées
@@ -160,7 +160,7 @@ question-2027-immi-05: Faut-il régulariser les personnes étrangères en situat
 [1] Oui, pour celles qui travaillent et sont installées depuis longtemps
 
 question-2027-immi-07: Que pensez-vous de l'immigration et de la mixité culturelle ?
-[2] Elle a des effets positifs et des effets négatifs, selon les situations
+[3] La mixité culturelle fait partie de notre vie, autant l'embrasser plutôt que la craindre
 
 question-2027-immi-08: Quel niveau d'intégration faut-il exiger des personnes étrangères ?
 [2] Langue + connaissance des institutions et règles républicaines
@@ -194,7 +194,7 @@ question-2027-dep-05: La France devrait-elle viser un budget à l'équilibre ?
 [1] On peut être en déficit tant que c'est raisonnable et que ça finance des investissements utiles
 
 question-2027-dep-06: Que devrait faire l'État avec ses dépenses d'investissement (infrastructures, transition écologique, recherche, numérique) ?
-[3] Il faut investir davantage, même si ça creuse la dette, car ça prépare l'avenir
+[4] Il faut un plan d'investissement massif : climat, transports, énergie, on a une génération de retard
 
 question-2027-dep-07: Que devrait faire l'État avec les aides sociales (RSA, allocations familiales, aides au logement, minima sociaux) ?
 [2] Il faut maintenir le niveau actuel, le filet de sécurité est correct
@@ -222,10 +222,10 @@ question-2027-eco-04: Quel rôle l'État doit-il jouer dans la politique industr
 [1] L'État doit investir, être actionnaire et piloter les industries stratégiques
 
 question-2027-eco-05: La France est-elle un pays économiquement attractif ?
-[2] Ni plus ni moins que ses voisins
+[1] Pas assez : elle perd du terrain dans certains secteurs
 
 question-2027-eco-07: Que pensez-vous de la dépendance de la France aux chaînes d'approvisionnement mondiales ?
-[3] Rapatrier toutes les productions essentielles en France ou en Europe
+[2] Il faut diversifier nos fournisseurs et relocaliser les productions les plus critiques
 
 
 Finance:
@@ -278,7 +278,7 @@ question-2027-gouv-08: La démocratie française respecte-t-elle la volonté des
 [1] Pas assez : trop de décisions se prennent contre l'avis d'une majorité d'électeurs
 
 question-2027-gouv-09: Faut-il donner un statut d'autonomie à la Corse, avec reconnaissance constitutionnelle et pouvoir normatif ?
-[3] Non, la Corse doit rester une collectivité comme les autres, sans statut constitutionnel particulier
+[2] Des adaptations ponctuelles sont possibles, mais sans reconnaissance d'une « communauté » distincte dans la Constitution
 
 
 IA et robotisation:
@@ -294,10 +294,10 @@ question-2027-ia-02: Jusqu'où autoriser les implants cérébraux ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-04: Faut-il freiner ou accélérer le remplacement des salariés par l'IA et les robots ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Le freiner un peu
 
 question-2027-ia-05: Une société où l'on travaillerait beaucoup moins, ça vous fait envie ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[3] Plutôt non
 
 question-2027-ia-06: Si l'IA sait faire la plupart des métiers qualifiés, quelle valeur auront les diplômes sur le marché du travail par rapport à aujourd'hui ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -306,7 +306,7 @@ question-2027-ia-07: Si l'IA supprime beaucoup d'emplois, quel revenu verser à 
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-08: Quel sera l'effet de l'IA sur les inégalités ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[3] Une légère hausse
 
 question-2027-ia-09b: Quel sera l'effet de l'IA sur la croissance française ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -321,19 +321,19 @@ question-2027-ia-12: À quel point faut-il encadrer le développement de l'IA ?
 [3] Plus de règles
 
 question-2027-ia-13: Quelle part de l'État au capital des entreprises qui créent les IA les plus puissantes ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[1] Minoritaire
 
 question-2027-ia-14: Si une IA obtient de meilleurs résultats qu'un médecin, qui doit décider du soin ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Le médecin, assisté par l'IA
 
 question-2027-ia-15: Qui doit rendre les décisions de justice ?
 [2] Le juge, assisté par l'IA
 
 question-2027-ia-16: Qui doit prendre les décisions de l'administration (aides sociales, contrôles fiscaux) ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] L'agent, assisté par l'IA
 
 question-2027-ia-17: Une arme peut-elle décider seule de tirer ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Non, un humain décide toujours
 
 question-2027-ia-18: Que faut-il autoriser pour les deepfakes (fausses vidéos de personnes réelles) ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -379,7 +379,7 @@ question-2027-log-12: Faut-il aider davantage l'achat d'un premier logement (pr�
 [3] Les élargir (prêt à taux zéro pour plus de ménages, dans le neuf comme dans l'ancien)
 
 question-2027-log-14: Faut-il accorder des avantages fiscaux aux particuliers qui achètent un logement pour le louer (comme l'ancien dispositif Pinel) ?
-[1] Seulement de façon ciblée : dans les zones qui manquent de logements, en échange de loyers plafonnés
+[2] Oui : un avantage fiscal stable pour tous les propriétaires qui louent, sans condition de zone
 
 
 Numérique:
@@ -398,14 +398,14 @@ question-2027-num-04: La France et l'Europe devraient-elles avoir leur propre so
 [3] Imposer que nos données restent chez nous, et réserver les marchés publics à des acteurs français ou européens
 
 question-2027-num-05: Que pensez-vous de la dématérialisation des services publics (tout faire en ligne) ?
-[3] Il faut remettre des humains partout : la dématérialisation exclut trop de gens, les personnes âgées, les ruraux, les précaires
+[1] Le numérique c'est bien pour la plupart des gens, mais il faut garder des guichets physiques pour ceux qui en ont besoin
 
 
 Police, Justice et Sécurité:
 
 
 question-2027-pol-01: Que pensez-vous des violences policières ?
-[2] Des cas isolés, mais trop peu sanctionnés
+[3] Un vrai problème dans les pratiques, à réformer
 
 question-2027-pol-02: La France est-elle un pays sûr ?
 [1] Il y a de vrais problèmes d'insécurité dans certains territoires, l'État doit agir plus fermement
@@ -512,7 +512,7 @@ question-2027-pa-04: Que pensez-vous des prix dans les supermarchés ?
 [2] Les marges des grands groupes (industriels et distributeurs) sont trop élevées : il faut les encadrer
 
 question-2027-pa-05: Quel levier prioritaire pour améliorer le pouvoir d'achat ?
-[2] Encadrer les prix de l'essentiel (énergie, alimentation, logement)
+[1] Augmenter les salaires (notamment le SMIC)
 
 question-2027-pa-06: Les prix de l'essence et du diesel s'envolent : que doit faire l'État ?
 [2] Garder les taxes, mais rendre aux Français ce que l'État gagne en plus grâce à la hausse
@@ -525,7 +525,7 @@ question-2027-edu-01b: Que pensez-vous du budget de l'Éducation nationale ?
 [1] Il faut investir davantage dans l'éducation
 
 question-2027-edu-02: L'école permet-elle vraiment de s'élever socialement ?
-[1] L'école aide un peu, mais les inégalités de départ pèsent encore trop lourd
+[0] L'école reproduit les inégalités : il faut la réformer en profondeur pour la rendre vraiment égalitaire
 
 question-2027-edu-03: Quelle place pour les écrans et l'IA à l'école ?
 [2] Usage modéré, le numérique est un outil parmi d'autres
@@ -550,7 +550,7 @@ Santé:
 
 
 question-2027-san-01: Que pensez-vous du budget alloué à la santé publique ?
-[3] Il faut l'augmenter beaucoup
+[2] Il faut l'augmenter un peu, certains secteurs en ont vraiment besoin
 
 question-2027-san-02: Que pensez-vous de la rémunération du personnel soignant ?
 [0] Les revaloriser massivement
@@ -568,10 +568,10 @@ question-2027-san-09: Lunettes, soins dentaires, appareils auditifs, psychologue
 [2] Il faut les rembourser nettement mieux qu'aujourd'hui
 
 question-2027-san-06: La santé mentale des jeunes est-elle un sujet prioritaire ?
-[1] C'est un vrai problème, qui mérite plus d'attention et de moyens qu'aujourd'hui
+[0] C'est une urgence nationale, l'une des toutes premières priorités du pays
 
 question-2027-san-07b: Jusqu'où l'État doit-il aller pour éviter qu'on tombe malade ?
-[2] En plus, les promouvoir activement : campagnes de vaccination et de dépistage, bilans de santé, médecine scolaire et médecine du travail
+[4] En plus, s'attaquer aux causes des maladies : pollution de l'air et de l'eau, malbouffe, produits toxiques du quotidien
 
 question-2027-san-08: La France est l'un des plus gros consommateurs de médicaments en Europe. Qu'en pensez-vous ?
 [1] On prescrit sans doute un peu trop, mais c'est aux médecins de réguler leurs pratiques
@@ -581,7 +581,7 @@ Société:
 
 
 question-2027-soc-01: Que pensez-vous de l'égalité homme-femme en France ?
-[2] Il y a eu des progrès, mais il reste du chemin à faire, surtout sur les salaires et les violences
+[3] L'inégalité est encore profonde, il faut des mesures fortes pour en finir avec le patriarcat
 
 question-2027-soc-02: Que pensez-vous des droits des personnes LGBT+ ?
 [2] Le cadre légal actuel (mariage pour tous, PMA) est suffisant
@@ -602,7 +602,7 @@ question-2027-soc-07: Que pensez-vous de la fin de vie et de l'euthanasie ?
 [2] Il faut aller vers une légalisation très encadrée de l'aide à mourir pour les malades en fin de vie
 
 question-2027-soc-08: Que pensez-vous de ce que fait l'État pour les personnes handicapées (accessibilité, allocations, école, emploi, accompagnement) ?
-[3] Il faut en faire une priorité nationale, avec un plan massif
+[2] Il faut faire beaucoup plus pour l'accessibilité, l'accompagnement et l'autonomie des personnes handicapées
 
 question-2027-soc-09: Que pensez-vous de la prise en charge du grand âge (EHPAD, maintien à domicile, dépendance) ?
 [3] C'est une urgence nationale : il faut une grande loi Grand âge avec un plan massif
@@ -611,7 +611,7 @@ question-2027-soc-10c: Que pensez-vous de la loi « intégrale » contre les vio
 [2] Voter le texte, avec des moyens renforcés pour les dispositifs les plus urgents (unités spécialisées, juges dédiés)
 
 question-2027-soc-10b: Jusqu'où l'État doit-il aller pour prévenir les violences sexistes et sexuelles, avant qu'elles arrivent ?
-[2] En plus, éduquer les jeunes : parler régulièrement de respect et de consentement à l'école
+[3] En plus, former les adultes en contact avec les victimes et le public : enseignants, soignants, policiers, gendarmes, magistrats, encadrants sportifs
 
 
 Travail, Chômage, Retraite:
@@ -624,7 +624,7 @@ question-2027-trav-15: Faut-il permettre de partir plus tôt à la retraite selo
 [2] Les élargir : plus de métiers reconnus pénibles, des critères plus simples
 
 question-2027-trav-16: Faut-il laisser chacun choisir son âge de départ à la retraite, avec une pension calculée selon ses cotisations ?
-[2] Passer à un système à points où chacun choisit son âge, au-dessus d'un âge minimum
+[3] Oui : supprimer l'âge légal, chacun part quand il veut
 
 question-2027-trav-17: Faut-il aligner les règles de retraite des fonctionnaires sur celles du privé ?
 [1] Rapprocher certains paramètres, en gardant deux systèmes distincts

@@ -41,3 +41,6 @@ public/sitemap.xml
 public/llms.txt
 
 
+
+# Open data export (scripts/export-open-data.ts)
+/open-data

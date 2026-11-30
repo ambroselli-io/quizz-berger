@@ -1,9 +1,10 @@
 import { useMemo, useRef, useState } from 'react';
 import { Link } from '@app/lib/router';
 import { candidateSlugMap, candidatesCount } from '@app/utils/seo';
-import { formatPercent } from '@app/utils/sondages';
+import { formatDateLong, formatPercent, getLatestSurvey, getSondagesFaq } from '@app/utils/sondages';
 import { getCandidacyStatus } from '@app/utils/candidacies';
 import { quizzQuestionsCount } from '@app/utils/quizz';
+import { quickQuizzCount } from '@app/utils/quick-quizz';
 import sondages from '@app/content/sondages-2027.json';
 import Footer from '@app/components/Footer';
 
@@ -30,6 +31,50 @@ function formatDate(date: string): string {
 }
 
 const colorBySlug = new Map(candidateSlugMap.map((c) => [c.slug, c.color]));
+const slugByName = new Map(
+  sondages.candidates.filter((c) => c.slug !== null).map((c) => [c.candidat, c.slug as string]),
+);
+
+function colorOf(slug: string | null, idx: number): string {
+  return (slug ? colorBySlug.get(slug) : undefined) || FALLBACK_COLORS[idx % FALLBACK_COLORS.length];
+}
+
+function CandidateName({ candidat, slug }: { candidat: string; slug: string | null }) {
+  if (!slug) return <span>{candidat}</span>;
+  return (
+    <Link to={`/candidat/${slug}`} className="text-quizz-dark no-underline hover:underline">
+      {candidat}
+    </Link>
+  );
+}
+
+function ScoreBars({
+  rows,
+  max,
+}: {
+  rows: { candidat: string; slug: string | null; value: number; detail?: string }[];
+  max: number;
+}) {
+  return (
+    <ol className="space-y-2">
+      {rows.map((row, idx) => (
+        <li key={row.candidat} className="grid grid-cols-[11rem_1fr] items-center gap-3 text-sm max-lg:grid-cols-[8rem_1fr]">
+          <span className="truncate font-medium text-quizz-dark">
+            <CandidateName candidat={row.candidat} slug={row.slug} />
+          </span>
+          <span className="flex items-center gap-2">
+            <span
+              className="h-4 rounded-r"
+              style={{ width: `${Math.max(1, (row.value / max) * 85)}%`, backgroundColor: colorOf(row.slug, idx) }}
+            />
+            <span className="shrink-0 font-semibold text-quizz-dark">{formatPercent(row.value)} %</span>
+            {row.detail && <span className="shrink-0 text-xs text-gray-400">{row.detail}</span>}
+          </span>
+        </li>
+      ))}
+    </ol>
+  );
+}
 
 export default function SondagesPage() {
   const {
@@ -37,13 +82,17 @@ export default function SondagesPage() {
     candidates,
     notPolled,
     latestPolls,
-    lastPollDate,
     pollCount,
     source,
     instituts,
     hypothesesCount,
     spreadExample,
+    fetchedAt,
+    ranking,
+    secondRound,
   } = sondages;
+  const latestSurvey = getLatestSurvey();
+  const faq = getSondagesFaq();
 
   const lastMonth = months[months.length - 1];
 
@@ -122,24 +171,130 @@ export default function SondagesPage() {
         <section className="w-full bg-quizz-dark px-5 py-16 text-center text-white">
           <div className="mx-auto max-w-3xl">
             <h1 className="mb-6 font-[Merriweather] text-3xl font-bold leading-tight max-lg:text-2xl">
-              Sondages présidentielle 2027 : l'évolution mois par mois
+              Sondage présidentielle 2027 : le dernier sondage et le classement
             </h1>
             <p className="text-lg leading-relaxed text-white/80">
-              La moyenne des intentions de vote au premier tour, calculée sur {pollCount} sondages
-              publiés depuis {formatMonth(months[0])}. Dernier sondage pris en compte :{' '}
-              {formatDate(lastPollDate)}.
+              Le dernier sondage publié, la moyenne des 45 derniers jours, les duels du second tour et
+              la courbe depuis {formatMonth(months[0])}, sur {pollCount} sondages du premier tour.
             </p>
             <p className="mt-4 text-sm text-white/60">
-              Un sondage n'est pas une élection. Il mesure une intention, à un moment, sur une liste de
-              noms choisie par l'institut.
+              Mis à jour le {formatDateLong(fetchedAt)}. Un sondage n'est pas une élection : il mesure
+              une intention, à un moment, sur une liste de noms choisie par l'institut.
             </p>
           </div>
         </section>
 
+        {/* Latest survey */}
+        {latestSurvey && (
+          <section className="mx-auto w-full max-w-5xl px-5 pt-12">
+            <h2 className="mb-2 font-[Merriweather] text-2xl font-bold text-quizz-dark">
+              Dernier sondage présidentielle 2027 : {latestSurvey.institut}, {formatDateLong(latestSurvey.fin)}
+            </h2>
+            <p className="mb-6 text-sm text-gray-600">
+              {latestSurvey.institut}
+              {latestSurvey.commanditaire ? ` pour ${latestSurvey.commanditaire}` : ''}, terrain du{' '}
+              {formatDate(latestSurvey.debut)} au {formatDate(latestSurvey.fin)}
+              {latestSurvey.echantillon ? `, ${latestSurvey.echantillon} personnes interrogées` : ''}.
+              {latestSurvey.source && (
+                <>
+                  {' '}
+                  <a href={latestSurvey.source} target="_blank" rel="noreferrer" className="underline">
+                    Source
+                  </a>
+                  .
+                </>
+              )}
+              {latestSurvey.hypotheses > 1 &&
+                ` L'enquête teste ${latestSurvey.hypotheses} listes de candidats : voici la première, les autres sont plus bas.`}
+            </p>
+            <ScoreBars
+              rows={latestSurvey.resultats.map((r) => ({
+                candidat: r.candidat,
+                slug: slugByName.get(r.candidat) ?? null,
+                value: r.intentions,
+              }))}
+              max={latestSurvey.resultats[0]?.intentions ?? 10}
+            />
+          </section>
+        )}
+
+        {/* Rolling ranking */}
+        <section className="mx-auto w-full max-w-5xl px-5 py-12">
+          <h2 className="mb-2 font-[Merriweather] text-2xl font-bold text-quizz-dark">
+            Le classement : moyenne des sondages des 45 derniers jours
+          </h2>
+          <p className="mb-6 text-sm text-gray-600">
+            Toutes les hypothèses du premier tour publiées du {formatDateLong(ranking.from)} au{' '}
+            {formatDateLong(ranking.to)}, soit {ranking.surveys} enquêtes. Le chiffre entre parenthèses
+            dit dans combien d'hypothèses le candidat a été testé : une moyenne sur 4 hypothèses pèse
+            moins lourd qu'une moyenne sur 80.
+          </p>
+          <ScoreBars
+            rows={ranking.candidates.map((c) => ({ ...c, detail: `(${c.polls})` }))}
+            max={ranking.candidates[0]?.value ?? 10}
+          />
+          {ranking.rare.length > 0 && (
+            <p className="mt-4 text-xs text-gray-500">
+              Testés dans moins de 5 hypothèses, donc hors classement :{' '}
+              {ranking.rare
+                .map((c) => `${c.candidat} ${formatPercent(c.value)} % (${c.polls})`)
+                .join(', ')}
+              .
+            </p>
+          )}
+        </section>
+
+        {/* Second round */}
+        {secondRound.duels.length > 0 && (
+          <section className="w-full bg-gray-50 px-5 py-12">
+            <div className="mx-auto max-w-5xl">
+              <h2 className="mb-2 font-[Merriweather] text-2xl font-bold text-quizz-dark">
+                Sondage présidentielle 2027 au second tour
+              </h2>
+              <p className="mb-6 text-sm text-gray-600">
+                Les duels testés par les instituts depuis le {formatDateLong(secondRound.from as string)},
+                moyenne de chaque duel. Un second tour mesuré aujourd'hui suppose un premier tour dont
+                personne ne connaît l'issue.
+              </p>
+              <ul className="grid gap-4 md:grid-cols-2">
+                {secondRound.duels.map((duel) => {
+                  const [winner, loser] = duel.sides;
+                  return (
+                    <li key={`${winner.candidat}-${loser.candidat}`} className="rounded-lg border border-gray-200 bg-white p-5">
+                      <div className="mb-2 flex items-baseline justify-between gap-3 text-sm font-semibold text-quizz-dark">
+                        <CandidateName candidat={winner.candidat} slug={winner.slug} />
+                        <CandidateName candidat={loser.candidat} slug={loser.slug} />
+                      </div>
+                      <div className="flex h-8 overflow-hidden rounded-full text-xs font-bold text-white">
+                        <div
+                          className="flex items-center pl-3"
+                          style={{ width: `${winner.value}%`, backgroundColor: colorOf(winner.slug, 0) }}
+                        >
+                          {formatPercent(winner.value)} %
+                        </div>
+                        <div
+                          className="flex flex-1 items-center justify-end pr-3"
+                          style={{ backgroundColor: colorOf(loser.slug, 1) }}
+                        >
+                          {formatPercent(loser.value)} %
+                        </div>
+                      </div>
+                      <p className="mt-2 text-xs text-gray-500">
+                        {duel.polls} sondage{duel.polls > 1 ? 's' : ''} ({duel.instituts.join(', ')}), le
+                        dernier le {formatDate(duel.lastDate)}
+                      </p>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          </section>
+        )}
+
         {/* Chart */}
         <section className="mx-auto w-full max-w-5xl px-5 py-12">
           <h2 className="mb-2 font-[Merriweather] text-2xl font-bold text-quizz-dark">
-            La courbe des intentions de vote au premier tour
+            L'évolution des sondages mois par mois depuis {formatMonth(months[0])}
           </h2>
           <p className="mb-6 text-sm text-gray-600">
             Chaque point est la moyenne des sondages du mois. Les mois sans sondage pour un candidat sont
@@ -313,7 +468,8 @@ export default function SondagesPage() {
               {source.name}
             </a>
             , jeu de données ouvert sous licence {source.licence}. Compilation des sondages déposés
-            auprès de la Commission des sondages.
+            auprès de la Commission des sondages, complétée à la main par les sondages publiés que le
+            jeu de données n'a pas encore intégrés.
           </p>
         </section>
 
@@ -386,7 +542,7 @@ export default function SondagesPage() {
         {/* Latest polls */}
         <section className="mx-auto w-full max-w-5xl px-5 py-12">
           <h2 className="mb-2 font-[Merriweather] text-2xl font-bold text-quizz-dark">
-            Les {latestPolls.length} derniers sondages publiés
+            Les derniers sondages de la présidentielle 2027
           </h2>
           <p className="mb-6 text-sm text-gray-600">
             Un institut teste souvent plusieurs hypothèses de candidatures dans la même enquête. Chaque
@@ -430,30 +586,12 @@ export default function SondagesPage() {
               Questions fréquentes sur les sondages 2027
             </h2>
             <div className="space-y-4">
-              <details className="rounded-lg border border-gray-200 bg-white p-5">
-                <summary className="cursor-pointer font-medium text-quizz-dark">
-                  D'où viennent ces chiffres ?
-                </summary>
-                <p className="mt-3 text-sm leading-relaxed text-gray-600">
-                  Du jeu de données ouvert{' '}
-                  <a href={source.url} target="_blank" rel="noreferrer" className="underline">
-                    {source.name}
-                  </a>
-                  , qui compile les sondages déposés auprès de la Commission des sondages. Nous
-                  n'ajoutons rien : nous calculons une moyenne mensuelle par candidat, et nous la
-                  mettons à jour chaque semaine.
-                </p>
-              </details>
-              <details className="rounded-lg border border-gray-200 bg-white p-5">
-                <summary className="cursor-pointer font-medium text-quizz-dark">
-                  Pourquoi un candidat peut-il être absent ?
-                </summary>
-                <p className="mt-3 text-sm leading-relaxed text-gray-600">
-                  Parce qu'aucun institut ne l'a testé. La liste des noms soumis aux sondés est un choix
-                  éditorial de l'institut et de son commanditaire. Être absent des sondages ne veut pas
-                  dire ne pas être candidat, ni ne pas avoir de programme.
-                </p>
-              </details>
+              {faq.map((item) => (
+                <details key={item.question} className="rounded-lg border border-gray-200 bg-white p-5">
+                  <summary className="cursor-pointer font-medium text-quizz-dark">{item.question}</summary>
+                  <p className="mt-3 text-sm leading-relaxed text-gray-600">{item.answer}</p>
+                </details>
+              ))}
               <details className="rounded-lg border border-gray-200 bg-white p-5">
                 <summary className="cursor-pointer font-medium text-quizz-dark">
                   Pourquoi deux sondages donnent-ils des chiffres différents ?
@@ -483,13 +621,15 @@ export default function SondagesPage() {
 
         {/* CTA */}
         <section className="w-full bg-quizz-dark px-5 py-16 text-center text-white">
-          <h2 className="mb-4 font-[Merriweather] text-2xl font-bold">Alors vous en pensez quoi ?</h2>
+          <h2 className="mb-4 font-[Merriweather] text-2xl font-bold">
+            Les sondages disent qui est en tête. Pas qui pense comme vous.
+          </h2>
           <p className="mb-8 text-white/80">
-            Vous avez vu les courbes. Répondez maintenant aux {quizzQuestionsCount} questions du quiz,
+            Répondez à {quickQuizzCount} questions en 3 minutes (ou aux {quizzQuestionsCount}, si vous avez le temps),
             et regardez lequel des {candidatesCount} candidats répond comme vous.
           </p>
           <Link
-            to="/themes"
+            to="/quiz-rapide"
             className="inline-block rounded-full bg-yellow-400 px-8 py-3 font-semibold text-black no-underline hover:bg-yellow-300"
           >
             Faire le quiz

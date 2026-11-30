@@ -2,6 +2,7 @@ import { createFileRoute, notFound } from '@tanstack/react-router';
 import { getQuestionBySlug, candidateSlugMap, getCandidateAnswerForQuestion } from '@app/utils/seo';
 import { questionOgImage, seoHead } from '@app/utils/seo-head';
 import QuestionPolitiquePage from '@app/pages/QuestionPolitiquePage';
+import { getQuestionSources } from '@app/utils/question-sources';
 
 export const Route = createFileRoute('/question-politique/$questionSlug')({
   // `?reponse=N` (0-based) only changes the link preview: it highlights answer N,
@@ -10,7 +11,7 @@ export const Route = createFileRoute('/question-politique/$questionSlug')({
     const reponse = Number(search.reponse);
     return Number.isInteger(reponse) && reponse >= 0 ? { reponse } : {};
   },
-  loader: ({ params }) => {
+  loader: async ({ params }) => {
     const question = getQuestionBySlug(params.questionSlug);
     if (!question) throw notFound();
 
@@ -50,7 +51,9 @@ export const Route = createFileRoute('/question-politique/$questionSlug')({
       ],
     };
 
-    return { question, faqSchema };
+    const sources = await getQuestionSources({ data: question.questionId });
+
+    return { question, faqSchema, sources };
   },
   head: ({ loaderData, match }) => {
     if (!loaderData) return {};

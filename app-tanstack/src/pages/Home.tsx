@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from '@app/lib/router';
 import { quizz, quizzQuestionsCount, quizzThemesCount } from '@app/utils/quizz';
 import { QUICK_QUIZZ_ANSWER_PARAM, quickQuizzCount, quickQuizzFirstQuestion } from '@app/utils/quick-quizz';
@@ -14,6 +14,8 @@ import {
   hotTopicQuestions,
   candidatesCount,
   homeFaq,
+  candidatesAnswersUpdatedAt,
+  candidatesAnswersUpdatedAtLabel,
   type FaqEntry,
 } from '@app/utils/seo-light';
 
@@ -46,6 +48,10 @@ export default function Home() {
             Ou le test complet&nbsp;: {quizzQuestionsCount} questions sur {quizzThemesCount} thèmes
           </Link>
           <TrustLine />
+          <p className="mt-2 text-center font-[Merriweather_Sans] text-xs font-light text-white/60">
+            Positions des candidats mises à jour le{' '}
+            <time dateTime={candidatesAnswersUpdatedAt}>{candidatesAnswersUpdatedAtLabel}</time>
+          </p>
           <Link
             to="/login"
             className="mt-6 text-center font-[Merriweather_Sans] text-xs font-light leading-relaxed text-white/60"
@@ -189,14 +195,30 @@ export default function Home() {
           </ol>
 
           <h3 className="mb-4 mt-10 font-[Merriweather] text-2xl font-bold">Questions fréquentes</h3>
-          {homeFaq.map((entry) => (
-            <div key={entry.question}>
-              <h4 className="mb-2 mt-6 font-bold">{entry.question}</h4>
-              <p className="mb-4">
-                <FaqAnswer entry={entry} />
-              </p>
-            </div>
-          ))}
+          <div className="divide-y divide-gray-200 overflow-hidden rounded-xl border border-gray-200 bg-white">
+            {homeFaq.map((entry) => (
+              <details key={entry.question} className="group">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 font-semibold text-quizz-dark transition-colors hover:bg-gray-50 [&::-webkit-details-marker]:hidden">
+                  <h4 className="m-0 text-base font-semibold">{entry.question}</h4>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    className="size-5 shrink-0 text-gray-400 transition-transform duration-200 group-open:rotate-180"
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z"
+                      clipRule="evenodd"
+                    />
+                  </svg>
+                </summary>
+                <p className="m-0 px-5 pb-5 text-gray-600">
+                  <FaqAnswer entry={entry} />
+                </p>
+              </details>
+            ))}
+          </div>
 
           <div className="mt-10 text-center">
             <Link
@@ -361,10 +383,7 @@ function Testimonials() {
               key={figcaption}
               className="flex w-[320px] shrink-0 snap-start flex-col justify-between rounded-2xl border border-gray-200 bg-white p-6 max-lg:w-[78vw]"
             >
-              <blockquote
-                className="font-[Merriweather] text-[15px] leading-relaxed text-gray-800"
-                dangerouslySetInnerHTML={{ __html: `«&nbsp;${blockquote.trim()}&nbsp;»` }}
-              />
+              <TestimonialQuote html={`«&nbsp;${blockquote.trim()}&nbsp;»`} />
               <figcaption className="mt-5 flex items-center gap-3 text-sm font-medium text-gray-900">
                 <span
                   aria-hidden="true"
@@ -388,6 +407,43 @@ function Testimonials() {
         </button>
       </div>
     </section>
+  );
+}
+
+function TestimonialQuote({ html }: { html: string }) {
+  const ref = useRef<HTMLQuoteElement>(null);
+  const [expanded, setExpanded] = useState(false);
+  const [clamped, setClamped] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || expanded) return;
+    const measure = () => setClamped(el.scrollHeight > el.clientHeight + 1);
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(measure);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [expanded]);
+
+  return (
+    <div>
+      <blockquote
+        ref={ref}
+        className={`font-[Merriweather] text-[15px] leading-relaxed text-gray-800 ${expanded ? '' : 'line-clamp-4'}`}
+        dangerouslySetInnerHTML={{ __html: html }}
+      />
+      {(clamped || expanded) && (
+        <button
+          type="button"
+          onClick={() => setExpanded((value) => !value)}
+          aria-expanded={expanded}
+          className="mt-2 cursor-pointer text-sm font-semibold text-quizz-dark underline underline-offset-2 hover:text-gray-600"
+        >
+          {expanded ? 'Voir moins' : 'Voir plus'}
+        </button>
+      )}
+    </div>
   );
 }
 

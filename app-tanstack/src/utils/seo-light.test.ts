@@ -3,12 +3,19 @@ import { join } from 'node:path';
 import { describe, it, expect } from 'vitest';
 import candidatesData from '@app/shared/candidates-answers.json';
 import candidatesLight from '@app/content/candidates-light.json';
+import candidatesAnswersMeta from '@app/content/candidates-answers-meta.json';
+import { candidatesAnswersHash } from './candidates-answers-hash';
 import * as seoLight from './seo-light';
 import * as seo from './seo';
 
 describe('seo-light', () => {
   it('candidates-light.json matches candidates-answers.json (run `npm run generate-candidates-light`)', () => {
     expect(candidatesLight).toEqual(candidatesData.map(({ id, pseudo, picture, color }) => ({ id, pseudo, picture, color })));
+  });
+
+  it('candidates-answers-meta.json dates the current answers (run `npm run generate-candidates-light`)', () => {
+    expect(candidatesAnswersMeta.answersHash).toBe(candidatesAnswersHash(candidatesData));
+    expect(seoLight.candidatesAnswersUpdatedAtLabel).toMatch(/^\d{1,2} \p{L}+ \d{4}$/u);
   });
 
   it('utils/seo adds the answers to the same candidates, in the same order', () => {

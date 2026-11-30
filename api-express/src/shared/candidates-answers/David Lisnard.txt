@@ -35,7 +35,7 @@ question-2027-ae-10b: La France a-t-elle bien fait de reconnaître l'État de Pa
 [1] Oui sur le principe, mais avec des conditions plus strictes (libération des otages, désarmement du Hamas)
 
 question-2027-ae-11: Comment la France doit-elle réagir à l'intervention militaire américaine au Venezuela et à la capture du président Maduro ?
-[1] Approuver le résultat, mais regretter une intervention menée sans mandat international
+[0] Soutenir les États-Unis : Maduro était un dictateur et un narcotrafiquant, sa chute est une bonne nouvelle
 
 question-2027-ae-12: Face à la rivalité stratégique et commerciale entre les États-Unis et la Chine, quelle doit être la position de la France ?
 [1] Rester dans le camp occidental, tout en gardant une marge d'autonomie
@@ -44,7 +44,7 @@ question-2027-ae-13: Comment la France devrait-elle réagir face aux attaques hy
 [1] Renforcer massivement la protection des infrastructures critiques et durcir les sanctions contre les États responsables
 
 question-2027-ae-14: Taïwan se gouverne de façon autonome, mais la Chine la revendique comme une partie de son territoire. Quelle doit être la position de la France ?
-[1] Soutenir activement Taïwan face aux pressions chinoises, sans la reconnaître officiellement
+[2] Défendre le statu quo : ni indépendance proclamée, ni réunification imposée par la force
 
 question-2027-ae-15: Comment la dissuasion nucléaire française devrait-elle évoluer ?
 [3] Étendre la protection de la dissuasion française à des partenaires européens, sans partager la décision finale
@@ -66,7 +66,7 @@ question-2027-agri-04: La France devrait-elle viser l'indépendance alimentaire 
 [2] Il faut éviter de dépendre de l'étranger sur les produits essentiels, c'est du bon sens
 
 question-2027-agri-05: Quel rapport devrions-nous avoir avec l'élevage et la consommation de viande ?
-[3] Maintenir le cadre actuel
+[4] Alléger les normes et soutenir l'élevage sous toutes ses formes, y compris intensif
 
 
 Climat, Énergie et Écologie:
@@ -79,7 +79,7 @@ question-2027-climat-02: Que pensez-vous de l'énergie nucléaire ?
 [0] Construire massivement de nouvelles centrales nucléaires
 
 question-2027-climat-03: Que pensez-vous des énergies renouvelables (éoliennes, panneaux solaires) ?
-[2] C'est un bon complément au nucléaire, il faut continuer à les développer raisonnablement
+[1] C'est pas la priorité, il y a des solutions plus efficaces comme le nucléaire
 
 question-2027-climat-04: Que pensez-vous de la voiture individuelle ?
 [3] Ne pas ajouter de contraintes sur la voiture, et supprimer les zones à faibles émissions (ZFE)
@@ -94,7 +94,7 @@ question-2027-climat-07b: Face aux feux de forêt, faut-il augmenter les moyens 
 [1] Mieux utiliser les moyens existants, sans hausse du budget
 
 question-2027-climat-08: Celui qui abîme la nature (eau, sols, forêts...) doit-il payer pour la réparer ?
-[1] Seulement en cas de pollution illégale ou d'accident
+[2] Oui pour les dégâts les plus graves, même si l'activité est légale
 
 
 Corruption et lobbying:
@@ -132,7 +132,7 @@ question-2027-cult-03: Que pensez-vous du pass Culture ?
 [1] On peut le garder mais réduire le montant et mieux cibler les bénéficiaires
 
 question-2027-cult-04: Y a-t-il des inégalités d'accès à la culture en France ?
-[2] Un peu, mais la situation s'améliore avec le numérique et les politiques culturelles
+[3] Oui, clairement, les classes populaires et les zones rurales sont défavorisées
 
 question-2027-cult-05: Quelle est votre vision du rôle de l'État dans la culture ?
 [1] L'État doit financer la culture en complément du privé
@@ -157,7 +157,7 @@ question-2027-immi-04: Que pensez-vous du droit de vote des étrangers résidant
 [1] Garder la règle actuelle : seuls les citoyens européens votent aux municipales et aux européennes
 
 question-2027-immi-05: Faut-il régulariser les personnes étrangères en situation irrégulière ?
-[2] Au cas par cas, avec critères stricts
+[3] Non, il faut au contraire les expulser systématiquement
 
 question-2027-immi-07: Que pensez-vous de l'immigration et de la mixité culturelle ?
 [1] Toute immigration n'est pas un enrichissement : il faut choisir celle qui est compatible avec nos valeurs
@@ -194,13 +194,13 @@ question-2027-dep-05: La France devrait-elle viser un budget à l'équilibre ?
 [3] Il faut être en excédent pour rembourser la dette et préparer l'avenir
 
 question-2027-dep-06: Que devrait faire l'État avec ses dépenses d'investissement (infrastructures, transition écologique, recherche, numérique) ?
-[0] L'État investit trop : il faut laisser le secteur privé porter les grands projets
+[1] Il faut recentrer les investissements publics sur quelques priorités et arrêter de tout financer
 
 question-2027-dep-07: Que devrait faire l'État avec les aides sociales (RSA, allocations familiales, aides au logement, minima sociaux) ?
 [1] Il faut mieux les cibler : garder l'essentiel, supprimer les abus et les doublons
 
 question-2027-dep-08: Comment faire évoluer le salaire de la plupart des fonctionnaires (enseignants, infirmiers, policiers, agents administratifs…) ?
-[1] Il faut geler les salaires pour maîtriser la dépense publique
+[3] Il faut les augmenter au-delà de l'inflation : les fonctionnaires ont perdu du pouvoir d'achat
 
 question-2027-dep-09: Faut-il inscrire une « règle d'or » budgétaire dans la Constitution ?
 [1] Oui, avec une trajectoire obligatoire de retour à l'équilibre, contrôlée par le Conseil constitutionnel, et des exceptions en cas de crise
@@ -254,7 +254,7 @@ Gouvernance et République:
 
 
 question-2027-gouv-01: Que pensez-vous de la Vème République et de sa Constitution ?
-[2] La Constitution fonctionne bien, pas besoin de la changer
+[3] Renforcer le pouvoir de l'exécutif pour mieux gouverner
 
 question-2027-gouv-02b: Que pensez-vous de la dissolution de l'Assemblée nationale par le Président en 2024 ?
 [1] Une erreur
@@ -263,7 +263,7 @@ question-2027-gouv-03: Faudrait-il passer à la proportionnelle pour les électi
 [2] Le scrutin actuel fonctionne bien, il donne des majorités stables pour gouverner
 
 question-2027-gouv-04: Que pensez-vous du référendum et de la démocratie directe ?
-[2] Le référendum est un outil utile, mais à utiliser avec précaution
+[1] Il faudrait organiser des référendums plus souvent, au moins un ou deux par quinquennat
 
 question-2027-gouv-05: Que pensez-vous de la bureaucratie et de l'administration française ?
 [0] Le système est paralysé par la bureaucratie, c'est devenu invivable
@@ -291,19 +291,19 @@ question-2027-ia-01: Quand l'IA sera-t-elle plus intelligente que n'importe quel
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-02: Jusqu'où autoriser les implants cérébraux ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Seulement pour soigner
 
 question-2027-ia-04: Faut-il freiner ou accélérer le remplacement des salariés par l'IA et les robots ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[0] L'accélérer
 
 question-2027-ia-05: Une société où l'on travaillerait beaucoup moins, ça vous fait envie ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[3] Plutôt non
 
 question-2027-ia-06: Si l'IA sait faire la plupart des métiers qualifiés, quelle valeur auront les diplômes sur le marché du travail par rapport à aujourd'hui ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-07: Si l'IA supprime beaucoup d'emplois, quel revenu verser à tout le monde, sans condition ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[0] Aucun
 
 question-2027-ia-08: Quel sera l'effet de l'IA sur les inégalités ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -312,7 +312,7 @@ question-2027-ia-09b: Quel sera l'effet de l'IA sur la croissance française ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-10: Combien d'argent public faut-il mettre dans l'IA et la robotique françaises ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[3] Plus
 
 question-2027-ia-11: Combien de data centers pour l'IA faut-il en France ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -330,13 +330,13 @@ question-2027-ia-15: Qui doit rendre les décisions de justice ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-16: Qui doit prendre les décisions de l'administration (aides sociales, contrôles fiscaux) ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] L'agent, assisté par l'IA
 
 question-2027-ia-17: Une arme peut-elle décider seule de tirer ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Non, un humain décide toujours
 
 question-2027-ia-18: Que faut-il autoriser pour les deepfakes (fausses vidéos de personnes réelles) ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[1] Tous, avec la mention « généré par IA »
 
 question-2027-ia-19: Les IA peuvent-elles s'entraîner sur les livres, les musiques et les articles existants ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -349,16 +349,16 @@ question-2027-log-02b: Que pensez-vous de l'encadrement des loyers ?
 [4] C'est une atteinte au droit de propriété, les propriétaires doivent fixer librement leurs prix
 
 question-2027-log-03: Que pensez-vous des locations touristiques type Airbnb ?
-[3] C'est la liberté de chacun de faire ce qu'il veut avec son logement
+[2] Il faut les encadrer raisonnablement, mais c'est un complément de revenu utile pour beaucoup
 
 question-2027-log-04: Équilibre territorial : que doit faire l'État pour les zones rurales ?
-[1] Améliorations légères (transports, numérique)
+[2] Politiques actives : maintenir les services publics et attirer des emplois
 
 question-2027-log-05: Quelle aide publique pour rénover les logements insalubres et les passoires thermiques ?
 [1] Quelques incitations fiscales
 
 question-2027-log-13: Que faire de l'interdiction de louer les passoires thermiques (G depuis 2025, F en 2028, E en 2034) ?
-[1] Repousser le calendrier
+[0] La supprimer
 
 question-2027-log-09: Quelle place pour le logement social (HLM) ?
 [1] Réduite : le logement social doit être réservé à l'urgence et aux plus précaires
@@ -389,13 +389,13 @@ question-2027-num-01: Comment voyez-vous l'impact de l'IA sur la société ?
 [0] L'IA va révolutionner la société positivement
 
 question-2027-num-02: Que faire face aux réseaux sociaux et aux écrans chez les jeunes ?
-[2] Laisser les parents décider, avec des outils de contrôle parental
+[1] Imposer des règles fortes aux plateformes pour protéger les mineurs, sans interdiction générale
 
 question-2027-num-03: Que pensez-vous de la surveillance numérique (caméras, reconnaissance faciale, fichage) ?
 [1] Des outils nécessaires pour la sécurité, à condition de les encadrer
 
 question-2027-num-04: La France et l'Europe devraient-elles avoir leur propre souveraineté numérique ?
-[1] Encourager les entreprises européennes, sans fermer le marché
+[2] Développer des alternatives européennes aux géants américains et chinois, et protéger nos données
 
 question-2027-num-05: Que pensez-vous de la dématérialisation des services publics (tout faire en ligne) ?
 [0] Tout doit être numérique, c'est plus efficace et moins cher
@@ -417,7 +417,7 @@ question-2027-pol-04: Quelle doctrine pénale faut-il privilégier ?
 [0] Tout-répressif : peines plus lourdes, plus de places de prison
 
 question-2027-pol-05: Comment lutter contre le terrorisme ?
-[1] Approche sécuritaire (renseignement, police, peines lourdes)
+[0] Fermeté maximale : expulser les étrangers radicalisés, fermer les lieux et associations extrémistes
 
 question-2027-pol-06: Que pensez-vous de la formation des policiers ?
 [3] Les policiers sont bien formés et font un travail difficile qu'on devrait davantage respecter
@@ -528,7 +528,7 @@ question-2027-edu-02: L'école permet-elle vraiment de s'élever socialement ?
 [3] L'école donne une base commune, mais c'est ensuite le talent et l'effort individuel qui comptent
 
 question-2027-edu-03: Quelle place pour les écrans et l'IA à l'école ?
-[0] Tout numérique : écrans et IA partout dans l'enseignement
+[1] Système hybride (écrans + papier), avec IA pour aider les enseignants
 
 question-2027-edu-04: Que pensez-vous du financement de la recherche publique ?
 [2] Il faut augmenter le financement public et encourager aussi le mécénat privé
@@ -568,13 +568,13 @@ question-2027-san-09: Lunettes, soins dentaires, appareils auditifs, psychologue
 [0] Non, c'est le rôle des mutuelles et de chacun : la Sécurité sociale doit se concentrer sur les soins lourds
 
 question-2027-san-06: La santé mentale des jeunes est-elle un sujet prioritaire ?
-[2] C'est un sujet parmi d'autres, pas plus prioritaire que le reste
+[1] C'est un vrai problème, qui mérite plus d'attention et de moyens qu'aujourd'hui
 
 question-2027-san-07b: Jusqu'où l'État doit-il aller pour éviter qu'on tombe malade ?
-[1] Payer, sans plus : rembourser les vaccins et les dépistages, sans campagne ni incitation
+[3] En plus, éduquer à la santé : apprendre dès l'école et rappeler à tous les âges comment bien manger, bouger, dormir et gérer son stress
 
 question-2027-san-08: La France est l'un des plus gros consommateurs de médicaments en Europe. Qu'en pensez-vous ?
-[0] Si les médecins prescrivent, c'est qu'il y a besoin : ce n'est pas un problème
+[1] On prescrit sans doute un peu trop, mais c'est aux médecins de réguler leurs pratiques
 
 
 Société:
@@ -596,7 +596,7 @@ question-2027-soc-05b: Que pensez-vous de la GPA (gestation pour autrui) ?
 [2] La garder interdite en France
 
 question-2027-soc-06: L'IVG est désormais inscrite dans la Constitution. Qu'en pensez-vous ?
-[2] C'était bien de le constitutionnaliser, mais la loi suffit, c'est avant tout symbolique
+[3] C'est aller trop loin, l'IVG n'avait pas besoin d'être dans la Constitution
 
 question-2027-soc-07: Que pensez-vous de la fin de vie et de l'euthanasie ?
 [1] Le cadre actuel (sédation profonde) est suffisant, pas besoin d'aller vers l'euthanasie
@@ -633,13 +633,13 @@ question-2027-trav-12: Comment financer les retraites ?
 [2] Un socle par répartition, le reste par capitalisation
 
 question-2027-trav-02: Quel devrait être le temps de travail légal en France ?
-[3] Revenir à 39 heures ou augmenter la durée légale
+[2] Assouplir les 35 heures avec accords par secteur ou par entreprise
 
 question-2027-trav-09: Que pensez-vous de l'assurance chômage ?
-[4] Il faut la réduire au minimum : une indemnisation courte et faible, chacun complète s'il le souhaite
+[3] Il faut la durcir : durée plus courte ou allocation dégressive, pour inciter au retour à l'emploi
 
 question-2027-trav-10: Le travail est-il un droit que l'État doit garantir à chacun ?
-[4] Non : l'État n'a pas à s'occuper de l'emploi, c'est le marché qui crée les emplois
+[3] Non : trouver un emploi est d'abord la responsabilité de chacun, l'État peut aider un peu
 
 question-2027-trav-11: Faut-il baisser les cotisations payées par les grandes entreprises pour favoriser l'embauche ?
 [4] Oui, il faut les baisser massivement : c'est le principal levier contre le chômage
@@ -657,7 +657,7 @@ question-2027-trav-06b: Quel est votre avis sur le télétravail ?
 [1] Le laisser à la négociation entre employeur et salarié, comme aujourd'hui
 
 question-2027-trav-07: Le budget 2027 envisage de ne plus revaloriser certaines pensions de retraite au même rythme que l'inflation. Qu'en pensez-vous ?
-[2] Sous-indexer légèrement l'ensemble des pensions, y compris les plus modestes, pour partager l'effort budgétaire
+[1] Indexer intégralement les petites et moyennes pensions, mais geler ou limiter la revalorisation des pensions les plus élevées
 
 question-2027-trav-08b: Combien de jours de carence pour les arrêts maladie, dans le public et dans le privé ?
 [4] Plus de 3 jours pour tout le monde
@@ -670,7 +670,7 @@ Union Européenne:
 
 
 question-2027-ue-01: Globalement, que pensez-vous de l'Union européenne ?
-[2] L'UE fonctionne plutôt bien, il faut l'améliorer sans tout bouleverser
+[1] L'UE a de gros défauts mais il faut rester dedans et la réformer en profondeur
 
 question-2027-ue-02: Que pensez-vous du pouvoir de la Commission européenne par rapport aux parlements nationaux ?
 [1] Il faut un meilleur équilibre, la Commission va trop loin sur certains sujets

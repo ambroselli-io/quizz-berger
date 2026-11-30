@@ -1,0 +1,1981 @@
+{
+  "candidate": "gabriel-attal",
+  "updatedAt": "2026-11-30",
+  "positions": {
+    "question-2027-ae-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-dans-politico-europe-ukraine-ia-et-finances-publiques-quatre-priorites-pour-preparer-la-france-de-demain",
+          "title": "Gabriel Attal dans POLITICO : Europe, Ukraine, IA et finances publiques, quatre priorités pour préparer la France de demain",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-24",
+          "kind": "interview",
+          "quote": "Il faut poursuivre notre soutien à l'Ukraine. Une défaite ukrainienne aurait des conséquences directes pour l'ensemble du continent européen […] Alors que les Ukrainiens demandent notamment davantage de capacités sol-air, Gabriel Attal appelle les Européens à se coordonner pour leur apporter ce soutien."
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/saisir-avoirs-russes-geles",
+          "title": "Saisir les avoirs russes gelés pour faire payer la guerre à la Russie",
+          "publisher": "attalpresident.fr",
+          "date": "2025-03-05",
+          "kind": "programme",
+          "quote": "Gabriel Attal défend la saisie des avoirs russes gelés, pour que la Russie paie elle-même le coût de la guerre qu'elle mène."
+        }
+      ]
+    },
+    "question-2027-ae-02": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Il ne propose pas de quitter l'OTAN mais fait de l'autonomie militaire européenne la priorité (« désaméricanisation » des armées, dôme de fer européen) face au retrait américain.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/eurosatory-gabriel-attal-presente-sa-strategie-de-souverainete-technologique-et-d-independance-europeenne-au-salon",
+          "title": "Eurosatory : Gabriel Attal défend souveraineté technologique et indépendance européenne pour notre défense",
+          "publisher": "attalpresident.fr",
+          "date": "2026-06-16",
+          "kind": "declaration",
+          "quote": "Face à cette bascule géopolitique, pour assurer notre sécurité, il faut bâtir une autonomie militaire concrète. […] Gabriel Attal défend une désaméricanisation complète de nos forces armées."
+        }
+      ]
+    },
+    "question-2027-ae-04": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Il propose des « États-Unis d'Europe » : saut fédéral économique, technologique et écologique d'un noyau de pays, avec un président élu au suffrage universel, le régalien restant aux États.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-a-reims-batir-les-etats-unis-d-europe-pour-retrouver-notre-puissance",
+          "title": "Gabriel Attal à Reims : bâtir les États-Unis d’Europe pour retrouver notre puissance",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-17",
+          "kind": "declaration",
+          "quote": "Il ne s'agit pas de créer un nouveau pays, mais de réaliser une fusion économique, technologique et écologique entre un noyau dur de pays européens […] Gabriel Attal propose un saut fédéral économique, technologique et écologique"
+        }
+      ]
+    },
+    "question-2027-ae-05": {
+      "answerIndex": 2,
+      "note": "Il veut que les Européens assurent eux-mêmes leur sécurité (dôme de fer européen par une coalition de volontaires), mais garde les compétences régaliennes aux États : entre les réponses 1 et 2, la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/dome-de-fer-europeen",
+          "title": "Créer un dôme de fer européen contre les missiles et les drones",
+          "publisher": "attalpresident.fr",
+          "date": "2026-06-16",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut construire un dôme de fer européen capable d'intercepter ces missiles et ces drones. Il veut avancer en constituant une coalition de pays volontaires"
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+          "title": "Bâtir les États-Unis d'Europe",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-17",
+          "kind": "programme",
+          "quote": "Il ne s'agit pas de créer un nouveau pays : les compétences régaliennes restent aux États."
+        }
+      ]
+    },
+    "question-2027-ae-06": {
+      "answerIndex": 1,
+      "note": "Il veut réduire la dépendance aux approvisionnements chinois critiques et taxer les produits vendus à perte, sans rompre : la Chine reste un interlocuteur.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/frontieres",
+          "title": "Frontières : le programme de Gabriel Attal",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-29",
+          "kind": "programme",
+          "quote": "Il faut aussi réduire notre dépendance aux approvisionnements chinois dans des domaines critiques […] La Chine n'est pas un ennemi avec qui tout partenariat serait impossible, mais elle est un interlocuteur avec lequel il ne faut pas faire preuve de faiblesse."
+        }
+      ]
+    },
+    "question-2027-ae-08": {
+      "answerIndex": 1,
+      "note": "Déclaration de 2024, quand il était Premier ministre ; aucune prise de position plus récente vérifiable trouvée.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/international/gaza-ce-qui-se-joue-cest-un-drame-humanitaire-reconnait-gabriel-attal",
+          "title": "Gaza : « Ce qu'il se joue, c’est un drame humanitaire », reconnaît Gabriel Attal",
+          "publisher": "Public Sénat",
+          "date": "2024-03-20",
+          "kind": "declaration",
+          "quote": "rappelé que l'origine du drame qui se joue, c'est bien l'attaque terroriste du Hamas contre des civils israéliens […] Les civils palestiniens n'ont pas à être les nouvelles victimes des crimes du Hamas"
+        }
+      ]
+    },
+    "question-2027-ae-09": {
+      "answerIndex": 1,
+      "note": "Déclaration de 2024 comme Premier ministre : appel au cessez-le-feu et aide humanitaire, refus de suspendre les livraisons de composants défensifs ; entre les réponses 1 et 2, la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/gaza-la-reconnaissance-dun-etat-palestinien-nest-pas-un-tabou-mais-doit-etre-utile-au-processus-declare-gabriel-attal",
+          "title": "Gaza : la reconnaissance d’un Etat palestinien n’est « pas un tabou », mais doit être « utile au processus », déclare Gabriel Attal",
+          "publisher": "Public Sénat",
+          "date": "2024-05-29",
+          "kind": "declaration",
+          "quote": "« La France a été l'un des premiers pays occidentaux à appeler à un cessez-le-feu » […] « les composants sont exclusivement dédiés à la défense du territoire israélien et à leur dôme de fer »"
+        }
+      ]
+    },
+    "question-2027-ae-10b": {
+      "answerIndex": 1,
+      "note": "Position de mai 2024, avant la reconnaissance de septembre 2025 : ouvert sur le principe mais lié à un accord global ; entre les réponses 1 et 2, la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/gaza-la-reconnaissance-dun-etat-palestinien-nest-pas-un-tabou-mais-doit-etre-utile-au-processus-declare-gabriel-attal",
+          "title": "Gaza : la reconnaissance d’un Etat palestinien n’est « pas un tabou », mais doit être « utile au processus », déclare Gabriel Attal",
+          "publisher": "Public Sénat",
+          "date": "2024-05-29",
+          "kind": "declaration",
+          "quote": "S'il estime que la reconnaissance d'un Etat palestinien n'est « pas un tabou », il estime cependant que celle-ci « doit être utile au processus ». […] « notre responsabilité est de mettre ce sujet au service d'un accord global »"
+        }
+      ]
+    },
+    "question-2027-ae-12": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-a-reims-batir-les-etats-unis-d-europe-pour-retrouver-notre-puissance",
+          "title": "Gabriel Attal à Reims : bâtir les États-Unis d’Europe pour retrouver notre puissance",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-17",
+          "kind": "declaration",
+          "quote": "Je ne veux pas que ma génération voie l'Europe devenir le 51e État américain ou la 24e province chinoise. Le temps de la vassalisation heureuse est révolu."
+        }
+      ]
+    },
+    "question-2027-ae-13": {
+      "answerIndex": 1,
+      "note": "Le programme traite les cyberattaques comme une question de souveraineté et propose un bouclier défensif contre les drones russes ; il ne parle ni de riposte offensive ni de désescalade.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/frontieres",
+          "title": "Frontières : le programme de Gabriel Attal",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-29",
+          "kind": "programme",
+          "quote": "Les cyberattaques ne sont donc plus un sujet technique : elles sont une question de souveraineté et de continuité nationale. Si le pays, dans son ensemble, devient une cible, alors le pays, dans son ensemble, doit se préparer à résister."
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/dome-de-fer-europeen",
+          "title": "Créer un dôme de fer européen contre les missiles et les drones",
+          "publisher": "attalpresident.fr",
+          "date": "2026-06-16",
+          "kind": "programme",
+          "quote": "Un bouclier européen capable d'intercepter les missiles et les drones russes, construit avec une coalition de pays volontaires."
+        }
+      ]
+    },
+    "question-2027-ae-15": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 4,
+      "note": "Il veut étendre le parapluie nucléaire français à l'Europe, mais la décision reste exclusivement française : pas de dissuasion à décision commune.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/bouclier-antimissile-parapluie-nucleaire",
+          "title": "Étendre le parapluie nucléaire français pour protéger l'Europe",
+          "publisher": "attalpresident.fr",
+          "date": "2026-06-16",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut que la France étende son parapluie atomique pour devenir l'assurance-vie du continent […] La dissuasion française reste exclusivement française : elle couvre ce que la France décide de couvrir."
+        }
+      ]
+    },
+    "question-2027-agri-01": {
+      "answerIndex": 1,
+      "note": "Le programme de Renaissance vise -50 % de pesticides d'ici 2030 (sortie progressive), mais Attal a voté la loi Duplomb qui réautorisait l'acétamipride faute d'alternative : la citation hésite entre les réponses 1 et 2, la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf",
+          "title": "Pour une nouvelle donne économique et climatique",
+          "publisher": "Renaissance",
+          "date": "2025-07-21",
+          "kind": "programme",
+          "quote": "Ces contrats de transition agricole tripartites (agriculteurs-industriels-distributeurs) couvrent bien-être animal, réduction de 50 % des pesticides d’ici 2030 et rémunération carbone des sols via la PAC."
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-denonce-la-grande-regression-climatique-y-compris-au-sein-meme-du-gouvernement-tout-en-assumant-son-vote-sur-la-loi-duplomb",
+          "title": "Gabriel Attal dénonce « la grande régression climatique, y compris au sein même du gouvernement », tout en assumant son vote sur la loi Duplomb",
+          "publisher": "Public Sénat",
+          "date": "2025-07-21",
+          "kind": "vote",
+          "quote": "Lors du vote sur les conclusions de la commission mixte paritaire sur la loi Duplomb, Gabriel Attal, comme 62 autres députés Renaissance, avait voté pour"
+        }
+      ]
+    },
+    "question-2027-agri-02b": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-plan-eau-argeles-sur-mer",
+          "title": "En déplacement à Argelès-sur-Mer, Gabriel Attal fait de l’eau une priorité nationale",
+          "publisher": "Attal Président",
+          "date": "2026-08-10",
+          "kind": "programme",
+          "quote": "de lancer la plus grande chasse au gâchis d'eau jamais menée, grâce à un plan de réparation des fuites d'eau […] de sortir du dogmatisme sur les projets de retenues d’eau pour nos agriculteurs et de revenir au bon sens en soutenant les ouvrages petits, intégrés au paysage"
+        }
+      ]
+    },
+    "question-2027-agri-03": {
+      "answerIndex": 2,
+      "note": "Le programme refuse la « guerre » de la droite contre le bio sans fixer d'objectif de développement : la citation se situe entre les réponses 1 et 2, la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf",
+          "title": "Pour une nouvelle donne économique et climatique",
+          "publisher": "Renaissance",
+          "date": "2025-07-21",
+          "kind": "programme",
+          "quote": "C’est pourquoi nous ne participerons à aucune des guerres idéologiques, qu’elles viennent de la droite contre le bio ou les renouvelables, ou de la gauche contre le nucléaire ou les nouvelles techniques génomiques demandées par les agriculteurs."
+        }
+      ]
+    },
+    "question-2027-agri-04": {
+      "answerIndex": 2,
+      "note": "Attal fait de l'agriculture une question de souveraineté, mais précise ailleurs que l'objectif n'est pas l'autosuffisance : la réponse 2 reste la plus proche.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/metz-magny-gabriel-attal-veut-preparer-l-avenir-de-l-agriculture-francaise",
+          "title": "Metz-Magny : Gabriel Attal veut préparer l’avenir de l’agriculture française",
+          "publisher": "Attal Président",
+          "date": "2026-09-11",
+          "kind": "declaration",
+          "quote": "« Nos agriculteurs sont autant de raisons d’être fiers de notre pays. Notre agriculture est la clé de notre souveraineté. »"
+        }
+      ]
+    },
+    "question-2027-agri-05": {
+      "answerIndex": 2,
+      "note": "Le programme lie bien-être animal et contrats de transition, tout en simplifiant l'extension des bâtiments d'élevage : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf",
+          "title": "Pour une nouvelle donne économique et climatique",
+          "publisher": "Renaissance",
+          "date": "2025-07-21",
+          "kind": "programme",
+          "quote": "Nous proposons en réponse la mise en place de contrats de transition agricole tripartite (agriculteur – industriel – distributeurs), ce qui d’une pierre deux coups, permettrait d’aligner les trois parties sur les objectifs de transition et de bien-être animal"
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/extension-batiments-elevage",
+          "title": "Simplifier l'extension des bâtiments d'élevage",
+          "publisher": "Attal Président",
+          "date": "2026-09-11",
+          "kind": "programme",
+          "quote": "Des procédures allégées pour agrandir ou mettre aux normes les bâtiments d'élevage, sans années de contentieux."
+        }
+      ]
+    },
+    "question-2027-climat-01": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-les-emissions",
+          "title": "Réduire de moitié les émissions de GES en dix ans",
+          "publisher": "Attal Président",
+          "date": "2026-05-30",
+          "kind": "programme",
+          "quote": "Le cap est chiffré et s’inscrit dans un calendrier : réduire de moitié les émissions de gaz à effet de serre en dix ans. […] « Il n'y aura pas d'économie sur une planète morte et il n'y aura pas d'écologie acceptée dans un pays appauvri. »"
+        }
+      ]
+    },
+    "question-2027-climat-02": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Le plan « Messmer II » prévoit 14 EPR construits en série, au rythme d'un réacteur par an : c'est la construction massive de nouvelles centrales, pas un développement modéré du parc existant.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+          "title": "Réduire notre dépendance énergétique",
+          "publisher": "Attal Président",
+          "date": "2026-09-23",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut sécuriser le programme de 14 EPR, avec une vraie capacité de construction en série et l'objectif d'atteindre un réacteur construit par an."
+        }
+      ]
+    },
+    "question-2027-climat-03": {
+      "answerIndex": 2,
+      "note": "Attal veut que les renouvelables « accélèrent aussi » en parallèle du nucléaire, ce qui se situe entre les réponses 2 et 3 : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+          "title": "Réduire notre dépendance énergétique",
+          "publisher": "Attal Président",
+          "date": "2026-09-23",
+          "kind": "programme",
+          "quote": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi."
+        }
+      ]
+    },
+    "question-2027-climat-04": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Attal défend une « écologie de la voiture » et des ZFE seulement dans les villes volontaires, tout en ménageant ceux qui n'ont pas d'alternative : c'est la réponse 2, pas une réduction de la voiture partout.",
+      "sources": [
+        {
+          "url": "https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf",
+          "title": "Pour une nouvelle donne économique et climatique",
+          "publisher": "Renaissance",
+          "date": "2025-07-21",
+          "kind": "programme",
+          "quote": "Conformément à ce que nous avons défendu face à la droite et aux extrêmes, nous rétablirons la possibilité, pour les villes le souhaitant, d’instaurer une Zone à faible émission."
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-denonce-la-grande-regression-climatique-y-compris-au-sein-meme-du-gouvernement-tout-en-assumant-son-vote-sur-la-loi-duplomb",
+          "title": "Gabriel Attal dénonce « la grande régression climatique, y compris au sein même du gouvernement », tout en assumant son vote sur la loi Duplomb",
+          "publisher": "Public Sénat",
+          "date": "2025-07-21",
+          "kind": "declaration",
+          "quote": "« Nous devons et pouvons avoir une écologie de la voiture ». Mais derrière la formule, il s’agit de réconcilier la France des villes, qui vote (en partie) écolo, et celle des champs, qui a plus que jamais besoin de son véhicule pour se déplacer."
+        }
+      ]
+    },
+    "question-2027-climat-05": {
+      "answerIndex": 1,
+      "note": "« L'écologie doit être l'affaire de tous » penche vers un effort partagé (réponse 2), mais sans dire qui doit commencer : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-denonce-la-grande-regression-climatique-y-compris-au-sein-meme-du-gouvernement-tout-en-assumant-son-vote-sur-la-loi-duplomb",
+          "title": "Gabriel Attal dénonce « la grande régression climatique, y compris au sein même du gouvernement », tout en assumant son vote sur la loi Duplomb",
+          "publisher": "Public Sénat",
+          "date": "2025-07-21",
+          "kind": "declaration",
+          "quote": "L’idée est d’être « le parti de l’écologie qui marche », lance Gabriel Attal, car « l’écologie doit être l’affaire de tous »."
+        }
+      ]
+    },
+    "question-2027-climat-07b": {
+      "answerIndex": 2,
+      "note": "Attal veut plus d'hélicoptères et de bombardiers d'eau dans le cadre d'une loi de modernisation, sans engagement « quel qu'en soit le coût » : réponse 2.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/en-deplacement-a-la-grande-motte-gabriel-attal-va-a-la-rencontre-de-la-france-qui-travaille-l-ete",
+          "title": "En déplacement à La Grande-Motte, Gabriel Attal va à la rencontre de la France qui travaille l’été",
+          "publisher": "Attal Président",
+          "date": "2026-08-13",
+          "kind": "declaration",
+          "quote": "Gabriel Attal a rappelé son soutien au projet de loi de modernisation de la sécurité civile et souhaite renforcer les moyens matériels des secours, notamment avec davantage d’hélicoptères et d’avions bombardiers d’eau."
+        }
+      ]
+    },
+    "question-2027-climat-08": {
+      "answerIndex": 1,
+      "note": "Le principe pollueur-payeur n'est évoqué que contre ceux qui « violent les règles » (PFAS) : cela correspond à la réponse 1, conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/depistage-pfas-captages",
+          "title": "Dépister automatiquement les polluants éternels dans les captages d’eau potable",
+          "publisher": "Attal Président",
+          "date": "2026-08-10",
+          "kind": "programme",
+          "quote": "Le principe pollueur-payeur doit s'appliquer, avec des sanctions dissuasives contre ceux qui déversent et violent les règles. Le dépistage dit ce qu'il y a dans l'eau, la sanction dit qui le paie."
+        }
+      ]
+    },
+    "question-2027-cult-04": {
+      "answerIndex": 3,
+      "note": "Attal veut que les grands événements culturels ne soient plus réservés à Paris et aux métropoles : il reconnaît une inégalité territoriale, réponse 3 conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-en-bretagne-trois-jours-au-contact-de-la-france-qui-travaille",
+          "title": "Gabriel Attal en Bretagne : trois jours au contact de la France qui travaille.",
+          "publisher": "Attal Président",
+          "date": "2026-07-23",
+          "kind": "declaration",
+          "quote": "Gabriel Attal a salué cette initiative qui prouve selon lui que les grands événements culturels, économiques n'ont pas à rester réservés à Paris ou aux grandes métropoles, mais doivent être accessibles à tous, au cœur des territoires."
+        }
+      ]
+    },
+    "question-2027-immi-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/durcir-regroupement-familial",
+          "title": "Durcir les règles du regroupement familial",
+          "publisher": "Attal Président (site de campagne)",
+          "date": "2026-05-23",
+          "kind": "programme",
+          "quote": "L'immigration familiale doit être réduite au profit de l'immigration professionnelle, avec une « préférence travail » inscrite dans la Constitution et des quotas votés tous les deux ans par le Parlement."
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/quotas-migratoires-revises",
+          "title": "Définir des quotas migratoires révisés tous les deux ans",
+          "publisher": "Attal Président (site de campagne)",
+          "date": "2026-09-06",
+          "kind": "programme",
+          "quote": "La France ne maîtrise pas suffisamment son immigration, qu'elle soit légale ou illégale. Bouger quelques curseurs ne suffit pas : il faut changer de modèle, avec une priorité clairement donnée à l'immigration de travail."
+        }
+      ]
+    },
+    "question-2027-immi-02": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf",
+          "title": "Une République ferme, une France apaisée — restitution de la convention régalienne de Renaissance",
+          "publisher": "Renaissance",
+          "date": "2025-05-26",
+          "kind": "programme",
+          "quote": "cessons de considérer l'immigration comme une chance ou une malchance en soi : c'est un phénomène qu'il faut maîtriser et utiliser avec intelligence en fonction de besoins économiques."
+        }
+      ]
+    },
+    "question-2027-immi-03b": {
+      "answerIndex": 1,
+      "note": "La source ne porte que sur la coordination dans Schengen (pas de sortie), sans dire s'il faut garder les contrôles aux frontières intérieures : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/schengen-aucune-regularisation-massive-seul",
+          "title": "Aucune régularisation massive décidée seul dans l'espace Schengen",
+          "publisher": "Attal Président (site de campagne)",
+          "date": "2026-08-25",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut renforcer la coordination au sein de l'espace Schengen, pour qu'aucun État membre ne puisse plus décider seul de régularisations massives."
+        }
+      ]
+    },
+    "question-2027-immi-07": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf",
+          "title": "Une République ferme, une France apaisée — restitution de la convention régalienne de Renaissance",
+          "publisher": "Renaissance",
+          "date": "2025-05-26",
+          "kind": "programme",
+          "quote": "cessons de considérer l'immigration comme une chance ou une malchance en soi : c'est un phénomène qu'il faut maîtriser et utiliser avec intelligence en fonction de besoins économiques."
+        }
+      ]
+    },
+    "question-2027-immi-08": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/immigration-systeme-a-points",
+          "title": "Instaurer un système à points pour l'immigration",
+          "publisher": "Attal Président (site de campagne)",
+          "date": "2026-05-30",
+          "kind": "programme",
+          "quote": "Les critères sont simples : une offre d'emploi stable, un logement, parler français, connaître et respecter nos valeurs."
+        },
+        {
+          "url": "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf",
+          "title": "Une République ferme, une France apaisée — restitution de la convention régalienne de Renaissance",
+          "publisher": "Renaissance",
+          "date": "2025-05-26",
+          "kind": "programme",
+          "quote": "ceux que nous décidons d'accueillir et qui, en contrepartie de notre accueil, respectent sans réserve nos principes républicains tels que la laïcité ou l'égalité femme-homme."
+        }
+      ]
+    },
+    "question-2027-immi-09": {
+      "answerIndex": 2,
+      "note": "La convention étend l'interdiction du territoire à tout délit, mais seulement pour les étrangers en situation irrégulière, et accélère les expulsions des criminels : position entre « délit grave sans protections » et « au cas par cas », réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf",
+          "title": "Une République ferme, une France apaisée — restitution de la convention régalienne de Renaissance",
+          "publisher": "Renaissance",
+          "date": "2025-05-26",
+          "kind": "programme",
+          "quote": "Assortiment de toute condamnation pour délit d'un étranger en situation irrégulière d'une interdiction de territoire (aujourd'hui réservée aux délits passibles de plus de 3 ans de prison) déclenchant rétention ou assignation à résidence le temps de la mise en œuvre de la procédure d'expulsion."
+        }
+      ]
+    },
+    "question-2027-immi-11": {
+      "answerIndex": 2,
+      "note": "Le refus de supprimer le droit du sol « sur le territoire hexagonal » exclut les deux options les plus dures sans trancher entre maintien et durcissement : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf",
+          "title": "Une République ferme, une France apaisée — restitution de la convention régalienne de Renaissance",
+          "publisher": "Renaissance",
+          "date": "2025-05-26",
+          "kind": "programme",
+          "quote": "Nous refusons la suppression du droit du sol sur le territoire hexagonal. C'est un intangible dans notre parti."
+        }
+      ]
+    },
+    "question-2027-dep-01": {
+      "answerIndex": 2,
+      "note": "Il veut ramener la Sécu à l'équilibre en 2032 par des économies, sans baisse des remboursements ni privatisation.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/equilibre-securite-sociale",
+          "title": "Équilibrer les comptes de la Sécurité sociale",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-07-03",
+          "kind": "programme",
+          "quote": "Ramener les comptes de la Sécurité sociale à l'équilibre en 2032, avant la fin du quinquennat. « Aujourd'hui, nous payons notre modèle social avec la carte de crédit de nos enfants et de nos petits-enfants. Ce n'est plus possible. »"
+        }
+      ]
+    },
+    "question-2027-dep-03": {
+      "answerIndex": 1,
+      "note": "Réduire les effectifs et les dépenses de l'État pour sortir de la dette : cohérent avec un désengagement de l'État.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
+          "title": "Cent mille postes en moins dans l'État et les collectivités",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-07-03",
+          "kind": "programme",
+          "quote": "Supprimer cent mille postes dans l'État et les collectivités, par départs volontaires et non-remplacement, sans licenciement."
+        }
+      ]
+    },
+    "question-2027-dep-04": {
+      "answerIndex": 1,
+      "note": "Retour à l'équilibre en dix ans par 150 milliards d'économies : une réduction progressive par la dépense, sans hausse d'impôt.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/preserver-epargne-des-francais",
+          "title": "Préserver l'épargne des Français de la dette",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-09-29",
+          "kind": "programme",
+          "quote": "« Ce n'est pas avec l'épargne des Français qu'on va rembourser la dette française. » Le redressement passe par la réduction des dépenses : 150 milliards d'euros d'économies d'ici 2032"
+        }
+      ]
+    },
+    "question-2027-dep-05": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/zero-deficit-2037",
+          "title": "Zéro déficit public en 2037",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-07-03",
+          "kind": "programme",
+          "quote": "Atteindre l'équilibre des comptes publics en dix ans, en 2037."
+        }
+      ]
+    },
+    "question-2027-dep-06": {
+      "answerIndex": 2,
+      "note": "Ambigu : il veut 200 milliards sur dix ans pour l'IA (moitié public), mais financés par des économies et non par la dette ; entre « recentrer » et « investir davantage », réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/plan-france-2040",
+          "title": "Investir 200 milliards d'euros pour l'IA",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-06-19",
+          "kind": "programme",
+          "quote": "Deux cents milliards d'euros pour l'intelligence artificielle et l'innovation d'ici dix ans, à parts égales entre financement public et privé. […] La part publique doit être financée par des économies structurelles, sur les arrêts maladie et le gel des prestations sociales."
+        }
+      ]
+    },
+    "question-2027-dep-07": {
+      "answerIndex": 1,
+      "note": "Gel temporaire des prestations (petites retraites protégées), pas de baisse forte : proche de « mieux cibler ».",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037",
+          "title": "Dans Le Parisien : Gabriel Attal vise le zéro déficit en 2037",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-07-03",
+          "kind": "programme",
+          "quote": "Dès le budget 2028, une « année blanche » gèlera temporairement les prestations sociales, tout en protégeant les petites retraites."
+        }
+      ]
+    },
+    "question-2027-dep-09": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/regle-d-or-constitution",
+          "title": "Inscrire une règle d'or budgétaire dans la Constitution",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-07-03",
+          "kind": "programme",
+          "quote": "Une règle d'or budgétaire inscrite dans la Constitution par référendum, pour qu'aucune majorité ne puisse s'affranchir de la trajectoire du budget."
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
+          "title": "Gabriel Attal écrit une lettre aux Français son plan pour rétablir les finances publiques",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-10-15",
+          "kind": "programme",
+          "quote": "imposer des budgets à l'équilibre d'ici dix ans, sauf crise exceptionnelle"
+        }
+      ]
+    },
+    "question-2027-eco-01": {
+      "answerIndex": 3,
+      "note": "Ambigu : il refuse le Mercosur et exige des clauses miroir, mais défend des accords commerciaux encadrés ; entre « équilibre » et « libre-échange encadré », réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/refuser-mercosur",
+          "title": "Refuser le traité Mercosur",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-06-04",
+          "kind": "programme",
+          "quote": "Gabriel Attal s'oppose fermement au traité Mercosur. Il exige en contrepartie l'intégration systématique de clauses miroir dans les accords commerciaux que la France signe"
+        }
+      ]
+    },
+    "question-2027-eco-02": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Il veut relocaliser les productions critiques avec une politique industrielle à commandes publiques massives et préférence européenne, au-delà de simples aides fiscales.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/relocaliser-productions-critiques",
+          "title": "Relocaliser nos productions critiques",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-09-29",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut réduire cette dépendance dans les domaines critiques, en relocalisant une partie de la production […] il défend une politique industrielle unique, avec des commandes publiques massives et une préférence européenne assumée."
+        }
+      ]
+    },
+    "question-2027-eco-04": {
+      "answerIndex": 2,
+      "note": "L'État commande au privé plutôt que de produire ou de subventionner.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-dans-politico-europe-ukraine-ia-et-finances-publiques-quatre-priorites-pour-preparer-la-france-de-demain",
+          "title": "Gabriel Attal dans POLITICO : Europe, Ukraine, IA et finances publiques, quatre priorités pour préparer la France de demain",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-09-24",
+          "kind": "programme",
+          "quote": "Ce ne sont pas des fonctionnaires qui les développeront, l'État les commandera à des entreprises privées pour faire émerger des géants de l'IA."
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/commande-publique-plutot-que-subventions",
+          "title": "Substituer les subventions par la commande publique pour faire émerger des champions français",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-06-18",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut remplacer la tradition française de la subvention par une véritable politique de commande publique."
+        }
+      ]
+    },
+    "question-2027-eco-05": {
+      "answerIndex": 3,
+      "note": "Il dit que l'attractivité a été restaurée depuis 2017, tout en déplorant l'incertitude fiscale depuis la dissolution ; réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027",
+          "title": "À La REF : Gabriel Attal, grand gagnant du premier débat de la présidentielle 2027",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-08-27",
+          "kind": "programme",
+          "quote": "Il estime que ces réformes ont contribué à restaurer l'attractivité économique de la France et refuse tout retour en arrière."
+        }
+      ]
+    },
+    "question-2027-eco-07": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/relocaliser-productions-critiques",
+          "title": "Relocaliser nos productions critiques",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-09-29",
+          "kind": "programme",
+          "quote": "Moins de dépendance à la Chine dans les domaines critiques, grâce à la relocalisation et à la diversification des fournisseurs. […] L'objectif n'est pas l'autosuffisance, mais la réduction d'une dépendance aujourd'hui quasi totale."
+        }
+      ]
+    },
+    "question-2027-fin-05": {
+      "answerIndex": 1,
+      "note": "Pas de hausse des droits de succession et donations facilitées ; il ne parle pas de baisse ciblée des droits eux-mêmes.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impot-heritage",
+          "title": "Aucune hausse d'impôt sur l'héritage",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-09-29",
+          "kind": "programme",
+          "quote": "Gabriel Attal s'engage à ne pas augmenter la fiscalité sur l'héritage. Il défend au contraire une baisse de la pression fiscale, malgré un contexte budgétaire contraint et veut faciliter les donations du vivant pour que le patrimoine se transmette plus tôt."
+        }
+      ]
+    },
+    "question-2027-fin-06": {
+      "answerIndex": 3,
+      "note": "Indirect : il veut orienter l'épargne retraite par capitalisation vers le capital des entreprises innovantes, sans parler de la bourse en tant que telle.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/capitalisation-startups",
+          "title": "Retraite : une part de capitalisation fléchée vers l'innovation",
+          "publisher": "Attal président (site de campagne)",
+          "date": "2026-06-18",
+          "kind": "programme",
+          "quote": "Cette épargne ne dormira pas. Elle financera l'économie réelle et d'abord l'innovation française […] « On a les idées et les talents. Le problème, c'est qu'on n'a pas le capital. »"
+        }
+      ]
+    },
+    "question-2027-gouv-01": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Il veut réviser la Constitution (« la plus grande réforme institutionnelle depuis 1958 ») pour que l'exécutif élu puisse appliquer son programme (spoils system, principe de rapidité), pas pour rééquilibrer au profit du Parlement.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/reforme-nominations-hautes-fonctions",
+          "title": "Réformer les nominations aux hautes fonctions de l'État",
+          "publisher": "Attal Président (site de campagne)",
+          "date": "2026-08-02",
+          "kind": "programme",
+          "quote": "Ce changement passe par la Constitution. « Le Président élu doit nommer (...) des responsables avec le mandat politique d'appliquer le projet politique sur lequel il a été élu. »"
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/reforme-institutionnelle-referendum",
+          "title": "Soumettre une réforme institutionnelle par référendum",
+          "publisher": "Attal Président (site de campagne)",
+          "date": "2026-08-02",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut soumettre au vote des Français une réforme institutionnelle qu'il présente comme la plus importante depuis 1958."
+        }
+      ]
+    },
+    "question-2027-gouv-02b": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Il qualifie la dissolution de « l'une des décisions politiques les plus funestes de la Ve République » et dit qu'elle a « quasiment flingué » l'économie : plus qu'une simple erreur.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/la-dissolution-a-contribue-a-quasiment-flinguer-l-economie-francaise-estime-gabriel",
+          "title": "La dissolution a « contribué à quasiment flinguer l'économie française », estime Gabriel Attal",
+          "publisher": "LCP",
+          "date": "2026-09-16",
+          "kind": "declaration",
+          "quote": "« Tout est parti en live, entre guillemets, avec cette dissolution qui a contribué à quasiment flinguer l'économie française » […] la dissolution de l'Assemblée nationale « l'une des décisions politiques les plus funestes de la Ve République »"
+        }
+      ]
+    },
+    "question-2027-gouv-04": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Il propose une journée référendaire chaque année, soit des référendums bien plus fréquents, sans aller jusqu'au RIC.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle",
+          "title": "Instaurer une journée référendaire par an pour que les Français tranchent les grandes orientations du pays",
+          "publisher": "Attal Président (site de campagne)",
+          "date": "2026-08-02",
+          "kind": "programme",
+          "quote": "Gabriel Attal propose d'instaurer chaque année, à date fixe, une journée référendaire sur les grands choix du pays."
+        }
+      ]
+    },
+    "question-2027-gouv-05": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-avec-les-francais-qui-travaillent-l-ete-visite-du-marche-de-chateaurenard",
+          "title": "Gabriel Attal avec les Français qui travaillent l'été : visite du marché de Châteaurenard",
+          "publisher": "Attal Président (site de campagne)",
+          "date": "2026-08-06",
+          "kind": "declaration",
+          "quote": "« Nos agriculteurs, nos artisans et nos élus sont étouffés par un surplus de règles et de procédures administratives inutiles. Nous devons mettre fin à cette démence normative"
+        }
+      ]
+    },
+    "question-2027-gouv-06": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Son programme fait du rétablissement de l'autorité de l'État face à l'impunité un axe central, ce qui correspond à « pas assez ferme ».",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/dans-le-jdd-gabriel-attal-veut-proposer-la-plus-grande-reforme-institutionnelle-depuis-1958",
+          "title": "Dans le JDD : Gabriel Attal veut proposer « la plus grande réforme institutionnelle depuis 1958 »",
+          "publisher": "Attal Président (site de campagne)",
+          "date": "2026-08-02",
+          "kind": "interview",
+          "quote": "Pour Gabriel Attal, l'impunité fragilise l'autorité de l'État et nourrit un profond sentiment d'abandon chez les citoyens."
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-retablir-ordre-mettre-fin-impunite",
+          "title": "Gabriel Attal appelle à rétablir l'ordre et à mettre fin à l'impunité",
+          "publisher": "Attal Président (site de campagne)",
+          "date": "2026-10-19",
+          "kind": "interview",
+          "quote": "« Tu casses, tu répares. Tu salis, tu nettoies. Tu défies l'autorité, on t'apprend à la respecter. »"
+        }
+      ]
+    },
+    "question-2027-gouv-07b": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Passer de 577 à 350 députés et de 348 à 200 sénateurs, c'est une baisse d'environ 40 %, plus proche d'une division par deux que du quart de 2019.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes",
+          "title": "Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs",
+          "publisher": "Attal Président (site de campagne)",
+          "date": "2026-08-02",
+          "kind": "programme",
+          "quote": "Il propose une baisse du nombre de parlementaires « de 577 députés à 350 et de 348 sénateurs à 200 »."
+        }
+      ]
+    },
+    "question-2027-gouv-09": {
+      "answerIndex": 1,
+      "note": "Il soutient le projet de loi constitutionnelle du gouvernement (« une Corse autonome au sein de la République »), qui donne un pouvoir normatif encadré sans pouvoir législatif plein.",
+      "sources": [
+        {
+          "url": "https://www.corsenetinfos.corsica/A-Ajaccio-Gabriel-Attal-defend-a-nouveau-le-processus-d-autonomie-de-la-Corse_a86212.html",
+          "title": "À Ajaccio, Gabriel Attal défend à nouveau le processus d'autonomie de la Corse",
+          "publisher": "Corse Net Infos",
+          "date": "2025-08-18",
+          "kind": "declaration",
+          "quote": "« Je pense que la Corse a une place essentielle et singulière dans la République et que ce processus d'autonomie est bienvenu pour franchir une étape supplémentaire et pour permettre à la Corse et aux Corses d'être pleinement maîtres de leur destin »"
+        }
+      ]
+    },
+    "question-2027-ia-04": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 5,
+      "note": "Il veut accélérer la diffusion de l'IA dans les entreprises (crédit d'impôt) et s'appuie sur elle pour supprimer 100 000 postes publics ; position la plus proche : l'accélérer.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-appelle-a-une-rupture-economique-dans-les-echos",
+          "title": "Gabriel Attal veut faire de la France la 1ere puissance d’IA d’Europe dans Les Échos",
+          "publisher": "attalpresident.fr (campagne Gabriel Attal)",
+          "date": "2026-06-17",
+          "kind": "communique",
+          "quote": "notre économie doit accélérer la diffusion de ces outils dans l'ensemble de son tissu de PME et d'ETI"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037",
+          "title": "Dans Le Parisien : Gabriel Attal vise le zéro déficit en 2037",
+          "publisher": "attalpresident.fr (campagne Gabriel Attal)",
+          "date": "2026-07-03",
+          "kind": "communique",
+          "quote": "Cette baisse des effectifs sera rendue possible par un déploiement massif de l'intelligence artificielle au sein des administrations pour maximiser leur productivité."
+        }
+      ]
+    },
+    "question-2027-ia-09b": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 5,
+      "note": "Il juge le potentiel de l'IA « monstrueux » et en attend un rattrapage de productivité de l'ordre de 50 % sur le salaire médian.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/plan-france-2040",
+          "title": "Investir 200 milliards d’euros pour l'IA",
+          "publisher": "attalpresident.fr (campagne Gabriel Attal)",
+          "date": "2026-06-19",
+          "kind": "programme",
+          "quote": "Elle ne peut pas manquer celui de l'intelligence artificielle, dont le potentiel est « monstrueux ». […] Le retard se paie sur la fiche de paie : avec la productivité américaine, le salaire médian serait de 3 300 euros net au lieu de 2 200."
+        }
+      ]
+    },
+    "question-2027-ia-10": {
+      "answerIndex": 4,
+      "previousAnswerIndex": 4,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/plan-france-2040",
+          "title": "Investir 200 milliards d’euros pour l'IA",
+          "publisher": "attalpresident.fr (campagne Gabriel Attal)",
+          "date": "2026-06-19",
+          "kind": "programme",
+          "quote": "Le gouvernement a annoncé un plan de 655 millions d'euros : un effort honorable, mais largement insuffisant. […] Gabriel Attal veut porter l'effort à 200 milliards d'euros, partagés à égalité entre financement public et privé."
+        }
+      ]
+    },
+    "question-2027-ia-11": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 4,
+      "note": "Il veut attirer les centres de calcul et multiplier par sept la puissance de calcul européenne.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/plan-france-2040",
+          "title": "Investir 200 milliards d’euros pour l'IA",
+          "publisher": "attalpresident.fr (campagne Gabriel Attal)",
+          "date": "2026-06-19",
+          "kind": "programme",
+          "quote": "des prix de l'électricité stabilisés pendant cinq ans pour attirer les centres de calcul"
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/puissance-de-calcul-europeenne",
+          "title": "Multiplier par sept la puissance de calcul européenne pour la porter à vingt pour cent du niveau mondial",
+          "publisher": "attalpresident.fr (campagne Gabriel Attal)",
+          "date": "2026-06-17",
+          "kind": "programme",
+          "quote": "L'objectif est de porter cette part à 20 %, par une politique IA commune adossée au budget européen et à un endettement commun."
+        }
+      ]
+    },
+    "question-2027-ia-12": {
+      "answerIndex": 1,
+      "note": "Il veut alléger l'AI Act tout en défendant une régulation internationale « qui n'entravera pas » le développement de l'IA.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/vingt-millions-salaries-ia",
+          "title": "Former tous les salariés à l'IA d'ici 2030",
+          "publisher": "attalpresident.fr (campagne Gabriel Attal)",
+          "date": "2026-06-18",
+          "kind": "programme",
+          "quote": "d'une révision en profondeur de l'AI Act européen, déséquilibré au détriment de la liberté d'entreprendre"
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/regulation-internationale-ia",
+          "title": "Instaurer une régulation internationale de l'IA, sur le modèle du nucléaire",
+          "publisher": "attalpresident.fr (campagne Gabriel Attal)",
+          "date": "2026-09-24",
+          "kind": "programme",
+          "quote": "« Comme on l'a fait sur le nucléaire, on peut créer une régulation internationale de l'IA, qui n'entravera pas son développement. »"
+        }
+      ]
+    },
+    "question-2027-ia-14": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 4,
+      "note": "L'assistant médical IA qu'il propose vient en appui des médecins, sans les remplacer.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/assistant-medical-ia",
+          "title": "Un assistant médical IA pour chaque Français",
+          "publisher": "attalpresident.fr (campagne Gabriel Attal)",
+          "date": "2026-09-24",
+          "kind": "programme",
+          "quote": "Cet outil viendra en appui des médecins, sans les remplacer : il aidera chacun à obtenir un premier conseil et à être mieux orienté dans son parcours de soins."
+        }
+      ]
+    },
+    "question-2027-ia-15": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 4,
+      "note": "L'IA assiste les magistrats mais ne décide pas : le juge reste seul à juger.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/ia-traitement-judiciaire",
+          "title": "Accélérer les délais de jugement grâce à l’IA",
+          "publisher": "attalpresident.fr (campagne Gabriel Attal)",
+          "date": "2026-06-10",
+          "kind": "programme",
+          "quote": "L'outil ne décide pas : il libère du temps humain et les magistrats se recentrent sur ce qu'eux seuls peuvent faire, juger."
+        }
+      ]
+    },
+    "question-2027-log-02b": {
+      "answerIndex": 2,
+      "note": "Critique de l'encadrement des loyers sans demander sa suppression : la source hésite entre « acceptable sous condition » et « ne sert à rien », on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement",
+          "title": "Gabriel Attal veut permettre à tous les Français de devenir propriétaire",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-11-11",
+          "kind": "interview",
+          "quote": "Il se montre également critique à l'égard de l'encadrement des loyers. Sans défendre une suppression brutale des protections existantes, il estime que ce dispositif ne permet pas de créer de nouveaux logements et peut contribuer à bloquer le marché."
+        }
+      ]
+    },
+    "question-2027-log-03": {
+      "answerIndex": 2,
+      "note": "Il renvoie la régulation des meublés touristiques aux maires, sans dire jusqu'où la limiter : compatible avec un encadrement raisonnable, on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement",
+          "title": "Gabriel Attal veut permettre à tous les Français de devenir propriétaire",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-11-11",
+          "kind": "interview",
+          "quote": "Sur la question des meublés touristiques, Gabriel Attal souhaite renforcer le rôle des collectivités locales. Il défend une plus grande décentralisation des décisions, afin de permettre aux maires d'adapter les règles aux réalités de leur territoire."
+        }
+      ]
+    },
+    "question-2027-log-04": {
+      "answerIndex": 1,
+      "note": "Mesure ciblée sur les déplacements en zone rurale, sans engagement sur le maintien des services publics : couvre une partie de la question.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/aide-professionnels-vehicule",
+          "title": "Accompagner les professionnels dépendants d'un véhicule",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-05-23",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut un accompagnement financier direct pour les professionnels dépendants de leur véhicule, en priorité dans les territoires ruraux, où l'on ne peut pas travailler sans rouler."
+        }
+      ]
+    },
+    "question-2027-log-05": {
+      "answerIndex": 1,
+      "note": "Il promet un cadre stable sur cinq ans pour la rénovation, sans en chiffrer les aides : on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/loi-programmation-logement",
+          "title": "Une loi de programmation pour le logement sur cinq ans",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-09-28",
+          "kind": "programme",
+          "quote": "Une loi de programmation pour le logement qui fixe un cadre stable sur cinq ans, d'abord pour la rénovation énergétique."
+        }
+      ]
+    },
+    "question-2027-log-09": {
+      "answerIndex": 2,
+      "note": "Il veut surtout faciliter l'achat de leur logement par les locataires HLM, sans se prononcer sur la part du logement social ni sur la loi SRU : on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027",
+          "title": "À La REF : Gabriel Attal, grand gagnant du premier débat de la présidentielle 2027",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-08-27",
+          "kind": "declaration",
+          "quote": "Il veut également faciliter l'accession à la propriété, notamment en permettant davantage aux locataires du parc social d'acheter leur logement pour devenir propriétaires."
+        }
+      ]
+    },
+    "question-2027-log-07": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Il décrit des prix qui ont triplé quand les salaires n'ont pas doublé, et une propriété devenue impossible pour les jeunes : c'est le décrochage prix-revenus.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027",
+          "title": "À La REF : Gabriel Attal, grand gagnant du premier débat de la présidentielle 2027",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-08-27",
+          "kind": "declaration",
+          "quote": "Le principal symptôme du déclassement aujourd'hui pour les jeunes générations, c'est l'impossibilité de devenir propriétaire."
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement",
+          "title": "Gabriel Attal veut permettre à tous les Français de devenir propriétaire",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-11-11",
+          "kind": "interview",
+          "quote": "Alors que les prix de l'immobilier ont triplé en trente ans sans que les salaires aient doublé, l'accès à la propriété est devenu de plus en plus difficile, notamment pour les jeunes et les classes moyennes."
+        }
+      ]
+    },
+    "question-2027-log-10": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-federation-francaise-du-batiment-nation-de-proprietaires",
+          "title": "Gabriel Attal devant la Fédération française du bâtiment : « Refaire de la France une nation de propriétaires »",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-11-19",
+          "kind": "declaration",
+          "quote": "Il propose ainsi que l'absence de réponse de l'administration dans un délai de deux mois vaille acceptation, ainsi qu'une limitation à 18 mois de la durée cumulée des recours contre les projets."
+        }
+      ]
+    },
+    "question-2027-log-12": {
+      "answerIndex": 3,
+      "note": "Il propose un nouvel outil pour le premier achat (une banque publique qui porte la moitié du bien) plutôt qu'un PTZ élargi : va dans le sens d'une aide élargie.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement",
+          "title": "Gabriel Attal veut permettre à tous les Français de devenir propriétaire",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-11-11",
+          "kind": "interview",
+          "quote": "Parmi ses principales propositions figure la création d'une Banque nationale d'investissement pour le logement, destinée à accompagner les jeunes et les classes moyennes dans l'acquisition de leur première résidence."
+        }
+      ]
+    },
+    "question-2027-log-14": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement",
+          "title": "Gabriel Attal veut permettre à tous les Français de devenir propriétaire",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-11-11",
+          "kind": "interview",
+          "quote": "Pour encourager l'investissement locatif, Gabriel Attal propose par ailleurs la création d'un véritable statut du bailleur privé, avec un élargissement des possibilités d'amortissement fiscal en contrepartie d'un engagement de location."
+        }
+      ]
+    },
+    "question-2027-num-01": {
+      "answerIndex": 0,
+      "note": "Attal parle d'une révolution au potentiel « monstrueux » et veut une régulation qui « n'entravera pas » l'IA : la réponse 0 est conservée, avec une nuance vers l'encadrement.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/vivatech-gabriel-attal-place-l-intelligence-artificielle-et-la-souverainete-au-coeur-de-son-projet",
+          "title": "VivaTech : Gabriel Attal dévoile un plan de 200 milliards pour faire de la France la 1ère puissance d’IA d’Europe",
+          "publisher": "Attal Président",
+          "date": "2026-06-18",
+          "kind": "declaration",
+          "quote": "Considérant que le pays a manqué le virage du numérique au début des années 2000, il refuse que l'on subisse le même sort face à cette nouvelle révolution dont le potentiel est jugé « monstrueux »."
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/regulation-internationale-ia",
+          "title": "Instaurer une régulation internationale de l'IA, sur le modèle du nucléaire",
+          "publisher": "Attal Président",
+          "date": "2026-09-24",
+          "kind": "programme",
+          "quote": "« Comme on l'a fait sur le nucléaire, on peut créer une régulation internationale de l'IA, qui n'entravera pas son développement. »"
+        }
+      ]
+    },
+    "question-2027-num-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/reseaux-sociaux-moins-de-quinze-ans",
+          "title": "Interdire les réseaux sociaux aux moins de quinze ans",
+          "publisher": "Attal Président",
+          "date": "2026-08-16",
+          "kind": "programme",
+          "quote": "Soumettre directement aux Français, par référendum, l'interdiction des réseaux sociaux avant quinze ans."
+        }
+      ]
+    },
+    "question-2027-num-03": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf",
+          "title": "Une République ferme, une France apaisée",
+          "publisher": "Renaissance",
+          "date": "2025-05-26",
+          "kind": "programme",
+          "quote": "le recours à la vidéoprotection algorithmique est un outil dont les professionnels nous disent qu’il peut être extrêmement utile, dans un cadre respectueux des libertés publiques. […] C’est pourquoi nous proposons de prolonger et d’étendre le champ de cette expérimentation"
+        }
+      ]
+    },
+    "question-2027-num-04": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/politique-ia-europeenne-commune",
+          "title": "Mener une politique européenne commune de l'intelligence artificielle",
+          "publisher": "Attal Président",
+          "date": "2026-06-19",
+          "kind": "programme",
+          "quote": "La France ne doit pas devenir une colonie numérique pour les Américains et les Chinois. […] Gabriel Attal veut que l'État soutienne massivement Mistral et accompagne les jeunes entreprises françaises de puces électroniques, Sipearl et Arago."
+        }
+      ]
+    },
+    "question-2027-pol-02": {
+      "answerIndex": 1,
+      "note": "Convention régalienne de Renaissance (parti qu'il dirige) : l'insécurité du quotidien est un vrai problème à traiter plus fermement.",
+      "sources": [
+        {
+          "url": "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf",
+          "title": "Une République ferme, une France apaisée",
+          "publisher": "Renaissance",
+          "date": "2025-05-26",
+          "kind": "programme",
+          "quote": "l’insécurité du quotidien n’a pas été assez traitée, alors même que c’est celle qui gâche la vie des gens."
+        }
+      ]
+    },
+    "question-2027-pol-03": {
+      "answerIndex": 1,
+      "note": "Il réclame à la fois des peines plus fermes et 3 000 magistrats et greffiers de plus : la citation couvre les réponses 0 et 1, on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-dans-le-figaro-appelle-a-une-nouvelle-justice",
+          "title": "Gabriel Attal appelle à une « Nouvelle Justice » dans Le Figaro",
+          "publisher": "attalpresident.fr",
+          "date": "2026-06-12",
+          "kind": "tribune",
+          "quote": "les peines prononcées ne sont parfois ni suffisamment sévères ni effectivement exécutées. […] le recrutement de 3 000 magistrats et greffiers supplémentaires afin d’accélérer le traitement des procédures et de désengorger les juridictions."
+        }
+      ]
+    },
+    "question-2027-pol-04": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/supprimer-juge-application-peines",
+          "title": "Supprimer les remises de peine et aménagements automatiques",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-02",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut supprimer les remises de peine et les aménagements automatiques, à commencer par la libération sous contrainte, qui vide une peine de son contenu par simple application d'un mécanisme."
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national",
+          "title": "Construire des nouvelles prisons par une loi d’exception",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-02",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut faire construire de nouvelles places de prison par une loi d'exception, inspirée de celle qui a permis de reconstruire Notre-Dame"
+        }
+      ]
+    },
+    "question-2027-pol-17": {
+      "answerIndex": 2,
+      "note": "Il veut la responsabilité financière des deux parents, sans suspension des allocations.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/responsabilite-deux-parents-mineurs",
+          "title": "Engager la responsabilité des deux parents pour les actes commis par leurs enfants mineurs",
+          "publisher": "attalpresident.fr",
+          "date": "2026-06-15",
+          "kind": "programme",
+          "quote": "Les parents doivent assumer les conséquences des actes de leurs enfants et ce doit être les deux parents."
+        }
+      ]
+    },
+    "question-2027-pol-11": {
+      "answerIndex": 1,
+      "note": "Plus de moyens matériels (hélicoptères, bombardiers d'eau) et meilleure reconnaissance des pompiers, sans chiffrage : entre les réponses 1 et 2, on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/en-deplacement-a-la-grande-motte-gabriel-attal-va-a-la-rencontre-de-la-france-qui-travaille-l-ete",
+          "title": "En déplacement à La Grande-Motte, Gabriel Attal va à la rencontre de la France qui travaille l’été",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-13",
+          "kind": "declaration",
+          "quote": "Gabriel Attal a rappelé son soutien au projet de loi de modernisation de la sécurité civile et souhaite renforcer les moyens matériels des secours, notamment avec davantage d’hélicoptères et d’avions bombardiers d’eau."
+        }
+      ]
+    },
+    "question-2027-pol-12": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-france-info-ecouter-la-jeunesse",
+          "title": "Gabriel Attal sur France Info : « Il faut écouter la jeunesse et lui donner les moyens de réussir »",
+          "publisher": "attalpresident.fr",
+          "date": "2026-10-15",
+          "kind": "interview",
+          "quote": "Face aux tensions dans les lycées, Gabriel Attal rappelle que les violences ne peuvent être tolérées, car elles mettent en danger les élèves, les personnels et les forces de l’ordre."
+        }
+      ]
+    },
+    "question-2027-pol-13": {
+      "answerIndex": 2,
+      "note": "Il veut une sanction systématique et faire payer les casseurs, sans parler de peines planchers : entre les réponses 2 et 3, on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/tu-casses-tu-repares",
+          "title": "Punir systématiquement les dégradations, même réalisées par des mineurs",
+          "publisher": "attalpresident.fr",
+          "date": "2026-06-01",
+          "kind": "programme",
+          "quote": "Pour Gabriel Attal, participer à un attroupement qui dégénère ne doit pas rester sans suite : les casseurs doivent payer directement ce qu'ils ont détruit et chacun assumer sa part de responsabilité, y compris financière."
+        }
+      ]
+    },
+    "question-2027-pol-15": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Après les pillages d'octobre 2026, il a demandé de décréter l'état d'urgence avec des couvre-feux, ce qui va au-delà de simples couvre-feux ciblés.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-retablir-ordre-mettre-fin-impunite",
+          "title": "Gabriel Attal appelle à rétablir l’ordre et à mettre fin à l’impunité",
+          "publisher": "attalpresident.fr",
+          "date": "2026-10-19",
+          "kind": "interview",
+          "quote": "Décréter l’état d’urgence si nécessaire et permettre aux maires et aux préfets d’instaurer des couvre-feux adaptés à la situation locale."
+        }
+      ]
+    },
+    "question-2027-fisc-01": {
+      "answerIndex": 1,
+      "note": "Il exclut toute hausse d'impôt et veut revenir sur plusieurs taxes votées depuis 2024, sans viser spécifiquement les 1 % : entre les réponses 1 et 2, la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+          "title": "Aucune hausse d'impôts pendant 5 ans",
+          "publisher": "attalpresident.fr",
+          "date": "2026-07-03",
+          "kind": "programme",
+          "quote": "Gabriel Attal s'engage à n'augmenter aucun impôt pendant le quinquennat, alors qu'il propose 150 milliards d'euros d'économies. Il veut au contraire revenir sur plusieurs taxes décidées depuis la dissolution"
+        }
+      ]
+    },
+    "question-2027-fisc-02": {
+      "answerIndex": 1,
+      "note": "Le « droit au brut » baisse les cotisations salariales des classes moyennes (250 € nets par mois au salaire médian) plutôt que l'impôt : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/droit-au-brut",
+          "title": "Droit au brut : un treizième mois pour les classes moyennes qui travaillent",
+          "publisher": "attalpresident.fr",
+          "date": "2026-07-22",
+          "kind": "programme",
+          "quote": "Gabriel Attal propose une hausse de 250 € nets mensuels à ce niveau de rémunération, dès le début 2027. Elle passe par la suppression de cotisations qui pèsent sur le travail"
+        }
+      ]
+    },
+    "question-2027-fisc-05": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
+          "title": "Une loi de programmation économique, fiscale et énergétique sur dix ans",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-27",
+          "kind": "programme",
+          "quote": "Gabriel Attal a porté la politique fiscale depuis 2017 : la baisse de l'impôt sur les sociétés de 33 % à 25 %, la flat tax et la suppression de l'ISF, qui ont restauré l'attractivité du pays."
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027",
+          "title": "À La REF : Gabriel Attal, grand gagnant du premier débat de la présidentielle 2027",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-27",
+          "kind": "declaration",
+          "quote": "Il estime que ces réformes ont contribué à restaurer l’attractivité économique de la France et refuse tout retour en arrière."
+        }
+      ]
+    },
+    "question-2027-fisc-10": {
+      "answerIndex": 2,
+      "note": "Il refuse les baisses de taxes générales sur le carburant et ne propose pas de hausse : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes",
+          "title": "Des aides directes ciblées plutôt que des baisses de taxes",
+          "publisher": "attalpresident.fr",
+          "date": "2026-06-15",
+          "kind": "programme",
+          "quote": "Une baisse de taxe générale profite d'abord aux plus aisés et elle finit toujours par être payée plus tard, par plus d'impôts ou par plus de dette."
+        }
+      ]
+    },
+    "question-2027-fisc-11": {
+      "answerIndex": 1,
+      "note": "La convention de Renaissance propose une TVA réduite sur des achats ciblés (véhicules électriques, réparation et reconditionnement), pas sur tous les produits écologiques.",
+      "sources": [
+        {
+          "url": "https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf",
+          "title": "Pour une nouvelle donne économique et climatique",
+          "publisher": "Renaissance",
+          "date": "2025-07-21",
+          "kind": "programme",
+          "quote": "nous proposons d’abaisser le taux de TVA des véhicules électriques à 5,5% […] La TVA sera réduite à 5,5 % sur les ventes et prestations de ces entreprises"
+        }
+      ]
+    },
+    "question-2027-fisc-08": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
+          "title": "Une loi de programmation économique, fiscale et énergétique sur dix ans",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-27",
+          "kind": "programme",
+          "quote": "Le taux de l'impôt sur les sociétés reste à 25 %. Il veut mener enfin à terme la suppression de la CVAE, un impôt de production qui pénalise les entreprises françaises face à leurs concurrentes allemandes."
+        }
+      ]
+    },
+    "question-2027-pa-02b": {
+      "answerIndex": 1,
+      "note": "Il revendique la fin du bouclier tarifaire et vise une électricité moins chère par la production, sans blocage ni baisse durable de taxes ; le chèque énergie n'est pas cité : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-dans-politico-europe-ukraine-ia-et-finances-publiques-quatre-priorites-pour-preparer-la-france-de-demain",
+          "title": "Gabriel Attal dans POLITICO : Europe, Ukraine, IA et finances publiques, quatre priorités pour préparer la France de demain",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-24",
+          "kind": "interview",
+          "quote": "Quand il était Premier ministre, Gabriel Attal a pris des mesures immédiates de réduction des dépenses de l'État : fin du bouclier tarifaire sur l'électricité"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-un-plan-de-desendettement-et-un-messmer-ii-pour-sortir-des-dependances-francaises",
+          "title": "Gabriel Attal présente un plan de désendettement et un « Messmer II » pour sortir des dépendances françaises",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-23",
+          "kind": "declaration",
+          "quote": "L’objectif affiché est de disposer durablement d’une électricité moins chère que les énergies fossiles, sans dépendre de subventions permanentes"
+        }
+      ]
+    },
+    "question-2027-pa-05": {
+      "answerIndex": 0,
+      "note": "Il veut augmenter les salaires nets en baissant les cotisations, pas par une hausse imposée du SMIC : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-avec-les-francais-qui-travaillent-l-ete-visite-du-marche-de-chateaurenard",
+          "title": "Gabriel Attal avec les Français qui travaillent l’été : visite du Marché de Châteaurenard",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-06",
+          "kind": "declaration",
+          "quote": "Ma priorité est d'augmenter les salaires nets en réduisant les charges sur le travail."
+        }
+      ]
+    },
+    "question-2027-pa-06": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 3,
+      "note": "Face à la hausse du carburant, il refuse les baisses de taxes générales et défend une aide directe ciblée sur ceux qui travaillent avec leur voiture et ont de faibles revenus.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes",
+          "title": "Des aides directes ciblées plutôt que des baisses de taxes",
+          "publisher": "attalpresident.fr",
+          "date": "2026-06-15",
+          "kind": "programme",
+          "quote": "Gabriel Attal défend donc des soutiens directs et ciblés, qui vont à ceux qui travaillent et ont besoin de leur voiture au quotidien."
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-sur-rtl-je-suis-candidat-pour-gagner-cette-election-presidentielle",
+          "title": "Gabriel Attal sur RTL : « Je suis candidat pour gagner cette élection présidentielle »",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-25",
+          "kind": "interview",
+          "quote": "Face à la hausse des prix du carburant, on doit avoir un soutien ciblé sur les Français qui travaillent, qui doivent utiliser leur voiture et ont des faibles revenus."
+        }
+      ]
+    },
+    "question-2027-edu-01b": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Il assume d'augmenter le budget de l'école sur le long terme (hausse de 200 à 500 € nets pour les enseignants, moins d'élèves par classe), sans parler de hausse massive.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social",
+          "title": "Gabriel Attal sur LCI : réinventer le modèle social pour mieux rémunérer le travail",
+          "publisher": "attalpresident.fr",
+          "date": "2026-11-16",
+          "kind": "interview",
+          "quote": "« S'il y a une politique où j'assume de vouloir augmenter le budget sur le long terme, c'est l'école. »"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-en-meeting-a-lyon-un-pacte-pour-la-jeunesse",
+          "title": "Gabriel Attal en meeting à Lyon : Un pacte pour la jeunesse",
+          "publisher": "attalpresident.fr",
+          "date": "2026-10-10",
+          "kind": "declaration",
+          "quote": "Il propose d’augmenter le budget de l’École, d’augmenter le salaire des enseignants de 200 à 500 euros net par mois et de garantir la présence d’un professeur devant chaque élève."
+        }
+      ]
+    },
+    "question-2027-edu-02": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Il juge que la promesse du collège unique de réduire les inégalités n'est plus tenue et que ceux qui n'ont que l'école pour s'élever paient son recul : il ne présente plus l'école comme un ascenseur social qui fonctionne.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/dans-le-monde-gabriel-attal-devoile-son-projet-pour-faire-notre-ecole-la-meilleure-d-europe",
+          "title": "Dans Le Monde : Gabriel Attal dévoile son projet pour faire notre École la meilleure d’Europe",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-25",
+          "kind": "interview",
+          "quote": "Gabriel Attal considère que la promesse du collège unique d’élever le niveau tout en réduisant les inégalités n’est aujourd’hui plus tenue."
+        }
+      ]
+    },
+    "question-2027-edu-03": {
+      "answerIndex": 1,
+      "note": "Il veut un tuteur d'IA pour chaque élève, dont l'usage en classe est décidé par le professeur, et interdire les réseaux sociaux avant 15 ans : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/tuteur-numerique-souverain",
+          "title": "Un tuteur numérique souverain et gratuit pour chaque élève",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-25",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut que chaque élève reçoive gratuitement un tuteur d'IA sécurisé, souverain et validé par l'Éducation nationale. […] En classe, c'est le professeur formé qui décide de son usage."
+        }
+      ]
+    },
+    "question-2027-edu-04": {
+      "answerIndex": 2,
+      "note": "Il veut investir davantage dans la recherche sans chiffrer de rattrapage massif : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges",
+          "title": "Gabriel Attal débat avec les Français à Blois et à Bourges",
+          "publisher": "attalpresident.fr",
+          "date": "2026-10-05",
+          "kind": "declaration",
+          "quote": "Pour Gabriel Attal, nous devons investir dans l’avenir, en particulier dans l’éducation, la recherche et l’enseignement supérieur."
+        }
+      ]
+    },
+    "question-2027-edu-05": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/parcoursup-outil-accompagnement",
+          "title": "Faire de Parcoursup un vrai outil d'accompagnement",
+          "publisher": "attalpresident.fr",
+          "date": "2026-10-10",
+          "kind": "programme",
+          "quote": "Supprimer Parcoursup ne ferait pas mieux réussir les lycéens dans l’enseignement supérieur. Gabriel Attal veut faire évoluer la plateforme pour qu'elle accompagne davantage - et bien plus tôt - les élèves."
+        }
+      ]
+    },
+    "question-2027-edu-06": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/bfm-tv-gabriel-attal-veut-changer-de-modele-pour-redonner-de-la-puissance-a-la-france",
+          "title": "BFM TV : Gabriel Attal veut changer de modèle pour redonner de la puissance à la France",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-06",
+          "kind": "interview",
+          "quote": "Il défend en revanche une protection renforcée des mineurs et rappelle son attachement à la loi de 2004 interdisant les signes religieux ostensibles à l’École."
+        }
+      ]
+    },
+    "question-2027-edu-07": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Il veut rétablir dès 2027 et généraliser, par un principe national, les groupes de niveau en français et en maths du « choc des savoirs », pas de simples groupes de besoins.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/groupes-de-niveau-college",
+          "title": "Rétablir les groupes de niveau au collège",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-09",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut rétablir les groupes de niveau dès 2027 et les généraliser pour les mathématiques et le français au collège. Le principe est national, l'organisation revient aux établissements."
+        }
+      ]
+    },
+    "question-2027-san-01": {
+      "answerIndex": 2,
+      "note": "Il veut maîtriser les dépenses sociales et ramener la Sécurité sociale à l'équilibre en 2032, sans rien dire du budget de la santé en particulier : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/equilibre-securite-sociale",
+          "title": "Équilibrer les comptes de la Sécurité sociale",
+          "publisher": "attalpresident.fr",
+          "date": "2026-07-03",
+          "kind": "programme",
+          "quote": "Les dépenses sociales représentent deux tiers de l’ensemble des dépenses publiques, il faut les maîtriser : année blanche, réforme de l'assurance chômage, nouvelle réforme des retraites, plan d'action contre la dérive des arrêts maladie."
+        }
+      ]
+    },
+    "question-2027-san-03b": {
+      "answerIndex": 1,
+      "note": "Il refuse de réguler l'installation et mise sur la formation de médecins et le partage des tâches avec d'autres soignants, ce qui ne tranche pas entre « ne rien imposer » et « maisons de santé » : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges",
+          "title": "Gabriel Attal débat avec les Français à Blois et à Bourges",
+          "publisher": "attalpresident.fr",
+          "date": "2026-10-05",
+          "kind": "declaration",
+          "quote": "Imposer aux généralistes leur lieu d'installation serait contre-productif, car on ne réussirait pas à couvrir tous les besoins. Le sujet est avant tout le nombre de médecins. […] libérer du temps médical aux médecins en s'appuyant davantage sur d'autres professions médicales et para-médicales"
+        }
+      ]
+    },
+    "question-2027-san-06": {
+      "answerIndex": 1,
+      "note": "Un « plan massif » pour la santé mentale, mais hors de ses quatre chantiers prioritaires (école, salaires, frontières, IA) : « plus de moyens » plutôt qu'« urgence nationale ».",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+          "title": "Gabriel Attal présente ses mesures pour la jeunesse et l'avenir de la France.",
+          "publisher": "attalpresident.fr",
+          "date": "2026-10-11",
+          "kind": "declaration",
+          "quote": "Santé et protection : Plan massif pour la santé mentale et la psychiatrie"
+        }
+      ]
+    },
+    "question-2027-san-07b": {
+      "answerIndex": 2,
+      "note": "Il porte le dépistage automatique des PFAS dans l'eau potable (cause environnementale), mais une seule mesure ne suffit pas à le placer sur l'échelle complète : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/depistage-pfas-captages",
+          "title": "Dépister automatiquement les polluants éternels dans les captages d’eau potable",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-10",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut rendre automatique le dépistage des PFAS dans tous les captages d'eau potable"
+        }
+      ]
+    },
+    "question-2027-soc-03": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/bfm-tv-gabriel-attal-veut-changer-de-modele-pour-redonner-de-la-puissance-a-la-france",
+          "title": "BFM TV : Gabriel Attal veut changer de modèle pour redonner de la puissance à la France",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-09-06",
+          "kind": "interview",
+          "quote": "Interrogé sur le voile, Gabriel Attal a réaffirmé sa conception de la laïcité : garantir à chacun la liberté de croire ou de ne pas croire, sans instaurer d'interdiction générale du voile pour les femmes adultes."
+        }
+      ]
+    },
+    "question-2027-soc-07": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau",
+          "title": "Fin de vie : Gabriel Attal salue la consécration d'un nouveau droit et d'une liberté.",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-07-15",
+          "kind": "declaration",
+          "quote": "Un droit nouveau, très strictement encadré. L'aide à mourir ne sera ouverte qu'aux personnes majeures, atteintes d'une affection grave et incurable, engageant le pronostic vital à court ou moyen terme"
+        }
+      ]
+    },
+    "question-2027-soc-08": {
+      "answerIndex": 2,
+      "note": "La source ne couvre que l'école inclusive (statut et salaire des AESH) : on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/france-2-gabriel-attal-fait-de-l-ecole-une-priorite-pour-preparer-l-avenir-du-pays",
+          "title": "France 2 : Gabriel Attal fait de l'École une priorité pour préparer l'avenir du pays",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-09-01",
+          "kind": "interview",
+          "quote": "Il propose notamment la création d'un véritable corps professionnel pour les AESH, afin de leur offrir des perspectives de carrière, de promotion et d'évolution vers d'autres fonctions au sein de l'Éducation nationale."
+        }
+      ]
+    },
+    "question-2027-soc-10c": {
+      "answerIndex": 2,
+      "note": "Il soutient une loi intégrale (juin 2026, avant l'examen du texte) et demande des moyens ciblés (parquet spécialisé, 3 000 magistrats et greffiers), sans reprendre le budget des associations.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-dans-le-figaro-appelle-a-une-nouvelle-justice",
+          "title": "Gabriel Attal appelle à une « Nouvelle Justice » dans Le Figaro",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-06-12",
+          "kind": "interview",
+          "quote": "Gabriel Attal propose […] de soutenir une loi intégrale de lutte contre les violences faites aux femmes et aux enfants"
+        }
+      ]
+    },
+    "question-2027-soc-10b": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-dans-le-figaro-appelle-a-une-nouvelle-justice",
+          "title": "Gabriel Attal appelle à une « Nouvelle Justice » dans Le Figaro",
+          "publisher": "Site de campagne de Gabriel Attal (attalpresident.fr)",
+          "date": "2026-06-12",
+          "kind": "interview",
+          "quote": "généraliser l'apprentissage du respect de l'intégrité du corps dès le plus jeune âge"
+        },
+        {
+          "url": "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf",
+          "title": "Une République ferme, une France apaisée (convention régalien de Renaissance)",
+          "publisher": "Renaissance",
+          "date": "2025-05-26",
+          "kind": "programme",
+          "quote": "renforcer la formation des policiers et gendarmes en matière de prise de plainte et d'audition des victimes de violences sexuelles et sexistes"
+        }
+      ]
+    },
+    "question-2027-trav-01": {
+      "answerIndex": 2,
+      "note": "Il propose de supprimer l'âge légal au profit de la seule durée de cotisation, ce qui ne correspond à aucun âge proposé : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+          "title": "Retraites : supprimer l'âge légal au profit de la durée de cotisation",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-27",
+          "kind": "programme",
+          "quote": "Gabriel Attal propose de supprimer l'âge légal de départ et de ne conserver que la durée de cotisation."
+        }
+      ]
+    },
+    "question-2027-trav-16": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+          "title": "Retraites : supprimer l'âge légal au profit de la durée de cotisation",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-27",
+          "kind": "programme",
+          "quote": "Gabriel Attal propose de supprimer l'âge légal de départ et de ne conserver que la durée de cotisation. […] Chacun choisit son moment : partir tôt avec une pension moins élevée, ou travailler davantage pour une pension supérieure, avec des mécanismes de décote et de surcote."
+        }
+      ]
+    },
+    "question-2027-trav-17": {
+      "answerIndex": 3,
+      "note": "Un système universel aux mêmes règles pour tous ; le sort des fonctionnaires déjà en poste n'est pas précisé.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+          "title": "Retraites : supprimer l'âge légal au profit de la durée de cotisation",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-27",
+          "kind": "programme",
+          "quote": "Les mêmes règles s'appliquent à tous, dans un système universel qui remplace l'empilement actuel."
+        }
+      ]
+    },
+    "question-2027-trav-12": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/capitalisation-startups",
+          "title": "Retraite : une part de capitalisation fléchée vers l'innovation",
+          "publisher": "attalpresident.fr",
+          "date": "2026-06-18",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut introduire un véritable pilier de capitalisation dans le système de retraite, à côté de la répartition."
+        }
+      ]
+    },
+    "question-2027-trav-02": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/constitution-du-travail",
+          "title": "Remplacer le Code du travail par une Constitution du travail",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-27",
+          "kind": "programme",
+          "quote": "Le reste se négocie au plus près du travail réel. Les branches et les entreprises doivent retrouver la liberté d'organiser le dialogue social, secteur par secteur."
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/supprimer-plafond-heures-supplementaires",
+          "title": "Supprimer le plafond légal d'heures supplémentaires",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-29",
+          "kind": "programme",
+          "quote": "Gabriel Attal propose de supprimer le plafond d'heures supplémentaires fixé par le Code du travail."
+        }
+      ]
+    },
+    "question-2027-trav-09": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards",
+          "title": "Réformer l'assurance chômage et réaliser cinq milliards d'économies",
+          "publisher": "attalpresident.fr",
+          "date": "2026-07-03",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut la reprendre dès le début du mandat, avec deux objectifs : remettre les Français en emploi et dégager 5 milliards d'euros d'économies."
+        }
+      ]
+    },
+    "question-2027-trav-11": {
+      "answerIndex": 3,
+      "note": "Sa proposition « droit au brut » baisse les cotisations salariales, pas patronales ; il s'oppose à toute hausse du coût du travail : réponse actuelle conservée faute de position sur les cotisations patronales.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-veut-liberer-l-acces-au-logement-et-relancer-le-secteur-du-batiment",
+          "title": "Gabriel Attal veut libérer l’accès au logement et relancer le secteur du bâtiment",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-29",
+          "kind": "declaration",
+          "quote": "Il affirme que lui-même et les députés Ensemble pour la République s’opposeront à toute nouvelle augmentation du coût du travail lors des débats budgétaires."
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/droit-au-brut",
+          "title": "Droit au brut : un treizième mois pour les classes moyennes qui travaillent",
+          "publisher": "attalpresident.fr",
+          "date": "2026-07-22",
+          "kind": "programme",
+          "quote": "Elle passe par la suppression de cotisations qui pèsent sur le travail, sans négociation salariale ni contrainte nouvelle sur les entreprises."
+        }
+      ]
+    },
+    "question-2027-trav-13": {
+      "answerIndex": 3,
+      "note": "Sa proposition « droit au brut » baisse les cotisations salariales, pas patronales ; il s'oppose à toute hausse du coût du travail : réponse actuelle conservée faute de position sur les cotisations patronales.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-veut-liberer-l-acces-au-logement-et-relancer-le-secteur-du-batiment",
+          "title": "Gabriel Attal veut libérer l’accès au logement et relancer le secteur du bâtiment",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-29",
+          "kind": "declaration",
+          "quote": "Il affirme que lui-même et les députés Ensemble pour la République s’opposeront à toute nouvelle augmentation du coût du travail lors des débats budgétaires."
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/droit-au-brut",
+          "title": "Droit au brut : un treizième mois pour les classes moyennes qui travaillent",
+          "publisher": "attalpresident.fr",
+          "date": "2026-07-22",
+          "kind": "programme",
+          "quote": "Elle passe par la suppression de cotisations qui pèsent sur le travail, sans négociation salariale ni contrainte nouvelle sur les entreprises."
+        }
+      ]
+    },
+    "question-2027-trav-04": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci",
+          "title": "Gabriel Attal face aux petits patrons et aux professionnels libéraux sur LCI",
+          "publisher": "attalpresident.fr",
+          "date": "2026-11-12",
+          "kind": "interview",
+          "quote": "Il a par ailleurs rappelé sa volonté de poursuivre les réformes favorisant le retour à l'emploi, notamment avec les 15 heures d'activité pour les bénéficiaires du RSA."
+        }
+      ]
+    },
+    "question-2027-trav-05": {
+      "answerIndex": 2,
+      "note": "Il ne demande pas de hausse du SMIC : il veut augmenter le net en baissant les cotisations salariales, sans coût pour l'employeur.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-veut-remettre-l-exigence-au-coeur-de-l-ecole-et-transformer-le-modele-francais-sur-france-info",
+          "title": "Gabriel Attal veut remettre l’exigence au cœur de l’École et transformer le modèle français sur France Info",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-09",
+          "kind": "interview",
+          "quote": "« Le problème, c'est la part des Français qui reste collée au SMIC toute leur vie. Il faut remettre de la progression salariale. »"
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/droit-au-brut",
+          "title": "Droit au brut : un treizième mois pour les classes moyennes qui travaillent",
+          "publisher": "attalpresident.fr",
+          "date": "2026-07-22",
+          "kind": "programme",
+          "quote": "Des millions de salariés y restent coincés parce qu'augmenter leur salaire coûte trop cher à leur employeur."
+        }
+      ]
+    },
+    "question-2027-trav-07": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/zero-deficit-2037",
+          "title": "Zéro déficit public en 2037",
+          "publisher": "attalpresident.fr",
+          "date": "2026-07-03",
+          "kind": "programme",
+          "quote": "L'effort de 150 milliards d'euros porte aux deux tiers sur les dépenses sociales : année blanche en 2028 avec les petites retraites protégées"
+        }
+      ]
+    },
+    "question-2027-ue-01": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Il juge que l'Europe à 27 a atteint ses limites et propose d'aller vers les « États-Unis d'Europe », pas d'améliorer l'UE à la marge.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-a-reims-batir-les-etats-unis-d-europe-pour-retrouver-notre-puissance",
+          "title": "Gabriel Attal à Reims : bâtir les États-Unis d’Europe pour retrouver notre puissance",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-17",
+          "kind": "declaration",
+          "quote": "Face à ce blocage, il n'y a que deux choix politiques possibles : le vieux cauchemar du Frexit ou un rêve nouveau, un rêve atteignable : préparer les États-Unis d'Europe."
+        }
+      ]
+    },
+    "question-2027-ue-02": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Il dénonce le droit de blocage d'un seul pays et veut un Parlement européen du noyau et un président élu au suffrage universel : plus de pouvoir au niveau européen.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+          "title": "Bâtir les États-Unis d'Europe",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-17",
+          "kind": "programme",
+          "quote": "l'Europe à 27 avance trop lentement : un seul pays peut bloquer une décision […] Ils mettront fin à « l'Europe des sommets » : un Parlement formé des députés européens des pays participants, sans institution supplémentaire et un président élu au suffrage universel lors d'un véritable scrutin pan-européen."
+        }
+      ]
+    },
+    "question-2027-ue-05": {
+      "answerIndex": 2,
+      "note": "Il défend l'euro et veut rapprocher les impôts d'un noyau de pays ; il évoque aussi une dette commune pour le climat, ce qui le rapproche de la réponse 3.",
+      "sources": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+          "title": "Bâtir les États-Unis d'Europe",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-17",
+          "kind": "programme",
+          "quote": "Les pays volontaires rapprocheront leurs impôts, leur droit du travail, leurs banques et leurs opérateurs télécoms."
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-dans-politico-europe-ukraine-ia-et-finances-publiques-quatre-priorites-pour-preparer-la-france-de-demain",
+          "title": "Gabriel Attal dans POLITICO : Europe, Ukraine, IA et finances publiques, quatre priorités pour préparer la France de demain",
+          "publisher": "attalpresident.fr",
+          "date": "2026-09-24",
+          "kind": "interview",
+          "quote": "Avec l'UE, nous avons fait le marché unique. Avec l'euro, la monnaie unique. Ce que je vous propose aujourd'hui, c'est de faire une économie unique."
+        }
+      ]
+    },
+    "question-2027-ue-06": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf",
+          "title": "Une République ferme, une France apaisée (convention Renaissance sur le régalien)",
+          "publisher": "Renaissance",
+          "date": "2025-05-26",
+          "kind": "programme",
+          "quote": "Transposition intégrale du Pacte asile et migrations qui prévoit une nouvelle procédure de filtrage aux frontières de l'Union européenne, afin d'accélérer le traitement des demandes d'asile pour les personnes peu susceptibles de l'obtenir."
+        },
+        {
+          "url": "https://attalpresident.fr/programme/mesures/schengen-aucune-regularisation-massive-seul",
+          "title": "Aucune régularisation massive décidée seul dans l'espace Schengen",
+          "publisher": "attalpresident.fr",
+          "date": "2026-08-25",
+          "kind": "programme",
+          "quote": "Gabriel Attal veut renforcer la coordination au sein de l'espace Schengen, pour qu'aucun État membre ne puisse plus décider seul de régularisations massives."
+        }
+      ]
+    }
+  },
+  "unsourced": [
+    "question-2027-ae-03",
+    "question-2027-ae-07",
+    "question-2027-ae-11",
+    "question-2027-ae-14",
+    "question-2027-climat-06",
+    "question-2027-corr-01",
+    "question-2027-corr-02",
+    "question-2027-corr-03",
+    "question-2027-corr-04",
+    "question-2027-corr-05",
+    "question-2027-corr-06",
+    "question-2027-cult-01",
+    "question-2027-cult-02",
+    "question-2027-cult-03",
+    "question-2027-cult-05",
+    "question-2027-cult-06",
+    "question-2027-immi-04",
+    "question-2027-immi-05",
+    "question-2027-immi-10",
+    "question-2027-dep-02",
+    "question-2027-dep-08",
+    "question-2027-eco-03b",
+    "question-2027-fin-01",
+    "question-2027-fin-02",
+    "question-2027-fin-03",
+    "question-2027-fin-04",
+    "question-2027-gouv-03",
+    "question-2027-gouv-08",
+    "question-2027-ia-03",
+    "question-2027-ia-01",
+    "question-2027-ia-02",
+    "question-2027-ia-05",
+    "question-2027-ia-06",
+    "question-2027-ia-07",
+    "question-2027-ia-08",
+    "question-2027-ia-13",
+    "question-2027-ia-16",
+    "question-2027-ia-17",
+    "question-2027-ia-18",
+    "question-2027-ia-19",
+    "question-2027-log-13",
+    "question-2027-log-08",
+    "question-2027-log-11",
+    "question-2027-num-05",
+    "question-2027-fisc-03",
+    "question-2027-fisc-04",
+    "question-2027-fisc-06",
+    "question-2027-fisc-12",
+    "question-2027-fisc-09",
+    "question-2027-pa-01",
+    "question-2027-pa-03",
+    "question-2027-pa-04",
+    "question-2027-edu-08",
+    "question-2027-san-02",
+    "question-2027-san-04",
+    "question-2027-san-05",
+    "question-2027-san-09",
+    "question-2027-san-08",
+    "question-2027-soc-01",
+    "question-2027-soc-02",
+    "question-2027-soc-04",
+    "question-2027-soc-05b",
+    "question-2027-soc-06",
+    "question-2027-soc-09",
+    "question-2027-trav-15",
+    "question-2027-trav-10",
+    "question-2027-trav-06b",
+    "question-2027-trav-08b",
+    "question-2027-trav-14",
+    "question-2027-ue-04"
+  ]
+}

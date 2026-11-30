@@ -11,7 +11,7 @@ Goal: show people that politics isn't black and white — make them relax, make 
 - **API**: `api-express/` — Express, JWT cookies, CORS, Postgres via Prisma (user answers stored in `Answer` table, keyed by `themeId` + `questionId`; `Answer.isImportant` is the "Question importante pour moi" star, set via `POST /answer` or `PUT /answer/important`, and feeds its own podium on the results page)
 - **Mobile**: `expo/` — Expo / React Native version. Questions are **fetched from the API at launch** (`GET /quizz/version`, then `GET /quizz` when the hash changed) and cached in AsyncStorage, so a new question reaches installed apps without an App Store release. `expo/src/shared/quizz-2027.json` is still bundled as the first-launch and offline fallback, and `expo/src/shared/__tests__/shared-data.test.ts` fails if it drifts from the API copy.
 - **Shared code**: duplicated in `app-tanstack/src/shared/`, `api-express/src/shared/` AND `expo/src/shared/` (no sync script — manual copy-paste between the three)
-- **Candidates data**: `api-express/src/shared/candidates-answers.json` is the source of truth for candidate answers (static JSON, not DB). Text files in `api-express/src/shared/candidates-answers/*.txt` are human-readable versions. When updating candidates, edit the JSON and copy to `app-tanstack/src/shared/` and `expo/src/shared/`.
+- **Candidates data**: `api-express/src/shared/candidates-answers.json` is the source of truth for candidate answers (static JSON, not DB). Text files in `api-express/src/shared/candidates-answers/*.txt` are human-readable versions. When updating candidates, edit the JSON and copy to `app-tanstack/src/shared/` and `expo/src/shared/`. Then run `cd app-tanstack && npm run generate-candidates-light`: it moves the "positions mises à jour le" date (home page + `dateModified`) in `src/content/candidates-answers-meta.json`, and `utils/seo-light.test.ts` fails until you do.
 - **Candidate pictures**: PNGs in `app-tanstack/public/candidates/{slug}.png`, plus a 100px copy in `expo/assets/candidates/` registered in `expo/src/utils/candidateImages.ts`. When no free portrait exists (Commons has none), leave `picture: ""` in the JSON — the UI falls back to the candidate's colour dot rather than showing someone else's face. To generate: fetch portrait from Wikipedia API (`action=query&prop=pageimages&pithumbsize=800`), remove background with `rembg` (`pip install "rembg[cpu]"`), resize to max 800px, save as PNG.
 
 # Conventions
@@ -33,7 +33,9 @@ Goal: show people that politics isn't black and white — make them relax, make 
 
 # Polls (sondages)
 
-`app-tanstack/src/content/sondages-2027.json` is **generated**, not hand-written. `npm run fetch-sondages` (`scripts/fetch-sondages.ts`) downloads the MieuxVoter open dataset (`github.com/MieuxVoter/presidentielle2027`, MIT), keeps the first-round entries, and writes monthly averages per candidate plus the last 12 polls. `.github/workflows/refresh-sondages.yml` runs it every Monday and opens a PR when a new poll actually landed (a `fetchedAt`-only diff is discarded).
+`app-tanstack/src/content/sondages-2027.json` is **generated**, not hand-written. `npm run fetch-sondages` (`scripts/fetch-sondages.ts`) downloads the MieuxVoter open dataset (`github.com/MieuxVoter/presidentielle2027`, MIT), and writes monthly first-round averages per candidate, the last 12 polls, a `ranking` (every first-round hypothesis of the last 45 days, averaged) and the `secondRound` duels of the same window. The page title targets "sondage présidentielle 2027" (368k searches/month, Nov 2026) and carries the date of the last poll, so a stale dataset shows in the SERP. The local routine `/routines sondages` (`.claude/commands/sondages.md`, also a button in the Pilotage app) runs it every day and opens a draft PR when a new poll landed; there is no GitHub workflow for it any more.
+
+MieuxVoter lags by a few days. `src/content/sondages-extra.json` holds the voting-intention polls published since (same shape, plus `source` and `notice`), merged by the script and dropped automatically once upstream carries the same institut + end date + round. To fill it: list the "IV" notices on `commission-des-sondages.fr/notices/` (the notice proves the poll exists; it rarely holds the results), take the figures from the publication (often a chart image), then `npm run fetch-sondages`.
 
 It feeds `/sondages-presidentielle-2027` (SVG timeline, no chart library) and the "dans les sondages" block on every `/candidat/{slug}`. Candidates the institutes never test are listed explicitly — that is deliberate, it answers the "sondage {candidat}" searches for Branco, Asselineau and the others.
 
@@ -46,6 +48,16 @@ It powers the "candidats les plus proches" section of `/candidat/{slug}` **and t
 **Never write a proximity figure as a literal in an article** — `src/content/articles/proximity-figures.test.ts` fails if one appears. Party labels next to a name come from `getCandidateParty()` in `utils/seo-light.ts`; add new candidates there, leaving the value empty when the affiliation is unclear.
 
 What still needs a human when the question set changes: sentences that count over a theme ("sur les onze questions de sécurité, neuf réponses identiques"), and prose whose argument depends on a figure. Grep the positioning articles for those and recount.
+
+# Sourced positions
+
+`app-tanstack/src/content/candidate-sources/{slug}.json` holds, per candidate, the public evidence behind their answers (programme, vote, interview, declaration: URL, outlet, date, verbatim quote), and `unsourced` for questions searched in vain. Shown under each answer on `/candidat/{slug}` and on `/question-politique/{slug}` (through the `getQuestionSources` server function, so a page only gets one question's sources). `utils/candidate-sources.test.ts` fails when a file's `answerIndex` disagrees with `candidates-answers.json`: a source never sits under an answer it does not support.
+
+Protocol: `.claude/commands/sourcer-candidat.md`. A research run records a changed answer as `previousAnswerIndex`; `npx tsx scripts/apply-sourced-answers.ts` copies those to the 3 `candidates-answers.json`. Sourced on 2026-11-30: the 13 main declared candidates.
+
+# Open data (data.gouv.fr)
+
+Five datasets under the organisation "Le Quizz du Berger", Licence Ouverte 2.0: positions + sources, candidacies, proximity, polls, quiz + score matrix. `scripts/export-open-data.ts` writes `app-tanstack/open-data/` (gitignored), `scripts/publish-open-data.ts` uploads it, replacing files in place thanks to the ids in `scripts/open-data-datasets.json` (keep it committed). Key: `DATAGOUV_API_KEY` in `app-tanstack/.env`. Weekly refresh: `/routines opendata` (`.claude/commands/open-data.md`). The site links to the datasets from `src/content/open-data.ts`.
 
 # Who is a candidate (in / out)
 

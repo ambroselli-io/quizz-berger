@@ -22,6 +22,7 @@ import {
   candidatesCount,
   homeTitle,
   homeDescription,
+  candidatesAnswersUpdatedAt,
 } from '@app/utils/seo-light';
 import { quizzQuestionsCount, quizzThemesCount } from '@app/utils/quizz';
 
@@ -46,6 +47,7 @@ const WEBAPP_JSONLD = {
   operatingSystem: 'Any',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
   inLanguage: 'fr',
+  dateModified: candidatesAnswersUpdatedAt,
   author: { '@type': 'Person', name: 'Arnaud Ambroselli' },
   sameAs: [APP_STORE_URL],
   keywords: 'quiz politique, test politique, boussole politique, compas politique, présidentielle 2027, pour qui voter, quel candidat, comparateur programmes',

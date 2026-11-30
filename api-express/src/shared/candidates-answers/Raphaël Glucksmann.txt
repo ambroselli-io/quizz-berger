@@ -26,7 +26,7 @@ question-2027-ae-07: Quel rôle économique la France doit-elle jouer en Afrique
 [2] Réduire notre influence et les liens privilégiés hérités du passé, tout en gardant des partenariats
 
 question-2027-ae-08: Dans le conflit Israël / Palestine, où vous situez-vous ?
-[2] Position d'équilibre : les deux camps ont leur part de responsabilité
+[3] Plutôt du côté des Palestiniens, victimes d'une occupation et d'une politique militaire écrasante
 
 question-2027-ae-09: Que devrait faire la France face au conflit Israël / Palestine ?
 [3] Faire pression sur Israël (sanctions, embargo militaire, résolutions ONU)
@@ -38,7 +38,7 @@ question-2027-ae-11: Comment la France doit-elle réagir à l'intervention milit
 [3] Condamner une violation du droit international et de la souveraineté d'un État
 
 question-2027-ae-12: Face à la rivalité stratégique et commerciale entre les États-Unis et la Chine, quelle doit être la position de la France ?
-[1] Rester dans le camp occidental, tout en gardant une marge d'autonomie
+[2] Défendre une autonomie stratégique européenne et ne pas suivre Washington
 
 question-2027-ae-13: Comment la France devrait-elle réagir face aux attaques hybrides russes (cyber, drones, sabotage) visant ses infrastructures ?
 [0] Riposter offensivement : lancer des contre-attaques cyber et envisager des frappes ciblées contre les responsables
@@ -47,7 +47,7 @@ question-2027-ae-14: Taïwan se gouverne de façon autonome, mais la Chine la re
 [1] Soutenir activement Taïwan face aux pressions chinoises, sans la reconnaître officiellement
 
 question-2027-ae-15: Comment la dissuasion nucléaire française devrait-elle évoluer ?
-[4] Aller vers une vraie dissuasion européenne partagée, avec une décision commune
+[3] Étendre la protection de la dissuasion française à des partenaires européens, sans partager la décision finale
 
 
 Agriculture et alimentation:
@@ -66,7 +66,7 @@ question-2027-agri-04: La France devrait-elle viser l'indépendance alimentaire 
 [2] Il faut éviter de dépendre de l'étranger sur les produits essentiels, c'est du bon sens
 
 question-2027-agri-05: Quel rapport devrions-nous avoir avec l'élevage et la consommation de viande ?
-[1] Interdire l'élevage intensif (mais accepter les autres formes)
+[2] Améliorer les conditions d'élevage (bien-être animal renforcé)
 
 
 Climat, Énergie et Écologie:
@@ -85,10 +85,10 @@ question-2027-climat-04: Que pensez-vous de la voiture individuelle ?
 [1] Réduire nettement la place de la voiture partout (zones à faibles émissions, fin des voitures thermiques neuves en 2035)
 
 question-2027-climat-05: Qui devrait faire le plus d'efforts pour le climat ?
-[0] Pas les citoyens : c'est à l'État d'imposer des règles et aux grands pollueurs de payer
+[1] Tout le monde doit faire sa part, mais les plus gros pollueurs d'abord
 
 question-2027-climat-06: Que pensez-vous de la sobriété énergétique (consommer moins d'énergie) ?
-[0] C'est indispensable : il faut consommer beaucoup moins, même si cela change nos habitudes
+[1] C'est une bonne idée si c'est bien accompagné, avec des aides pour isoler les logements par exemple
 
 question-2027-climat-07b: Face aux feux de forêt, faut-il augmenter les moyens nationaux de la sécurité civile (pompiers, avions bombardiers d'eau) ?
 [2] Augmenter progressivement les moyens humains et aériens, dans une loi de programmation
@@ -129,7 +129,7 @@ question-2027-cult-02: Que pensez-vous du budget pour la préservation du patrim
 [3] Il faut l'augmenter un peu, notre patrimoine se dégrade
 
 question-2027-cult-03: Que pensez-vous du pass Culture ?
-[3] C'est une bonne idée, on pourrait même l'étendre à d'autres tranches d'âge
+[1] On peut le garder mais réduire le montant et mieux cibler les bénéficiaires
 
 question-2027-cult-04: Y a-t-il des inégalités d'accès à la culture en France ?
 [3] Oui, clairement, les classes populaires et les zones rurales sont défavorisées
@@ -151,13 +151,13 @@ question-2027-immi-02: Comment considérez-vous l'impact de l'immigration sur la
 [3] L'immigration est globalement positive et enrichit notre société, même si l'intégration prend du temps
 
 question-2027-immi-03b: Que pensez-vous de la politique migratoire européenne (Schengen) ?
-[2] Garder le fonctionnement actuel : des contrôles aux frontières intérieures prolongés au cas par cas, et les voies légales d'entrée sans changement
+[3] Assouplir : lever les contrôles aux frontières intérieures et ouvrir davantage de voies légales d'entrée
 
 question-2027-immi-04: Que pensez-vous du droit de vote des étrangers résidant en France ?
 [2] Ouvrir le vote aux municipales à tous les étrangers résidents, après un certain temps de résidence
 
 question-2027-immi-05: Faut-il régulariser les personnes étrangères en situation irrégulière ?
-[0] Oui, massivement, sans condition particulière
+[1] Oui, pour celles qui travaillent et sont installées depuis longtemps
 
 question-2027-immi-07: Que pensez-vous de l'immigration et de la mixité culturelle ?
 [3] La mixité culturelle fait partie de notre vie, autant l'embrasser plutôt que la craindre
@@ -188,7 +188,7 @@ question-2027-dep-03: Quelle place l'État doit-il occuper dans l'économie ?
 [3] L'État doit reprendre la main sur quelques secteurs stratégiques (énergie, autoroutes), quitte à renationaliser
 
 question-2027-dep-04: La dette publique française dépasse les 110% du PIB. Qu'en pensez-vous ?
-[3] S'endetter pour investir dans l'avenir (éducation, écologie, santé) n'est pas un problème
+[1] C'est préoccupant, il faut la réduire progressivement par des économies
 
 question-2027-dep-05: La France devrait-elle viser un budget à l'équilibre ?
 [1] On peut être en déficit tant que c'est raisonnable et que ça finance des investissements utiles
@@ -225,7 +225,7 @@ question-2027-eco-05: La France est-elle un pays économiquement attractif ?
 [2] Ni plus ni moins que ses voisins
 
 question-2027-eco-07: Que pensez-vous de la dépendance de la France aux chaînes d'approvisionnement mondiales ?
-[3] Rapatrier toutes les productions essentielles en France ou en Europe
+[2] Il faut diversifier nos fournisseurs et relocaliser les productions les plus critiques
 
 
 Finance:
@@ -275,7 +275,7 @@ question-2027-gouv-07b: Faut-il réduire le nombre de parlementaires (députés 
 [3] Non : garder le nombre actuel, et plutôt mieux contrôler le travail des élus
 
 question-2027-gouv-08: La démocratie française respecte-t-elle la volonté des électeurs ?
-[2] Globalement oui, avec des entorses ponctuelles
+[1] Pas assez : trop de décisions se prennent contre l'avis d'une majorité d'électeurs
 
 question-2027-gouv-09: Faut-il donner un statut d'autonomie à la Corse, avec reconnaissance constitutionnelle et pouvoir normatif ?
 [1] Oui, un statut d'autonomie adapté à la Corse, avec un pouvoir normatif sur certains sujets, mais sans aller jusqu'au pouvoir législatif
@@ -312,13 +312,13 @@ question-2027-ia-09b: Quel sera l'effet de l'IA sur la croissance française ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-10: Combien d'argent public faut-il mettre dans l'IA et la robotique françaises ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[4] Beaucoup plus
 
 question-2027-ia-11: Combien de data centers pour l'IA faut-il en France ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-12: À quel point faut-il encadrer le développement de l'IA ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[3] Plus de règles
 
 question-2027-ia-13: Quelle part de l'État au capital des entreprises qui créent les IA les plus puissantes ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -339,7 +339,7 @@ question-2027-ia-18: Que faut-il autoriser pour les deepfakes (fausses vidéos d
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-19: Les IA peuvent-elles s'entraîner sur les livres, les musiques et les articles existants ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Seulement avec l'accord de l'auteur
 
 
 Logement:
@@ -386,10 +386,10 @@ Numérique:
 
 
 question-2027-num-01: Comment voyez-vous l'impact de l'IA sur la société ?
-[2] Un impact mixte, difficile à prédire
+[1] Plus d'effets positifs que négatifs, à condition d'encadrer
 
 question-2027-num-02: Que faire face aux réseaux sociaux et aux écrans chez les jeunes ?
-[1] Imposer des règles fortes aux plateformes pour protéger les mineurs, sans interdiction générale
+[0] Interdire les réseaux sociaux avant 15 ans, avec un contrôle d'âge strict
 
 question-2027-num-03: Que pensez-vous de la surveillance numérique (caméras, reconnaissance faciale, fichage) ?
 [2] Les limiter au strict nécessaire, sous le contrôle d'une autorité indépendante
@@ -408,7 +408,7 @@ question-2027-pol-01: Que pensez-vous des violences policières ?
 [3] Un vrai problème dans les pratiques, à réformer
 
 question-2027-pol-02: La France est-elle un pays sûr ?
-[3] On est globalement en sécurité en France, il ne faut pas exagérer le problème
+[1] Il y a de vrais problèmes d'insécurité dans certains territoires, l'État doit agir plus fermement
 
 question-2027-pol-03: Que pensez-vous de la justice en France ?
 [1] Manque de moyens (juges, tribunaux, procédures), il faut investir
@@ -453,7 +453,7 @@ question-2027-pol-18: Quand l'usage de la force par un policier est contesté, q
 [1] L'IGPN, mais dirigée par des magistrats ou des personnalités extérieures à la police
 
 question-2027-pol-15: Face aux violences urbaines et aux pillages comme ceux du 17 octobre 2026, jusqu'où l'État doit-il aller ?
-[3] Les couvre-feux et l'état d'urgence sont disproportionnés et menacent les libertés publiques : il faut privilégier le dialogue social et s'attaquer aux causes
+[2] S'en tenir au droit commun et renforcer les effectifs de police sur le terrain, sans mesure d'exception
 
 question-2027-pol-16: À partir de quel niveau de risque l'État peut-il interdire une manifestation ?
 [2] Seulement en dernier recours, quand aucun dispositif policier ne peut sécuriser le cortège
@@ -503,7 +503,7 @@ question-2027-pa-01: Pour lutter contre l'inflation et la hausse des prix, quell
 [0] Encadrer les marges des entreprises et plafonner les prix des produits essentiels
 
 question-2027-pa-02b: Face à la hausse des factures d'électricité et de gaz, que devrait faire l'État ?
-[1] Aider temporairement les ménages modestes (chèque énergie), sans toucher aux prix ni aux taxes
+[3] Bloquer les prix par la loi et imposer des tarifs plafonnés aux fournisseurs
 
 question-2027-pa-03: Que pensez-vous du coût des transports au quotidien ?
 [1] Il faut baisser le prix des transports en commun
@@ -515,7 +515,7 @@ question-2027-pa-05: Quel levier prioritaire pour améliorer le pouvoir d'achat 
 [1] Augmenter les salaires (notamment le SMIC)
 
 question-2027-pa-06: Les prix de l'essence et du diesel s'envolent : que doit faire l'État ?
-[4] Bloquer par la loi le prix à la pompe
+[1] Aider seulement les ménages modestes qui ont besoin de leur voiture
 
 
 Recherche et éducation:
@@ -525,7 +525,7 @@ question-2027-edu-01b: Que pensez-vous du budget de l'Éducation nationale ?
 [1] Il faut investir davantage dans l'éducation
 
 question-2027-edu-02: L'école permet-elle vraiment de s'élever socialement ?
-[1] L'école aide un peu, mais les inégalités de départ pèsent encore trop lourd
+[0] L'école reproduit les inégalités : il faut la réformer en profondeur pour la rendre vraiment égalitaire
 
 question-2027-edu-03: Quelle place pour les écrans et l'IA à l'école ?
 [2] Usage modéré, le numérique est un outil parmi d'autres
@@ -571,7 +571,7 @@ question-2027-san-06: La santé mentale des jeunes est-elle un sujet prioritaire
 [0] C'est une urgence nationale, l'une des toutes premières priorités du pays
 
 question-2027-san-07b: Jusqu'où l'État doit-il aller pour éviter qu'on tombe malade ?
-[3] En plus, éduquer à la santé : apprendre dès l'école et rappeler à tous les âges comment bien manger, bouger, dormir et gérer son stress
+[4] En plus, s'attaquer aux causes des maladies : pollution de l'air et de l'eau, malbouffe, produits toxiques du quotidien
 
 question-2027-san-08: La France est l'un des plus gros consommateurs de médicaments en Europe. Qu'en pensez-vous ?
 [3] Le problème c'est surtout l'industrie pharmaceutique qui pousse à la surconsommation pour son profit
@@ -584,7 +584,7 @@ question-2027-soc-01: Que pensez-vous de l'égalité homme-femme en France ?
 [3] L'inégalité est encore profonde, il faut des mesures fortes pour en finir avec le patriarcat
 
 question-2027-soc-02: Que pensez-vous des droits des personnes LGBT+ ?
-[3] Renforcer la loi pour combattre les discriminations restantes
+[4] Aller plus loin (droits des personnes trans, lutte au quotidien)
 
 question-2027-soc-03: Quelle place pour la religion dans notre société ?
 [2] Chaque religion doit rester à sa place, l'État est laïc et traite toutes les croyances de la même façon
@@ -596,7 +596,7 @@ question-2027-soc-05b: Que pensez-vous de la GPA (gestation pour autrui) ?
 [1] La garder interdite en France, mais reconnaître les enfants nés par GPA à l'étranger
 
 question-2027-soc-06: L'IVG est désormais inscrite dans la Constitution. Qu'en pensez-vous ?
-[1] C'est une excellente chose, il fallait protéger ce droit fondamental dans la Constitution
+[0] Ce n'est pas suffisant, il faut renforcer ce droit et garantir un vrai accès à l'IVG partout en France
 
 question-2027-soc-07: Que pensez-vous de la fin de vie et de l'euthanasie ?
 [2] Il faut aller vers une légalisation très encadrée de l'aide à mourir pour les malades en fin de vie
@@ -627,7 +627,7 @@ question-2027-trav-16: Faut-il laisser chacun choisir son âge de départ à la 
 [0] Non : garder un âge légal commun à tous
 
 question-2027-trav-17: Faut-il aligner les règles de retraite des fonctionnaires sur celles du privé ?
-[0] Non : garder les règles actuelles de la fonction publique, qui compensent des salaires souvent plus bas et des primes non comptées
+[1] Rapprocher certains paramètres, en gardant deux systèmes distincts
 
 question-2027-trav-12: Comment financer les retraites ?
 [0] Tout par répartition, comme aujourd'hui, et renforcer le système
@@ -639,7 +639,7 @@ question-2027-trav-09: Que pensez-vous de l'assurance chômage ?
 [1] Il faut revenir sur les réformes récentes et rétablir les droits d'avant
 
 question-2027-trav-10: Le travail est-il un droit que l'État doit garantir à chacun ?
-[1] Oui : le chômage est d'abord la responsabilité de l'État, et il doit tout faire pour le supprimer
+[0] Oui : l'État doit donner un emploi à toute personne qui en cherche un, quitte à l'embaucher lui-même
 
 question-2027-trav-11: Faut-il baisser les cotisations payées par les grandes entreprises pour favoriser l'embauche ?
 [1] Non, il faut garder le niveau actuel, sans les allègements sur les bas salaires : ils n'aident pas l'embauche et bloquent la progression des salaires

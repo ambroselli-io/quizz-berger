@@ -5,7 +5,8 @@
  */
 import rawQuizzData from '~/shared/quizz-2027.json';
 import candidatesLight from '@app/content/candidates-light.json';
-import { quizzQuestionsCount } from './quizz';
+import candidatesAnswersMeta from '@app/content/candidates-answers-meta.json';
+import { quizzQuestionsCount, quizzThemesCount } from './quizz';
 import { quickQuizzCount } from './quick-quizz';
 import type { QuizzTheme, QuizzQuestion } from '@app/types/quizz';
 
@@ -661,7 +662,16 @@ export function getCandidateParty(slug: string): string {
 // --- Home page ---
 
 export const homeTitle = 'Test politique 2027 : quel candidat pense comme vous ?';
-export const homeDescription = `Test rapide en ${quickQuizzCount} questions (3 min) ou complet en ${quizzQuestionsCount}. Comparez vos idées aux ${candidatesCount} candidats, thème par thème. Gratuit, sans inscription, anonyme.`;
+export const homeDescription = `Test politique présidentielle 2027 gratuit\u00a0: ${quickQuizzCount} questions en 3 min, ou ${quizzQuestionsCount} au complet. Quel candidat pense comme vous parmi ${candidatesCount}\u00a0? Sans inscription.`;
+
+/** ISO date the candidates' answers last changed (written by `npm run generate-candidates-light`). */
+export const candidatesAnswersUpdatedAt: string = candidatesAnswersMeta.updatedAt;
+export const candidatesAnswersUpdatedAtLabel = new Date(`${candidatesAnswersUpdatedAt}T12:00:00Z`).toLocaleDateString('fr-FR', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+  timeZone: 'Europe/Paris',
+});
 
 // --- Home page FAQ ---
 
@@ -675,13 +685,37 @@ export interface FaqEntry {
 /** Rendered on the home page and serialised as its FAQPage JSON-LD: one source, so both stay in sync. */
 export const homeFaq: FaqEntry[] = [
   {
-    question: 'Le test est-il gratuit\u00a0?',
+    question: "Qu'est-ce que le Quizz du Berger\u00a0?",
+    answer: `Un test politique gratuit pour la présidentielle 2027. Vous répondez à des questions concrètes, et un algorithme classe les ${candidatesCount} candidats du plus proche au plus éloigné de vos idées, au global et thème par thème.`,
+  },
+  {
+    question: 'Pourquoi avoir créé ce test\u00a0?',
     answer:
-      'Oui, gratuit et sans inscription. Le code est open-source. Créer un pseudo est facultatif et sert seulement à retrouver vos résultats ou à les comparer avec ceux de vos amis.',
+      "Plus l'élection approche, plus chacun se range derrière son candidat et oublie le fond. Faire le test, c'est relativiser\u00a0: on découvre qu'on n'est pas d'accord à 100\u00a0% avec son favori, ni en désaccord à 100\u00a0% avec les autres.",
+  },
+  {
+    question: 'Comment fonctionne le test\u00a0?',
+    answer:
+      "Pour chaque question, chaque candidat reçoit de 0 à 5 points\u00a0: 5 si sa réponse est la même que la vôtre, moins si elle est proche, 0 si elle n'a aucun rapport. Plus vous êtes proches, plus il a de points. Le détail est sur la page Méthodologie.",
+    link: { label: 'Méthodologie', to: '/methodologie' },
+  },
+  {
+    question: 'Combien de questions y a-t-il\u00a0?',
+    answer: `${quizzQuestionsCount} questions sur ${quizzThemesCount} thèmes. Le test rapide en pose ${quickQuizzCount}, en trois minutes environ.`,
+  },
+  {
+    question: 'Faut-il répondre à toutes les questions\u00a0?',
+    answer:
+      "Non. Seules vos réponses comptent, et cinq suffisent pour un premier classement. Vous répondez dans l'ordre que vous voulez, et vous pouvez revenir plus tard.",
   },
   {
     question: 'Combien de temps prend le test\u00a0?',
-    answer: `Cinq minutes pour un premier classement sur un ou deux thèmes. Comptez trente à quarante minutes pour répondre aux ${quizzQuestionsCount} questions.`,
+    answer: `Trois minutes pour le test rapide, cinq pour un premier classement sur un ou deux thèmes. Comptez trente à quarante minutes pour répondre aux ${quizzQuestionsCount} questions.`,
+  },
+  {
+    question: 'Quels candidats sont comparés\u00a0?',
+    answer: `${candidatesCount} personnalités\u00a0: les candidats déclarés, ceux qui pourraient l'être et ceux qui ont renoncé (marqués «\u00a0OUT\u00a0»). La liste est tenue à jour sur la page Qui est candidat en 2027.`,
+    link: { label: 'Qui est candidat en 2027', to: '/qui-est-candidat-2027' },
   },
   {
     question: 'Les candidats ont-ils répondu eux-mêmes\u00a0?',
@@ -689,16 +723,64 @@ export const homeFaq: FaqEntry[] = [
       'Non. Leurs réponses sont établies à partir de leurs programmes officiels, de leurs déclarations publiques et de leurs votes. Chaque page candidat détaille ses réponses, question par question, pour que vous puissiez les vérifier.',
   },
   {
+    question: 'Les positions des candidats sont-elles à jour\u00a0?',
+    answer: `Elles sont corrigées quand un candidat publie son programme ou change de position. Dernière mise à jour\u00a0: ${candidatesAnswersUpdatedAtLabel}.`,
+  },
+  {
+    question: 'Comment est calculé le pourcentage\u00a0?',
+    answer:
+      "C'est le total des points d'un candidat divisé par le maximum possible, soit 5 points par question à laquelle vous avez répondu. 100\u00a0% signifie que ce candidat a donné exactement vos réponses.",
+  },
+  {
+    question: 'Que se passe-t-il si je réponds «\u00a0pas d\'avis\u00a0»\u00a0?',
+    answer: 'La question ne rapporte de points à aucun candidat.',
+  },
+  {
+    question: 'Le test me dit-il pour qui voter\u00a0?',
+    answer:
+      "Non. Il mesure une proximité d'idées sur des questions précises. La personnalité, le bilan et la crédibilité d'un candidat comptent aussi, et le test ne les mesure pas.",
+  },
+  {
     question: 'Le test est-il neutre\u00a0?',
     answer:
-      "Chaque question propose plusieurs réponses concrètes, chacune étant une position défendue par au moins un candidat, plutôt qu'un pour ou contre. Le test ne classe pas les candidats sur un axe gauche-droite et ne recommande personne : il calcule une distance entre vos réponses et les leurs. La méthode est décrite sur la page Qui sommes-nous.",
+      "Chaque question propose plusieurs réponses concrètes, qui couvrent tout l'éventail des opinions, plutôt qu'un pour ou contre. Le test ne classe pas les candidats sur un axe gauche-droite et ne recommande personne\u00a0: il calcule une proximité entre vos réponses et les leurs. La méthode est décrite sur la page Méthodologie.",
+    link: { label: 'Méthodologie', to: '/methodologie' },
+  },
+  {
+    question: 'Qui êtes-vous\u00a0? Êtes-vous orientés politiquement\u00a0?',
+    answer:
+      "Ni cabinet de sondage, ni école, ni parti, ni média, ni entreprise\u00a0: trois personnes, un projet indépendant et sans but lucratif, dont le code est open-source. Les premières questions ont été écrites par des étudiants de Sciences Po Toulouse, de droite et de gauche, et chaque position de candidat est vérifiable sur sa page. L'équipe est présentée sur la page Qui sommes-nous.",
     link: { label: 'Qui sommes-nous', to: '/qui-sommes-nous' },
   },
   {
-    question: 'Quelle organisation est derrière ce test\u00a0?',
+    question: "Qu'en retirez-vous, vous\u00a0? Un sondage, une étude\u00a0?",
     answer:
-      "Aucune\u00a0: ni parti, ni média, ni entreprise. Le Quizz du Berger est un projet indépendant, sans but lucratif, dont le code est open-source. L'équipe est présentée sur la page Qui sommes-nous.",
-    link: { label: 'Qui sommes-nous', to: '/qui-sommes-nous' },
+      "Rien de tout ça. Notre seule satisfaction est d'aider chacun à mieux connaître les candidats. Le test ne peut servir ni de sondage, ni d'étude, ni de tendance\u00a0: il est anonyme, une même personne peut le refaire cent fois sans que nous puissions le savoir, et ceux qui le font ne sont pas un échantillon représentatif.",
+  },
+  {
+    question: 'Quelle différence avec les sondages\u00a0?',
+    answer:
+      "Un sondage mesure des intentions de vote\u00a0; le test mesure une proximité d'idées, et seulement pour vous. Les intentions de vote sont sur la page Sondages présidentielle 2027.",
+    link: { label: 'Sondages présidentielle 2027', to: '/sondages-presidentielle-2027' },
+  },
+  {
+    question: 'En quoi est-il différent des autres tests politiques\u00a0?',
+    answer:
+      "Chaque question propose plusieurs positions graduées plutôt qu'un pour ou contre, et une réponse proche rapporte des points. Le test compare aussi les petits candidats que d'autres outils ignorent, et il donne un résultat thème par thème.",
+  },
+  {
+    question: 'Le test est-il gratuit\u00a0?',
+    answer:
+      'Oui, gratuit, sans inscription et sans publicité. Créer un pseudo est facultatif et sert seulement à retrouver vos résultats ou à les comparer avec ceux de vos amis.',
+  },
+  {
+    question: 'Puis-je comparer mes résultats avec mes amis\u00a0?',
+    answer:
+      'Oui. Créez un pseudo, puis partagez votre lien\u00a0: vos amis apparaissent dans le classement à côté des candidats.',
+  },
+  {
+    question: 'Existe-t-il une application\u00a0?',
+    answer: "Oui, sur iPhone, dans l'App Store. Elle propose les mêmes questions et les mêmes candidats.",
   },
 ];
 

@@ -1,0 +1,2546 @@
+{
+  "candidate": "marine-le-pen",
+  "updatedAt": "2026-11-30",
+  "positions": {
+    "question-2027-ae-01": {
+      "answerIndex": 3,
+      "note": "Elle veut arrêter l'aide financière tout en gardant des dons de matériel, l'aide humanitaire et les engagements déjà pris : c'est une réduction du soutien, pas un arrêt.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/ukraine-marine-le-pen-revendique-un-soutien-sans-faille-mais-veut-fermer-le-robinet",
+          "title": "Ukraine: Marine Le Pen revendique un \"soutien sans faille\" mais veut fermer le robinet financier",
+          "publisher": "LCP",
+          "date": "2026-11-16",
+          "kind": "communique",
+          "quote": "Marine Le Pen a toutefois répété que si elle était élue, la France ne serait plus en mesure \"d’aider financièrement l’Ukraine dans les prochains mois\" […] la France continuera de s'engager auprès de Kiev via des dons de matériel, de l'aide humanitaire et une \"diplomatie beaucoup plus active\""
+        }
+      ]
+    },
+    "question-2027-ae-03": {
+      "answerIndex": 2,
+      "note": "Tribune de 2022, faute de prise de position plus récente : pas de maintien indéfini au Sahel, mais une implication militaire possible sur objectifs clairs.",
+      "sources": [
+        {
+          "url": "https://www.financialafrik.com/2022/04/20/tribune-de-marine-le-pen-france-afrique-batir-ensemble-une-relation-fructueuse-et-adulte",
+          "title": "[Tribune de Marine Le Pen] France-Afrique : bâtir ensemble une relation fructueuse et adulte",
+          "publisher": "Financial Afrik",
+          "date": "2022-04-20",
+          "kind": "tribune",
+          "quote": "le maintien ad aeternam de nos forces dans les espaces sahéliens n’est pas une option stratégique que je considère. […] L’implication éventuelle de l’armée française en Afrique doit répondre à des objectifs politiques et stratégiques clairs"
+        }
+      ]
+    },
+    "question-2027-ae-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Élections européennes du 9 juin 2024 : notre projet pour une Europe des nations",
+          "publisher": "Rassemblement National",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "Pour renouer avec la démocratie dont l’Europe est le berceau, une révision des traités européens s’impose. Le Rassemblement National propose une nouvelle organisation institutionnelle pour bâtir une Europe des nations."
+        }
+      ]
+    },
+    "question-2027-ae-05": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Le programme européen 2024 du RN accepte des coopérations militaires librement consenties entre États (industrie, projection de forces) tout en refusant tout transfert de compétence de défense à l'UE : c'est la coopération sans commandement commun, pas le refus de toute coopération.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Élections européennes du 9 juin 2024 : notre projet pour une Europe des nations",
+          "publisher": "Rassemblement National",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "l’Europe doit permettre des coopérations militaires entre États, librement consenties, notamment en matière d’industrie de Défense et de projection de forces."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L’union fait la France : un projet, une méthode (élections législatives anticipées des 30 juin et 7 juillet 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Refuser tout transfert de compétences vers l’Union européenne dans les domaines de la défense et de la diplomatie"
+        }
+      ]
+    },
+    "question-2027-ae-07": {
+      "answerIndex": 2,
+      "note": "Tribune de 2022 : fin de la Françafrique, mais un partenariat d'investissement maintenu.",
+      "sources": [
+        {
+          "url": "https://www.financialafrik.com/2022/04/20/tribune-de-marine-le-pen-france-afrique-batir-ensemble-une-relation-fructueuse-et-adulte",
+          "title": "[Tribune de Marine Le Pen] France-Afrique : bâtir ensemble une relation fructueuse et adulte",
+          "publisher": "Financial Afrik",
+          "date": "2022-04-20",
+          "kind": "tribune",
+          "quote": "Entre la Françafrique qui ne peut et ne doit plus exister et l’utopie d’une relation aseptisée par la médiation d’un multilatéralisme anonyme […] dépasser la notion d’aide au développement, qui demeure trop étroitement financière, pour promouvoir celle d’investissements pour le développement"
+        }
+      ]
+    },
+    "question-2027-ae-10b": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "En juillet 2025, Marine Le Pen a qualifié la reconnaissance d'« État Hamas » qui « légitime les massacreurs du 7 octobre » : c'est l'argument de la récompense du terrorisme, pas seulement une question de calendrier.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/etat-de-palestine-les-principales-reactions-a-l-annonce-de-macron-391199",
+          "title": "Etat de Palestine : les principales réactions à l'annonce de Macron",
+          "publisher": "LCP",
+          "date": "2025-07-24",
+          "kind": "declaration",
+          "quote": "\"C'est reconnaître un Etat Hamas et donc un Etat terroriste\", a dénoncé Marine Le Pen. […] \"cette décision légitime les massacreurs du 7 octobre et leur cortège de souffrances\""
+        }
+      ]
+    },
+    "question-2027-ae-11": {
+      "answerIndex": 3,
+      "note": "Message publié sur X le 3 janvier 2026, cité en traduction espagnole par C5N : elle condamne le régime de Maduro mais aussi l'intervention, au nom de la souveraineté des États.",
+      "sources": [
+        {
+          "url": "https://www.c5n.com/mundo/marine-le-pen-condeno-la-operacion-militar-eeuu-venezuela-la-soberania-los-estados-nunca-es-negociable-n225545",
+          "title": "Marine Le Pen condenó la operación militar de EEUU en Venezuela: \"La soberanía de los Estados nunca es negociable\"",
+          "publisher": "C5N",
+          "date": "2026-01-03",
+          "kind": "declaration",
+          "quote": "La soberanía de los Estados nunca es negociable, independientemente de su tamaño, poder o continente. Es inviolable y sagrada"
+        }
+      ]
+    },
+    "question-2027-ae-12": {
+      "answerIndex": 2,
+      "note": "Aucune déclaration récente ne porte directement sur la rivalité sino-américaine ; ses propos sur la dépendance aux décisions de Washington et la « politique des mains libres » vont vers l'autonomie, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/pdfs/manifeste-m-la-france-programme-presidentiel.pdf",
+          "title": "Marine Le Pen, candidate à la présidence de la République (manifeste du programme présidentiel)",
+          "publisher": "Marine Le Pen 2022",
+          "date": "2022-03",
+          "kind": "programme",
+          "quote": "Cette politique des mains libres doit également permettre de dégager de nouvelles zones d’influence pour notre pays. Cela implique d’abord que tous les moyens soient déployés pour atténuer les conséquences de l’extraterritorialité du droit américain."
+        }
+      ]
+    },
+    "question-2027-ae-13": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Dans leur déclaration commune du 19 septembre 2026, Marine Le Pen et Jordan Bardella soutiennent toutes les mesures de protection des infrastructures et refusent de laisser impunie toute action hostile, sans évoquer de dialogue avec Moscou.",
+      "sources": [
+        {
+          "url": "https://www.pravda.com.ua/eng/news/2026/09/19/8054251/",
+          "title": "Le Pen and Bardella criticise Russia's hostile actions",
+          "publisher": "Ukrainska Pravda",
+          "date": "2026-09-19",
+          "kind": "communique",
+          "quote": "France cannot (...) leave unpunished any hostile actions carried out on its territory against its infrastructure, its strategic interests or its people"
+        },
+        {
+          "url": "https://meduza.io/en/news/2026/09/20/french-far-right-leaders-marine-le-pen-and-jordan-bardella-say-they-will-not-tolerate-russia-trying-to-dictate-france-s-policies-through-threats-and-intimidation",
+          "title": "French far-right leaders Marine Le Pen and Jordan Bardella say they will not tolerate Russia trying to dictate France’s policies through threats and intimidation",
+          "publisher": "Meduza",
+          "date": "2026-09-19",
+          "kind": "communique",
+          "quote": "They supported “all necessary measures” to strengthen security for France’s strategic infrastructure"
+        }
+      ]
+    },
+    "question-2027-ae-15": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L’union fait la France : un projet, une méthode (élections législatives anticipées des 30 juin et 7 juillet 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Préserver la souveraineté pleine et entière sur notre dissuasion nucléaire et garantir notre modèle d’armée complet"
+        }
+      ]
+    },
+    "question-2027-agri-01": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2117/AN/5.pdf",
+          "title": "Amendement n° 5 à la proposition de loi visant à interdire l'importation de produits contenant de l'acétamipride et à abroger la loi Duplomb (n° 2117), cosigné par Marine Le Pen",
+          "publisher": "Assemblée nationale",
+          "date": "2025-11-20",
+          "kind": "declaration",
+          "quote": "Il interdit les surtranspositions de normes en matière d'autorisations de mise sur le marché de produits phytopharmaceutiques […] nous pourrons mettre fin à une décennie d'interdictions abusives de produits phytopharmaceutiques."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-l-agriculture.pdf",
+          "title": "Projet Marine Le Pen 2022 : L'agriculture",
+          "publisher": "Rassemblement National",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Il n'y aura désormais plus d'interdiction de substances actives sans solution équivalente et économiquement soutenable."
+        }
+      ]
+    },
+    "question-2027-agri-02b": {
+      "answerIndex": 3,
+      "note": "Les sources défendent la construction de retenues pour l'irrigation sans parler d'économies d'eau ; la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1437/AN/1124.pdf",
+          "title": "Amendement n° 1124 à la proposition de loi visant à lever les contraintes à l'exercice du métier d'agriculteur (n° 1437), cosigné par Marine Le Pen",
+          "publisher": "Assemblée nationale",
+          "date": "2025-05-22",
+          "kind": "declaration",
+          "quote": "Cet article a pour but d'empêcher la construction de bassines, parfois nécessaires à l'agriculture. En effet une étude hydrologique sur cinq ans est démesurée et vise seulement à rendre impossible tout projet de retenue d'eau."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-l-agriculture.pdf",
+          "title": "Projet Marine Le Pen 2022 : L'agriculture",
+          "publisher": "Rassemblement National",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Faciliter le stockage de l'eau […] L'État veillera à faciliter la mise en place et le financement de ces infrastructures."
+        }
+      ]
+    },
+    "question-2027-agri-03": {
+      "answerIndex": 1,
+      "note": "Le plan de soutien vise à maintenir la filière bio en crise, pas à convertir l'agriculture conventionnelle ; la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-l-agriculture.pdf",
+          "title": "Projet Marine Le Pen 2022 : L'agriculture",
+          "publisher": "Rassemblement National",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Pour maintenir la production, assurer la succession des fermes en agriculture biologique […] et achever la structuration de la filière, l'État mettra en place un plan de soutien de cinq ans propre à l'agriculture biologique."
+        }
+      ]
+    },
+    "question-2027-agri-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Programme du Rassemblement National pour les élections législatives 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Garants de notre souveraineté alimentaire, dépositaires de nos savoir-faire, gardiens de nos paysages, les agriculteurs ont un rôle indispensable pour l'indépendance de la France et le quotidien des Français."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-l-agriculture.pdf",
+          "title": "Projet Marine Le Pen 2022 : L'agriculture",
+          "publisher": "Rassemblement National",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "les pays les plus développés subventionnent massivement leur agriculture, conscients du rôle de premier […] plan qu'elle joue, non seulement en matière économique, mais aussi de sécurité nationale."
+        }
+      ]
+    },
+    "question-2027-agri-05": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 4,
+      "note": "Son programme 2022, dernière position trouvée sur le sujet, veut améliorer continûment le bien-être animal en tenant compte des nécessités de l'élevage, sans alléger les normes.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-la-protection-des-animaux.pdf",
+          "title": "Projet Marine Le Pen 2022 : La protection des animaux",
+          "publisher": "Rassemblement National",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Les mesures que Marine LE PEN propose ici prennent évidemment en compte les nécessités de l'élevage […] Elles visent […] à poser un objectif continu d'amélioration de leur condition."
+        },
+        {
+          "url": "https://mlafrance.fr/pdfs/manifeste-m-la-france-programme-presidentiel.pdf",
+          "title": "M la France : programme présidentiel de Marine Le Pen",
+          "publisher": "Marine Le Pen 2022",
+          "date": "2022-03",
+          "kind": "programme",
+          "quote": "il est urgent d'investir dans les abattoirs pour améliorer les conditions de travail des salariés et garantir le respect des normes en matière de bien-être animal."
+        }
+      ]
+    },
+    "question-2027-climat-01": {
+      "answerIndex": 1,
+      "note": "Le RN reconnaît le réchauffement climatique mais rejette le Pacte vert et les contraintes qui en découlent (fin du thermique en 2035, DPE).",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Programme du Rassemblement National pour les élections européennes 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "Le Rassemblement National s'oppose […] au Pacte vert qui instaure l'écologie punitive au détriment de notre agriculture, de la compétitivité de nos entreprises et du pouvoir d'achat des Français."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Programme du Rassemblement National pour les élections européennes 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "les sociétés humaines sont bouleversées à de multiples niveaux par les effets du dérèglement et du réchauffement climatiques."
+        }
+      ]
+    },
+    "question-2027-climat-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/148.pdf",
+          "title": "Amendement n° 148 à la proposition de loi de programmation nationale et de simplification normative dans le secteur de l'énergie (n° 1522), cosigné par Marine Le Pen",
+          "publisher": "Assemblée nationale",
+          "date": "2025-06-11",
+          "kind": "declaration",
+          "quote": "Cet amendement programme la construction de nouvelles capacités nucléaires selon une trajectoire chiffrée et calendaire : 12 GW engagés avant 2026, 12 GW avant 2030 et 46 GW avant 2035."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Programme du Rassemblement National pour les élections législatives 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Lancer le plan Marie Curie de relance du nucléaire (EPR, SMR, réacteurs à neutrons rapides)"
+        }
+      ]
+    },
+    "question-2027-climat-03": {
+      "answerIndex": 1,
+      "note": "Le moratoire demandé sur tout nouveau projet éolien et solaire se rapproche de la réponse la plus hostile, mais il est présenté comme temporaire et le RN soutient l'hydraulique et la géothermie ; la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1522/AN/54.pdf",
+          "title": "Amendement n° 54 à la proposition de loi de programmation nationale et de simplification normative dans le secteur de l'énergie (n° 1522), cosigné par Marine Le Pen",
+          "publisher": "Assemblée nationale",
+          "date": "2025-06-11",
+          "kind": "declaration",
+          "quote": "Ce moratoire proposé par le groupe Rassemblement National a pour but de suspendre temporairement le développement de nouvelles capacités intermittentes (énergie d'origine éolienne, solaire ou marine) […]"
+        },
+        {
+          "url": "https://mlafrance.fr/pdfs/22-mesures-pour-2022.pdf",
+          "title": "22 mesures pour 2022",
+          "publisher": "Marine Le Pen 2022",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Relancer la filière nucléaire, hydroélectrique et investir dans la filière hydrogène. […] Arrêter les projets éoliens et démanteler progressivement les parcs existants."
+        }
+      ]
+    },
+    "question-2027-climat-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Programme du Rassemblement National pour les élections législatives 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Renoncer à l'interdiction de la vente des voitures à moteur thermique à l'horizon 2035 et inciter les constructeurs français à développer des véhicules propres abordables Supprimer les Zones à Faibles Emissions"
+        }
+      ]
+    },
+    "question-2027-climat-05": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-lecologie.pdf",
+          "title": "Projet Marine Le Pen 2022 : L'écologie",
+          "publisher": "Rassemblement National",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "La France n'a pas à sacrifier le bien-être de sa population pour corriger les erreurs ou les abus des autres pays ! Elle doit prendre sa part, toute sa part, mais seulement sa part, de l'effort écologique mondial."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-lecologie.pdf",
+          "title": "Projet Marine Le Pen 2022 : L'écologie",
+          "publisher": "Rassemblement National",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Elle appréciera chaque année sa trajectoire de réduction carbone, en fonction des trajectoires des autres pays et de la volonté des Français et de leur qualité de vie."
+        }
+      ]
+    },
+    "question-2027-climat-06": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Programme du Rassemblement National pour les élections législatives 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "La réindustrialisation et l'essor des technologies de demain comme l'intelligence artificielle exigent le retour d'une énergie compétitive, décarbonée et abondante"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Programme du Rassemblement National pour les élections européennes 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "Par idéologie, la Commission européenne a fait le choix de la décroissance industrielle, agricole et énergétique. Cette politique, inspirée par l'écologie punitive, se traduit par une prolifération de normes toujours plus contraignantes"
+        }
+      ]
+    },
+    "question-2027-climat-07b": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 0,
+      "note": "Elle a cosigné en 2024 un amendement qui demande de renforcer « massivement » et en urgence les moyens aériens contre les incendies, à l'opposé de la réponse « les moyens actuels suffisent ».",
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0324C/AN/944.pdf",
+          "title": "Amendement n° II-944 au projet de loi de finances pour 2025 (mission Sécurités), cosigné par Marine Le Pen",
+          "publisher": "Assemblée nationale",
+          "date": "2024-11-01",
+          "kind": "declaration",
+          "quote": "Le présent amendement vise à alerter le Gouvernement sur la nécessité de renforcer les moyens aériens de lutte contre les incendies […] L'urgence est donc à l'action, c'est pourquoi le Gouvernement doit faire un état des lieux des moyens aériens […] et surtout, les renforcer massivement."
+        }
+      ]
+    },
+    "question-2027-climat-08": {
+      "answerIndex": 1,
+      "note": "Le programme 2022 ne traite que de l'artificialisation des terres, avec une compensation « dans la mesure du possible » ; trop partiel pour changer la réponse actuelle.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-lecologie.pdf",
+          "title": "Projet Marine Le Pen 2022 : L'écologie",
+          "publisher": "Rassemblement National",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Entreprises industrielles, logistiques et de distribution comme exploitations diverses devront réaliser dans la mesure du possible la compensation de toute artificialisation des terres"
+        }
+      ]
+    },
+    "question-2027-corr-01": {
+      "answerIndex": 2,
+      "note": "Amendement cosigné visant à interdire les accords-cadres de conseil parce que les agents de l'État peuvent faire le travail : réduction forte, pas interdiction totale.",
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/16/amendements/2112/AN/85.pdf",
+          "title": "Amendement n° 85 à la proposition de loi encadrant l'intervention des cabinets de conseil privés dans les politiques publiques (n° 2112), cosigné par Marine Le Pen",
+          "publisher": "Assemblée nationale",
+          "date": "2024-01-26",
+          "kind": "declaration",
+          "quote": "La conclusion, par l’une des administrations mentionnées au I de l’article 1er de la présente loi, d’accords-cadres de prestations de conseil, est interdite. […] dans un certain nombre de cas, leurs agents seraient pleinement en mesure d’accomplir le travail en cause."
+        }
+      ]
+    },
+    "question-2027-corr-03": {
+      "answerIndex": 1,
+      "note": "Amendement cosigné qui renforce le contrôle de la HATVP sur le pantouflage vers le conseil pendant trois ans : plus strict que les règles actuelles, mais sans fixer de délai de carence de cinq ans, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/16/amendements/2112/AN/143.pdf",
+          "title": "Amendement n° 143 à la proposition de loi encadrant l'intervention des cabinets de conseil privés dans les politiques publiques (n° 2112), cosigné par Marine Le Pen",
+          "publisher": "Assemblée nationale",
+          "date": "2024-01-27",
+          "kind": "declaration",
+          "quote": "La Haute Autorité est préalablement saisie, dans les mêmes conditions, lorsque l’agent public cessant ou ayant cessé ses fonctions depuis moins de trois ans, définitivement ou temporairement, souhaite fournir des prestations de conseil dans le secteur privé lucratif."
+        }
+      ]
+    },
+    "question-2027-corr-05": {
+      "answerIndex": 2,
+      "note": "Elle décrit sans le remettre en cause le financement actuel par dons plafonnés et prêts bancaires, tout en réclamant un accès au crédit : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/on-fait-quoi-le-rn-denonce-les-refus-de-prets-bancaires-pour-financer-sa-campagne-de",
+          "title": "\"On fait quoi?\": le RN dénonce les refus de prêts bancaires pour financer sa campagne de 2027",
+          "publisher": "LCP",
+          "date": "2026-04-29",
+          "kind": "reseau",
+          "quote": "A part les dons, limités par ailleurs, seules les banques (européennes) peuvent financer une campagne présidentielle. Les prêts de particuliers ne peuvent pas financer une campagne présidentielle."
+        }
+      ]
+    },
+    "question-2027-corr-06": {
+      "answerIndex": 2,
+      "note": "Elle conteste l'exécution provisoire de sa peine d'inéligibilité, l'appel devant selon elle rester suspensif.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/soyons-bien-clairs-je-suis-eliminee-marine-le-pen-denonce-une-decision-politique-apres-sa-condamnation",
+          "title": "« Soyons bien clairs, je suis éliminée » : Marine Le Pen dénonce une « décision politique » après sa condamnation",
+          "publisher": "Public Sénat",
+          "date": "2025-03-31",
+          "kind": "interview",
+          "quote": "« Quand vous faites appel, l’appel est suspensif » habituellement, « et vous êtes rejugé », souligne-t-elle. Or « ce que la juge fait là », c’est la « rendre inéligible tout de suite »."
+        }
+      ]
+    },
+    "question-2027-cult-01": {
+      "answerIndex": 2,
+      "note": "Le programme maintient les aides à la création sans les augmenter et porte l'effort sur le patrimoine.",
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/pdfs/manifeste-m-la-france-programme-presidentiel.pdf",
+          "title": "M la France : programme présidentiel de Marine Le Pen",
+          "publisher": "Marine Le Pen 2022",
+          "date": "2022-03",
+          "kind": "programme",
+          "quote": "sans mettre en cause les aides dont bénéficient aujourd'hui la création et la promotion des différents secteurs de l'activité culturelle, et notamment pas le régime des intermittents du spectacle, l'accent des politiques publiques sera mis sur la protection et la mise en valeur de notre patrimoine"
+        }
+      ]
+    },
+    "question-2027-cult-02": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-le-patrimoine.pdf",
+          "title": "Projet Marine Le Pen 2022 : Le patrimoine",
+          "publisher": "Rassemblement National",
+          "date": "2022-01",
+          "kind": "programme",
+          "quote": "le budget annuel pour l'entretien et la restauration des monuments historiques, de l'ordre de 330 millions d'euros en moyenne depuis des années, est insuffisant. Il devra être porté à un milliard d'euros"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Programme du Rassemblement National pour les élections législatives 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Expérimenter la création d'un Service national volontaire du patrimoine, afin d'œuvrer à la restauration, à la protection et à la valorisation de notre patrimoine bâti et naturel"
+        }
+      ]
+    },
+    "question-2027-cult-05": {
+      "answerIndex": 1,
+      "note": "Le programme ne parle que du patrimoine : forte hausse du budget public, complétée par le mécénat et les financements privés.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-le-patrimoine.pdf",
+          "title": "Projet Marine Le Pen 2022 : Le patrimoine",
+          "publisher": "Rassemblement National",
+          "date": "2022-01",
+          "kind": "programme",
+          "quote": "Accélérer les recours aux dispositifs existants de financements privés et les ancrer dans les territoires partout en France (mécénat, les fonds de dotation, les financements participatifs)"
+        }
+      ]
+    },
+    "question-2027-immi-01": {
+      "answerIndex": 0,
+      "note": "Le programme 2022 parle d'« arrêter » l'immigration incontrôlée et de mettre fin à l'immigration de peuplement ; le programme RN de 2024 dit « restreindre » l'immigration légale : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/pdfs/22-mesures-pour-2022.pdf",
+          "title": "22 mesures pour 2022",
+          "publisher": "Marine Le Pen 2022 (M la France)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Arrêter l’immigration incontrôlée en donnant la parole aux Français par referendum. […] Mettre fin à l’immigration de peuplement et au regroupement familial."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "nous mettrons en place un certain nombre de mesures pour restreindre et contrôler l’immigration illégale mais aussi légale"
+        }
+      ]
+    },
+    "question-2027-immi-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-controle-de-limmigration.pdf",
+          "title": "Contrôler l'immigration (projet présidentiel 2022)",
+          "publisher": "Rassemblement National",
+          "date": "2022-01",
+          "kind": "programme",
+          "quote": "L’immigration ne peut continuer à demeurer incontrôlée, sans quoi la France renoncera à sa souveraineté et les Français seront contraints d’accepter ce qu’ils ne veulent pas, cohabiter avec des populations qui entendent demeurer étrangères en France."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "L’absence de maîtrise de l’immigration depuis des décennies a conduit à ce que l’assimilation des étrangers présents sur le sol national devienne impossible."
+        }
+      ]
+    },
+    "question-2027-immi-03b": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Ouvrir des négociations avec nos partenaires européens pour réserver la libre-circulation Schengen aux seuls ressortissants européens"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-controle-de-limmigration.pdf",
+          "title": "Contrôler l'immigration (projet présidentiel 2022)",
+          "publisher": "Rassemblement National",
+          "date": "2022-01",
+          "kind": "programme",
+          "quote": "Les accords de Schengen, inapplicables, devront donc être renégociés : les enseignements du « pass sanitaire » conduiront à substituer à l’absence de tout contrôle aux frontières des procédures de franchissement simplifié pour les citoyens des Etats de l’Union européenne."
+        }
+      ]
+    },
+    "question-2027-immi-04": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Son projet de révision constitutionnelle réserve le vote aux Français mais conserve explicitement le vote des citoyens européens aux municipales (article 88-3).",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-controle-de-limmigration.pdf",
+          "title": "Contrôler l'immigration (projet présidentiel 2022)",
+          "publisher": "Rassemblement National",
+          "date": "2022-01",
+          "kind": "programme",
+          "quote": "préciser que seuls les nationaux français ont le droit de vote et sont éligibles ; ces dispositions seront en tout état de cause sans effet sur celles, dérogatoires, prévues à l’article 88-3, qui autorisent la participation des citoyens de l’Union européenne à l’élection des conseils municipaux"
+        }
+      ]
+    },
+    "question-2027-immi-05": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Suspension de toutes les régularisations de clandestins par les préfets"
+        },
+        {
+          "url": "https://mlafrance.fr/pdfs/22-mesures-pour-2022.pdf",
+          "title": "22 mesures pour 2022",
+          "publisher": "Marine Le Pen 2022 (M la France)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Expulser systématiquement les clandestins, délinquants et criminels étrangers."
+        }
+      ]
+    },
+    "question-2027-immi-07": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-controle-de-limmigration.pdf",
+          "title": "Contrôler l'immigration (projet présidentiel 2022)",
+          "publisher": "Rassemblement National",
+          "date": "2022-01",
+          "kind": "programme",
+          "quote": "La politique conduite en matière d’immigration ne peut avoir pour conséquence l’installation d’un nombre d’étrangers sur le territoire national de nature à modifier la composition et l’identité du peuple français."
+        }
+      ]
+    },
+    "question-2027-immi-08": {
+      "answerIndex": 4,
+      "note": "Le projet exige l'assimilation à la culture et au mode de vie français, au-delà de l'adhésion aux valeurs.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-controle-de-limmigration.pdf",
+          "title": "Contrôler l'immigration (projet présidentiel 2022)",
+          "publisher": "Rassemblement National",
+          "date": "2022-01",
+          "kind": "programme",
+          "quote": "Les étrangers admis au séjour sur le territoire doivent respecter le mode de vie des Français et agir pour s’assimiler à la culture française."
+        }
+      ]
+    },
+    "question-2027-immi-09": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Suppression de toutes les dérogations qui empêchent les expulsions d’étrangers"
+        },
+        {
+          "url": "https://mlafrance.fr/pdfs/22-mesures-pour-2022.pdf",
+          "title": "22 mesures pour 2022",
+          "publisher": "Marine Le Pen 2022 (M la France)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Expulser systématiquement les clandestins, délinquants et criminels étrangers."
+        }
+      ]
+    },
+    "question-2027-immi-11": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Suppression du droit du sol"
+        },
+        {
+          "url": "https://mlafrance.fr/pdfs/22-mesures-pour-2022.pdf",
+          "title": "22 mesures pour 2022",
+          "publisher": "Marine Le Pen 2022 (M la France)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Supprimer le droit du sol et limiter l’accès à la nationalité à la seule naturalisation sur des critères de mérite et d’assimilation."
+        }
+      ]
+    },
+    "question-2027-dep-02": {
+      "answerIndex": 1,
+      "note": "Le contre-budget chiffre une baisse ciblée du train de vie de l'État (0,5 Md€), pas une coupe drastique.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 (base PLF 2026)",
+          "publisher": "Groupe Rassemblement national à l'Assemblée nationale",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Baisse du train de vie de l'État (Elysée, AN, Sénat, CESE, etc)"
+        }
+      ]
+    },
+    "question-2027-dep-03": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 (base PLF 2026)",
+          "publisher": "Groupe Rassemblement national à l'Assemblée nationale",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Achat d'une Golden share dans ATOS, Arcelor et Opella"
+        },
+        {
+          "url": "https://mlafrance.fr/programme",
+          "title": "Le Programme de Marine Le Pen | Présidentielles 2022 | M La France",
+          "publisher": "M la France (campagne de Marine Le Pen)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Renationaliser les autoroutes pour baisser de 15% les péages et privatiser l'audiovisuel public pour supprimer les 138€ de redevance."
+        }
+      ]
+    },
+    "question-2027-dep-04": {
+      "answerIndex": 1,
+      "note": "Plan d'économies « radical », mais la trajectoire annoncée reste graduelle (dette de 121 % à 112 % du PIB en cinq ans), sans remboursement de la dette.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+          "title": "140 milliards d’euros d’économies d’ici 2032 : « l’effort radical » proposé par Marine Le Pen pour « redresser » les finances publiques",
+          "publisher": "Public Sénat",
+          "date": "2026-10-06",
+          "kind": "declaration",
+          "quote": "Un « effort radical » assumé par Marine Le Pen pour faire passer la dette française de « 121 % en 2027 à 112 % en 2032 »."
+        },
+        {
+          "url": "https://lcp.fr/actualites/budget-comment-fonctionnerait-la-regle-d-or-que-marine-le-pen-veut-faire-adopter-par",
+          "title": "Budget: comment fonctionnerait la \"règle d'or\" que Marine Le Pen veut faire adopter par référendum",
+          "publisher": "LCP",
+          "date": "2026-10-01",
+          "kind": "tribune",
+          "quote": "assainissement radical, rapide et volontaire des comptes de la France à travers un plan d'économies d'au moins 4 % du PIB"
+        }
+      ]
+    },
+    "question-2027-dep-05": {
+      "answerIndex": 1,
+      "note": "La règle proposée borne le déficit sous le seuil qui stabilise la dette, sans viser l'équilibre.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/budget-comment-fonctionnerait-la-regle-d-or-que-marine-le-pen-veut-faire-adopter-par",
+          "title": "Budget: comment fonctionnerait la \"règle d'or\" que Marine Le Pen veut faire adopter par référendum",
+          "publisher": "LCP",
+          "date": "2026-10-01",
+          "kind": "tribune",
+          "quote": "Notre règle d'or imposera un déficit systématiquement inférieur au seuil stabilisant de la dette, soit le niveau permettant de diminuer chaque année la dette en proportion du PIB"
+        }
+      ]
+    },
+    "question-2027-dep-07": {
+      "answerIndex": 1,
+      "note": "Économies par la priorité nationale (exclusion d'une partie des étrangers), le niveau des prestations est par ailleurs dégelé.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Un projet, une méthode : l'union fait la France (élections législatives anticipées 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Réduire la dépense sociale par la mise en place de la priorité nationale"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 (base PLF 2026)",
+          "publisher": "Groupe Rassemblement national à l'Assemblée nationale",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Réserver le bénéfice des prestations de solidarités aux étrangers ayant au moins 5 ans ETP travaillés en France"
+        }
+      ]
+    },
+    "question-2027-dep-08": {
+      "answerIndex": 2,
+      "note": "En 2022 elle refusait le dégel général du point d'indice (plutôt réponse 1) au profit de hausses ciblées (enseignants, soignants, policiers) ; source ancienne, réponse conservée en attendant le programme 2027.",
+      "sources": [
+        {
+          "url": "https://acteurspublics.fr/articles/marine-le-pen-ne-degelera-pas-le-point-dindice-et-veut-tenir-le-cap-budgetaire",
+          "title": "Marine Le Pen ne dégèlera pas le point d’indice et veut tenir le cap budgétaire",
+          "publisher": "Acteurs publics",
+          "date": "2022-04-08",
+          "kind": "interview",
+          "quote": "Ce n'est pas le choix que j'ai fait, a ainsi affirmé cette dernière sur France info le 8 avril. J'ai fait le choix de faire une grande politique pour restituer à l'ensemble des foyers français, en moyenne, 150 à 200 euros"
+        }
+      ]
+    },
+    "question-2027-dep-09": {
+      "answerIndex": 1,
+      "note": "Règle d'or constitutionnelle par référendum, avec plafond de déficit annuel et exceptions votées aux trois cinquièmes.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/budget-comment-fonctionnerait-la-regle-d-or-que-marine-le-pen-veut-faire-adopter-par",
+          "title": "Budget: comment fonctionnerait la \"règle d'or\" que Marine Le Pen veut faire adopter par référendum",
+          "publisher": "LCP",
+          "date": "2026-10-01",
+          "kind": "tribune",
+          "quote": "Notre règle d'or imposera un déficit systématiquement inférieur au seuil stabilisant de la dette, soit le niveau permettant de diminuer chaque année la dette en proportion du PIB"
+        }
+      ]
+    },
+    "question-2027-eco-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Notre projet pour une Europe des nations (élections européennes 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "Instaurer un moratoire sur la négociation de nouveaux accords de libre-échange par l'UE."
+        },
+        {
+          "url": "https://mlafrance.fr/programme",
+          "title": "Le Programme de Marine Le Pen | Présidentielles 2022 | M La France",
+          "publisher": "M la France (campagne de Marine Le Pen)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Protéger notre économie de la concurrence déloyale et revoir les accords de libre-échange qui ne respectent pas les intérêts de la France."
+        }
+      ]
+    },
+    "question-2027-eco-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/programme",
+          "title": "Le Programme de Marine Le Pen | Présidentielles 2022 | M La France",
+          "publisher": "M la France (campagne de Marine Le Pen)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Mettre en place le patriotisme économique pour réindustrialiser et produire les richesses en France."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Notre projet pour une Europe des nations (élections européennes 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "Mettre en place une véritable taxe carbone aux frontières européennes, instrument de protectionnisme intelligent"
+        }
+      ]
+    },
+    "question-2027-eco-03b": {
+      "answerIndex": 3,
+      "note": "Renationalisation des autoroutes (2022) et sortie des règles européennes de prix de l'énergie (2024) ; le programme 2024 ne reprend pas les autoroutes.",
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/programme",
+          "title": "Le Programme de Marine Le Pen | Présidentielles 2022 | M La France",
+          "publisher": "M la France (campagne de Marine Le Pen)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Renationaliser les autoroutes pour baisser de 15% les péages et privatiser l'audiovisuel public pour supprimer les 138€ de redevance."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Un projet, une méthode : l'union fait la France (élections législatives anticipées 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Sortir des règles européennes de fixation des prix de l'énergie qui affaiblissent notre compétitivité"
+        }
+      ]
+    },
+    "question-2027-eco-04": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 (base PLF 2026)",
+          "publisher": "Groupe Rassemblement national à l'Assemblée nationale",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Achat d'une Golden share dans ATOS, Arcelor et Opella"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Un projet, une méthode : l'union fait la France (élections législatives anticipées 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Créer un Fonds souverain français pour augmenter la rémunération de l'épargne nationale et l'orienter vers les secteurs stratégiques, l'industrie et l'innovation"
+        }
+      ]
+    },
+    "question-2027-eco-05": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Un projet, une méthode : l'union fait la France (élections législatives anticipées 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Nous lutterons également contre « la fuite des cerveaux » qui touche aujourd'hui massivement notre pays"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "title": "La France entreprend - Projet de Marine Le Pen",
+          "publisher": "Groupe Rassemblement national à l'Assemblée nationale",
+          "date": "2024-09",
+          "kind": "programme",
+          "quote": "la France est retombée en 2023 à son niveau de 2016 dans le baromètre international de l'attractivité"
+        }
+      ]
+    },
+    "question-2027-eco-07": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Un projet, une méthode : l'union fait la France (élections législatives anticipées 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "capacité souveraine de production des biens essentiels"
+        },
+        {
+          "url": "https://mlafrance.fr/programme",
+          "title": "Le Programme de Marine Le Pen | Présidentielles 2022 | M La France",
+          "publisher": "M la France (campagne de Marine Le Pen)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Investir dans les technologies de santé et rapatrier la fabrication des médicaments."
+        }
+      ]
+    },
+    "question-2027-fin-01": {
+      "answerIndex": 3,
+      "note": "Nouvelles taxes ciblant la spéculation et la rémunération des actionnaires, sans remise en cause du système financier.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 (base PLF 2026)",
+          "publisher": "Groupe Rassemblement national à l'Assemblée nationale",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Taxe sur les rachats d'action"
+        },
+        {
+          "url": "https://mlafrance.fr/programme",
+          "title": "Le Programme de Marine Le Pen | Présidentielles 2022 | M La France",
+          "publisher": "M la France (campagne de Marine Le Pen)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Supprimer l'IFI qui taxe l'enracinement et créer un IFF, impôt sur la fortune financière, pour taxer la spéculation."
+        }
+      ]
+    },
+    "question-2027-fin-02": {
+      "answerIndex": 1,
+      "note": "Taxation du trading intra-journalier et un impôt dédié à « taxer la spéculation », sans interdiction des dérivés.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 (base PLF 2026)",
+          "publisher": "Groupe Rassemblement national à l'Assemblée nationale",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Taxe sur les transactions financières intra-journalières"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "title": "La France entreprend - Projet de Marine Le Pen",
+          "publisher": "Groupe Rassemblement national à l'Assemblée nationale",
+          "date": "2024-09",
+          "kind": "programme",
+          "quote": "Transformer l'IFI, impôt sur la fortune immobilière qui taxe l'enracinement, en IFF, impôt sur la fortune financière, pour taxer la spéculation"
+        }
+      ]
+    },
+    "question-2027-fin-05": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Un projet, une méthode : l'union fait la France (élections législatives anticipées 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Supprimer les impôts sur l'héritage direct pour les familles modestes et les classes moyennes"
+        }
+      ]
+    },
+    "question-2027-gouv-02b": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/dissolution-de-lassemblee-nationale-nous-sommes-prets-a-exercer-le-pouvoir-affirme-marine-le-pen",
+          "title": "Dissolution de l’Assemblée nationale : « Nous sommes prêts à exercer le pouvoir », affirme Marine Le Pen",
+          "publisher": "Public Sénat",
+          "date": "2024-06-09",
+          "kind": "declaration",
+          "quote": "« Je ne peux que saluer cette décision qui s’inscrit dans la logique des institutions de la Vème République », s’est-elle exclamée en ouverture de son discours."
+        }
+      ]
+    },
+    "question-2027-gouv-03": {
+      "answerIndex": 1,
+      "note": "Le programme 2022 annonce « la proportionnelle » sans en préciser le mode ; en 2017 elle défendait une proportionnelle avec prime majoritaire : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/pdfs/22-mesures-pour-2022.pdf",
+          "title": "22 mesures pour 2022",
+          "publisher": "Marine Le Pen 2022 (M la France)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Instaurer le Referendum d’Initiative Citoyenne et mettre en place la proportionnelle."
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/marine-le-pen-veut-reduire-le-nombre-de-deputes-et-un-senat-allege-52359",
+          "title": "Marine Le Pen veut réduire le nombre de députés et un Sénat allégé",
+          "publisher": "Public Sénat",
+          "date": "2017-01-03",
+          "kind": "interview",
+          "quote": "Ces derniers doivent être selon elles élus à la \"proportionnelle avec une prime à la liste arrivée en tête, sur une liste nationale\""
+        }
+      ]
+    },
+    "question-2027-gouv-04": {
+      "answerIndex": 1,
+      "note": "Elle propose un RIC législatif inscrit dans la Constitution, mais pas de RIC révocatoire : entre les réponses 0 et 1, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Il est indispensable de redonner au peuple le pouvoir, au-delà des élections tous les cinq ans, d’exprimer directement les orientations politiques qu’il souhaite mettre en œuvre. […] Instaurer dans la Constitution un RIC législatif"
+        }
+      ]
+    },
+    "question-2027-gouv-05": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Son projet économique présente les normes comme « un frein » à corriger par la simplification, ce qui correspond à la réponse « trop de lourdeurs, ça freine tout ».",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "title": "La France entreprend – Projet de Marine Le Pen",
+          "publisher": "Groupe Rassemblement National à l'Assemblée nationale",
+          "date": "2024-09",
+          "kind": "programme",
+          "quote": "Enfin, les 400 000 normes imposées à nos entreprises constituent un frein supplémentaire à la productivité nationale. Excessives et instables, reflet d’une aversion excessive au risque de la puissance publique"
+        }
+      ]
+    },
+    "question-2027-gouv-06": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Des pans entiers du territoire échappent à l’autorité de l’État. […] Le laxisme doit laisser la place à la fermeté"
+        }
+      ]
+    },
+    "question-2027-gouv-07b": {
+      "answerIndex": 0,
+      "note": "Source ancienne (2017), aucune position plus récente trouvée : 500 parlementaires au lieu de 925, soit une division par deux environ.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/marine-le-pen-veut-reduire-le-nombre-de-deputes-et-un-senat-allege-52359",
+          "title": "Marine Le Pen veut réduire le nombre de députés et un Sénat allégé",
+          "publisher": "Public Sénat",
+          "date": "2017-01-03",
+          "kind": "interview",
+          "quote": "\"Je demanderai aux Français d'avoir (...) 300 députés, 200 sénateurs\", a-t-elle prôné, soit au total 500 parlementaires, contre 925 actuellement."
+        }
+      ]
+    },
+    "question-2027-gouv-08": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Le programme dit que les décisions se prennent sans l'assentiment du peuple, ce qui correspond à « trop de décisions se prennent contre l'avis d'une majorité », sans aller jusqu'à dénier toute représentativité aux élus.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Depuis trop longtemps, et singulièrement depuis le référendum de 2005, une grande partie du peuple a le sentiment que les décisions politiques se font sans son assentiment."
+        }
+      ]
+    },
+    "question-2027-gouv-09": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 4,
+      "note": "Son amendement de juin 2026 propose un « statut d'autonomie insulaire » inscrit dans la Constitution, avec adaptation des lois sur habilitation mais sans pouvoir législatif propre.",
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2697/AN/30.pdf",
+          "title": "Amendement n° 30 au projet de loi constitutionnelle Corse autonome au sein de la République (n° 2697), présenté par Marine Le Pen",
+          "publisher": "Assemblée nationale",
+          "date": "2026-06-11",
+          "kind": "declaration",
+          "quote": "La Corse est dotée d’un statut d’autonomie insulaire au sein de la République […] Ils peuvent faire l’objet d’adaptations justifiées par la singularité mentionnée au premier alinéa."
+        }
+      ]
+    },
+    "question-2027-ia-04": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 5,
+      "note": "Elle veut encourager la robotisation et « arrêter de s'opposer » au progrès technologique, sans freiner, tout en refusant de « remplacer les travailleurs » : position la plus proche de « le laisser suivre son cours ».",
+      "sources": [
+        {
+          "url": "https://www.lagazettefrance.fr/article/robots-souverainete-et-climatisation-le-pen-et-melenchon-en-tour-de-chauffe-a-vivatech",
+          "title": "Robots, souveraineté et climatisation: Le Pen et Mélenchon en tour de chauffe à Vivatech",
+          "publisher": "La Gazette France (AFP)",
+          "date": "2026-06-19",
+          "kind": "declaration",
+          "quote": "Encourager la robotisation pour « remplacer les travaux pénibles » mais pas « les travailleurs » […] Pour résumer: « Le progrès technologique, il faut arrêter de s'y opposer »"
+        }
+      ]
+    },
+    "question-2027-ia-10": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 5,
+      "note": "Elle veut que l'État « mise » sur l'IA comme il l'a fait sur le Rafale, et le programme européen du RN demande d'élargir les financements publics (PIIEC) en faveur de l'IA.",
+      "sources": [
+        {
+          "url": "https://www.lagazettefrance.fr/article/robots-souverainete-et-climatisation-le-pen-et-melenchon-en-tour-de-chauffe-a-vivatech",
+          "title": "Robots, souveraineté et climatisation: Le Pen et Mélenchon en tour de chauffe à Vivatech",
+          "publisher": "La Gazette France (AFP)",
+          "date": "2026-06-19",
+          "kind": "declaration",
+          "quote": "« si on n'avait pas acheté nous-mêmes des Rafale, on ne les aurait vendu à personne » […] Alors il faut pareillement miser sur l'intelligence artificielle pour « améliorer les politiques publiques » et « faire des économies »"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Notre projet pour une Europe des nations - Élections européennes du 9 juin 2024",
+          "publisher": "Rassemblement national",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "Élargir les domaines éligibles aux Projets importants d'intérêt européen commun (PIIEC) et en assouplir les règles d'accès afin de créer un environnement complet en faveur de l'Intelligence artificielle."
+        }
+      ]
+    },
+    "question-2027-log-02b": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 1,
+      "note": "Le groupe RN qu'elle préside a fait obstruction puis voté contre la prolongation de l'encadrement des loyers (19 novembre 2026, 82 voix contre, elle n'a pas pris part au vote) : opposition au dispositif, pas une bonne mesure en zone tendue.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/encadrement-des-loyers-l-assemblee-prolonge-l-experimentation-du-dispositif-au-terme-d",
+          "title": "Encadrement des loyers: l'Assemblée prolonge l'expérimentation du dispositif, au terme d'une âpre bataille dans l'hémicycle",
+          "publisher": "LCP",
+          "date": "2026-11-19",
+          "kind": "vote",
+          "quote": "Malgré l'opposition acharnée du Rassemblement national, qualifiée d'\"obstruction\" par la gauche et le gouvernement, l'Assemblée nationale a définitivement adopté, ce jeudi 19 novembre, la proposition de loi prolongeant pour deux ans l'expérimentation de l'encadrement des loyers."
+        },
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10062",
+          "title": "Scrutin public n°10062 sur l'ensemble de la proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs (deuxième lecture)",
+          "publisher": "Assemblée nationale",
+          "date": "2026-11-19",
+          "kind": "vote",
+          "quote": "Scrutin public n°10062 sur l'ensemble de la proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs (deuxième lecture). […] Rassemblement National (121 membres) Contre : 82"
+        }
+      ]
+    },
+    "question-2027-log-03": {
+      "answerIndex": 1,
+      "note": "Elle promet de « mettre un terme aux abus » de la location courte durée sans détailler l'outil (quotas, plafond de jours) : la citation hésite entre limiter strictement et encadrer, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://edito.seloger.com/actualites/france/hlm-dpe-bureaux-vides-programme-de-marine-pen-logement-article-23716.html",
+          "title": "MaPrimeRénov', DPE, HLM : le plan logement de Marine Le Pen pour 2027",
+          "publisher": "SeLoger",
+          "date": "2026-09-13",
+          "kind": "declaration",
+          "quote": "« Nous mettrons un terme aux abus liés à la location courte durée qui transforme certaines villes en cités-hôtels au détriment de ceux qui y vivent », a ainsi déclaré Marine Le Pen"
+        }
+      ]
+    },
+    "question-2027-log-04": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "title": "La France entreprend - Projet de Marine Le Pen",
+          "publisher": "Groupe Rassemblement national à l'Assemblée nationale",
+          "date": "2024-09",
+          "kind": "programme",
+          "quote": "Nous renouerons avec une politique d’investissement public majeure dans tout le territoire, ciblant aussi bien les infrastructures numériques que les réseaux de transport"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-lecologie.pdf",
+          "title": "M l'écologie (livret thématique, présidentielle 2022)",
+          "publisher": "Marine Le Pen 2022 / Rassemblement national",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "les Primes à l’Aménagement du Territoire seront rétablies afin d’inciter entreprises, services et commerces à s’installer dans les zones rurales désertées"
+        }
+      ]
+    },
+    "question-2027-log-05": {
+      "answerIndex": 1,
+      "note": "Elle remplacerait les subventions de MaPrimeRénov' par un prêt à taux zéro : une aide nettement plus légère qu'aujourd'hui, la plus proche des « quelques incitations ».",
+      "sources": [
+        {
+          "url": "https://www.batiweb.com/actualites/legislation/marine-le-pen-propositions-logement-2027-49281",
+          "title": "Logement : Marine Le Pen cible le ZAN, le DPE et la SRU",
+          "publisher": "Batiweb",
+          "date": "2026-09-13",
+          "kind": "declaration",
+          "quote": "la candidate propose de remplacer MaPrimeRénov' par un dispositif baptisé « 100% rénov », fondé sur « un prêt à taux zéro » destiné à financer les travaux"
+        }
+      ]
+    },
+    "question-2027-log-13": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://edito.seloger.com/actualites/france/hlm-dpe-bureaux-vides-programme-de-marine-pen-logement-article-23716.html",
+          "title": "MaPrimeRénov', DPE, HLM : le plan logement de Marine Le Pen pour 2027",
+          "publisher": "SeLoger",
+          "date": "2026-09-13",
+          "kind": "declaration",
+          "quote": "L’interdiction de louer les passoires thermiques est notamment dans le collimateur de la candidate, qui promet de « cesser cette politique absurde »"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Un projet, une méthode : l'union fait la France (élections législatives anticipées 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Abroger toutes les interdictions et obligations liées aux DPE (travaux, mise en location...)"
+        }
+      ]
+    },
+    "question-2027-log-09": {
+      "answerIndex": 2,
+      "note": "Elle veut abroger la loi SRU et vendre des HLM, mais aussi construire « des milliers d'appartements » à loyer modéré et réserver le parc aux Français : aucune réponse ne correspond, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/petition/logement-avec-marine-le-pen-appliquons-la-priorite-nationale",
+          "title": "Logement : avec Marine Le Pen, appliquons la priorité nationale.",
+          "publisher": "Rassemblement national",
+          "date": "2026-09",
+          "kind": "communique",
+          "quote": "Nous demandons : […] abrogation pure et simple de la loi SRU et des amendes infligées aux communes ; […] instauration de la priorité nationale dans l'accès au logement social"
+        },
+        {
+          "url": "https://edito.seloger.com/actualites/france/hlm-dpe-bureaux-vides-programme-de-marine-pen-logement-article-23716.html",
+          "title": "MaPrimeRénov', DPE, HLM : le plan logement de Marine Le Pen pour 2027",
+          "publisher": "SeLoger",
+          "date": "2026-09-13",
+          "kind": "declaration",
+          "quote": "elle veut autoriser la vente « d'un certain nombre de HLM aux Français »"
+        }
+      ]
+    },
+    "question-2027-log-07": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/petition/logement-avec-marine-le-pen-appliquons-la-priorite-nationale",
+          "title": "Logement : avec Marine Le Pen, appliquons la priorité nationale.",
+          "publisher": "Rassemblement national",
+          "date": "2026-09",
+          "kind": "communique",
+          "quote": "Depuis la fin des années 1950, la part du logement dans le budget des ménages a été multipliée par 2,5. […] 30 % des jeunes ont déjà renoncé à un emploi faute de pouvoir se loger."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-la-famille.pdf",
+          "title": "M la famille (livret thématique, présidentielle 2022)",
+          "publisher": "Marine Le Pen 2022 / Rassemblement national",
+          "date": "2022-01",
+          "kind": "programme",
+          "quote": "La bulle immobilière est aujourd’hui un frein considérable à la création de nouveaux foyers"
+        }
+      ]
+    },
+    "question-2027-log-08": {
+      "answerIndex": 2,
+      "note": "Elle cible les bureaux vides (transformation et taxe), sans évoquer la réquisition de logements.",
+      "sources": [
+        {
+          "url": "https://edito.seloger.com/actualites/france/hlm-dpe-bureaux-vides-programme-de-marine-pen-logement-article-23716.html",
+          "title": "MaPrimeRénov', DPE, HLM : le plan logement de Marine Le Pen pour 2027",
+          "publisher": "SeLoger",
+          "date": "2026-09-13",
+          "kind": "declaration",
+          "quote": "le RN souhaite accélérer la transformation des bureaux vacants en logements […] Elle envisage également de mettre en place une taxe sur les bureaux vacants"
+        }
+      ]
+    },
+    "question-2027-log-10": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Discours d'Hénin-Beaumont (13 septembre 2026) : suppression du ZAN, retour sur la RE 2020 et charge contre les normes de construction, soit la réponse la plus radicale.",
+      "sources": [
+        {
+          "url": "https://www.batiweb.com/actualites/legislation/marine-le-pen-propositions-logement-2027-49281",
+          "title": "Logement : Marine Le Pen cible le ZAN, le DPE et la SRU",
+          "publisher": "Batiweb",
+          "date": "2026-09-13",
+          "kind": "declaration",
+          "quote": "Marine Le Pen souhaite supprimer le « zéro artificialisation nette » (ZAN), qu’elle qualifie de « norme idéologique »"
+        },
+        {
+          "url": "https://edito.seloger.com/actualites/france/hlm-dpe-bureaux-vides-programme-de-marine-pen-logement-article-23716.html",
+          "title": "MaPrimeRénov', DPE, HLM : le plan logement de Marine Le Pen pour 2027",
+          "publisher": "SeLoger",
+          "date": "2026-09-13",
+          "kind": "declaration",
+          "quote": "Marine Le Pen est également en croisade contre les normes qui transforment « la moindre construction publique ou privée en un parcours du combattant ». […] La candidate veut aussi revenir sur la RE 2020"
+        }
+      ]
+    },
+    "question-2027-log-11": {
+      "answerIndex": 2,
+      "note": "Elle réserve les APL aux Français (critère de nationalité), sans rien dire de leur montant : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.batiweb.com/actualites/legislation/marine-le-pen-propositions-logement-2027-49281",
+          "title": "Logement : Marine Le Pen cible le ZAN, le DPE et la SRU",
+          "publisher": "Batiweb",
+          "date": "2026-09-13",
+          "kind": "declaration",
+          "quote": "La dirigeante du Rassemblement national a notamment promis de « donner la priorité d'accès au logement social aux Français » et de leur « réserver » les aides personnelles au logement (APL)"
+        }
+      ]
+    },
+    "question-2027-log-12": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Un projet, une méthode : l'union fait la France (élections législatives anticipées 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Créer un prêt public à taux zéro transformé en subvention pour les couples qui ont un 3ème enfant"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-la-famille.pdf",
+          "title": "M la famille (livret thématique, présidentielle 2022)",
+          "publisher": "Marine Le Pen 2022 / Rassemblement national",
+          "date": "2022-01",
+          "kind": "programme",
+          "quote": "instaurer un prêt public à taux zéro pour les jeunes couples, dont le capital restant dû serait annulé dès le troisième enfant"
+        }
+      ]
+    },
+    "question-2027-num-01": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Le programme européen 2024 du RN voit dans l'IA la grande révolution technologique du siècle, à maîtriser pour la mettre au service du bien commun : une vision positive sous condition de maîtrise, pas un impact incertain.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Programme du Rassemblement National pour les élections européennes 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "l'essor de l'Intelligence artificielle : c'est la grande révolution technologique de ce siècle. Le risque serait d'en subir les développements, plutôt que de les maîtriser et de pouvoir ainsi les mettre au service du bien commun de la société, de l'efficacité et de la puissance."
+        }
+      ]
+    },
+    "question-2027-num-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-la-protection-de-lenfance.pdf",
+          "title": "Projet Marine Le Pen 2022 : La protection de l'enfance",
+          "publisher": "Rassemblement National",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Cette situation nécessite des mesures pour empêcher les mineurs […] de moins de quinze ans de posséder des comptes sur les réseaux sociaux."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-la-protection-de-lenfance.pdf",
+          "title": "Projet Marine Le Pen 2022 : La protection de l'enfance",
+          "publisher": "Rassemblement National",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "d'intégrer par défaut un contrôle actif des contenus explicites (type contrôle parental) et des applications soumises à un âge minimal. Ce contrôle pourrait notamment être l'obligation de renseigner un numéro de carte bancaire."
+        }
+      ]
+    },
+    "question-2027-num-03": {
+      "answerIndex": 0,
+      "note": "La source porte sur la généralisation de la vidéoprotection, pas sur la reconnaissance faciale ; la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/petition/ecole-mettons-fin-au-chaos",
+          "title": "Lycées : mettons fin au chaos !",
+          "publisher": "Rassemblement National",
+          "date": "2026-09",
+          "kind": "communique",
+          "quote": "Un plan national de sécurisation des établissements et de leurs abords, avec la vidéoprotection généralisée dans le secondaire"
+        }
+      ]
+    },
+    "question-2027-num-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-le-numerique.pdf",
+          "title": "Projet Marine Le Pen 2022 : Le numérique",
+          "publisher": "Rassemblement National",
+          "date": "2022-04",
+          "kind": "programme",
+          "quote": "Un recours exclusif à des fournisseurs français pour la commande publique dans les domaines militaires et de sécurité nationale, et pour le reste de la commande publique, une priorité accordée à des fournisseurs européens."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-le-numerique.pdf",
+          "title": "Projet Marine Le Pen 2022 : Le numérique",
+          "publisher": "Rassemblement National",
+          "date": "2022-04",
+          "kind": "programme",
+          "quote": "Rendre obligatoire l'hébergement des données des Français, des entreprises françaises et des services publics en France ou dans l'Union européenne, par des opérateurs français ou européens."
+        }
+      ]
+    },
+    "question-2027-num-05": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 3,
+      "note": "Son programme se félicite de la dématérialisation tout en demandant de garder une présence physique ou au moins un numéro de téléphone pour ceux qui en sont exclus.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-le-numerique.pdf",
+          "title": "Projet Marine Le Pen 2022 : Le numérique",
+          "publisher": "Rassemblement National",
+          "date": "2022-04",
+          "kind": "programme",
+          "quote": "si on peut se féliciter du fait qu'un nombre important et croissant de services, tant publics que privés, sont dématérialisés, il ne faut pas que cela conduise à exclure une partie de nos concitoyens de l'accès à ces services. Il importe donc de maintenir des présences physiques"
+        }
+      ]
+    },
+    "question-2027-pol-02": {
+      "answerIndex": 0,
+      "note": "Le programme décrit une dégradation générale et des territoires hors de l'autorité de l'État : la citation va dans le sens des réponses 0 et 1, on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Les Français subissent une dégradation continue de leur sécurité. Les agressions physiques se multiplient. […] Des pans entiers du territoire échappent à l’autorité de l’État."
+        }
+      ]
+    },
+    "question-2027-pol-03": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "les Français constatent que la réponse des autorités n’est ni dissuasive ni protectrice de la population. Le laxisme doit laisser la place à la fermeté"
+        }
+      ]
+    },
+    "question-2027-pol-04": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Lancer enfin la construction effective des places de prison dont la France a besoin […] Mettre en place, en plus des peines planchers, la limitation de la possibilité des aménagements et réductions de peine"
+        }
+      ]
+    },
+    "question-2027-pol-05": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/pdfs/manifeste-m-la-france-programme-presidentiel.pdf",
+          "title": "Marine Le Pen, candidate à la présidence de la République (manifeste du programme présidentiel)",
+          "publisher": "Marine Le Pen 2022 (M la France)",
+          "date": "2022-03",
+          "kind": "programme",
+          "quote": "les mosquées radicales seront systématiquement fermées ; les associations qui favorisent l’affaissement des liens sociaux ou contestent nos principes et valeurs constitutionnels au nom de l’idéologie islamiste seront systématiquement dissoutes"
+        }
+      ]
+    },
+    "question-2027-pol-07": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Durcir la lutte contre le trafic et la consommation de drogue"
+        }
+      ]
+    },
+    "question-2027-pol-17": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Suspension des allocations familiales pour les parents de mineurs criminels ou délinquants récidivistes coupables de défaillance"
+        }
+      ]
+    },
+    "question-2027-pol-09": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Elle a cosigné en juillet 2026 un amendement qui ajoute une peine d'interdiction de détenir un véhicule, jugeant la confiscation insuffisante : elle veut durcir les sanctions, pas seulement appliquer les lois existantes.",
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/702.pdf",
+          "title": "Amendement n° 702 au projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (n° 2984)",
+          "publisher": "Assemblée nationale",
+          "date": "2026-07-02",
+          "kind": "vote",
+          "quote": "Si la confiscation du véhicule ayant servi à commettre l'infraction constitue une réponse pertinente, elle ne suffit pas toujours à prévenir la réitération des faits. […] Le présent amendement instaure donc une peine complémentaire"
+        }
+      ]
+    },
+    "question-2027-pol-10": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Instituer une présomption de légitime défense pour les forces de l’ordre"
+        }
+      ]
+    },
+    "question-2027-pol-11": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Elle a cosigné en novembre 2025 des amendements du groupe RN qui augmentent des crédits ciblés des Sdis (camions feux de forêt, recrutement de volontaires) : c'est une hausse ciblée, pas une stabilisation.",
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906C/AN/2367.pdf",
+          "title": "Amendement n° II-2367 au projet de loi de finances pour 2026 (mission Sécurités)",
+          "publisher": "Assemblée nationale",
+          "date": "2025-11-14",
+          "kind": "vote",
+          "quote": "Cet amendement vise à augmenter les crédits alloués aux pactes capacitaires à destinations des services départementaux d'incendie et de secours (SDIS)."
+        },
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906C/AN/2370.pdf",
+          "title": "Amendement n° II-2370 au projet de loi de finances pour 2026 (mission Sécurités)",
+          "publisher": "Assemblée nationale",
+          "date": "2025-11-14",
+          "kind": "vote",
+          "quote": "Cet amendement vise à dédier des crédits à une campagne de communication de grande ampleur pour recruter des sapeurs-pompiers volontaires."
+        }
+      ]
+    },
+    "question-2027-pol-12": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.sudradio.fr/societe/jet-de-molotov-contre-les-forces-de-lordre-le-pen-et-retailleau-denoncent-un-acte-insupportable",
+          "title": "Violence à Paris : Marine Le Pen et Bruno Retailleau dénoncent l'attaque",
+          "publisher": "Sud Radio (AFP)",
+          "date": "2026-10-31",
+          "kind": "reseau",
+          "quote": "\"Les auteurs de cette attaque doivent être retrouvés et condamnés avec la plus grande sévérité\", a écrit sur X Marine Le Pen"
+        }
+      ]
+    },
+    "question-2027-pol-13": {
+      "answerIndex": 3,
+      "note": "Le programme prévoit des peines planchers pour les atteintes aux agents publics et une responsabilité de coauteur pour les violences en bande, sans parler de comparution immédiate systématique : la source va entre les réponses 2 et 3, on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L'union fait la France : un projet, une méthode (élections législatives 2024)",
+          "publisher": "Rassemblement national",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Mise en place des peines planchers pour les récidivistes, les atteintes aux personnes dépositaires d’une mission de services publics et le trafic de drogue"
+        },
+        {
+          "url": "https://mlafrance.fr/pdfs/manifeste-m-la-france-programme-presidentiel.pdf",
+          "title": "Marine Le Pen, candidate à la présidence de la République (manifeste du programme présidentiel)",
+          "publisher": "Marine Le Pen 2022 (M la France)",
+          "date": "2022-03",
+          "kind": "programme",
+          "quote": "Pour mieux réprimer les actes commis en bande et notamment les violences urbaines, je souhaite que la notion de coauteur, différente de celle de complice, soit introduite dans le droit pénal."
+        }
+      ]
+    },
+    "question-2027-pol-19": {
+      "answerIndex": 3,
+      "note": "Le programme demande d'utiliser la force « lorsque cela est nécessaire » sans fixer de seuil propre aux manifestations : la source confirme une doctrine permissive mais ne tranche pas entre les réponses, on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/violences-du-17-octobre-qui-propose-quoi-sur-le-maintien-de-l-ordre-444073",
+          "title": "Violences du 17 octobre: qui propose quoi sur le maintien de l'ordre?",
+          "publisher": "LCP",
+          "date": "2026-10-19",
+          "kind": "programme",
+          "quote": "\"Les policiers et les gendarmes doivent intervenir partout contre les délinquants. En utilisant la force lorsque cela est nécessaire. Sans jamais craindre de l'utiliser\", peut-on y lire."
+        }
+      ]
+    },
+    "question-2027-fisc-01": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Le contre-budget RN 2026 crée de nouvelles recettes sur les plus aisés (impôt sur la fortune financière à la place de l'IFI, taxe sur les superdividendes) : une hausse ciblée, pas une hausse forte.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "IFF à la place de la taxe sur les holdings et de l'IFI"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Taxe sur les superdividendes"
+        }
+      ]
+    },
+    "question-2027-fisc-02": {
+      "answerIndex": 0,
+      "note": "Les mesures pour les classes moyennes sont ciblées (héritage, indexation du barème, part fiscale) ; elles se situent entre « beaucoup » et « un peu » diminuer, on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Programme des élections législatives anticipées 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Supprimer les impôts sur l’héritage direct pour les familles modestes et les classes moyennes"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Indexation du barème de l'IR et CSG sur l'inflation"
+        }
+      ]
+    },
+    "question-2027-fisc-03": {
+      "answerIndex": 1,
+      "note": "La baisse visée passe surtout par la TVA sur l'énergie et sur les produits de première nécessité, que paient d'abord les ménages modestes.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Suppression TVA 100 produits premières nécessité"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Programme des élections législatives anticipées 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Protéger le pouvoir d’achat en cas de forte inflation par la suspension de la TVA sur une centaine de produits de première nécessité."
+        }
+      ]
+    },
+    "question-2027-fisc-04": {
+      "answerIndex": 1,
+      "note": "Source de 2022 (programme présidentiel), sans position plus récente trouvée sur ce point.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-la-lutte-contre-la-fraude.pdf",
+          "title": "Livret thématique « La lutte contre la fraude » (présidentielle 2022)",
+          "publisher": "Rassemblement National",
+          "date": "2022-01",
+          "kind": "programme",
+          "quote": "Il convient donc d’instaurer une législation fiscale qui garantisse que les profits réalisés en France sont dans leur intégralité assujettis à l’impôt français sur les sociétés, moyennant des sanctions appropriées en vue de décourager les stratégies d’optimisation fiscale abusives."
+        }
+      ]
+    },
+    "question-2027-fisc-05": {
+      "answerIndex": 1,
+      "note": "Elle remplace l'IFI par un impôt sur la fortune financière (IFF) : ni le statu quo ni l'ISF d'avant 2018 à l'identique ; l'option « rétablir l'ISF » reste la plus proche.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Programme des élections législatives anticipées 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Remplacer l’impôt sur la fortune immobilière (IFI) qui entrave la conservation et la transmission des patrimoines et épargne de tout effort contributif les fortunes exclusivement mobilières, par un impôt sur la fortune financière (IFF)"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "IFF à la place de la taxe sur les holdings et de l'IFI"
+        }
+      ]
+    },
+    "question-2027-fisc-06": {
+      "answerIndex": 1,
+      "note": "Le contre-budget étend la taxe aux transactions intra-journalières (3 Md€), un élargissement ciblé plutôt qu'une taxation de toutes les transactions.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Taxe sur les transactions financières intra-journalières"
+        }
+      ]
+    },
+    "question-2027-fisc-10": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Suppression de la hausse de 2025 des taxes sur le secteur aérien"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Baisse TVA énergies"
+        }
+      ]
+    },
+    "question-2027-fisc-08": {
+      "answerIndex": 1,
+      "note": "Le contre-budget combine une forte baisse des impôts de production pour toutes les entreprises et des taxes visant les grands groupes (rachats d'actions, superdividendes) : position mixte, on garde l'estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Baisse impôt de production: suppression totale de la CVAE"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Taxe sur les rachats d'action"
+        }
+      ]
+    },
+    "question-2027-fisc-09": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "title": "La France entreprend - Projet de Marine Le Pen",
+          "publisher": "Rassemblement National",
+          "date": "2024-09",
+          "kind": "programme",
+          "quote": "En cas de crise, les profits exceptionnels liés à des paramètres purement conjoncturels seront taxés à hauteur de 33 %"
+        }
+      ]
+    },
+    "question-2027-pa-02b": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Programme des élections législatives anticipées 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Baisse de la TVA sur l’ensemble des produits énergétiques"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Baisse TVA énergies"
+        }
+      ]
+    },
+    "question-2027-pa-03": {
+      "answerIndex": 1,
+      "note": "Source de 2022 : gratuité ciblée (18-25 ans aux heures creuses), soit une baisse du prix et non la gratuité pour tous.",
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/pdfs/manifeste-m-la-france-programme-presidentiel.pdf",
+          "title": "M la France - Manifeste, programme présidentiel de Marine Le Pen",
+          "publisher": "Marine Le Pen 2022",
+          "date": "2022-03",
+          "kind": "programme",
+          "quote": "la gratuité des transports aux heures creuses pour les 18-25 ans."
+        }
+      ]
+    },
+    "question-2027-pa-04": {
+      "answerIndex": 2,
+      "note": "Source de 2022 (programme présidentiel).",
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/programme",
+          "title": "Le programme de Marine Le Pen",
+          "publisher": "Marine Le Pen 2022",
+          "date": "2022",
+          "kind": "programme",
+          "quote": "Garantir aux paysans des prix respectueux de leur travail et mettre un terme aux marges abusives de la grande distribution."
+        }
+      ]
+    },
+    "question-2027-pa-05": {
+      "answerIndex": 0,
+      "note": "Le premier poste du contre-budget 2026 est la baisse des impôts et taxes au nom du pouvoir d'achat (25 Md€, dont la TVA sur l'énergie).",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "BAISSE D’IMPÔTS / TAXES"
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 du groupe RN",
+          "publisher": "Rassemblement National",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Baisse TVA énergies"
+        }
+      ]
+    },
+    "question-2027-pa-06": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Programme des élections européennes 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "la baisse de la TVA de 20 à 5,5% sur les énergies : électricité, gaz, fioul et carburants."
+        }
+      ]
+    },
+    "question-2027-edu-01b": {
+      "answerIndex": 2,
+      "note": "Elle veut surtout redéployer les moyens (moins de bureaucratie), même si elle promet aussi une revalorisation des enseignants.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "Programme des élections législatives anticipées 2024",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Réduire la bureaucratie pour redonner libertés et moyens aux professeurs"
+        },
+        {
+          "url": "https://mlafrance.fr/programme",
+          "title": "Le programme de Marine Le Pen",
+          "publisher": "Marine Le Pen 2022",
+          "date": "2022",
+          "kind": "programme",
+          "quote": "Supprimer la bureaucratie de l’Education nationale pour libérer des moyens financiers, réduire les effectifs des classes et arrêter les fermetures d’écoles."
+        }
+      ]
+    },
+    "question-2027-edu-02": {
+      "answerIndex": 2,
+      "note": "Elle défend l'école comme ascenseur social par le mérite, tout en estimant que cette promesse n'est plus tenue et doit être restaurée.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-l-ecole.pdf",
+          "title": "Livret thématique « L'école » (présidentielle 2022)",
+          "publisher": "Rassemblement National",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "l’école est aussi le principal vecteur de l’ascension sociale et du renouvellement des élites, par le travail et le mérite scolaires."
+        }
+      ]
+    },
+    "question-2027-edu-03": {
+      "answerIndex": 3,
+      "note": "Amendement de 2023 cosigné par Marine Le Pen, rejeté, qui interdisait les outils numériques comme support pédagogique en maternelle.",
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/16/amendements/0909/AN/16.pdf",
+          "title": "Amendement n°16 (cosigné par Marine Le Pen) à la proposition de loi sur la prévention de l'exposition excessive des enfants aux écrans",
+          "publisher": "Assemblée nationale",
+          "date": "2023-03-01",
+          "kind": "vote",
+          "quote": "Cet amendement vise à interdire l’utilisation des écrans dans les écoles maternelles."
+        }
+      ]
+    },
+    "question-2027-edu-04": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Le projet 2024 juge le budget de la recherche trop faible et veut le relever, tout en pérennisant le crédit d'impôt recherche : hausse du financement public, aidée par le privé.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "title": "La France entreprend - Projet de Marine Le Pen",
+          "publisher": "Rassemblement National",
+          "date": "2024-09",
+          "kind": "programme",
+          "quote": "Je souhaite que notre pays mise beaucoup plus sur la recherche et l’innovation. Ce budget n’a jamais été aussi faible et personne n’a souhaité prendre la décision de l’augmenter !"
+        }
+      ]
+    },
+    "question-2027-edu-05": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "En novembre 2026 elle tranche pour la suppression de Parcoursup, l'entrée dans le supérieur se décidant sur le seul baccalauréat.",
+      "sources": [
+        {
+          "url": "https://www.lagazettefrance.fr/article/lycee-le-pen-veut-supprimer-parcoursup-le-controle-continu-et-avancer-le-bac-en-mai",
+          "title": "Lycée: Le Pen veut supprimer Parcoursup, le contrôle continu, et avancer le bac en mai",
+          "publisher": "La Gazette France (AFP)",
+          "date": "2026-11-16",
+          "kind": "interview",
+          "quote": "\"Il faut supprimer Parcoursup\", déclare-t-elle dans une vidéo publiée lundi sur ses réseaux sociaux."
+        }
+      ]
+    },
+    "question-2027-edu-08": {
+      "answerIndex": 3,
+      "note": "Source de 2022 : uniforme obligatoire au primaire et au collège.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-l-ecole.pdf",
+          "title": "Livret thématique « L'école » (présidentielle 2022)",
+          "publisher": "Rassemblement National",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Port d’un uniforme à l’école primaire et au collège."
+        }
+      ]
+    },
+    "question-2027-edu-07": {
+      "answerIndex": 0,
+      "note": "Source de 2022 (programme présidentiel).",
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/pdfs/manifeste-m-la-france-programme-presidentiel.pdf",
+          "title": "M la France - Manifeste, programme présidentiel de Marine Le Pen",
+          "publisher": "Marine Le Pen 2022",
+          "date": "2022-03",
+          "kind": "programme",
+          "quote": "vérification du niveau à l’issue du primaire qui débouche sur des classes de niveau dès le début du collège, permettant une adaptation des enseignements aux besoins réels des différents publics."
+        }
+      ]
+    },
+    "question-2027-san-01": {
+      "answerIndex": 2,
+      "note": "Programme 2022 (20 milliards sur le quinquennat pour la santé), repris en 2024 en termes généraux : une hausse ciblée, entre « un peu » et « beaucoup » ; réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/programme",
+          "title": "Le Programme de Marine Le Pen | Présidentielles 2022 | M La France",
+          "publisher": "M la France (campagne de Marine Le Pen)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Lancer un plan de soutien d’urgence pour la santé de 20 milliards d’euros."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L’union fait la France : un projet, une méthode (élections législatives anticipées des 30 juin et 7 juillet 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "redonner confiance à l’hôpital public en lui fournissant les moyens pour être efficace"
+        }
+      ]
+    },
+    "question-2027-san-02": {
+      "answerIndex": 0,
+      "note": "Le chiffrage de 2022 (+10 % pour les infirmiers, 2 milliards sur cinq ans) pencherait vers une hausse modérée, mais la source est ancienne et le slogan parle de revalorisation « à hauteur de leur travail » ; réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/programme",
+          "title": "Le Programme de Marine Le Pen | Présidentielles 2022 | M La France",
+          "publisher": "M la France (campagne de Marine Le Pen)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Revaloriser les salaires des personnels soignants à hauteur de leur travail."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-la-sante.pdf",
+          "title": "Projet Marine Le Pen 2022 : La santé",
+          "publisher": "Rassemblement National",
+          "date": "2022-01",
+          "kind": "programme",
+          "quote": "2 milliards d’euros sur cinq ans permettront de revaloriser les salaires du personnel soignant exerçant à l’hôpital. Le salaire des infirmiers sera augmenté de 10% pour atteindre la moyenne européenne."
+        }
+      ]
+    },
+    "question-2027-san-03b": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/programme",
+          "title": "Le Programme de Marine Le Pen | Présidentielles 2022 | M La France",
+          "publisher": "M la France (campagne de Marine Le Pen)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Agir contre les déserts médicaux grâce à des incitations financières fortes pour les soignants et augmenter le nombre de maisons de santé."
+        }
+      ]
+    },
+    "question-2027-san-07b": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Le programme 2024 veut rendre systématiques les visites médicales scolaires : c'est de la prévention active (médecine scolaire), au-delà du simple remboursement.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L’union fait la France : un projet, une méthode (élections législatives anticipées des 30 juin et 7 juillet 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Donner plus de place à la prévention, notamment grâce aux visites médicales scolaires qui redeviendront systématiques"
+        }
+      ]
+    },
+    "question-2027-soc-02": {
+      "answerIndex": 1,
+      "note": "Moratoire sur les sujets de société en 2022 (pas de retour en arrière, pas de nouvelle mesure) et opposition à la PMA pour toutes : statu quo.",
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/pdfs/manifeste-m-la-france-programme-presidentiel.pdf",
+          "title": "M la France : manifeste et programme présidentiel",
+          "publisher": "Marine Le Pen 2022 (M la France)",
+          "date": "2022-03",
+          "kind": "programme",
+          "quote": "je m’engage à un moratoire d’au moins 3 ans sur ces sujets. Au sortir d‘un quinquennat qui a profondément divisé les Français, je ne souhaite pas réouvrir de sujet qui pourrait créer de nouvelles fractures dans notre pays."
+        }
+      ]
+    },
+    "question-2027-soc-03": {
+      "answerIndex": 0,
+      "note": "Source ancienne (2018) : catholique, attachée à la loi de 1905 et aux « racines chrétiennes », elle penche plutôt vers la réponse 1 ; réponse actuelle conservée faute de déclaration récente.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/marine-le-pen-macron-veut-anesthesier-les-catholiques-pour-changer-la-loi-de-1905",
+          "title": "Marine Le Pen: Macron veut « anesthésier » les catholiques pour changer la loi de 1905",
+          "publisher": "Public Sénat",
+          "date": "2018-04-10",
+          "kind": "interview",
+          "quote": "la présidente du Front national, qui se dit catholique mais refuse qu'on \"touche\" à la loi de 1905. […] le président pouvait \"admettre et répéter, comme je l'ai fait à de très nombreuses reprises, que, tout à fait évidemment, la France a des racines chrétiennes\""
+        }
+      ]
+    },
+    "question-2027-soc-04": {
+      "answerIndex": 1,
+      "note": "Déclaration ancienne (2017), jamais démentie ; le programme 2022 renvoie ces sujets à un moratoire.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/marine-le-pen-opposee-a-la-pma-pour-toutes-les-femmes-75288",
+          "title": "Marine Le Pen « opposée » à la PMA pour toutes les femmes",
+          "publisher": "Public Sénat",
+          "date": "2017-06-28",
+          "kind": "interview",
+          "quote": "\"J'y suis opposée. J'y suis opposée parce que la vie peut priver un enfant de son père: un décès, un éloignement, un abandon d'ailleurs… mais fabriquer des enfants sans père, je pense que c'est quelque chose qui est éminemment négatif pour l'enfant en question\""
+        }
+      ]
+    },
+    "question-2027-soc-05b": {
+      "answerIndex": 2,
+      "note": "Le programme 2022 veut renforcer l'interdiction contre le recours aux filières étrangères et refuser la filiation des enfants nés par GPA, ce qui tire vers la réponse 3 ; source de 2022, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://mlafrance.fr/pdfs/manifeste-m-la-france-programme-presidentiel.pdf",
+          "title": "M la France : manifeste et programme présidentiel",
+          "publisher": "Marine Le Pen 2022 (M la France)",
+          "date": "2022-03",
+          "kind": "programme",
+          "quote": "Cela n’empêchera par évidemment pas un respect de la loi en vigueur notamment pour ce qui concerne la gestion pour autrui, GPA, dont l’interdiction pourra être renforcée."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-la-famille.pdf",
+          "title": "M la famille (livret thématique, présidentielle 2022)",
+          "publisher": "Marine Le Pen 2022 / Rassemblement national",
+          "date": "2022-01",
+          "kind": "programme",
+          "quote": "nous refuserons de reconnaitre la filiation des enfants nés à l’étranger par GPA."
+        }
+      ]
+    },
+    "question-2027-soc-06": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/ivg-dans-la-constitution-dans-les-couloirs-de-versailles-les-parlementaires-unis-le-temps-dun-vote-historique",
+          "title": "IVG dans la Constitution : dans les couloirs de Versailles, les parlementaires unis le temps d’un vote « historique »",
+          "publisher": "Public Sénat",
+          "date": "2024-03-04",
+          "kind": "interview",
+          "quote": "Si la leader du Rassemblement national a voté pour, elle pointe auprès de publicsenat.fr un vote « complètement symbolique ». […] « Personne ne remet plus en cause cette liberté »"
+        }
+      ]
+    },
+    "question-2027-soc-07": {
+      "answerIndex": 1,
+      "note": "Vote contre l'aide à mourir en première et en deuxième lecture ; aucune source ne dit qu'elle refuse toute aide à mourir par principe.",
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5729",
+          "title": "Scrutin public n°5729 sur l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture)",
+          "publisher": "Assemblée nationale",
+          "date": "2026-02-25",
+          "kind": "vote",
+          "quote": "Scrutin public n°5729 sur l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture). […] Contre : 102 […] Mme Marine Le Pen"
+        },
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2107",
+          "title": "Scrutin public n°2107 sur l'ensemble de la proposition de loi relative au droit à l'aide à mourir (première lecture)",
+          "publisher": "Assemblée nationale",
+          "date": "2025-05-27",
+          "kind": "vote",
+          "quote": "Scrutin public n°2107 sur l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture). […] Contre : 101 […] Mme Marine Le Pen"
+        }
+      ]
+    },
+    "question-2027-soc-08": {
+      "answerIndex": 2,
+      "note": "Le livret 2022 fait du handicap la « grande cause » du quinquennat, ce qui tire vers la réponse 3 ; source de 2022, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/projet/projet-les-porteurs-de-handicap.pdf",
+          "title": "M les porteurs de handicap (livret thématique, présidentielle 2022)",
+          "publisher": "Marine Le Pen 2022 / Rassemblement national",
+          "date": "2022-03",
+          "kind": "programme",
+          "quote": "J’érigerai la question du handicap en grande cause de mon quinquennat. L’action d’envergure qui sera menée associera l’État, les collectivités locales et le monde associatif."
+        }
+      ]
+    },
+    "question-2027-soc-09": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/16/textes/l16b1686_proposition-resolution.pdf",
+          "title": "Proposition de résolution n° 1686 invitant le Gouvernement à accélérer et faciliter la création de structures d’accueil temporaires […] permettant un véritable répit aux proches aidants",
+          "publisher": "Assemblée nationale",
+          "date": "2023-10-02",
+          "kind": "programme",
+          "quote": "Invite le Gouvernement à assurer la création d’au moins une structure d’accueil temporaire, de jour, à la nuit et de courte durée dans chaque département"
+        },
+        {
+          "url": "https://mlafrance.fr/programme",
+          "title": "Le Programme de Marine Le Pen | Présidentielles 2022 | M La France",
+          "publisher": "M la France (campagne de Marine Le Pen)",
+          "date": "2022-02",
+          "kind": "programme",
+          "quote": "Créer un droit opposable aux visites dans les établissements et accroître fortement la présence de personnel médical dans les EHPAD."
+        }
+      ]
+    },
+    "question-2027-soc-10c": {
+      "answerIndex": 1,
+      "note": "Vote pour le texte une fois retirés les articles sur les victimes étrangères ; aucune demande de moyens nouveaux trouvée.",
+      "sources": [
+        {
+          "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8705",
+          "title": "Scrutin public n°8705 sur la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants (première lecture)",
+          "publisher": "Assemblée nationale",
+          "date": "2026-10-13",
+          "kind": "vote",
+          "quote": "Scrutin public n°8705 sur la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants (première lecture). […] Pour : 121 […] Mme Marine Le Pen"
+        },
+        {
+          "url": "https://lcp.fr/actualites/la-loi-integrale-contre-les-violences-sexuelles-et-sexistes-adoptee-a-l-unanimite-par-l",
+          "title": "La loi intégrale contre les violences sexuelles adoptée par l'Assemblée nationale",
+          "publisher": "LCP",
+          "date": "2026-10-13",
+          "kind": "vote",
+          "quote": "De son côté, le Rassemblement national, qui s'était abstenu en commission, a finalement apporté son soutien à la proposition de loi. \"Ce texte est devenu grâce au RN un texte plus répressif\", s'est félicité le député Thomas Ménagé"
+        }
+      ]
+    },
+    "question-2027-trav-01": {
+      "answerIndex": 1,
+      "note": "Réforme présentée le 17 novembre 2026 : âge légal ramené à 62 ans, 60 ans pour ceux qui ont commencé avant 20 ans.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+          "title": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
+          "publisher": "Public Sénat",
+          "date": "2026-11-17",
+          "kind": "declaration",
+          "quote": "La candidate du Rassemblement national promet un départ à 60 ou 62 ans […] Il faudrait avoir cotisé 40 annuités pour ceux qui ont commencé à travailler avant 20 ans, contre 42 pour ceux entrés dans la vie active après 23 ans."
+        },
+        {
+          "url": "https://acteurspublics.fr/articles/reforme-des-retraites-le-rn-nenvisage-pas-de-convergence-entre-les-regles-de-calcul-du-prive-et-de-la-fonction-publique/",
+          "title": "Réforme des retraites : le RN n’envisage pas de convergence entre les règles de calcul du privé et de la fonction publique",
+          "publisher": "Acteurs Publics",
+          "date": "2026-11-17",
+          "kind": "declaration",
+          "quote": "en ramenant l’âge légal de départ à la retraite de 64 ans à 60 ou 62 ans, après 40 à 42 années de cotisation et selon l’âge d’entrée sur le marché du travail"
+        }
+      ]
+    },
+    "question-2027-trav-15": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+          "title": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
+          "publisher": "Public Sénat",
+          "date": "2026-11-17",
+          "kind": "declaration",
+          "quote": "Il faudrait avoir cotisé 40 annuités pour ceux qui ont commencé à travailler avant 20 ans, contre 42 pour ceux entrés dans la vie active après 23 ans. […] Le dispositif des carrières longues serait conservé lorsqu’il s’avère plus avantageux."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L’union fait la France : un projet, une méthode (élections législatives anticipées des 30 juin et 7 juillet 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Abroger la réforme des retraites de Macron et mettre en place un système de retraites progressif, qui incite les jeunes à entrer de manière précoce sur le marché du travail et prend en compte la pénibilité réelle des emplois faiblement qualifiés"
+        }
+      ]
+    },
+    "question-2027-trav-16": {
+      "answerIndex": 0,
+      "note": "Le projet garde un âge légal (de 60 à 62 ans selon l'âge d'entrée dans la vie active) et durcit la décote : pas de libre choix de l'âge de départ.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+          "title": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
+          "publisher": "Public Sénat",
+          "date": "2026-11-17",
+          "kind": "declaration",
+          "quote": "Jordan Bardella a détaillé cinq paliers, de 60 à 62 ans, par tranches de six mois. […] la possibilité de partir à taux plein à 67 ans, même sans avoir validé tous ses trimestres"
+        }
+      ]
+    },
+    "question-2027-trav-17": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Le projet du 17 novembre 2026 garde les deux régimes et leurs règles de calcul actuelles, sans rapprochement.",
+      "sources": [
+        {
+          "url": "https://acteurspublics.fr/articles/reforme-des-retraites-le-rn-nenvisage-pas-de-convergence-entre-les-regles-de-calcul-du-prive-et-de-la-fonction-publique/",
+          "title": "Réforme des retraites : le RN n’envisage pas de convergence entre les règles de calcul du privé et de la fonction publique",
+          "publisher": "Acteurs Publics",
+          "date": "2026-11-17",
+          "kind": "declaration",
+          "quote": "Les deux régimes resteront distincts et conserveront les mêmes règles de calcul de la pension de base"
+        }
+      ]
+    },
+    "question-2027-trav-12": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Elle garde la répartition et y ajoute un pilier de capitalisation obligatoire, avec un compte individuel pour chaque actif : socle par répartition plus capitalisation.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+          "title": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
+          "publisher": "Public Sénat",
+          "date": "2026-11-17",
+          "kind": "declaration",
+          "quote": "Au-delà du système par répartition, Marine Le Pen entend créer un second pilier fondé sur la capitalisation. […] ce dispositif serait obligatoire et universel."
+        },
+        {
+          "url": "https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut",
+          "title": "Réforme des retraites: c'est quoi la capitalisation obligatoire que Marine Le Pen veut mettre en place?",
+          "publisher": "LCP",
+          "date": "2026-11-17",
+          "kind": "declaration",
+          "quote": "C'est en redisant son attachement au système de retraite par répartition que Marine Le Pen a débuté la présentation du projet de réforme […] Et de confirmer que son projet sur les retraites serait complété par un \"pilier de capitalisation\""
+        }
+      ]
+    },
+    "question-2027-trav-02": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "title": "La France entreprend – Projet de Marine Le Pen",
+          "publisher": "Groupe Rassemblement National à l'Assemblée nationale",
+          "date": "2024-09",
+          "kind": "programme",
+          "quote": "nous stabiliserons la législation relative au temps de travail […] les 35 heures hebdomadaires seront strictement appliquées dans la fonction publique"
+        }
+      ]
+    },
+    "question-2027-trav-09": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+          "title": "L’union fait la France : un projet, une méthode (élections législatives anticipées des 30 juin et 7 juillet 2024)",
+          "publisher": "Rassemblement National",
+          "date": "2024-06",
+          "kind": "programme",
+          "quote": "Annulation de la réforme de l’assurance chômage de juillet 2024"
+        }
+      ]
+    },
+    "question-2027-trav-11": {
+      "answerIndex": 2,
+      "note": "Elle refuse une nouvelle baisse générale du coût du travail ; son exonération de cotisations est temporaire et réservée aux hausses de salaire.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
+          "title": "Présidentielle : que proposent les candidats pour augmenter les salaires ?",
+          "publisher": "Public Sénat",
+          "kind": "interview",
+          "date": "2026-08",
+          "quote": "« On ne peut pas baisser le coût du travail au-delà de ce qui a déjà été fait », a-t-elle déclaré."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "title": "La France entreprend – Projet de Marine Le Pen",
+          "publisher": "Groupe Rassemblement National à l'Assemblée nationale",
+          "date": "2024-09",
+          "kind": "programme",
+          "quote": "Permettre aux entreprises d’augmenter les salaires de 10 % en les exonérant de l’augmentation des cotisations sociales pendant trois à cinq ans"
+        }
+      ]
+    },
+    "question-2027-trav-13": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "En août 2026, devant le Medef, elle a écarté toute nouvelle baisse du coût du travail ; seule reste une exonération temporaire liée aux hausses de salaire.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
+          "title": "Présidentielle : que proposent les candidats pour augmenter les salaires ?",
+          "publisher": "Public Sénat",
+          "kind": "interview",
+          "date": "2026-08",
+          "quote": "« On ne peut pas baisser le coût du travail au-delà de ce qui a déjà été fait », a-t-elle déclaré."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "title": "La France entreprend – Projet de Marine Le Pen",
+          "publisher": "Groupe Rassemblement National à l'Assemblée nationale",
+          "date": "2024-09",
+          "kind": "programme",
+          "quote": "Permettre aux entreprises d’augmenter les salaires de 10 % en les exonérant de l’augmentation des cotisations sociales pendant trois à cinq ans"
+        }
+      ]
+    },
+    "question-2027-trav-05": {
+      "answerIndex": 1,
+      "note": "Elle refuse les coups de pouce au SMIC au nom des entreprises mais ne remet pas en cause son indexation légale ; la source hésite entre « indexé » et « stabilité », réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
+          "title": "Présidentielle : que proposent les candidats pour augmenter les salaires ?",
+          "publisher": "Public Sénat",
+          "kind": "declaration",
+          "date": "2026-10-30",
+          "quote": "Marine Le Pen n’a jamais été favorable à une augmentation du SMIC, arguant régulièrement du poids d’une telle mesure pour les entreprises."
+        }
+      ]
+    },
+    "question-2027-trav-07": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "title": "Contre-budget 2026 (base PLF 2026)",
+          "publisher": "Groupe Rassemblement national à l'Assemblée nationale",
+          "date": "2025-10-23",
+          "kind": "programme",
+          "quote": "Indexation des retraites et dégel des prestations"
+        }
+      ]
+    },
+    "question-2027-trav-08b": {
+      "answerIndex": 3,
+      "note": "Position du RN portée par Jordan Bardella (président du parti) et Jean-Philippe Tanguy : 3 jours dans le public comme dans le privé ; pas de déclaration propre de Marine Le Pen trouvée.",
+      "sources": [
+        {
+          "url": "https://acteurspublics.fr/articles/fonction-publique-revoila-le-debat-sur-les-jours-de-carence-arrets-maladie-des-fonctionnaires-les-jours-de-carence-de-retour-sur-la-table-arrets-maladie-des-fonctionnaires-le-debat-relance/",
+          "title": "Fonction publique : le RN remet sur la table le débat sur les jours de carence",
+          "publisher": "Acteurs Publics",
+          "date": "2024-10",
+          "kind": "declaration",
+          "quote": "« Je suis favorable à cet ajustement entre les fonctionnaires et les salariés du privé à une seule condition, c’est que les potentiels millions d’euros qui seraient économisés puissent être utilisés pour financer des mesures en faveur du pouvoir d’achat »"
+        }
+      ]
+    },
+    "question-2027-ue-01": {
+      "answerIndex": 1,
+      "note": "Le programme 2024 ne propose plus de quitter l'UE mais de la transformer de l'intérieur en « Alliance européenne des nations ».",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Élections européennes du 9 juin 2024 : notre projet pour une Europe des nations",
+          "publisher": "Rassemblement National",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "le Rassemblement National veut bâtir une Alliance européenne des nations : une organisation de coopération au service des peuples, respectueuse de la démocratie et des souverainetés nationales"
+        }
+      ]
+    },
+    "question-2027-ue-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Élections européennes du 9 juin 2024 : notre projet pour une Europe des nations",
+          "publisher": "Rassemblement National",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "Transformer la Commission en un Secrétariat général du Conseil sans pouvoir décisionnaire ni initiative législative."
+        }
+      ]
+    },
+    "question-2027-ue-05": {
+      "answerIndex": 1,
+      "note": "Source de 2022, faute de déclaration plus récente : la sortie de l'euro a été abandonnée depuis 2019 au profit d'une réforme de la zone euro.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/sur-l-europe-marine-le-pen-a-t-elle-vraiment-change-202482",
+          "title": "Sur l’Europe, Marine Le Pen a-t-elle vraiment changé ?",
+          "publisher": "Public Sénat",
+          "date": "2022-04-14",
+          "kind": "declaration",
+          "quote": "Marine Le Pen souligne que l’abandon de l’euro n’est « plus une priorité ». Sur la politique monétaire, le programme ne se borne plus qu’à demander une modification du fonctionnement de la zone euro."
+        }
+      ]
+    },
+    "question-2027-ue-06": {
+      "answerIndex": 3,
+      "note": "Le RN rejette le Pacte et veut rétablir le contrôle des frontières nationales, tout en gardant une frontière européenne via Frontex : la réponse la plus proche reste le contrôle national des frontières.",
+      "sources": [
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Élections européennes du 9 juin 2024 : notre projet pour une Europe des nations",
+          "publisher": "Rassemblement National",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "Instaurer une double frontière, française et européenne : contrôler les frontières nationales et mettre en place une frontière aux portes de l’Europe en permettant à Frontex de renvoyer les migrants illégaux."
+        },
+        {
+          "url": "https://rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+          "title": "Élections européennes du 9 juin 2024 : notre projet pour une Europe des nations",
+          "publisher": "Rassemblement National",
+          "date": "2024-05",
+          "kind": "programme",
+          "quote": "Le Rassemblement National s’oppose au Pacte des migrations qui organise la submersion du continent"
+        }
+      ]
+    }
+  },
+  "unsourced": [
+    "question-2027-ae-02",
+    "question-2027-ae-06",
+    "question-2027-ae-08",
+    "question-2027-ae-09",
+    "question-2027-ae-14",
+    "question-2027-corr-02",
+    "question-2027-corr-04",
+    "question-2027-cult-03",
+    "question-2027-cult-04",
+    "question-2027-cult-06",
+    "question-2027-immi-10",
+    "question-2027-dep-01",
+    "question-2027-dep-06",
+    "question-2027-fin-03",
+    "question-2027-fin-04",
+    "question-2027-fin-06",
+    "question-2027-gouv-01",
+    "question-2027-ia-03",
+    "question-2027-ia-01",
+    "question-2027-ia-02",
+    "question-2027-ia-05",
+    "question-2027-ia-06",
+    "question-2027-ia-07",
+    "question-2027-ia-08",
+    "question-2027-ia-09b",
+    "question-2027-ia-11",
+    "question-2027-ia-12",
+    "question-2027-ia-13",
+    "question-2027-ia-14",
+    "question-2027-ia-15",
+    "question-2027-ia-16",
+    "question-2027-ia-17",
+    "question-2027-ia-18",
+    "question-2027-ia-19",
+    "question-2027-log-14",
+    "question-2027-pol-01",
+    "question-2027-pol-06",
+    "question-2027-pol-14",
+    "question-2027-pol-18",
+    "question-2027-pol-15",
+    "question-2027-pol-16",
+    "question-2027-fisc-11",
+    "question-2027-fisc-12",
+    "question-2027-pa-01",
+    "question-2027-edu-06",
+    "question-2027-san-04",
+    "question-2027-san-05",
+    "question-2027-san-09",
+    "question-2027-san-06",
+    "question-2027-san-08",
+    "question-2027-soc-01",
+    "question-2027-soc-10b",
+    "question-2027-trav-10",
+    "question-2027-trav-04",
+    "question-2027-trav-06b",
+    "question-2027-trav-14",
+    "question-2027-ue-04"
+  ]
+}

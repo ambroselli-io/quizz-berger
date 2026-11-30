@@ -12,22 +12,36 @@ import {
 } from '@app/utils/seo';
 import { quizzQuestionsCount } from '@app/utils/quizz';
 import Footer from '@app/components/Footer';
+import { getRouteApi } from '@tanstack/react-router';
+import { SOURCE_KIND_LABEL } from '@app/utils/candidate-sources';
+import { formatEventDate } from '@app/utils/candidacies';
+
+const routeApi = getRouteApi('/question-politique/$questionSlug');
 
 export default function QuestionPolitiquePage() {
   const { questionSlug } = useParams<{ questionSlug: string }>();
   const question = useMemo(() => getQuestionBySlug(questionSlug || ''), [questionSlug]);
+  const { sources } = routeApi.useLoaderData();
 
   if (!question) return null; // loader throws notFound() for unknown slugs
 
   const themeSlug = themeSlugMap.find((t) => t.themeId === question.themeId)?.slug;
 
   const candidateAnswers = useMemo(() => {
-    return candidateSlugMap.map((candidate) => ({
-      ...candidate,
-      answerText: getCandidateAnswerForQuestion(candidate.answers, question.questionId, question.answers),
-      answerIndex: candidate.answers.find((a) => a.questionId === question.questionId)?.answerIndex ?? -1,
-    }));
-  }, [question]);
+    return candidateSlugMap.map((candidate) => {
+      const answerIndex = candidate.answers.find((a) => a.questionId === question.questionId)?.answerIndex ?? -1;
+      const position = sources[candidate.slug];
+      return {
+        ...candidate,
+        answerText: getCandidateAnswerForQuestion(candidate.answers, question.questionId, question.answers),
+        answerIndex,
+        // A source backing another answer than the quiz gives is not shown under it.
+        sources: position && position.answerIndex === answerIndex ? position.sources : [],
+      };
+    });
+  }, [question, sources]);
+
+  const sourcedCount = candidateAnswers.filter((c) => c.sources.length > 0).length;
 
   // Group candidates by answer
   const candidatesByAnswer = useMemo(() => {
@@ -163,24 +177,53 @@ export default function QuestionPolitiquePage() {
             <h2 className="mb-6 font-[Merriweather] text-xl font-bold text-quizz-dark">
               Les {candidatesCount} candidats répondent
             </h2>
+            {sourcedCount > 0 && (
+              <p className="-mt-3 mb-6 text-sm text-gray-600">
+                {sourcedCount} positions s'appuient sur une source publique et datée (programme, vote,
+                interview), citée mot pour mot. Les autres sont notre lecture de leurs prises de position.
+              </p>
+            )}
             <div className="grid gap-4 lg:grid-cols-2">
               {candidateAnswers
                 .filter((c) => c.answerText)
+                .sort((a, b) => Number(b.sources.length > 0) - Number(a.sources.length > 0))
                 .map((c) => (
-                  <Link
+                  <div
                     key={c.id}
-                    to={`/candidat/${c.slug}`}
-                    className="flex items-start gap-3 rounded-lg border border-gray-200 bg-white p-4 no-underline hover:shadow-sm"
+                    className="flex items-start gap-3 rounded-lg border border-gray-200 bg-white p-4 hover:shadow-sm"
                   >
                     <span
                       className="mt-1 inline-block h-3 w-3 shrink-0 rounded-full"
                       style={{ backgroundColor: c.color }}
                     />
-                    <div>
-                      <p className="font-semibold text-quizz-dark">{c.pseudo}</p>
-                      <p className="mt-1 text-sm italic text-gray-600">« {c.answerText} »</p>
+                    <div className="min-w-0">
+                      <Link to={`/candidat/${c.slug}`} className="no-underline">
+                        <p className="font-semibold text-quizz-dark hover:underline">{c.pseudo}</p>
+                        <p className="mt-1 text-sm italic text-gray-600">→ {c.answerText}</p>
+                      </Link>
+                      {c.sources.map((source) => (
+                        <blockquote
+                          key={source.url}
+                          className="mt-2 border-l-2 border-gray-200 pl-3 text-xs text-gray-600"
+                        >
+                          <p>« {source.quote} »</p>
+                          <footer className="mt-1 text-gray-500">
+                            {SOURCE_KIND_LABEL[source.kind]} ·{' '}
+                            <a
+                              href={source.url}
+                              target="_blank"
+                              rel="noopener noreferrer nofollow"
+                              className="break-words underline hover:text-blue-700"
+                              title={source.title}
+                            >
+                              {source.publisher}
+                            </a>
+                            , {source.date.length === 4 ? source.date : formatEventDate(source.date)}
+                          </footer>
+                        </blockquote>
+                      ))}
                     </div>
-                  </Link>
+                  </div>
                 ))}
             </div>
           </div>

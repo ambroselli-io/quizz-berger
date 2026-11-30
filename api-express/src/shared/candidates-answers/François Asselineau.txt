@@ -66,7 +66,7 @@ question-2027-agri-04: La France devrait-elle viser l'indépendance alimentaire 
 [3] C'est aussi stratégique que la défense nationale : la France doit pouvoir nourrir sa population sans dépendre de personne
 
 question-2027-agri-05: Quel rapport devrions-nous avoir avec l'élevage et la consommation de viande ?
-[3] Maintenir le cadre actuel
+[1] Interdire l'élevage intensif (mais accepter les autres formes)
 
 
 Climat, Énergie et Écologie:
@@ -182,7 +182,7 @@ question-2027-dep-01: Que pensez-vous de la Sécurité Sociale et de son finance
 [1] Il faut augmenter les remboursements, trop de gens renoncent à se soigner
 
 question-2027-dep-02: Que penser des frais de fonctionnement de l'État (voitures officielles, frais de représentation, train de vie des ministères) ?
-[2] Le niveau actuel est acceptable, il faut juste de la transparence
+[1] Il faut supprimer les dépenses somptuaires et garder le strict nécessaire
 
 question-2027-dep-03: Quelle place l'État doit-il occuper dans l'économie ?
 [3] L'État doit reprendre la main sur quelques secteurs stratégiques (énergie, autoroutes), quitte à renationaliser
@@ -222,7 +222,7 @@ question-2027-eco-04: Quel rôle l'État doit-il jouer dans la politique industr
 [1] L'État doit investir, être actionnaire et piloter les industries stratégiques
 
 question-2027-eco-05: La France est-elle un pays économiquement attractif ?
-[1] Pas assez : elle perd du terrain dans certains secteurs
+[0] Non : les entreprises et les talents partent à l'étranger
 
 question-2027-eco-07: Que pensez-vous de la dépendance de la France aux chaînes d'approvisionnement mondiales ?
 [3] Rapatrier toutes les productions essentielles en France ou en Europe
@@ -244,7 +244,7 @@ question-2027-fin-04: Que pensez-vous des sommets type Davos et des grands rende
 [0] Des lieux où une élite décide à la place des peuples
 
 question-2027-fin-05: Que pensez-vous des droits de succession (héritage) ?
-[2] Le système actuel est un bon compromis, il n'y a pas besoin de le changer
+[1] Il faut les alléger, surtout pour les patrimoines modestes et moyens
 
 question-2027-fin-06: Une entreprise qui entre en bourse lève des fonds en vendant des actions. Ensuite, ces actions s'échangent entre investisseurs : l'entreprise ne reçoit rien de plus, mais chacun peut revendre quand il veut. Que pensez-vous de la bourse ?
 [2] Elle est utile, à condition d'être bien surveillée
@@ -260,7 +260,7 @@ question-2027-gouv-02b: Que pensez-vous de la dissolution de l'Assemblée nation
 [2] Une décision compréhensible, même si elle a mal tourné
 
 question-2027-gouv-03: Faudrait-il passer à la proportionnelle pour les élections législatives ?
-[0] Oui, la proportionnelle intégrale : chaque voix doit compter, c'est ça la vraie démocratie
+[1] Oui, au moins une dose de proportionnelle pour que les petits partis soient représentés
 
 question-2027-gouv-04: Que pensez-vous du référendum et de la démocratie directe ?
 [0] Il faut un référendum d'initiative citoyenne (RIC) sur tous les sujets, y compris pour révoquer un élu
@@ -272,7 +272,7 @@ question-2027-gouv-06: L'État est-il trop autoritaire ou pas assez ?
 [3] L'État n'est pas assez ferme, il faut plus d'autorité pour que les lois soient respectées
 
 question-2027-gouv-07b: Faut-il réduire le nombre de parlementaires (députés et sénateurs) ?
-[0] Oui, fortement : diviser leur nombre par deux environ
+[1] Oui, d'environ un quart, comme le prévoyait la réforme de 2019
 
 question-2027-gouv-08: La démocratie française respecte-t-elle la volonté des électeurs ?
 [0] Non : les citoyens n'ont plus de vrai poids sur les décisions, et avec l'abstention, les élus ne représentent souvent qu'une minorité des inscrits
@@ -361,7 +361,7 @@ question-2027-log-13: Que faire de l'interdiction de louer les passoires thermiq
 [0] La supprimer
 
 question-2027-log-09: Quelle place pour le logement social (HLM) ?
-[2] Stable : il faut garder à peu près la part actuelle et les quotas de la loi SRU
+[3] Renforcée : il faut construire massivement des logements sociaux et relever les quotas SRU
 
 question-2027-log-07: Que pensez-vous du niveau actuel des prix du logement ?
 [3] Les prix sont déconnectés des revenus, c'est devenu invivable pour beaucoup
@@ -392,7 +392,7 @@ question-2027-num-02: Que faire face aux réseaux sociaux et aux écrans chez le
 [1] Imposer des règles fortes aux plateformes pour protéger les mineurs, sans interdiction générale
 
 question-2027-num-03: Que pensez-vous de la surveillance numérique (caméras, reconnaissance faciale, fichage) ?
-[1] Des outils nécessaires pour la sécurité, à condition de les encadrer
+[3] Interdire la reconnaissance faciale et la surveillance de masse
 
 question-2027-num-04: La France et l'Europe devraient-elles avoir leur propre souveraineté numérique ?
 [3] Imposer que nos données restent chez nous, et réserver les marchés publics à des acteurs français ou européens
@@ -414,7 +414,7 @@ question-2027-pol-03: Que pensez-vous de la justice en France ?
 [0] Trop laxiste, il faut la durcir
 
 question-2027-pol-04: Quelle doctrine pénale faut-il privilégier ?
-[0] Tout-répressif : peines plus lourdes, plus de places de prison
+[1] Plutôt répressif, avec quelques alternatives ciblées
 
 question-2027-pol-05: Comment lutter contre le terrorisme ?
 [1] Approche sécuritaire (renseignement, police, peines lourdes)
@@ -469,16 +469,16 @@ question-2027-fisc-02: Que pensez-vous des impôts sur la classe moyenne ?
 [1] Il faut les diminuer un peu pour redonner du pouvoir d'achat
 
 question-2027-fisc-03: Que pensez-vous des impôts sur les plus modestes ?
-[1] Il faut les diminuer fortement
+[3] Tout le monde doit payer des impôts, même symboliquement : c'est le prix de la citoyenneté
 
 question-2027-fisc-04: Que pensez-vous de l'évasion fiscale des multinationales ?
-[1] Il faut sanctionner durement les entreprises qui trichent, avec de grosses amendes
+[0] Il faut bloquer la circulation des capitaux et empêcher l'évasion par tous les moyens
 
 question-2027-fisc-05: Faut-il rétablir l'ISF (Impôt de Solidarité sur la Fortune) ?
 [1] Oui, il faut rétablir l'ISF tel qu'il existait avant 2018
 
 question-2027-fisc-06: Que pensez-vous d'une taxe sur les transactions financières ?
-[1] Élargir un peu la taxe actuelle, limitée aux achats d'actions des grandes entreprises françaises
+[0] Taxer fortement toutes les transactions financières, y compris les produits dérivés et le trading à haute fréquence
 
 question-2027-fisc-10: Que faire des taxes sur ce qui pollue (carburants, plastique, pesticides, billets d'avion...) ?
 [1] Il faut les baisser, elles pèsent trop sur le budget des gens
@@ -528,7 +528,7 @@ question-2027-edu-02: L'école permet-elle vraiment de s'élever socialement ?
 [1] L'école aide un peu, mais les inégalités de départ pèsent encore trop lourd
 
 question-2027-edu-03: Quelle place pour les écrans et l'IA à l'école ?
-[2] Usage modéré, le numérique est un outil parmi d'autres
+[3] Limiter drastiquement les écrans à l'école
 
 question-2027-edu-04: Que pensez-vous du financement de la recherche publique ?
 [3] La France sous-investit gravement dans sa recherche, il faut rattraper le retard massivement
@@ -571,10 +571,10 @@ question-2027-san-06: La santé mentale des jeunes est-elle un sujet prioritaire
 [1] C'est un vrai problème, qui mérite plus d'attention et de moyens qu'aujourd'hui
 
 question-2027-san-07b: Jusqu'où l'État doit-il aller pour éviter qu'on tombe malade ?
-[1] Payer, sans plus : rembourser les vaccins et les dépistages, sans campagne ni incitation
+[2] En plus, les promouvoir activement : campagnes de vaccination et de dépistage, bilans de santé, médecine scolaire et médecine du travail
 
 question-2027-san-08: La France est l'un des plus gros consommateurs de médicaments en Europe. Qu'en pensez-vous ?
-[1] On prescrit sans doute un peu trop, mais c'est aux médecins de réguler leurs pratiques
+[4] Il faut un pôle public du médicament pour sortir la santé de la logique de marché
 
 
 Société:
@@ -587,7 +587,7 @@ question-2027-soc-02: Que pensez-vous des droits des personnes LGBT+ ?
 [2] Le cadre légal actuel (mariage pour tous, PMA) est suffisant
 
 question-2027-soc-03: Quelle place pour la religion dans notre société ?
-[2] Chaque religion doit rester à sa place, l'État est laïc et traite toutes les croyances de la même façon
+[1] La France est laïque mais nos valeurs sont judéo-chrétiennes, il faut les protéger
 
 question-2027-soc-04: Que pensez-vous de la PMA (procréation médicalement assistée) ?
 [2] La loi actuelle me convient : PMA ouverte à toutes les femmes, en couple ou seules, et remboursée
@@ -636,7 +636,7 @@ question-2027-trav-02: Quel devrait être le temps de travail légal en France ?
 [1] Maintenir les 35 heures actuelles
 
 question-2027-trav-09: Que pensez-vous de l'assurance chômage ?
-[1] Il faut revenir sur les réformes récentes et rétablir les droits d'avant
+[3] Il faut la durcir : durée plus courte ou allocation dégressive, pour inciter au retour à l'emploi
 
 question-2027-trav-10: Le travail est-il un droit que l'État doit garantir à chacun ?
 [1] Oui : le chômage est d'abord la responsabilité de l'État, et il doit tout faire pour le supprimer
@@ -651,7 +651,7 @@ question-2027-trav-04: Que pensez-vous du RSA conditionné à des heures d'activ
 [1] Le RSA doit rester un droit, sans contrepartie d'activité
 
 question-2027-trav-05: Que pensez-vous du SMIC et des bas salaires ?
-[1] Augmentation régulière, indexée sur l'inflation
+[0] Augmentation massive du SMIC (cible 2000 € net)
 
 question-2027-trav-06b: Quel est votre avis sur le télétravail ?
 [1] Le laisser à la négociation entre employeur et salarié, comme aujourd'hui

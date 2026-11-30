@@ -8,20 +8,25 @@ import {
   getComparisonPairsForCandidate,
   hotTopicQuestions,
   getQuestionSlugById,
-  candidatesCount,
 } from '@app/utils/seo';
 import { quizzQuestionsCount } from '@app/utils/quizz';
 import { getCandidateProximityRanking } from '@app/utils/proximity';
 import { getPartyForCandidate } from '@app/utils/parties';
-import { getCandidacyBySlug, formatEventDate } from '@app/utils/candidacies';
+import { getCandidacyBySlug, getCandidacyStatus, formatEventDate } from '@app/utils/candidacies';
 import CandidacyTag, { STATUS_TAG } from '@app/components/CandidacyTag';
 import { getPollingForCandidate, formatMonthLong, formatPercent, sondagesData } from '@app/utils/sondages';
 import { articles } from '@app/content/articles';
 import Footer from '@app/components/Footer';
+import { getRouteApi } from '@tanstack/react-router';
+import { getSourcesForAnswer, SOURCE_KIND_LABEL } from '@app/utils/candidate-sources';
+import { openDataDatasets } from '@app/content/open-data';
+
+const routeApi = getRouteApi('/candidat/$candidateSlug');
 
 export default function CandidatePage() {
   const { candidateSlug } = useParams<{ candidateSlug: string }>();
   const candidate = useMemo(() => getCandidateBySlug(candidateSlug || ''), [candidateSlug]);
+  const { sources } = routeApi.useLoaderData();
 
   if (!candidate) return null; // loader throws notFound() for unknown slugs
 
@@ -31,10 +36,17 @@ export default function CandidatePage() {
         questionFr: q.fr,
         questionSlug: getQuestionSlugById(q._id),
         answer: getCandidateAnswerForQuestion(candidate.answers, q._id, q.answers),
+        sources: getSourcesForAnswer(
+          sources,
+          q._id,
+          candidate.answers.find((a) => a.questionId === q._id)?.answerIndex,
+        ),
       }));
-      return { ...theme, positions };
+      return { ...theme, positions, sourcedCount: positions.filter((p) => p.sources.length > 0).length };
     });
-  }, [candidate]);
+  }, [candidate, sources]);
+
+  const sourcedCount = positionsByTheme.reduce((sum, theme) => sum + theme.sourcedCount, 0);
 
   const otherCandidates = candidateSlugMap.filter((c) => c.slug !== candidateSlug).slice(0, 6);
 
@@ -43,8 +55,9 @@ export default function CandidatePage() {
     [candidate.slug],
   );
 
+  // Only people who declared: comparing to someone out of the race or not yet in it says little.
   const proximityRanking = useMemo(
-    () => getCandidateProximityRanking(candidate.slug),
+    () => getCandidateProximityRanking(candidate.slug).filter((other) => getCandidacyStatus(other.slug) === 'declared'),
     [candidate.slug],
   );
   const closestCandidates = proximityRanking.slice(0, 5);
@@ -121,7 +134,7 @@ export default function CandidatePage() {
               </h2>
               <p className="mb-6 text-sm text-gray-600">
                 Nous avons comparé les réponses de {candidate.pseudo} à celles des{' '}
-                {candidatesCount - 1} autres candidats, sur les {closestCandidates[0].comparedQuestions}{' '}
+                {proximityRanking.length} autres candidats déclarés, sur les {closestCandidates[0].comparedQuestions}{' '}
                 questions du quiz. Voici les plus proches.
               </p>
               <ol className="space-y-3">
@@ -240,6 +253,22 @@ export default function CandidatePage() {
             de la présidentielle 2027 : économie, santé, immigration, écologie, sécurité, Europe.
             Cliquez sur un thème pour ouvrir le détail.
           </p>
+          {sourcedCount > 0 && (
+            <p className="-mt-4 mb-8 text-sm text-gray-600">
+              {sourcedCount} positions sur {quizzQuestionsCount} s'appuient sur une source publique et datée :
+              programme, vote, interview ou déclaration, citée mot pour mot. Les autres sont notre lecture
+              de ses prises de position. Toutes les positions et leurs sources sont en{' '}
+              <a
+                href={openDataDatasets.positions.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-blue-700"
+              >
+                données ouvertes sur data.gouv.fr
+              </a>
+              .
+            </p>
+          )}
           <div className="space-y-8">
             {positionsByTheme.map((theme, themeIdx) => (
               <details
@@ -248,9 +277,16 @@ export default function CandidatePage() {
                 className="group rounded-lg border border-gray-200"
               >
                 <summary className="flex cursor-pointer items-center justify-between p-5 font-semibold text-quizz-dark">
-                  <Link to={`/theme/${theme.slug}`} className="text-quizz-dark no-underline hover:underline" onClick={(e) => e.stopPropagation()}>
-                    {theme.fr}
-                  </Link>
+                  <span>
+                    <Link to={`/theme/${theme.slug}`} className="text-quizz-dark no-underline hover:underline" onClick={(e) => e.stopPropagation()}>
+                      {theme.fr}
+                    </Link>
+                    {theme.sourcedCount > 0 && (
+                      <span className="ml-2 text-xs font-normal text-gray-500">
+                        {theme.sourcedCount}/{theme.positions.length} sourcées
+                      </span>
+                    )}
+                  </span>
                   <span className="text-sm text-gray-400 group-open:rotate-180 transition-transform">▼</span>
                 </summary>
                 <div className="border-t border-gray-100 p-5">
@@ -270,6 +306,27 @@ export default function CandidatePage() {
                         <p className="text-sm italic" style={{ color: candidate.color }}>
                           {pos.answer ? `→ ${pos.answer}` : '— Pas de position renseignée'}
                         </p>
+                        {pos.sources.map((source) => (
+                          <blockquote
+                            key={source.url}
+                            className="mt-2 border-l-2 border-gray-200 pl-3 text-xs text-gray-600"
+                          >
+                            <p>« {source.quote} »</p>
+                            <footer className="mt-1 text-gray-500">
+                              {SOURCE_KIND_LABEL[source.kind]} ·{' '}
+                              <a
+                                href={source.url}
+                                target="_blank"
+                                rel="noopener noreferrer nofollow"
+                                className="underline hover:text-blue-700"
+                                title={source.title}
+                              >
+                                {source.publisher}
+                              </a>
+                              , {source.date.length === 4 ? source.date : formatEventDate(source.date)}
+                            </footer>
+                          </blockquote>
+                        ))}
                       </li>
                     ))}
                   </ul>

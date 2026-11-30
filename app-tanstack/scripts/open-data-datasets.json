@@ -1,0 +1,45 @@
+{
+  "datasets": {
+    "positions-candidats": {
+      "id": "6b0da934f130c9820df990c1",
+      "resources": {
+        "positions.csv": "5a5d93ed-c74b-46cd-91c6-436392f326c4",
+        "sources.csv": "1f05ef39-342d-4f6e-a8d9-ddc28c744e40",
+        "questions.csv": "e0aa41c9-8730-46b2-abb3-b32f7201abf1",
+        "positions.json": "17e16faa-3f4c-42db-a5d6-a51412691a2d"
+      }
+    },
+    "candidatures": {
+      "id": "6b0da95d03059e7e13c1d7cf",
+      "resources": {
+        "candidatures.csv": "d459a113-8cb7-46f1-882d-13c0bd097f06",
+        "evenements.csv": "0a2db114-1c0e-4af2-b2de-970a2c6f7386"
+      }
+    },
+    "proximite-candidats": {
+      "id": "6b0da95e3ff32a72e3aa3108",
+      "resources": {
+        "proximite.csv": "29bf6468-b593-4293-bc59-dcde88a3f3ec",
+        "proximite-par-theme.csv": "e1b0c5eb-e10e-452d-92e5-1909972b87b2"
+      }
+    },
+    "sondages": {
+      "id": "6b0da970e2755dc549122850",
+      "resources": {
+        "moyenne-sondages.csv": "3a2fcba6-f312-4cc0-adad-e66540790d44",
+        "moyennes-mensuelles.csv": "9cb6fd94-e62a-4ec5-824c-e5ec41fe3757",
+        "derniers-sondages.csv": "5a376902-74a5-4707-9907-922aae44c8e6",
+        "second-tour.csv": "fed3f546-fd57-4aac-8ceb-d9b7917677c6"
+      }
+    },
+    "quiz-questions": {
+      "id": "6b0da982e56a36b810ecf541",
+      "resources": {
+        "questions.csv": "f87a409c-fd80-4e47-86f8-b4c5b96180b0",
+        "matrice-scores.csv": "28391f54-270e-446c-a32b-96b7c80985d8",
+        "quiz-2027.json": "eb48ed6f-b0cd-4ffc-a690-1b470fdc3b59"
+      }
+    }
+  },
+  "organization": "6b0da920b51b3b99278a5ad8"
+}

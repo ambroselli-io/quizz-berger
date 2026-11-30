@@ -17,7 +17,7 @@ question-2027-ae-04: Comment voyez-vous l'avenir de la construction européenne 
 [3] Renégocier les traités pour que la France récupère une partie de sa souveraineté
 
 question-2027-ae-05: Que pensez-vous d'une armée européenne commune ?
-[0] Chaque pays doit garder son armée indépendante, point final
+[1] On peut coopérer sur certaines missions, mais chacun garde le commandement de ses troupes
 
 question-2027-ae-06: Face à la montée en puissance de la Chine, que doit faire la France ?
 [1] Réduire fortement notre dépendance économique à la Chine
@@ -29,7 +29,7 @@ question-2027-ae-08: Dans le conflit Israël / Palestine, où vous situez-vous ?
 [4] Soutien sans réserve à la cause palestinienne : ce qui se passe à Gaza est un crime de guerre
 
 question-2027-ae-09: Que devrait faire la France face au conflit Israël / Palestine ?
-[4] Rompre toute relation avec Israël tant que la politique actuelle continue
+[3] Faire pression sur Israël (sanctions, embargo militaire, résolutions ONU)
 
 question-2027-ae-10b: La France a-t-elle bien fait de reconnaître l'État de Palestine ?
 [0] Oui, c'est un droit du peuple palestinien, elle aurait dû le faire plus tôt
@@ -82,7 +82,7 @@ question-2027-climat-03: Que pensez-vous des énergies renouvelables (éoliennes
 [4] Il faut viser le 100% renouvelable le plus vite possible
 
 question-2027-climat-04: Que pensez-vous de la voiture individuelle ?
-[0] Sortir de la voiture individuelle autant que possible, au profit des transports en commun et des mobilités douces
+[2] Réduire la voiture en ville, la garder là où il n'y a pas d'alternative
 
 question-2027-climat-05: Qui devrait faire le plus d'efforts pour le climat ?
 [0] Pas les citoyens : c'est à l'État d'imposer des règles et aux grands pollueurs de payer
@@ -104,7 +104,7 @@ question-2027-corr-01: Que pensez-vous du recours aux cabinets de conseil privé
 [3] Il faut l'interdire : l'État ne doit plus faire appel à des cabinets de conseil privés
 
 question-2027-corr-02: Que pensez-vous du lobbying auprès des élus et des institutions ?
-[0] Il faut interdire le lobbying auprès des élus et des institutions
+[1] Il faut encadrer bien plus strictement le lobbying et rendre publiques toutes les rencontres entre lobbies et élus
 
 question-2027-corr-03: Que pensez-vous des allers-retours entre la politique et le secteur privé (les « portes tournantes ») ?
 [0] Il faut interdire aux anciens ministres et hauts fonctionnaires de rejoindre le privé dans leur secteur pendant au moins 10 ans
@@ -113,7 +113,7 @@ question-2027-corr-04: Pensez-vous que le système politique français est globa
 [0] Non : la corruption et les conflits d'intérêts sont généralisés
 
 question-2027-corr-05: Comment devrait-on financer les campagnes électorales ?
-[0] Uniquement par de l'argent public, à parts égales pour tous les candidats : c'est le seul moyen d'avoir une vraie démocratie
+[1] Principalement par de l'argent public, avec un plafond très bas pour les dons privés
 
 question-2027-corr-06: Un élu condamné pour atteinte à la probité (détournement de fonds, corruption...) doit-il être immédiatement inéligible ?
 [3] Non : ce n'est pas aux juges d'écarter un élu, seuls les électeurs doivent en décider
@@ -129,7 +129,7 @@ question-2027-cult-02: Que pensez-vous du budget pour la préservation du patrim
 [3] Il faut l'augmenter un peu, notre patrimoine se dégrade
 
 question-2027-cult-03: Que pensez-vous du pass Culture ?
-[4] C'est génial, il faut l'augmenter : la culture doit être accessible à tous
+[0] Il faut le supprimer, c'est du gaspillage d'argent public
 
 question-2027-cult-04: Y a-t-il des inégalités d'accès à la culture en France ?
 [4] Oui, énormément : la culture reste un truc de privilégiés, de Parisiens et de CSP+
@@ -154,10 +154,10 @@ question-2027-immi-03b: Que pensez-vous de la politique migratoire européenne (
 [4] Ouvrir largement les frontières extérieures de l'Europe
 
 question-2027-immi-04: Que pensez-vous du droit de vote des étrangers résidant en France ?
-[3] Ouvrir toutes les élections aux résidents de longue durée
+[2] Ouvrir le vote aux municipales à tous les étrangers résidents, après un certain temps de résidence
 
 question-2027-immi-05: Faut-il régulariser les personnes étrangères en situation irrégulière ?
-[0] Oui, massivement, sans condition particulière
+[1] Oui, pour celles qui travaillent et sont installées depuis longtemps
 
 question-2027-immi-07: Que pensez-vous de l'immigration et de la mixité culturelle ?
 [4] La diversité culturelle est une richesse qui nous rend plus forts
@@ -191,7 +191,7 @@ question-2027-dep-04: La dette publique française dépasse les 110% du PIB. Qu'
 [4] Une partie de la dette devrait être annulée ou restructurée
 
 question-2027-dep-05: La France devrait-elle viser un budget à l'équilibre ?
-[0] Il faut dépenser selon les besoins, l'équilibre budgétaire est une obsession inutile
+[1] On peut être en déficit tant que c'est raisonnable et que ça finance des investissements utiles
 
 question-2027-dep-06: Que devrait faire l'État avec ses dépenses d'investissement (infrastructures, transition écologique, recherche, numérique) ?
 [4] Il faut un plan d'investissement massif : climat, transports, énergie, on a une génération de retard
@@ -288,13 +288,13 @@ question-2027-ia-03: Dans combien de temps pensez-vous que le travail humain aur
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-01: Quand l'IA sera-t-elle plus intelligente que n'importe quel humain, dans tous les domaines ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[4] Jamais
 
 question-2027-ia-02: Jusqu'où autoriser les implants cérébraux ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Seulement pour soigner
 
 question-2027-ia-04: Faut-il freiner ou accélérer le remplacement des salariés par l'IA et les robots ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Le freiner un peu
 
 question-2027-ia-05: Une société où l'on travaillerait beaucoup moins, ça vous fait envie ?
 [0] Oui, vivement
@@ -312,7 +312,7 @@ question-2027-ia-09b: Quel sera l'effet de l'IA sur la croissance française ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-10: Combien d'argent public faut-il mettre dans l'IA et la robotique françaises ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[3] Plus
 
 question-2027-ia-11: Combien de data centers pour l'IA faut-il en France ?
 [2] Pas plus qu'aujourd'hui
@@ -324,19 +324,19 @@ question-2027-ia-13: Quelle part de l'État au capital des entreprises qui crée
 [1] Minoritaire
 
 question-2027-ia-14: Si une IA obtient de meilleurs résultats qu'un médecin, qui doit décider du soin ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Le médecin, assisté par l'IA
 
 question-2027-ia-15: Qui doit rendre les décisions de justice ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-16: Qui doit prendre les décisions de l'administration (aides sociales, contrôles fiscaux) ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[3] L'agent seul
 
 question-2027-ia-17: Une arme peut-elle décider seule de tirer ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-18: Que faut-il autoriser pour les deepfakes (fausses vidéos de personnes réelles) ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Seulement avec l'accord de la personne
 
 question-2027-ia-19: Les IA peuvent-elles s'entraîner sur les livres, les musiques et les articles existants ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -373,10 +373,10 @@ question-2027-log-10: Faut-il assouplir les règles pour construire plus de loge
 [3] Non : les règles actuelles protègent les sols et la qualité des logements, il faut les garder
 
 question-2027-log-11: Que faire des aides personnelles au logement (APL) ?
-[4] Les augmenter fortement, pour que personne ne consacre plus d'un quart de ses revenus à se loger
+[3] Les revaloriser
 
 question-2027-log-12: Faut-il aider davantage l'achat d'un premier logement (prêt à taux zéro, frais de notaire) ?
-[2] Les garder telles quelles
+[3] Les élargir (prêt à taux zéro pour plus de ménages, dans le neuf comme dans l'ancien)
 
 question-2027-log-14: Faut-il accorder des avantages fiscaux aux particuliers qui achètent un logement pour le louer (comme l'ancien dispositif Pinel) ?
 [0] Non : supprimer ces avantages, ils coûtent cher à l'État et font surtout monter les prix
@@ -414,13 +414,13 @@ question-2027-pol-03: Que pensez-vous de la justice en France ?
 [3] Trop sévère avec les petits délits, trop laxiste avec les puissants
 
 question-2027-pol-04: Quelle doctrine pénale faut-il privilégier ?
-[4] Tout miser sur la prévention et la réinsertion, la prison est inefficace
+[3] Plutôt favoriser la réinsertion et les peines alternatives
 
 question-2027-pol-05: Comment lutter contre le terrorisme ?
-[3] Approche sociale (s'attaquer aux causes : pauvreté, exclusion, éducation)
+[2] Équilibre entre répression et prévention
 
 question-2027-pol-06: Que pensez-vous de la formation des policiers ?
-[0] Ils sont très mal formés, ça explique beaucoup de bavures
+[1] La formation est insuffisante, il faut la rallonger et l'améliorer
 
 question-2027-pol-07: Que pensez-vous du cannabis et de sa légalisation ?
 [3] Légaliser et encadrer la vente
@@ -441,10 +441,10 @@ question-2027-pol-12: Que pensez-vous de la violence de certains manifestants ?
 [1] Elle n'est pas souhaitable, mais elle se comprend : elle naît de revendications ignorées et d'un maintien de l'ordre qui fait monter la tension
 
 question-2027-pol-13: Une fois des violences ou des dégradations commises en manifestation, quelle réponse de la justice ?
-[1] Poursuivre les auteurs au cas par cas, avec les lois actuelles
+[0] Amnistier les faits commis lors des mouvements sociaux, hors violences contre les personnes
 
 question-2027-pol-14: Quelles armes la police doit-elle pouvoir utiliser en manifestation ?
-[0] Aucune : retirer LBD, grenades, gaz lacrymogène et canons à eau
+[1] Interdire le LBD et les grenades, garder le gaz lacrymogène et les canons à eau
 
 question-2027-pol-19: En manifestation, à partir de quand la police peut-elle faire usage de la force ?
 [0] Seulement pour protéger des personnes d'une agression physique en cours
@@ -487,13 +487,13 @@ question-2027-fisc-11: Faut-il baisser la TVA sur ce qui est bon pour l'environn
 [2] Oui, une TVA réduite sur tous les produits et services écologiques
 
 question-2027-fisc-12: Faut-il une taxe spéciale sur les consommations de luxe très polluantes (jets privés, yachts...) ?
-[4] Il faut les interdire
+[3] Oui, une taxe très lourde, pour les rendre presque inaccessibles
 
 question-2027-fisc-08: Que pensez-vous de la fiscalité des entreprises ?
 [0] Il faut augmenter les impôts sur les grandes entreprises pour financer les services publics
 
 question-2027-fisc-09: Faut-il taxer les superprofits des grandes entreprises ?
-[3] Oui, et lourdement : au-delà d'un certain niveau, l'essentiel des profits exceptionnels doit revenir à l'État
+[2] Oui, avec une taxe permanente sur les profits exceptionnels de toutes les grandes entreprises
 
 
 Pouvoir d'achat et vie quotidienne:
@@ -528,7 +528,7 @@ question-2027-edu-02: L'école permet-elle vraiment de s'élever socialement ?
 [0] L'école reproduit les inégalités : il faut la réformer en profondeur pour la rendre vraiment égalitaire
 
 question-2027-edu-03: Quelle place pour les écrans et l'IA à l'école ?
-[3] Limiter drastiquement les écrans à l'école
+[2] Usage modéré, le numérique est un outil parmi d'autres
 
 question-2027-edu-04: Que pensez-vous du financement de la recherche publique ?
 [3] La France sous-investit gravement dans sa recherche, il faut rattraper le retard massivement
@@ -587,7 +587,7 @@ question-2027-soc-02: Que pensez-vous des droits des personnes LGBT+ ?
 [4] Aller plus loin (droits des personnes trans, lutte au quotidien)
 
 question-2027-soc-03: Quelle place pour la religion dans notre société ?
-[3] La religion est une affaire strictement privée, l'État doit imposer la sécularisation de l'espace public
+[2] Chaque religion doit rester à sa place, l'État est laïc et traite toutes les croyances de la même façon
 
 question-2027-soc-04: Que pensez-vous de la PMA (procréation médicalement assistée) ?
 [3] Il faut l'élargir encore, par exemple aux hommes trans qui peuvent porter un enfant
@@ -648,7 +648,7 @@ question-2027-trav-13: Faut-il baisser les cotisations payées par les petites e
 [2] Il faut garder le niveau actuel, avec les allègements ciblés sur les bas salaires pour favoriser l'embauche
 
 question-2027-trav-04: Que pensez-vous du RSA conditionné à des heures d'activité ?
-[0] Aller vers un revenu universel, versé à tous sans condition
+[1] Le RSA doit rester un droit, sans contrepartie d'activité
 
 question-2027-trav-05: Que pensez-vous du SMIC et des bas salaires ?
 [0] Augmentation massive du SMIC (cible 2000 € net)

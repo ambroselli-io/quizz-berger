@@ -46,8 +46,9 @@ export default function QuiSommesNous() {
             cliquant ici
           </a>
           . Chaque question propose entre 3 et 6 réponses concrètes, et non un simple pour ou contre.
-          Le score de proximité entre deux réponses est défini dans une matrice symétrique, ce qui évite
-          de favoriser un bord politique.
+          Plus votre réponse est proche de celle d'un candidat, plus il gagne de points&nbsp;: 5 pour la même
+          réponse, 0 quand elles n'ont aucun rapport. Le calcul complet est détaillé sur la page{' '}
+          <Link to="/methodologie">Méthodologie</Link>.
         </p>
 
         <h2 className="font-[Merriweather] text-2xl font-bold text-quizz-dark">Open-source et contact</h2>

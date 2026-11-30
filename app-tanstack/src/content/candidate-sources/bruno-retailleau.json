@@ -1,0 +1,1852 @@
+{
+  "candidate": "bruno-retailleau",
+  "updatedAt": "2026-11-30",
+  "positions": {
+    "question-2027-ae-02": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Il refuse la sortie de l’OTAN mais veut une architecture de sécurité européenne qui ne dépende pas de Washington, en « européanisant l’OTAN » : c’est rester dans l’OTAN en priorisant une défense européenne.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/",
+          "title": "L’unité nationale, première de nos armes",
+          "publisher": "Les Républicains",
+          "date": "2026-07-14",
+          "kind": "tribune",
+          "quote": "Pas en sortant de l’OTAN comme le proposent certains – ce serait un cadeau inespéré fait à nos adversaires stratégiques […] européanisant l’OTAN, et surtout en constituant un solide réseau d’alliances bilatérales de défense entre partenaires européens"
+        }
+      ]
+    },
+    "question-2027-ae-04": {
+      "answerIndex": 3,
+      "note": "Il veut reprendre de la souveraineté par un « bouclier constitutionnel » plutôt que par une renégociation des traités, et rejette le fédéralisme comme le Frexit : la réponse la plus proche reste la renégociation.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "Je veux remettre le droit de l’UE à sa juste place : au-dessus des lois — car, sinon, c’est un Frexit juridique, que je ne souhaite pas — mais en dessous de notre Constitution."
+        },
+        {
+          "url": "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/",
+          "title": "L’unité nationale, première de nos armes",
+          "publisher": "Les Républicains",
+          "date": "2026-07-14",
+          "kind": "tribune",
+          "quote": "La réponse passe par les Etats, qui seuls disposent du monopole de la souveraineté. C’est sous leur impulsion, et non dans des chimères fédéralistes, que peut agir une Europe forte et autonome."
+        }
+      ]
+    },
+    "question-2027-ae-05": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/03/01/la-dissuasion-nucleaire-francaise-ne-se-partage-pas/",
+          "title": "La dissuasion nucléaire française ne se partage pas",
+          "publisher": "Les Républicains",
+          "date": "2026-03-01",
+          "kind": "tribune",
+          "quote": "la défense européenne, qui repose d’abord sur des armées nationales qui coopèrent entre elles, ainsi qu’au sein de l’UE et de l’Otan"
+        }
+      ]
+    },
+    "question-2027-ae-06": {
+      "answerIndex": 1,
+      "note": "Le livret porte sur l’énergie (onduleurs, batteries) mais traduit une volonté nette de réduire la dépendance à la Chine, sans rupture politique.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+          "title": "Nos propositions pour la France. Électricité : baisser la facture des Français, c’est possible !",
+          "publisher": "Les Républicains",
+          "date": "2026-05",
+          "kind": "programme",
+          "quote": "Comme la France l’a fait pour les antennes Huawei, nous commencerons par auditer et neutraliser les risques immédiats […] calendrier de démantèlement progressif et contraint des équipements sensibles chinois."
+        }
+      ]
+    },
+    "question-2027-ae-15": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/03/01/la-dissuasion-nucleaire-francaise-ne-se-partage-pas/",
+          "title": "La dissuasion nucléaire française ne se partage pas",
+          "publisher": "Les Républicains",
+          "date": "2026-03-01",
+          "kind": "tribune",
+          "quote": "la dissuasion nucléaire française ne se partage pas, ne se concerte pas, ne s’élargit pas"
+        }
+      ]
+    },
+    "question-2027-agri-01": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+          "title": "Réarmer notre agriculture",
+          "publisher": "Les Républicains",
+          "date": "2026-03",
+          "kind": "programme",
+          "quote": "Sur les produits phytosanitaires, cela implique d’abandonner les trajectoires arbitraires, telles que l’objectif uniforme de réduction de 50 % fixé par la stratégie Ecophyto 2030 […] Nous autoriserons de nouveau l’usage de certains néonicotinoïdes, dont l’acétamipride"
+        }
+      ]
+    },
+    "question-2027-agri-02b": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+          "title": "Réarmer notre agriculture",
+          "publisher": "Les Républicains",
+          "date": "2026-03",
+          "kind": "programme",
+          "quote": "Nous reconnaîtrons explicitement les projets de stockage d’eau à usage agricole comme relevant de l’intérêt général majeur afin de sécuriser leur instruction et de limiter les contentieux."
+        },
+        {
+          "url": "https://republicains.fr/actualites/2026/08/09/face-au-rechauffement-climatique-adapter-la-france-plutot-que-punir/",
+          "title": "Face au réchauffement climatique, adapter la France plutôt que punir",
+          "publisher": "Les Républicains",
+          "date": "2026-08-09",
+          "kind": "tribune",
+          "quote": "Je propose que les retenues d’eau soient déclarées projets d’intérêt public majeur, que nous réutilisions massivement les eaux usées au lieu de les jeter à la mer"
+        }
+      ]
+    },
+    "question-2027-agri-03": {
+      "answerIndex": 1,
+      "note": "Le programme redéploie une partie des crédits PAC du bio vers l'investissement productif, sans se prononcer sur la place du bio lui-même : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+          "title": "Réarmer notre agriculture",
+          "publisher": "Les Républicains",
+          "date": "2026-03",
+          "kind": "programme",
+          "quote": "Certains dispositifs existants, y compris une partie des crédits de la PAC - par exemple ceux alloués à la filière biologique pouvant atteindre jusqu’à 700 millions d’euros à partir de 2028 - constitueront des leviers de redéploiement."
+        }
+      ]
+    },
+    "question-2027-agri-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+          "title": "Réarmer notre agriculture",
+          "publisher": "Les Républicains",
+          "date": "2026-03",
+          "kind": "programme",
+          "quote": "Dans un monde redevenu brutal, où les dépendances se paient cher, la souveraineté alimentaire est une condition vitale de l’indépendance nationale."
+        }
+      ]
+    },
+    "question-2027-agri-05": {
+      "answerIndex": 4,
+      "previousAnswerIndex": 3,
+      "note": "Le programme agricole de 2026 allège les seuils ICPE des élevages, ce qui va au-delà du maintien du cadre actuel.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+          "title": "Réarmer notre agriculture",
+          "publisher": "Les Républicains",
+          "date": "2026-03",
+          "kind": "programme",
+          "quote": "Dès le début du quinquennat, une ordonnance engagera une révision complète des seuils applicables aux élevages afin d’aligner durablement le droit français sur le socle européen et de mettre fin aux sur-transpositions."
+        }
+      ]
+    },
+    "question-2027-climat-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/08/09/face-au-rechauffement-climatique-adapter-la-france-plutot-que-punir/",
+          "title": "Face au réchauffement climatique, adapter la France plutôt que punir",
+          "publisher": "Les Républicains",
+          "date": "2026-08-09",
+          "kind": "tribune",
+          "quote": "À cette écologie de la régression, qui interdit tout et appauvrit chacun, nous devons opposer l’écologie de l’adaptation."
+        }
+      ]
+    },
+    "question-2027-climat-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+          "title": "Électricité : baisser la facture des Français, c'est possible !",
+          "publisher": "Les Républicains",
+          "date": "2026-05",
+          "kind": "programme",
+          "quote": "Si l’avancement des six premiers réacteurs s’avère satisfaisant, nous confirmerons la commande de huit EPR2 supplémentaires dès les deux premières années du mandat."
+        },
+        {
+          "url": "https://republicains.fr/actualites/2026/08/09/face-au-rechauffement-climatique-adapter-la-france-plutot-que-punir/",
+          "title": "Face au réchauffement climatique, adapter la France plutôt que punir",
+          "publisher": "Les Républicains",
+          "date": "2026-08-09",
+          "kind": "tribune",
+          "quote": "S’adapter, c’est lutter contre le réchauffement avec l’énergie la plus souveraine, abondante, pilotable et décarbonée : le nucléaire."
+        }
+      ]
+    },
+    "question-2027-climat-03": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/",
+          "title": "Rebâtir un parc nucléaire et stopper le financement des renouvelables, notre plan pour l'énergie",
+          "publisher": "Les Républicains",
+          "date": "2025-07-02",
+          "kind": "tribune",
+          "quote": "L’éolien et le photovoltaïque n’apportent au mix énergétique français qu’une intermittence coûteuse à gérer. Il n’y a donc aucune raison de continuer de les financer par des subventions publiques."
+        }
+      ]
+    },
+    "question-2027-climat-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/",
+          "title": "Rebâtir un parc nucléaire et stopper le financement des renouvelables, notre plan pour l'énergie",
+          "publisher": "Les Républicains",
+          "date": "2025-07-02",
+          "kind": "tribune",
+          "quote": "C’est la raison pour laquelle il était nécessaire d’abroger enfin les ZFE qui, sans se fonder sur aucune base scientifique solide, faisaient l’impasse sur le droit à la mobilité des classes moyennes et modestes."
+        }
+      ]
+    },
+    "question-2027-climat-05": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/",
+          "title": "Rebâtir un parc nucléaire et stopper le financement des renouvelables, notre plan pour l'énergie",
+          "publisher": "Les Républicains",
+          "date": "2025-07-02",
+          "kind": "tribune",
+          "quote": "Ce sont les mines de charbon, en Chine et en Asie, mais aussi en Europe hélas, qui représentent le vrai danger, non la petite voiture qu’un salarié français prend pour aller travailler."
+        }
+      ]
+    },
+    "question-2027-climat-06": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/08/09/face-au-rechauffement-climatique-adapter-la-france-plutot-que-punir/",
+          "title": "Face au réchauffement climatique, adapter la France plutôt que punir",
+          "publisher": "Les Républicains",
+          "date": "2026-08-09",
+          "kind": "tribune",
+          "quote": "Moins se chauffer et moins climatiser. Moins rouler et moins voyager. Moins produire et moins bâtir. Voilà des années que les Français vivent la transition écologique sous le signe de la privation"
+        }
+      ]
+    },
+    "question-2027-climat-07b": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "En juillet 2026, il réclame une loi donnant aux sapeurs-pompiers les moyens de leur modernisation et des achats de Canadairs, donc une hausse des moyens.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/07/24/incendies-face-a-lurgence-le-gouvernement-doit-agir-et-donner-a-nos-sapeurs-pompiers-les-moyens-de-nous-proteger/",
+          "title": "Incendies : face à l'urgence, le Gouvernement doit agir et donner à nos sapeurs-pompiers les moyens de nous protéger",
+          "publisher": "Les Républicains",
+          "date": "2026-07-24",
+          "kind": "communique",
+          "quote": "J’appelle solennellement le Gouvernement à présenter dans les prochaines semaines la loi issue des conclusions de ces travaux du Beauvau de la sécurité civile. […] Cet accompagnement sera complémentaire des achats de Canadairs, nécessaires pour maintenir une flotte aérienne de lutte contre les incendies qui soit à la capacité requise."
+        }
+      ]
+    },
+    "question-2027-immi-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/05/31/ma-candidature-ira-jusquau-bout/",
+          "title": "Ma candidature ira jusqu’au bout",
+          "publisher": "Les Républicains (entretien au JDD)",
+          "date": "2026-05-31",
+          "kind": "interview",
+          "quote": "Si nous voulons stopper l’immigration illégale et réduire l’immigration légale, il faudra le faire avec fermeté et méthode."
+        }
+      ]
+    },
+    "question-2027-immi-02": {
+      "answerIndex": 1,
+      "note": "Il parle d’une immigration « charge pour les Français » mais met en avant l’assimilation : la réponse actuelle reste la plus proche.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains (entretien au Figaro)",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "abolir le droit du sol et revenir à l’assimilation pour qu’il n’y ait plus de naturalisations automatiques. Devenir français, cela se mérite."
+        },
+        {
+          "url": "https://republicains.fr/actualites/2026/05/31/ma-candidature-ira-jusquau-bout/",
+          "title": "Ma candidature ira jusqu’au bout",
+          "publisher": "Les Républicains (entretien au JDD)",
+          "date": "2026-05-31",
+          "kind": "interview",
+          "quote": "l’immigration qui, je le redis, n’est pas une chance pour la France, mais une charge pour les Français."
+        }
+      ]
+    },
+    "question-2027-immi-03b": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/08/02/lespace-schengen-doit-etre-reserve-aux-europeens/",
+          "title": "L’espace Schengen doit être réservé aux Européens !",
+          "publisher": "Les Républicains (entretien au JDD)",
+          "date": "2026-08-02",
+          "kind": "interview",
+          "quote": "Je propose de revenir à l’inspiration première du système Schengen, avec une libre circulation pour les Européens, mais pas pour les extra-Européens."
+        }
+      ]
+    },
+    "question-2027-immi-05": {
+      "answerIndex": 2,
+      "note": "Il refuse les régularisations mais défend sa circulaire de ministre, qui garde une admission exceptionnelle au cas par cas : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/05/31/ma-candidature-ira-jusquau-bout/",
+          "title": "Ma candidature ira jusqu’au bout",
+          "publisher": "Les Républicains (entretien au JDD)",
+          "date": "2026-05-31",
+          "kind": "interview",
+          "quote": "l’idée de régulariser des clandestins qui ont fraudé nos lois est une capitulation."
+        }
+      ]
+    },
+    "question-2027-immi-07": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/08/02/lespace-schengen-doit-etre-reserve-aux-europeens/",
+          "title": "L’espace Schengen doit être réservé aux Européens !",
+          "publisher": "Les Républicains (entretien au JDD)",
+          "date": "2026-08-02",
+          "kind": "interview",
+          "quote": "Les migrants n’arrivent pas sans rien : ils viennent chargés d’une histoire et d’une mémoire qui ne sont pas toujours compatibles avec les nôtres. Je ne veux pas du choc des civilisations en France, je veux l’unité de la nation."
+        }
+      ]
+    },
+    "question-2027-immi-08": {
+      "answerIndex": 4,
+      "note": "Il demande un « retour à l’assimilation » pour l’accès à la nationalité, sans détailler l’abandon des marqueurs culturels.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains (entretien au Figaro)",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "abolir le droit du sol et revenir à l’assimilation pour qu’il n’y ait plus de naturalisations automatiques. Devenir français, cela se mérite."
+        }
+      ]
+    },
+    "question-2027-immi-09": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Il vise l’expulsion des étrangers dangereux en levant les protections issues de la jurisprudence de la CEDH, pas une expulsion systématique dès la première condamnation.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains (entretien au Figaro)",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "La CEDH nous a interdit d’expulser des individus dangereux au motif qu’ils avaient une vie privée et familiale en France. […] je propose qu’une loi organique puisse revenir sur une jurisprudence européenne si elle est contraire à nos intérêts fondamentaux."
+        }
+      ]
+    },
+    "question-2027-immi-11": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains (entretien au Figaro)",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "Expulser tous ceux qui n’ont rien à faire en France, supprimer le droit au mariage pour les OQTF, abolir le droit du sol et revenir à l’assimilation pour qu’il n’y ait plus de naturalisations automatiques."
+        }
+      ]
+    },
+    "question-2027-dep-01": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Son plan d’économies (octobre 2026) ne prévoit pas de baisse de la dépense de santé : les gains d’efficience seront réinvestis dans les soins, l’effort portant sur les retraites, le chômage et les prestations ; rien ne soutient moins de remboursements ou plus d’assurances privées.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+          "title": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu",
+          "publisher": "Public Sénat",
+          "date": "2026-10-12",
+          "kind": "interview",
+          "quote": "Seule assurance : les gains d’efficience du système de santé doivent être réinvestis dans les soins, selon lui. « Je veux que tous les Français, quel que soit leur niveau de vie, puissent avoir accès à ce qu’il se fait de mieux », a-t-il promis."
+        }
+      ]
+    },
+    "question-2027-dep-02": {
+      "answerIndex": 1,
+      "note": "Son plan vise surtout la taille de l’État (agences, effectifs, budget base zéro) plutôt que le train de vie des ministères, qu’il ne cite pas : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://acteurspublics.fr/articles/agences-effectifs-temps-de-travail-le-plan-de-bruno-retailleau-pour-amaigrir-letat-cela-na-jamais-tue-personne-bruno-retailleau-veut-faire-travailler-davantage-le/",
+          "title": "Bruno Retailleau veut faire travailler davantage les fonctionnaires",
+          "publisher": "Acteurs Publics",
+          "date": "2026-10-12",
+          "kind": "interview",
+          "quote": "Le “gros coup de frein sur la dépense publique” envisagé par Bruno Retailleau est chiffré à 91 milliards d’euros du côté de l’État, parmi lesquels 56 milliards d’euros d’économies seraient obtenus en réformant son fonctionnement. […] supprimer la quasi-totalité des agences et opérateurs."
+        }
+      ]
+    },
+    "question-2027-dep-03": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://acteurspublics.fr/articles/agences-effectifs-temps-de-travail-le-plan-de-bruno-retailleau-pour-amaigrir-letat-cela-na-jamais-tue-personne-bruno-retailleau-veut-faire-travailler-davantage-le/",
+          "title": "Bruno Retailleau veut faire travailler davantage les fonctionnaires",
+          "publisher": "Acteurs Publics",
+          "date": "2026-10-12",
+          "kind": "interview",
+          "quote": "L’intention est claire : “confier au privé ce qu’il fait mieux que l’État”."
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+          "title": "Produire plus pour vivre mieux",
+          "publisher": "Les Républicains",
+          "date": "2026-02",
+          "kind": "programme",
+          "quote": "L’État n’a pas vocation à se substituer aux entreprises, mais à lever les obstacles qui empêchent notre industrie de se projeter, d’anticiper et de se moderniser."
+        }
+      ]
+    },
+    "question-2027-dep-04": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+          "title": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu",
+          "publisher": "Public Sénat",
+          "date": "2026-10-12",
+          "kind": "interview",
+          "quote": "Aux yeux de Bruno Retailleau, la France est « quasiment en faillite ». […] Sa trajectoire prévoit un effort « inédit » de 197 milliards d’euros sur cinq ans"
+        }
+      ]
+    },
+    "question-2027-dep-05": {
+      "answerIndex": 2,
+      "note": "Il vise un excédent primaire en 2030 et veut inscrire la règle d’or d’équilibre des finances publiques dans la Constitution, même si le quinquennat finirait à 2,2 % de déficit.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+          "title": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu",
+          "publisher": "Public Sénat",
+          "date": "2026-10-12",
+          "kind": "interview",
+          "quote": "L’un des autres engagements budgétaires est d’inscrire la règle d’or dans la Constitution. Bruno Retailleau s’engage à soumettre par référendum le projet de loi « relatif à l’équilibre des finances publiques » adopté par les deux chambres du Parlement en juillet 2011."
+        }
+      ]
+    },
+    "question-2027-dep-06": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+          "title": "Produire plus pour vivre mieux",
+          "publisher": "Les Républicains",
+          "date": "2026-02",
+          "kind": "programme",
+          "quote": "Enfin, les financements publics seront concentrés sur sept secteurs stratégiques, essentiels à notre souveraineté et à notre croissance. […] Nous sortirons du saupoudrage."
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+          "title": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu",
+          "publisher": "Public Sénat",
+          "date": "2026-10-12",
+          "kind": "interview",
+          "quote": "« Je passerai plusieurs politiques publiques au tamis », a-t-il annoncé."
+        }
+      ]
+    },
+    "question-2027-dep-07": {
+      "answerIndex": 1,
+      "note": "Il veut plafonner le cumul des aides non contributives à 70 % du Smic et en attend de fortes économies, ce qui se situe entre « mieux cibler » et « réduire fortement » : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/",
+          "title": "Je serai le président qui baissera les impôts de succession",
+          "publisher": "Les Républicains",
+          "date": "2026-08-26",
+          "kind": "interview",
+          "quote": "Le risque aujourd’hui, ce n’est pas de basculer dans une société d’héritiers mais d’assistés, dans laquelle il serait plus avantageux de vivre des aides, plutôt que de son travail. C’est d’ailleurs pour cela que je veux plafonner les aides sociales à 70% du SMIC."
+        }
+      ]
+    },
+    "question-2027-dep-08": {
+      "answerIndex": 1,
+      "note": "Il ne parle que des professeurs, pour qui il promet une nette revalorisation financée par la baisse des effectifs ; rien sur les autres fonctionnaires, dont il veut réduire le nombre : réponse actuelle conservée faute de position générale.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Nos propositions pour la France : Éducation",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "Nous alignerons ainsi intégralement le début de carrière sur la moyenne européenne, soit 135 euros nets de plus chaque mois, et nous comblerons au moins la moitié de l’écart au cœur de la carrière, soit environ 300 euros nets supplémentaires par mois."
+        }
+      ]
+    },
+    "question-2027-dep-09": {
+      "answerIndex": 1,
+      "note": "Le texte de 2011 qu’il veut faire adopter par référendum fixe une trajectoire par lois-cadres et des plafonds de dépenses, sans interdire tout déficit.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+          "title": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu",
+          "publisher": "Public Sénat",
+          "date": "2026-10-12",
+          "kind": "interview",
+          "quote": "Le texte prévoit des lois-cadres pour fixer une trajectoire des finances publiques, et d’imposer chaque année des plafonds de dépenses."
+        }
+      ]
+    },
+    "question-2027-eco-01": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Son programme dénonce « plusieurs décennies de naïveté » commerciale et veut conditionner l’accès au marché européen à une production sur son sol : c’est un équilibre entre ouverture et protection, pas une défense du libre-échange.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+          "title": "Produire plus pour vivre mieux",
+          "publisher": "Les Républicains",
+          "date": "2026-02",
+          "kind": "programme",
+          "quote": "Nous défendrons également, fermement, une Europe qui conditionne davantage l’accès à son marché à une production sur son sol. Face au retour des rapports de force, l’accès à notre marché ne peut plus être sans contrepartie."
+        }
+      ]
+    },
+    "question-2027-eco-02": {
+      "answerIndex": 2,
+      "note": "Il fait de l’industrie une priorité, mais par la baisse des prélèvements, la déréglementation et le sur-amortissement, sans barrières douanières.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+          "title": "Produire plus pour vivre mieux",
+          "publisher": "Les Républicains",
+          "date": "2026-02",
+          "kind": "programme",
+          "quote": "Le renouveau industriel et technologique suppose moins d’annonces et plus de conditions favorables à l’investissement, à l’innovation et à la transmission de notre capital productif. L’État n’a pas vocation à se substituer aux entreprises"
+        }
+      ]
+    },
+    "question-2027-eco-04": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Son programme ne laisse pas faire le privé seul : il crée un Fonds France Production, concentre les financements publics sur sept secteurs stratégiques pilotés par un Commissariat au Plan, en partenariat avec les industriels.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+          "title": "Produire plus pour vivre mieux",
+          "publisher": "Les Républicains",
+          "date": "2026-02",
+          "kind": "programme",
+          "quote": "Les financements publics seront donc prioritairement orientés vers des partenariats industriels concrets, assortis de résultats mesurables en matière de production, d’emplois et de compétitivité."
+        }
+      ]
+    },
+    "question-2027-eco-05": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "Nous ne pouvons plus accepter que notre pays forme et laisse partir - ou pire, ne réussisse pas à faire revenir - des ingénieurs, chercheurs et entrepreneurs dont les compétences nous manquent cruellement."
+        }
+      ]
+    },
+    "question-2027-fin-05": {
+      "answerIndex": 1,
+      "note": "Il veut les baisser « au maximum du possible » et différer l’impôt sur les entreprises transmises tant qu’elles ne sont pas vendues, sans parler de suppression.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/",
+          "title": "Je serai le président qui baissera les impôts de succession",
+          "publisher": "Les Républicains",
+          "date": "2026-08-26",
+          "kind": "interview",
+          "quote": "Je ne serai pas le président qui augmentera les droits de succession mais celui qui les baissera. Je pousserai cette baisse au maximum du possible au cours de mon quinquennat."
+        }
+      ]
+    },
+    "question-2027-fin-06": {
+      "answerIndex": 3,
+      "note": "Il veut réorienter l’épargne des Français vers le capital des entreprises, ce qui suppose une bourse qui finance l’économie ; il ne parle pas directement de la bourse.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+          "title": "Produire plus pour vivre mieux",
+          "publisher": "Les Républicains",
+          "date": "2026-02",
+          "kind": "programme",
+          "quote": "réorienter progressivement des flux d’épargne existants, aujourd’hui captés par la dette publique ou le logement social, vers le capital des entreprises."
+        }
+      ]
+    },
+    "question-2027-gouv-01": {
+      "answerIndex": 3,
+      "note": "Il veut restaurer l’esprit gaullien (autorité de l’État) tout en élargissant le référendum.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains (entretien au Figaro)",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "Je souhaite proposer aux Français un pacte constitutionnel afin de restaurer le régime fondé par le général de Gaulle, qui a été profondément dénaturé. Le gaullisme repose sur une double exigence : la souveraineté du peuple et l’autorité de l’État."
+        }
+      ]
+    },
+    "question-2027-gouv-04": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Il propose d’ouvrir le référendum à toute question législative, de diviser par deux les signatures du RIP et un référendum dès la rentrée 2027 : bien plus qu’un outil « à utiliser avec précaution ».",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains (entretien au Figaro)",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "D’abord, le peuple français doit pouvoir décider, par référendum, de toute question législative. […] plutôt que 5 millions de signatures, il en faudrait moitié moins."
+        }
+      ]
+    },
+    "question-2027-gouv-05": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/06/06/il-faut-creer-une-cour-disciplinaire-de-la-magistrature/",
+          "title": "Il faut créer une cour disciplinaire de la magistrature",
+          "publisher": "Les Républicains",
+          "date": "2026-06-06",
+          "kind": "interview",
+          "quote": "Ce drame est révélateur de la bureaucratie française. L’État est devenu une machine totalement grippée, dont les commandes ne répondent plus."
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+          "title": "Produire plus pour vivre mieux",
+          "publisher": "Les Républicains",
+          "date": "2026-02",
+          "kind": "programme",
+          "quote": "Supprimer, dès le lendemain de l’élection, les 50 règles qui paralysent le plus nos entreprises"
+        }
+      ]
+    },
+    "question-2027-gouv-06": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains (entretien au Figaro)",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "La France va mal, son État est impuissant face à la submersion migratoire et à l’ensauvagement de la société."
+        }
+      ]
+    },
+    "question-2027-gouv-08": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains (entretien au Figaro)",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "Car ce n’est pas le peuple qui a approuvé l’immigration de masse, ce n’est pas non plus le peuple qui a approuvé le laxisme judiciaire."
+        }
+      ]
+    },
+    "question-2027-gouv-09": {
+      "answerIndex": 4,
+      "note": "Il cite la Corse parmi ses désaccords avec Emmanuel Macron, sans détailler sa position : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/07/01/je-serai-la-surprise-de-cette-election/",
+          "title": "Je serai la surprise de cette élection",
+          "publisher": "Les Républicains",
+          "date": "2026-07-01",
+          "kind": "interview",
+          "quote": "Moi, j’ai été un ministre de cohabitation avec le chef de l’État. Je n’ai pas été un ministre d’Emmanuel Macron. Nos sujets d’opposition étaient nombreux sur la Corse, sur l’Algérie, sur l’immigration."
+        }
+      ]
+    },
+    "question-2027-ia-04": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 5,
+      "note": "Le programme veut diffuser l’IA et la robotique dans les entreprises (sur-amortissement) et dans l’État (250 000 emplois publics gagnés grâce à l’IA) : il accélère le mouvement.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "Nous fixerons un objectif chiffré, exigeant mais tenable : gagner, grâce à l’IA, l’équivalent de 250 000 emplois publics à l’horizon 2032."
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "Ces gains de productivité ne seront pas un danger pour l’emploi : ils sont la condition de son maintien et de sa relocalisation."
+        }
+      ]
+    },
+    "question-2027-ia-05": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 5,
+      "note": "Il présente l’idée de vivre mieux en travaillant moins comme une illusion de la gauche et défend la « Priorité Travail ».",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/",
+          "title": "Instaurons la priorité travail",
+          "publisher": "Les Républicains",
+          "date": "2026-05-02",
+          "kind": "tribune",
+          "quote": "Perdant pour tous les Français auxquels la gauche a fait croire qu’ils pourraient vivre mieux en travaillant moins, alors que leur niveau de vie est désormais inférieur à celui de nos principaux voisins européens."
+        }
+      ]
+    },
+    "question-2027-ia-07": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 4,
+      "note": "Pour ceux que l’IA déplace, le programme prévoit formation et indemnités sous condition, pas de revenu sans condition.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "Nous formerons, enfin, ceux que l’IA déplace. […] Le refus d’une offre correspondant aux qualifications acquises entraînera la suspension des indemnités : l’exigence est la contrepartie de la protection."
+        }
+      ]
+    },
+    "question-2027-ia-09b": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 5,
+      "note": "Il attend de l’IA un retour de la croissance sans chiffrer l’ampleur : hausse retenue, sans trancher entre légère et forte.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "Grâce à l’IA, la France doit redevenir une nation de croissance, de compétence, d’ordre et de puissance."
+        }
+      ]
+    },
+    "question-2027-ia-10": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "jusqu’à présent, l’effort public spécifiquement consacré à l’IA ne dépassait pas l’ordre de 2,5 milliards d’euros, au sein du plan France 2030. Nous proposons d’aller plusieurs fois au-delà."
+        }
+      ]
+    },
+    "question-2027-ia-11": {
+      "answerIndex": 1,
+      "note": "Objectif chiffré (quasi-triplement de la capacité souveraine, puis 4 GW) plutôt que « le plus possible ».",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "porter la capacité réellement souveraine à environ 1 gigawatt d’ici 2030, soit un quasi-triplement, par la montée en puissance des opérateurs existants."
+        },
+        {
+          "url": "https://republicains.fr/actualites/2026/07/07/sur-lia-nous-avons-une-fenetre-de-tir-de-deux-ans/",
+          "title": "Sur l’IA, nous avons une fenêtre de tir de deux ans",
+          "publisher": "Les Républicains",
+          "date": "2026-07-07",
+          "kind": "interview",
+          "quote": "Nous devons accélérer la construction de data centers souverains pour porter notre capacité à 1 gigawatt en 2030, puis à 4 gigawatts en 2035."
+        }
+      ]
+    },
+    "question-2027-ia-12": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "nous instaurerons un régime expérimental de dérogation, pour une durée de trois ans, du RGPD et de l’AI Act lorsqu’ils entravent directement des projets de recherche, de test ou d’innovation à fort enjeu stratégique."
+        }
+      ]
+    },
+    "question-2027-ia-13": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 4,
+      "note": "La BPI et la Caisse des dépôts entrent au capital des pépites de l’IA comme levier, aux côtés de capitaux privés : participation minoritaire.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "Lorsque la BPI et la Caisse des dépôts et consignations entrent au capital de nos opérateurs de cloud ou de nos pépites de l’IA, elles investissent des fonds propres appelés à être récupérés."
+        }
+      ]
+    },
+    "question-2027-ia-14": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 4,
+      "note": "Il veut des IA médicales mais pose qu’un humain contrôle toujours la machine : le médecin décide, assisté par l’IA.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "Seul un humain peut donner une direction à la machine et contrôler son action."
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "Des IA médicales françaises entraînées sur nos propres données de santé"
+        }
+      ]
+    },
+    "question-2027-ia-15": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 4,
+      "note": "L’IA libère du temps aux juges, qui restent plus nombreux et gardent la décision.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "Le temps ainsi libéré sera redirigé vers le cœur des métiers : enseigner, soigner, sécuriser, juger, accompagner."
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "Seul un humain peut donner une direction à la machine et contrôler son action."
+        }
+      ]
+    },
+    "question-2027-ia-16": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "L’IA ne remplace pas l’agent public : elle lui rend son vrai métier. Elle sera déployée en priorité sur l’instruction des dossiers, la lutte contre la fraude, la gestion des achats, la distribution des aides"
+        }
+      ]
+    },
+    "question-2027-ia-17": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 4,
+      "note": "Contrôle humain aujourd’hui, mais il refuse de renoncer aux armes autonomes létales en cas de guerre.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/07/07/sur-lia-nous-avons-une-fenetre-de-tir-de-deux-ans/",
+          "title": "Sur l’IA, nous avons une fenêtre de tir de deux ans",
+          "publisher": "Les Républicains",
+          "date": "2026-07-07",
+          "kind": "interview",
+          "quote": "Aujourd’hui, nous pouvons garder un contrôle humain. Mais en cas de guerre demain, il nous faudra être au niveau de nos adversaires."
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L’IA au service des Français. Progrès, souveraineté, vigilance",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "La France doit également refuser les doctrines qui nous désarment unilatéralement face à des adversaires qui, eux, poursuivront leurs programmes. Cela vaut notamment pour les usages des systèmes d’armes autonomes, y compris létales."
+        }
+      ]
+    },
+    "question-2027-log-02b": {
+      "answerIndex": 4,
+      "note": "Le programme supprime l'encadrement et laisse le loyer librement fixé ; l'argument avancé (raréfaction de l'offre) relève aussi de la réponse 3, on garde 4.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+          "title": "Nos propositions pour la France – Se loger mieux et moins cher !",
+          "publisher": "Les Républicains",
+          "date": "2026-05",
+          "kind": "programme",
+          "quote": "Les dispositifs d’encadrement des loyers issus de la loi ELAN seront supprimés ; […] Le loyer sera librement fixé entre le bailleur et le locataire lors de la signature du bail"
+        }
+      ]
+    },
+    "question-2027-log-03": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Le programme encourage les outils de régulation de la loi Le Meur tout en défendant un complément de revenu : c'est un encadrement raisonnable, pas la liberté totale.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+          "title": "Nos propositions pour la France – Se loger mieux et moins cher !",
+          "publisher": "Les Républicains",
+          "date": "2026-05",
+          "kind": "programme",
+          "quote": "Mais dans d’autres territoires, elle reste une ressource précieuse : un complément de revenu et une liberté d’usage de son propre bien. […] a donné aux maires des outils puissants dont nous encouragerons l’usage"
+        }
+      ]
+    },
+    "question-2027-log-13": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Le programme ne repousse pas le calendrier : il supprime toute interdiction de louer fondée sur le DPE.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+          "title": "Nos propositions pour la France – Se loger mieux et moins cher !",
+          "publisher": "Les Républicains",
+          "date": "2026-05",
+          "kind": "programme",
+          "quote": "Le DPE restera obligatoire et pleinement informatif pour les locataires et les acquéreurs, mais il ne pourra plus servir de fondement à une interdiction administrative de louer."
+        }
+      ]
+    },
+    "question-2027-log-09": {
+      "answerIndex": 1,
+      "note": "Accès recentré sur les ménages modestes qui travaillent, quotas SRU supprimés : un parc réduit à une minorité, sans le vendre en totalité.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+          "title": "Nos propositions pour la France – Se loger mieux et moins cher !",
+          "publisher": "Les Républicains",
+          "date": "2026-05",
+          "kind": "programme",
+          "quote": "Le logement social restera indispensable à ceux qui en ont besoin, et nous y tenons, mais sa vocation est d’être transitoire et de ne loger qu’une minorité."
+        }
+      ]
+    },
+    "question-2027-log-07": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Le programme décrit des prix décrochés des revenus (quinze années de revenus pour 100 m²) et un « parcours du combattant » pour des millions de Français.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+          "title": "Nos propositions pour la France – Se loger mieux et moins cher !",
+          "publisher": "Les Républicains",
+          "date": "2026-05",
+          "kind": "programme",
+          "quote": "Se loger est devenu, pour des millions de Français, un parcours du combattant. […] Il faut désormais quinze années de revenus pour acheter 100 m², contre dix il y a vingt ans."
+        }
+      ]
+    },
+    "question-2027-log-10": {
+      "answerIndex": 0,
+      "note": "Le programme abroge le ZAN et gèle les normes (moratoire de dix ans) mais maintient la RE2020 et les normes de sécurité : entre les réponses 0 et 1, on garde 0.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+          "title": "Nos propositions pour la France – Se loger mieux et moins cher !",
+          "publisher": "Les Républicains",
+          "date": "2026-05",
+          "kind": "programme",
+          "quote": "Nous supprimerons le ZAN. […] Nous instaurerons un moratoire normatif de dix ans sur les règles applicables à la construction de logements."
+        }
+      ]
+    },
+    "question-2027-log-11": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+          "title": "Nos propositions pour la France – Se loger mieux et moins cher !",
+          "publisher": "Les Républicains",
+          "date": "2026-05",
+          "kind": "programme",
+          "quote": "Recentrer les aides personnelles au logement sur ceux qui en ont besoin […] Les étudiants dont les parents appartiennent aux deux derniers déciles de revenus (plus de 45 000 euros par unité de consommation) seront exclus de l’APL."
+        }
+      ]
+    },
+    "question-2027-log-12": {
+      "answerIndex": 3,
+      "note": "PTZ élargi au neuf et à l'ancien sans zonage, mais pas de suppression des frais de notaire.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+          "title": "Nos propositions pour la France – Se loger mieux et moins cher !",
+          "publisher": "Les Républicains",
+          "date": "2026-05",
+          "kind": "programme",
+          "quote": "Il sera réservé aux primo-accédants, ouvert sans distinction au neuf et à l’ancien, pour les appartements comme pour les maisons. Le zonage actuel sera supprimé"
+        }
+      ]
+    },
+    "question-2027-log-14": {
+      "answerIndex": 3,
+      "note": "Le statut du bailleur privé est stable et sans zonage (réponse 2) mais il baisse aussi l'impôt sur tous les loyers (amortissement de 4 %, option PFU à 30 %) : on garde 3.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+          "title": "Nos propositions pour la France – Se loger mieux et moins cher !",
+          "publisher": "Les Républicains",
+          "date": "2026-05",
+          "kind": "programme",
+          "quote": "Nous créerons un véritable statut du bailleur privé, applicable à l’ensemble des revenus locatifs, nu comme meublé, ancien comme neuf. […] Ce statut sera ouvert sans zonage ni conditionnalité administrative."
+        }
+      ]
+    },
+    "question-2027-num-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L'IA au service des Français",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "Devant cette transformation, deux attitudes nous sont également étrangères. La première est la fascination naïve, qui confondrait innovation et progrès, et croirait que le marché y suffirait. La seconde est la peur stérile"
+        }
+      ]
+    },
+    "question-2027-num-02": {
+      "answerIndex": 0,
+      "note": "La source couvre les écrans et le téléphone à l'école, pas l'âge d'accès aux réseaux sociaux : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Pour une école de la transmission, de l'égalité des chances, de l'autorité et de la liberté",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "Ce sera donc zéro écran à l’école primaire, et le téléphone interdit dans l’enceinte des établissements jusqu’à la fin du lycée."
+        }
+      ]
+    },
+    "question-2027-num-03": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Le programme IA de 2026 autorise la vision par ordinateur avec garanties mais exclut la reconnaissance faciale en temps réel pour la surveillance de masse.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L'IA au service des Français",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "nous autoriserons, dans un cadre légal et contrôlé, l’usage de la vision par ordinateur pour certains objectifs de sécurité et de protection […] interdiction de la reconnaissance faciale en temps réel dans l’espace public à des fins de surveillance de masse"
+        }
+      ]
+    },
+    "question-2027-num-04": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Le programme IA impose le « Buy European First » dans la commande publique régalienne et l'hébergement SecNumCloud des données sensibles.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L'IA au service des Français",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "Dans la police, la justice, la défense, le renseignement et l’administration centrale, la dépendance à des outils extra-européens sera progressivement éliminée."
+        }
+      ]
+    },
+    "question-2027-num-05": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+          "title": "L'IA au service des Français",
+          "publisher": "Les Républicains",
+          "date": "2026-07",
+          "kind": "programme",
+          "quote": "L’objectif n’est pas un État déshumanisé : c’est au contraire un État qui réservera le temps humain aux situations qui l’exigent vraiment."
+        }
+      ]
+    },
+    "question-2027-pol-02": {
+      "answerIndex": 0,
+      "note": "Il accuse l’État de droit de s’être « retourné » contre le droit des Français à vivre en sécurité, sans dire qu’on n’est en sécurité nulle part : la citation se situe entre les réponses 0 et 1, la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/02/12/je-suis-candidat-a-lelection-presidentielle/",
+          "title": "Je suis candidat à l’élection présidentielle.",
+          "publisher": "Les Républicains",
+          "date": "2026-02-12",
+          "kind": "declaration",
+          "quote": "Je ne céderai pas : ni à la violence, ni au politiquement correct, ni aux dérives d’un État de droit qui s’est retourné contre le droit des Français à vivre en paix et en sécurité."
+        }
+      ]
+    },
+    "question-2027-pol-03": {
+      "answerIndex": 0,
+      "note": "Bruno Retailleau dénonce le « laxisme judiciaire » et refuse de réduire les défaillances de la justice à une question de moyens.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/06/06/il-faut-creer-une-cour-disciplinaire-de-la-magistrature/",
+          "title": "Il faut créer une cour disciplinaire de la magistrature",
+          "publisher": "Les Républicains",
+          "date": "2026-06-06",
+          "kind": "interview",
+          "quote": "Or que voient les Français ? La semaine dernière, le laxisme judiciaire avec les émeutiers de Paris. […] C’est un fiasco absolument total, qui dépasse bien entendu la seule question des moyens."
+        }
+      ]
+    },
+    "question-2027-pol-04": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "Je prends un exemple : si aujourd’hui les peines minimales existent, leur application dépend du juge. Je veux qu’elles soient désormais obligatoires et, grâce à cette charte, elles le seront."
+        },
+        {
+          "url": "https://republicains.fr/actualites/2026/05/31/ma-candidature-ira-jusquau-bout/",
+          "title": "Ma candidature ira jusqu’au bout",
+          "publisher": "Les Républicains",
+          "date": "2026-05-31",
+          "kind": "interview",
+          "quote": "Ensuite, il faut des peines planchers beaucoup plus sévères. […] Il faut être implacable."
+        }
+      ]
+    },
+    "question-2027-pol-17": {
+      "answerIndex": 3,
+      "note": "Le livret École prévoit de réduire ou suspendre les allocations (Revenu familial) des parents d’élèves violents, et le livret Famille une suspension par le juge en cas de défaillance éducative.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Pour une école de la transmission, de l’égalité des chances, de l’autorité et de la liberté",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "Et les parents des élèves violents ou durablement absentéistes seront responsabilisés, accompagnés au sein des conseils des droits et devoirs des familles, […] jusqu’à, s’il le faut, réduire ou suspendre les allocations désormais regroupées en un « Revenu familial »"
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+          "title": "Une politique pour toutes les familles de France",
+          "publisher": "Les Républicains",
+          "date": "2026-05",
+          "kind": "programme",
+          "quote": "Conditionner le Revenu familial à une résidence régulière en France et à l’exercice d’une activité professionnelle depuis au moins cinq ans et en permettre la suspension temporaire par décision de justice en cas de défaillance éducative"
+        }
+      ]
+    },
+    "question-2027-pol-11": {
+      "answerIndex": 2,
+      "note": "Il réclame des moyens de modernisation et des Canadairs, et un recentrage des missions, sans chiffrer de plan national de recrutement : la hausse ciblée reste l’option la plus proche.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/07/24/incendies-face-a-lurgence-le-gouvernement-doit-agir-et-donner-a-nos-sapeurs-pompiers-les-moyens-de-nous-proteger/",
+          "title": "Incendies : face à l’urgence, le Gouvernement doit agir et donner à nos sapeurs-pompiers les moyens de nous protéger",
+          "publisher": "Les Républicains",
+          "date": "2026-07-24",
+          "kind": "communique",
+          "quote": "Il est temps de doter les sapeurs-pompiers de France, quels qu’ils soient, des moyens de leur modernisation et de leur action. […] Ils doivent recentrer leur action sur leurs missions essentielles."
+        }
+      ]
+    },
+    "question-2027-pol-13": {
+      "answerIndex": 3,
+      "note": "La citation vise les violences contre les policiers au moment des manifestations de septembre 2025 (alors ministre de l’Intérieur), pas toutes les dégradations : elle ne couvre qu’une partie de la question, la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2025/09/17/bruno-retailleau-frapper-un-policier-ou-un-pompier-doit-conduire-directement-en-prison/",
+          "title": "« Frapper un policier ou un pompier doit conduire directement en prison »",
+          "publisher": "Les Républicains",
+          "date": "2025-09-17",
+          "kind": "interview",
+          "quote": "Frapper un policier ou un pompier doit conduire directement en prison."
+        }
+      ]
+    },
+    "question-2027-fisc-01": {
+      "answerIndex": 1,
+      "note": "Il veut baisser les droits de succession « au maximum du possible », sans chiffrer de baisse globale de l'impôt des plus aisés : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/",
+          "title": "Je serai le président qui baissera les impôts de succession",
+          "publisher": "Les Républicains",
+          "date": "2026-08-26",
+          "kind": "interview",
+          "quote": "Je ne serai pas le président qui augmentera les droits de succession mais celui qui les baissera. Je pousserai cette baisse au maximum du possible au cours de mon quinquennat."
+        }
+      ]
+    },
+    "question-2027-fisc-02": {
+      "answerIndex": 0,
+      "note": "La citation porte sur les cotisations qui pèsent sur les salaires, pas sur l'impôt sur le revenu.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/",
+          "title": "Les pressions ne marchent pas avec moi, rien ne m’arrêtera",
+          "publisher": "Les Républicains",
+          "date": "2026-09-12",
+          "kind": "interview",
+          "quote": "De rendre leur argent aux gens. Je veux baisser massivement les cotisations qui pèsent sur les salaires."
+        }
+      ]
+    },
+    "question-2027-fisc-08": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+          "title": "Produire plus pour vivre mieux",
+          "publisher": "Les Républicains",
+          "date": "2026-02",
+          "kind": "programme",
+          "quote": "Dès l’entame du quinquennat, nous réduirons de 40 milliards d’euros notre handicap fiscal évalué à 67 milliards d’euros, soit une baisse de 60 %."
+        }
+      ]
+    },
+    "question-2027-pa-02b": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 0,
+      "note": "Il promet de baisser durablement la facture en supprimant les CEE sur l'électricité et les subventions aux renouvelables, ce qui se rapproche le plus d'une baisse des taxes, pas d'un laisser-faire.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/",
+          "title": "Les pressions ne marchent pas avec moi, rien ne m’arrêtera",
+          "publisher": "Les Républicains",
+          "date": "2026-09-12",
+          "kind": "interview",
+          "quote": "Concernant l’électricité, je m’engage à restituer aux Français l’équivalent de deux mois de facture. Comment ? En arrêtant de subventionner les énergies renouvelables. Je supprimerai aussi les certificats d’économie d’énergie sur l’électricité, car ils pèsent sur son prix."
+        }
+      ]
+    },
+    "question-2027-pa-05": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/",
+          "title": "Les pressions ne marchent pas avec moi, rien ne m’arrêtera",
+          "publisher": "Les Républicains",
+          "date": "2026-09-12",
+          "kind": "interview",
+          "quote": "De rendre leur argent aux gens. Je veux baisser massivement les cotisations qui pèsent sur les salaires."
+        }
+      ]
+    },
+    "question-2027-pa-06": {
+      "answerIndex": 3,
+      "note": "Il demande seulement de réévaluer le barème kilométrique pour ceux qui ont besoin de leur voiture pour travailler, sans parler des taxes sur le carburant : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/",
+          "title": "Les pressions ne marchent pas avec moi, rien ne m’arrêtera",
+          "publisher": "Les Républicains",
+          "date": "2026-09-12",
+          "kind": "interview",
+          "quote": "Sur l’énergie, je demande dès maintenant une mesure de justice pour ceux qui ont absolument besoin de leur voiture pour travailler : il faut réévaluer le barème kilométrique car il est gelé depuis trois ans."
+        }
+      ]
+    },
+    "question-2027-edu-01b": {
+      "answerIndex": 2,
+      "note": "Il revalorise les professeurs à budget constant, financé par la baisse démographique, sans hausse ni baisse des moyens.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Pour une école de la transmission, de l’égalité des chances, de l’autorité et de la liberté",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "La gauche y verra l’occasion de recruter toujours plus. Nous posons une autre question. Être toujours plus nombreux et toujours aussi mal payés, est‑ce vraiment cela, la solution ? Non."
+        }
+      ]
+    },
+    "question-2027-edu-02": {
+      "answerIndex": 3,
+      "note": "Il veut restaurer la méritocratie, qu'il juge défaite, en insistant sur le talent et l'effort : la citation se situe entre les réponses 2 et 3, la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Pour une école de la transmission, de l’égalité des chances, de l’autorité et de la liberté",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "Reconnaître les talents, récompenser l’effort, encourager la volonté de se dépasser, voilà ce qui permet à un enfant, quel que soit son nom, de s’élever par sa seule valeur."
+        }
+      ]
+    },
+    "question-2027-edu-03": {
+      "answerIndex": 3,
+      "note": "Il veut aussi l'IA pour décharger les professeurs, mais zéro écran au primaire et pas d'IA avant le lycée pour les élèves.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Pour une école de la transmission, de l’égalité des chances, de l’autorité et de la liberté",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "Zéro écran au primaire, pas d’IA avant le lycée : penser d’abord, commander la machine ensuite."
+        }
+      ]
+    },
+    "question-2027-edu-04": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+          "title": "Produire plus pour vivre mieux",
+          "publisher": "Les Républicains",
+          "date": "2026-02",
+          "kind": "programme",
+          "quote": "Malgré une recherche publique de haut niveau, l’effort d’innovation reste insuffisant, dispersé et mal orienté, et se transforme trop rarement en activités industrielles."
+        }
+      ]
+    },
+    "question-2027-edu-05": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Pour une école de la transmission, de l’égalité des chances, de l’autorité et de la liberté",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "Les universités seront autorisées à choisir leurs étudiants sur des critères transparents et selon leurs capacités d’accueil. Elles recruteront au mérite par un Parcoursup refondé en outil d’information et de sélection"
+        }
+      ]
+    },
+    "question-2027-edu-06": {
+      "answerIndex": 1,
+      "note": "Il garde la loi de 2004 pour les élèves et veut l'étendre aux accompagnateurs de sorties scolaires.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Pour une école de la transmission, de l’égalité des chances, de l’autorité et de la liberté",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "La neutralité de la loi de 2004 sera étendue aux accompagnateurs des sorties scolaires, et le port de l’uniforme encouragé"
+        }
+      ]
+    },
+    "question-2027-edu-08": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Le programme École de septembre 2026 « encourage » l'uniforme, il ne l'impose pas à toutes les écoles.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Pour une école de la transmission, de l’égalité des chances, de l’autorité et de la liberté",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "La neutralité de la loi de 2004 sera étendue aux accompagnateurs des sorties scolaires, et le port de l’uniforme encouragé"
+        }
+      ]
+    },
+    "question-2027-edu-07": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 2,
+      "note": "Le programme École de septembre 2026 prévoit des groupes de niveau généralisés au collège, fixés par un examen d'entrée en sixième et revus régulièrement.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Pour une école de la transmission, de l’égalité des chances, de l’autorité et de la liberté",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "un examen d’entrée en sixième déterminera l’affectation du nouveau collégien dans des groupes de niveau […] Ces groupes seront revus régulièrement, dans une fluidité permanente, pour que nul n’y soit jamais enfermé."
+        }
+      ]
+    },
+    "question-2027-san-01": {
+      "answerIndex": 1,
+      "note": "Pas d’engagement de hausse du budget santé : les gains d’efficience sont réinvestis dans le soin, ce qui correspond à « mieux gérer ».",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/10/20261011_Fiches_presse_comptes_publics_mise_en_page.pdf",
+          "title": "Rétablir l’ordre dans les comptes publics : fiches presse",
+          "publisher": "Les Républicains",
+          "date": "2026-10-12",
+          "kind": "programme",
+          "quote": "Les gains d’efficience du système de santé sont réalisés mais intégralement réinvestis dans la santé : ils ne sont pas dans les 197 Md€."
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+          "title": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu",
+          "publisher": "Public Sénat",
+          "date": "2026-10-12",
+          "kind": "declaration",
+          "quote": "les gains d’efficience du système de santé doivent être réinvestis dans les soins, selon lui. « Je veux que tous les Français, quel que soit leur niveau de vie, puissent avoir accès à ce qu’il se fait de mieux »"
+        }
+      ]
+    },
+    "question-2027-san-05": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2025/08/28/bruno-retailleau-la-france-nest-pas-condamnee-au-chaos/",
+          "title": "« La France n’est pas condamnée au chaos »",
+          "publisher": "Les Républicains",
+          "date": "2025-08-28",
+          "kind": "interview",
+          "quote": "Nous sommes un des pays d’Europe où le reste à charge est le plus faible. On ne peut plus faire le « tout gratuit », il faut augmenter la franchise, c’est absolument nécessaire. C’est une question de responsabilité."
+        }
+      ]
+    },
+    "question-2027-san-06": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 2,
+      "note": "Le livret Éducation (septembre 2026) qualifie la santé mentale de la jeunesse d’« urgence nationale », mot pour mot la première réponse.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Nos propositions pour la France : Éducation",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "Nous protégerons nos enfants de la tyrannie des écrans, car la santé mentale de la jeunesse est devenue une urgence nationale."
+        }
+      ]
+    },
+    "question-2027-soc-03": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "Cette charte doit permettre de combattre toute forme de séparatisme et d’entrisme religieux tout en sanctuarisant les éléments culturels qui font partie de notre patrimoine commun. […] Cette charte reconnaîtra les racines judéo-chrétiennes de la France."
+        }
+      ]
+    },
+    "question-2027-soc-08": {
+      "answerIndex": 2,
+      "note": "Source limitée à l'école inclusive (AESH, places adaptées).",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Nos propositions pour la France – Éducation",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "Nous ferons de l’accompagnement un vrai métier. […] Nous leur donnerons un employeur unique, l’État, sur la totalité du temps de l’enfant, classe et périscolaire réunis : un seul contrat, un seul bulletin de paie, une carrière et une formation qualifiante."
+        }
+      ]
+    },
+    "question-2027-soc-10b": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 1,
+      "note": "Le programme impose une formation annuelle obligatoire au repérage des violences pour tous les adultes au contact des enfants, au-delà de la simple information.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+          "title": "Nos propositions pour la France – Éducation",
+          "publisher": "Les Républicains",
+          "date": "2026-09",
+          "kind": "programme",
+          "quote": "Et sans attendre, nous imposerons ce qui protège dès demain : jamais un adulte seul hors de vue avec un enfant, des locaux qui laissent voir, une formation annuelle obligatoire au repérage des violences"
+        }
+      ]
+    },
+    "question-2027-trav-01": {
+      "answerIndex": 3,
+      "note": "Départ possible dès 63 ans avec décote, taux plein à 65 ans pour tous : la réponse « 65 ou 66 ans » est conservée, l’âge minimal de 63 ans restant entre deux options.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/10/20261011_Fiches_presse_comptes_publics_mise_en_page.pdf",
+          "title": "Rétablir l’ordre dans les comptes publics : fiches presse",
+          "publisher": "Les Républicains",
+          "date": "2026-10-12",
+          "kind": "programme",
+          "quote": "Deux âges : la liberté à 63 ans avec une décote de 7 % par année manquante, le taux plein à 65 ans pour tous, indexé sur l’espérance de vie ; suppression du couperet des 67 ans ; aucun départ avant 63 ans hors handicap, invalidité et incapacité."
+        },
+        {
+          "url": "https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/",
+          "title": "Instaurons la priorité travail",
+          "publisher": "Les Républicains",
+          "date": "2026-05-02",
+          "kind": "tribune",
+          "quote": "nous ne ferons pas l’économie de partir un peu plus tard à la retraite, en prenant en compte, évidemment, la pénibilité des métiers."
+        }
+      ]
+    },
+    "question-2027-trav-15": {
+      "answerIndex": 1,
+      "note": "Ambigu : il dit tenir compte de la pénibilité, mais son chiffrage interdit tout départ avant 63 ans hors handicap, invalidité et incapacité ; réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/",
+          "title": "Instaurons la priorité travail",
+          "publisher": "Les Républicains",
+          "date": "2026-05-02",
+          "kind": "tribune",
+          "quote": "nous ne ferons pas l’économie de partir un peu plus tard à la retraite, en prenant en compte, évidemment, la pénibilité des métiers."
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/10/20261011_Fiches_presse_comptes_publics_mise_en_page.pdf",
+          "title": "Rétablir l’ordre dans les comptes publics : fiches presse",
+          "publisher": "Les Républicains",
+          "date": "2026-10-12",
+          "kind": "programme",
+          "quote": "Deux âges : la liberté à 63 ans avec une décote de 7 % par année manquante, le taux plein à 65 ans pour tous, indexé sur l’espérance de vie ; suppression du couperet des 67 ans ; aucun départ avant 63 ans hors handicap, invalidité et incapacité."
+        }
+      ]
+    },
+    "question-2027-trav-16": {
+      "answerIndex": 1,
+      "note": "Un âge légal maintenu, avec décote entre 63 et 65 ans et un cumul emploi-retraite rénové : plus de souplesse, sans âge libre.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+          "title": "Nos propositions pour la France : Travail gagnant",
+          "publisher": "Les Républicains",
+          "date": "2026-01",
+          "kind": "programme",
+          "quote": "Ce dispositif unique remplacerait les mécanismes actuels de surcote et de cumul emploi-retraite."
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/10/20261011_Fiches_presse_comptes_publics_mise_en_page.pdf",
+          "title": "Rétablir l’ordre dans les comptes publics : fiches presse",
+          "publisher": "Les Républicains",
+          "date": "2026-10-12",
+          "kind": "programme",
+          "quote": "Deux âges : la liberté à 63 ans avec une décote de 7 % par année manquante, le taux plein à 65 ans pour tous, indexé sur l’espérance de vie ; suppression du couperet des 67 ans ; aucun départ avant 63 ans hors handicap, invalidité et incapacité."
+        }
+      ]
+    },
+    "question-2027-trav-12": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+          "title": "Nos propositions pour la France : Produire plus pour vivre mieux",
+          "publisher": "Les Républicains",
+          "date": "2026-02",
+          "kind": "programme",
+          "quote": "nous mettrons en place un étage de retraite fondé sur l’épargne individuelle, complémentaire et volontaire, venant compléter et renforcer notre système actuel de retraite par répartition sans s’y substituer."
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/10/20261011_Fiches_presse_comptes_publics_mise_en_page.pdf",
+          "title": "Rétablir l’ordre dans les comptes publics : fiches presse",
+          "publisher": "Les Républicains",
+          "date": "2026-10-12",
+          "kind": "programme",
+          "quote": "Capitalisation pour tous : cotisation dédiée de 1 %, RAFP doublée sur les primes, réserves investies à long terme"
+        }
+      ]
+    },
+    "question-2027-trav-02": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Il ne propose pas un retour aux 39 heures mais de renvoyer la durée du travail à la négociation d’entreprise ou de branche.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/",
+          "title": "Instaurons la priorité travail",
+          "publisher": "Les Républicains",
+          "date": "2026-05-02",
+          "kind": "tribune",
+          "quote": "Je propose que l’organisation du temps de travail soit laissée à la négociation collective dans chaque entreprise ou chaque branche, en arrêtant de se référer à une durée hebdomadaire de 35 heures."
+        }
+      ]
+    },
+    "question-2027-trav-09": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+          "title": "Nos propositions pour la France : Travail gagnant",
+          "publisher": "Les Républicains",
+          "date": "2026-01",
+          "kind": "programme",
+          "quote": "Les règles de juin 2024 sur l’indemnisation du chômage, jamais appliquées, allaient dans la bonne direction. Elles prévoyaient une réduction de la durée maximale d’indemnisation (de 18 à 15 mois)"
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+          "title": "Nos propositions pour la France : Travail gagnant",
+          "publisher": "Les Républicains",
+          "date": "2026-01",
+          "kind": "programme",
+          "quote": "l’allocation chômage doit être un filet de sécurité, pas un choix de vie."
+        }
+      ]
+    },
+    "question-2027-trav-10": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 4,
+      "note": "Son programme confie l’accompagnement des chômeurs à France Travail et exige en retour une recherche active (fin des droits au troisième refus) : c’est la réponse « partagé ».",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+          "title": "Nos propositions pour la France : Travail gagnant",
+          "publisher": "Les Républicains",
+          "date": "2026-01",
+          "kind": "programme",
+          "quote": "Il est nécessaire d’associer pleinement l’Unédic, les partenaires sociaux et les régions à la définition de l’accompagnement assuré par France Travail"
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+          "title": "Nos propositions pour la France : Travail gagnant",
+          "publisher": "Les Républicains",
+          "date": "2026-01",
+          "kind": "programme",
+          "quote": "le refus d’une troisième offre raisonnable doit mettre fin à l’indemnisation."
+        }
+      ]
+    },
+    "question-2027-trav-11": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+          "title": "Nos propositions pour la France : Produire plus pour vivre mieux",
+          "publisher": "Les Républicains",
+          "date": "2026-02",
+          "kind": "programme",
+          "quote": "Plus de 25 milliards d’euros d’allègements porteront sur le coût du travail, en combinant la mise en place du seuil « zéro cotisation », tel que présenté dans Travail gagnant, et une baisse directe des cotisations patronales non contributives."
+        },
+        {
+          "url": "https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/",
+          "title": "Les pressions ne marchent pas avec moi, rien ne m’arrêtera",
+          "publisher": "Les Républicains",
+          "date": "2026-09-12",
+          "kind": "interview",
+          "quote": "Je veux baisser massivement les cotisations qui pèsent sur les salaires."
+        }
+      ]
+    },
+    "question-2027-trav-13": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+          "title": "Nos propositions pour la France : Produire plus pour vivre mieux",
+          "publisher": "Les Républicains",
+          "date": "2026-02",
+          "kind": "programme",
+          "quote": "Plus de 25 milliards d’euros d’allègements porteront sur le coût du travail, en combinant la mise en place du seuil « zéro cotisation », tel que présenté dans Travail gagnant, et une baisse directe des cotisations patronales non contributives."
+        },
+        {
+          "url": "https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/",
+          "title": "Les pressions ne marchent pas avec moi, rien ne m’arrêtera",
+          "publisher": "Les Républicains",
+          "date": "2026-09-12",
+          "kind": "interview",
+          "quote": "Je veux baisser massivement les cotisations qui pèsent sur les salaires."
+        }
+      ]
+    },
+    "question-2027-trav-04": {
+      "answerIndex": 3,
+      "note": "Ambigu : le RIA garde le seuil de 15 heures d’activité, mais seul un socle de 300 € est versé sans elles et les aides sont plafonnées ; réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/10/20261011_Fiches_presse_comptes_publics_mise_en_page.pdf",
+          "title": "Rétablir l’ordre dans les comptes publics : fiches presse",
+          "publisher": "Les Républicains",
+          "date": "2026-10-12",
+          "kind": "programme",
+          "quote": "Revenu d’incitation à l’activité, fusionnant RSA, prime d’activité et ASS, avec quinze heures d’activité contrôlées ; avant 25 ans, aucun revenu public sans formation, travail ou service."
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+          "title": "Nos propositions pour la France : Travail gagnant",
+          "publisher": "Les Républicains",
+          "date": "2026-01",
+          "kind": "programme",
+          "quote": "Si elle s’investit dans une formation ou une recherche active d’emploi, justifiant d’au moins quinze heures d’activité hebdomadaires, son RIA est complété par un « RIA Insertion » de 250 euros par mois."
+        }
+      ]
+    },
+    "question-2027-trav-08b": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 4,
+      "note": "Son chiffrage d’octobre 2026 prévoit trois jours de carence dans la fonction publique, comme dans le privé, où un jour devient non rachetable : trois jours pour tous, pas davantage.",
+      "sources": [
+        {
+          "url": "https://acteurspublics.fr/articles/agences-effectifs-temps-de-travail-le-plan-de-bruno-retailleau-pour-amaigrir-letat-cela-na-jamais-tue-personne-bruno-retailleau-veut-faire-travailler-davantage-le/",
+          "title": "Bruno Retailleau veut faire travailler davantage les fonctionnaires",
+          "publisher": "Acteurs Publics",
+          "date": "2026-10-12",
+          "kind": "declaration",
+          "quote": "la mise en place de trois jours de carence dans la fonction publique, à l’image du privé"
+        },
+        {
+          "url": "https://republicains.fr/wp-content/uploads/2026/10/20261011_Fiches_presse_comptes_publics_mise_en_page.pdf",
+          "title": "Rétablir l’ordre dans les comptes publics : fiches presse",
+          "publisher": "Les Républicains",
+          "date": "2026-10-12",
+          "kind": "programme",
+          "quote": "Un jour de carence d’ordre public dans le secteur privé, que ni l’employeur ni la complémentaire ne pourront racheter"
+        }
+      ]
+    },
+    "question-2027-ue-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "Je veux remettre le droit de l’UE à sa juste place : au-dessus des lois — car, sinon, c’est un Frexit juridique, que je ne souhaite pas — mais en dessous de notre Constitution."
+        }
+      ]
+    },
+    "question-2027-ue-02": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "title": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "publisher": "Les Républicains",
+          "date": "2026-09-02",
+          "kind": "interview",
+          "quote": "Je souhaite que les institutions européennes s’en tiennent à leurs attributions et que les juges internationaux, par exemple la Cour européenne des droits de l’homme (CEDH), cessent d’interpréter les traités au-delà de ce que les gouvernements ont signé"
+        }
+      ]
+    },
+    "question-2027-ue-06": {
+      "answerIndex": 3,
+      "note": "Sa « double membrane » combine frontières extérieures européennes et politique migratoire nationale, entre les réponses 2 et 3 ; on garde l’estimation actuelle.",
+      "sources": [
+        {
+          "url": "https://republicains.fr/actualites/2026/08/02/lespace-schengen-doit-etre-reserve-aux-europeens/",
+          "title": "L’espace Schengen doit être réservé aux Européens !",
+          "publisher": "Les Républicains",
+          "date": "2026-08-02",
+          "kind": "interview",
+          "quote": "Je ne suis pas du tout fédéraliste. Je prône une « double membrane » : il faut que l’Europe protège fermement ses frontières extérieures, mais nous avons aussi besoin d’une politique migratoire nationale."
+        }
+      ]
+    }
+  },
+  "unsourced": [
+    "question-2027-ae-01",
+    "question-2027-ae-03",
+    "question-2027-ae-07",
+    "question-2027-ae-08",
+    "question-2027-ae-09",
+    "question-2027-ae-10b",
+    "question-2027-ae-11",
+    "question-2027-ae-12",
+    "question-2027-ae-13",
+    "question-2027-ae-14",
+    "question-2027-climat-08",
+    "question-2027-corr-01",
+    "question-2027-corr-02",
+    "question-2027-corr-03",
+    "question-2027-corr-04",
+    "question-2027-corr-05",
+    "question-2027-corr-06",
+    "question-2027-cult-01",
+    "question-2027-cult-02",
+    "question-2027-cult-03",
+    "question-2027-cult-04",
+    "question-2027-cult-05",
+    "question-2027-cult-06",
+    "question-2027-immi-04",
+    "question-2027-immi-10",
+    "question-2027-eco-03b",
+    "question-2027-eco-07",
+    "question-2027-fin-01",
+    "question-2027-fin-02",
+    "question-2027-fin-03",
+    "question-2027-fin-04",
+    "question-2027-gouv-02b",
+    "question-2027-gouv-03",
+    "question-2027-gouv-07b",
+    "question-2027-ia-03",
+    "question-2027-ia-01",
+    "question-2027-ia-02",
+    "question-2027-ia-06",
+    "question-2027-ia-08",
+    "question-2027-ia-18",
+    "question-2027-ia-19",
+    "question-2027-log-04",
+    "question-2027-log-05",
+    "question-2027-log-08",
+    "question-2027-pol-01",
+    "question-2027-pol-05",
+    "question-2027-pol-06",
+    "question-2027-pol-07",
+    "question-2027-pol-09",
+    "question-2027-pol-10",
+    "question-2027-pol-12",
+    "question-2027-pol-14",
+    "question-2027-pol-19",
+    "question-2027-pol-18",
+    "question-2027-pol-15",
+    "question-2027-pol-16",
+    "question-2027-fisc-03",
+    "question-2027-fisc-04",
+    "question-2027-fisc-05",
+    "question-2027-fisc-06",
+    "question-2027-fisc-10",
+    "question-2027-fisc-11",
+    "question-2027-fisc-12",
+    "question-2027-fisc-09",
+    "question-2027-pa-01",
+    "question-2027-pa-03",
+    "question-2027-pa-04",
+    "question-2027-san-02",
+    "question-2027-san-03b",
+    "question-2027-san-04",
+    "question-2027-san-09",
+    "question-2027-san-07b",
+    "question-2027-san-08",
+    "question-2027-soc-01",
+    "question-2027-soc-02",
+    "question-2027-soc-04",
+    "question-2027-soc-05b",
+    "question-2027-soc-06",
+    "question-2027-soc-07",
+    "question-2027-soc-09",
+    "question-2027-soc-10c",
+    "question-2027-trav-17",
+    "question-2027-trav-05",
+    "question-2027-trav-06b",
+    "question-2027-trav-07",
+    "question-2027-trav-14",
+    "question-2027-ue-04",
+    "question-2027-ue-05"
+  ]
+}

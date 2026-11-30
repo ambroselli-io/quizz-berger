@@ -1,0 +1,1804 @@
+{
+  "candidate": "antoine-mikolajczak",
+  "updatedAt": "2026-11-30",
+  "positions": {
+    "question-2027-ae-01": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Équinoxe demande le déploiement immédiat d'une force d'interposition européenne au sol en Ukraine (arrière-front), au-delà du seul soutien en armement.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
+          "title": "Positionnement Russie-Ukraine",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-03-31",
+          "kind": "programme",
+          "quote": "Équinoxe propose un soutien maximal à l’Ukraine pour protéger son territoire et ses civils […] L’Europe doit déployer sans délai cette force d’interposition en Ukraine."
+        }
+      ]
+    },
+    "question-2027-ae-02": {
+      "answerIndex": 2,
+      "note": "Le parti ne parle pas de quitter l'OTAN et place l'autonomie stratégique européenne au premier plan.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
+          "title": "Positionnement Russie-Ukraine",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-03-31",
+          "kind": "programme",
+          "quote": "L’Europe gagne en autonomie stratégique, grâce à la mutualisation de ses industries (drones, munitions, systèmes de défense) et à une coopération renforcée entre États membres, dans laquelle Paris serait un moteur."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/election-presidentielle-americaine-quels-enjeux-pour-leurope-et-la-france/",
+          "title": "Élection présidentielle américaine : quels enjeux pour l’Europe et la France ?",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-10-31",
+          "kind": "communique",
+          "quote": "Équinoxe a toujours placé la question de l’autonomie stratégique européenne au cœur de son programme."
+        }
+      ]
+    },
+    "question-2027-ae-05": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
+          "title": "Positionnement Russie-Ukraine",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-03-31",
+          "kind": "programme",
+          "quote": "Elle implique un déploiement rapide de forces européennes pour séparer des belligérants, sous commandement européen et mandat politique du Conseil de l’UE"
+        },
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-international/",
+          "title": "Programme législatives 2024 : International",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-23",
+          "kind": "programme",
+          "quote": "Soutenir une harmonisation des capacités industrielles et de défense des Etats membres de l’Union Européenne pour aller vers une force opérationnelle européenne unifiée"
+        }
+      ]
+    },
+    "question-2027-ae-08": {
+      "answerIndex": 2,
+      "note": "Critère retenu par le parti en 2024 pour juger les députés sortants : appel au cessez-le-feu et condamnation du Hamas à la fois.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/legislatives-2024/",
+          "title": "Législatives 2024",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-20",
+          "kind": "programme",
+          "quote": "en Israël et Palestine (Appel au cessez le feu, condamnation des actes terroristes du hamas, libération des otages, entrées des convois humanitaires)"
+        }
+      ]
+    },
+    "question-2027-ae-09": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Le programme 2024 veut « contraindre Israël » par tous les moyens diplomatiques, ce qui relève de la pression plus que de la médiation neutre ; aucune position plus récente trouvée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-international/",
+          "title": "Programme législatives 2024 : International",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-23",
+          "kind": "programme",
+          "quote": "Utiliser l’ensemble des moyens diplomatiques pour contraindre Israël à un cessez-le-feu à Gaza et aider massivement la population civile"
+        }
+      ]
+    },
+    "question-2027-ae-12": {
+      "answerIndex": 2,
+      "note": "Le texte porte sur la dépendance envers les États-Unis, pas explicitement sur la rivalité sino-américaine.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/election-presidentielle-americaine-quels-enjeux-pour-leurope-et-la-france/",
+          "title": "Élection présidentielle américaine : quels enjeux pour l’Europe et la France ?",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-10-31",
+          "kind": "communique",
+          "quote": "cette élection et son cortège d’enjeux globaux mettent en lumière la nécessité criante de bâtir l’autonomie stratégique de l’Europe. Nul ne peut se satisfaire du fait que notre destin soit laissé entre les mains des citoyens américains"
+        }
+      ]
+    },
+    "question-2027-ae-13": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
+          "title": "Positionnement Russie-Ukraine",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-03-31",
+          "kind": "programme",
+          "quote": "Équinoxe défend une cyberdéfense européenne souveraine contre la guerre hybride russe […] une sécurisation des infrastructures critiques (énergie, banques) et des sanctions autonomes immédiates."
+        }
+      ]
+    },
+    "question-2027-agri-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/prevenir-plutot-que-guerir/",
+          "title": "Prévenir plutôt que guérir",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Les recommandations de l’Anses et les interdictions de l’Union européenne concernant les pesticides sont respectées en France. Les dérogations d’urgence accordées actuellement cessent grâce à un accompagnement public de la transition de notre modèle agricole"
+        }
+      ]
+    },
+    "question-2027-agri-03": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Accompagner la transition agricole : +0,7 Md d’euros (Équinoxe). Nous investissons dans le soutien à l’installation des jeunes (0,15), l’accompagnement de l’agriculture biologique (0,37)"
+        },
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/une-alimentation-saine-locale-abordable/",
+          "title": "Une alimentation saine, locale, abordable",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Porter à un minimum de deux repas végétariens par semaine en restauration collective, sans sacrifier les apports protéiques et nutritifs, et en favorisant toujours plus de bio & local."
+        }
+      ]
+    },
+    "question-2027-agri-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+          "title": "Reprendre la main sur notre production",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Niveau 1 : secteurs vitaux, échelle française (alimentation, énergie, santé, défense, numérique, eau, logistique vitale)."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-agriculture/",
+          "title": "Programme législatives 2024 : Agriculture",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-23",
+          "kind": "programme",
+          "quote": "Notre agriculture assure notre autonomie alimentaire, dépend peu des importations étrangères et assure une stabilité géopolitique en exportant de la nourriture dans les zones en difficulté"
+        }
+      ]
+    },
+    "question-2027-agri-05": {
+      "answerIndex": 1,
+      "note": "Le parti soutient l’élevage extensif et conditionne les aides aux élevages herbagers et plein air, sans proposer d’interdire l’intensif : la réponse actuelle est gardée, la réponse « améliorer les conditions d’élevage » serait aussi défendable.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/proteger-les-animaux-lenvironnement-et-nos-eleveurs/",
+          "title": "Protéger les animaux, l’environnement et nos éleveurs",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-08",
+          "kind": "programme",
+          "quote": "Renforcer l’éco-conditionnalité des aides en favorisant les élevages herbagers et plein air."
+        }
+      ]
+    },
+    "question-2027-climat-01": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/08/Manifeste-du-parti-Equinoxe-Pour-en-finir-avec-la-demesure.pdf",
+          "title": "En finir avec la démesure. Manifeste pour le monde qui vient",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-08",
+          "kind": "programme",
+          "quote": "Dans la course à la croissance, la sobriété nous aide à faire le tri. Nous rejetons l’idolâtrie de l’argent et du consumérisme"
+        }
+      ]
+    },
+    "question-2027-climat-02": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Le parti veut prolonger le parc et financer les EPR2 et les petits réacteurs, mais dans un mix diversifié avec les renouvelables, sans construction massive annoncée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/sobriete-nucleaire-renouvelables/",
+          "title": "Sobriété, Nucléaire, Renouvelables",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-09-17",
+          "kind": "programme",
+          "quote": "Une hausse de la production électrique, tout en restant bas-carbone : énergies renouvelables, nucléaire historique et nouveau nucléaire."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous investissons dans le nucléaire (0,6 milliard d’euros), nous finançons le réseau électrique (0,6) et nous soutenons le solaire et l’éolien (0,8). En parallèle, nous prêtons deux milliards d’euros à EDF pour les EPR2"
+        }
+      ]
+    },
+    "question-2027-climat-03": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/sobriete-nucleaire-renouvelables/",
+          "title": "Sobriété, Nucléaire, Renouvelables",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-09-17",
+          "kind": "programme",
+          "quote": "Diversifié : utiliser au mieux nos ressources locales (dont le vent et le soleil)"
+        },
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "nous soutenons le solaire et l’éolien (0,8)"
+        }
+      ]
+    },
+    "question-2027-climat-04": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 0,
+      "note": "Le parti veut limiter le besoin de voiture en ville et rendre la voiture électrique abordable pour ceux qui n’ont pas d’alternative, pas sortir de la voiture individuelle.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-transport/",
+          "title": "Programme législatives 2024 : Transport",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-23",
+          "kind": "programme",
+          "quote": "Soutenir la mise en place de solutions collectives pour limiter notamment en ville le besoin de la voiture individuelle"
+        },
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Rendre les voitures électriques abordables : +1 Md d’euros (Équinoxe). Nous développons massivement le leasing social électrique déjà existant"
+        }
+      ]
+    },
+    "question-2027-climat-05": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Le manifeste critique un effort porté d’abord par les plus gros pollueurs et défend un effort de chacun, à sa mesure ; la taxe carbone vise tous les utilisateurs.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/08/Manifeste-du-parti-Equinoxe-Pour-en-finir-avec-la-demesure.pdf",
+          "title": "En finir avec la démesure. Manifeste pour le monde qui vient",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-08",
+          "kind": "programme",
+          "quote": "Il y a là une contradiction qui est aussi la limite du principe « pollueur-payeur ». […] L’effort doit être réparti équitablement mais il doit être aussi l’effort de chacun, à sa mesure, et décidé par tous."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/recompenser-les-menages-les-plus-sobres/",
+          "title": "Récompenser les ménages les plus sobres",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Les énergies fossiles sont taxées selon leurs émissions de gaz à effet de serre, quel que soit leur utilisateur ou utilisatrice (entreprise, particulier, collectivité, etc.)."
+        }
+      ]
+    },
+    "question-2027-climat-06": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/sobriete-nucleaire-renouvelables/",
+          "title": "Sobriété, Nucléaire, Renouvelables",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-09-17",
+          "kind": "programme",
+          "quote": "Si la sobriété constitue la première solution, la deuxième est d’électrifier nos usages, et donc de produire davantage."
+        }
+      ]
+    },
+    "question-2027-climat-07b": {
+      "answerIndex": 2,
+      "note": "Hausse chiffrée dans un contre-budget (5 000 pompiers, avions bombardiers d’eau), ni loi de programmation ni hausse « quel qu’en soit le coût » : la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Renforcer notre Sécurité civile : +1 Md d’euros (Équinoxe). Nous finançons des véhicules et des avions bombardiers d’eau (0,4 milliard d’euros), nous recrutons 5 000 sapeurs-pompiers professionnels (0,2)"
+        }
+      ]
+    },
+    "question-2027-corr-01": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Parti-Equinoxe-Contre-budget-2027.pdf",
+          "title": "Contre-budget 2027 : le temps des responsabilités",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11",
+          "kind": "programme",
+          "quote": "Recours réduit de moitié, réinternalisation des compétences, ministères et opérateurs."
+        }
+      ]
+    },
+    "question-2027-corr-04": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/des-elus-qui-rendent-des-comptes/",
+          "title": "Probité des élus : rendre des comptes",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "La Haute Autorité pour la transparence de la vie publique (HATVP) est renforcée, pour en faire une véritable autorité prévenant et contrôlant les atteintes à la probité publique, avec une transparence accrue sur l’usage de l’argent public."
+        }
+      ]
+    },
+    "question-2027-corr-06": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Le programme 2027 prévoit l'inéligibilité définitive pour les atteintes graves à la probité, ce qui va au-delà de l'application immédiate de la loi.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/des-elus-qui-rendent-des-comptes/",
+          "title": "Probité des élus : rendre des comptes",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Les atteintes graves à la probité (détournement de fonds, corruption, prise illégale d’intérêts) commises par les personnes élues dans l’exercice de leurs fonctions seront lourdement sanctionnées, notamment par l’inéligibilité définitive"
+        }
+      ]
+    },
+    "question-2027-cult-01": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 1,
+      "note": "Les contre-budgets 2026 et 2027 reprennent une baisse des crédits de la mission Culture, sans proposition de hausse.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Parti-Equinoxe-Contre-budget-2027.pdf",
+          "title": "Contre-budget 2027 : le temps des responsabilités",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11",
+          "kind": "programme",
+          "quote": "Baisses : agriculture −0,30, culture −0,20, économie −0,20,"
+        },
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "0,4 milliard d’euros d’économies du PLF n’ont pas été repris dans notre contre-budget : 0,2 portant sur l’écologie et 0,2 sur l’aide médicale de l’État."
+        }
+      ]
+    },
+    "question-2027-immi-01": {
+      "answerIndex": 2,
+      "note": "« Maîtriser les flux » ne dit pas s'il faut réduire l'immigration ; le programme immigration de 2027 n'est pas encore publié, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-immigration/",
+          "title": "Programme législatives 2024 : Immigration",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-24",
+          "kind": "programme",
+          "quote": "Les frontières sont maîtrisées et l’immigration illégale empêchée, dans le respect des droits fondamentaux."
+        }
+      ]
+    },
+    "question-2027-immi-02": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Le programme d'Équinoxe associe maîtrise des flux, accueil digne, intégration et OQTF plus effectives : la position d'équilibre plutôt qu'un jugement globalement positif.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-immigration/",
+          "title": "Programme législatives 2024 : Immigration",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-24",
+          "kind": "programme",
+          "quote": "Maîtriser les flux migratoires et construire une politique d’accueil humaine assurant un suivi psychologique et médical"
+        }
+      ]
+    },
+    "question-2027-immi-09": {
+      "answerIndex": 2,
+      "note": "L'éloignement est ciblé sur les personnes qui troublent l'ordre public, sans automaticité ni suppression des protections.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-immigration/",
+          "title": "Programme législatives 2024 : Immigration",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-24",
+          "kind": "programme",
+          "quote": "Revoir la politique de délivrance des OQTF pour la rendre plus effective en se concentrant sur l’éloignement des personnes qui troublent l’ordre public"
+        }
+      ]
+    },
+    "question-2027-dep-01": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Le contre-budget 2027 dérembourse des médicaments peu efficaces et cible le gaspillage et la fraude sans hausse des remboursements : il préserve l'équilibre actuel plutôt que de l'élargir.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Notre ligne rouge : ne jamais faire payer les ménages modestes. Nous ciblons le gaspillage, les rentes et la fraude, jamais l’accès aux soins. « […] » la fin du remboursement des médicaments à service médical rendu (SMR) faible, un taux de remboursement ramené de 30% à 15% pour les SMR modérés"
+        }
+      ]
+    },
+    "question-2027-dep-02": {
+      "answerIndex": 2,
+      "note": "Le contre-budget gèle surtout les enveloppes de l'État sur l'inflation et le programme renforce la transparence sur l'argent public ; rien sur un train de vie à supprimer.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous demandons à l’État et aux collectivités de montrer l’exemple : une dépense publique plus efficace, le plus souvent par l’absence de revalorisation sur l’inflation plutôt que par des baisses nettes."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/des-elus-qui-rendent-des-comptes/",
+          "title": "Des élus qui rendent des comptes",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "La Haute Autorité pour la transparence de la vie publique (HATVP) est renforcée, pour en faire une véritable autorité prévenant et contrôlant les atteintes à la probité publique, avec une transparence accrue sur l’usage de l’argent public."
+        }
+      ]
+    },
+    "question-2027-dep-03": {
+      "answerIndex": 3,
+      "note": "Le programme veut reprendre la main sur les secteurs stratégiques (commande publique, aides conditionnées, protection commerciale) mais ne parle pas de renationaliser : réponse conservée, entre 2 et 3.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+          "title": "Reprendre la main sur notre production",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Protéger et développer nos secteurs stratégiques : commande publique tournée vers la souveraineté, aides aux entreprises sous conditions, usines installées en accord avec les élus."
+        }
+      ]
+    },
+    "question-2027-dep-04": {
+      "answerIndex": 3,
+      "note": "Le contre-budget défend la dette d'investissement mais ramène aussi le déficit de 6,4 % à 3,9 % du PIB dès 2027 : la réponse reste entre 1 et 3, conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Parti-Equinoxe-Contre-budget-2027.pdf",
+          "title": "Contre-budget 2027 : le temps des responsabilités",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11",
+          "kind": "programme",
+          "quote": "Pourtant, toute dette n’est pas mauvaise. Emprunter pour investir dans ce qui rapportera demain, une centrale, un réseau, une industrie, se rembourse par l’activité et les recettes qu’il crée."
+        }
+      ]
+    },
+    "question-2027-dep-05": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Parti-Equinoxe-Contre-budget-2027.pdf",
+          "title": "Contre-budget 2027 : le temps des responsabilités",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11",
+          "kind": "programme",
+          "quote": "En revanche, emprunter chaque année pour payer des dépenses courantes, c’est nécessairement faire peser ces dépenses sur les générations futures."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Au contraire, nous ramenons le déficit à 3,9% du PIB, dès l’année prochaine."
+        }
+      ]
+    },
+    "question-2027-dep-06": {
+      "answerIndex": 3,
+      "note": "32 milliards d'investissements dès 2027, mais financés surtout par des recettes nouvelles tout en réduisant le déficit.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Au contraire du projet de loi de finances, il nous semble essentiel d’investir dès 2027 pour préparer notre avenir."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Parti-Equinoxe-Contre-budget-2027.pdf",
+          "title": "Contre-budget 2027 : le temps des responsabilités",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11",
+          "kind": "programme",
+          "quote": "Réduire le déficit en sacrifiant l’investissement ne fait que reporter la facture."
+        }
+      ]
+    },
+    "question-2027-dep-07": {
+      "answerIndex": 3,
+      "note": "Le contre-budget d'urgence se contente d'indexer les prestations sur l'inflation ; la réforme du système socio-fiscal annoncée dans le programme n'est pas encore publiée : réponse conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Les prestations sociales sont revalorisées de l’inflation en 2027."
+        }
+      ]
+    },
+    "question-2027-dep-08": {
+      "answerIndex": 3,
+      "note": "Hausses ciblées au-delà de l'inflation (professeurs des écoles, infirmiers, aides-soignants), pas de mesure générale pour tous les fonctionnaires.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous augmentons de 200€ net par mois (environ 250€ brut) les 366 000 enseignants du premier degré, public et privé sous contrat."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous revalorisons les infirmiers, infirmières, aides-soignantes et aides-soignants des établissements publics et privés non lucratifs avec une augmentation de salaire de 100€ net par mois"
+        }
+      ]
+    },
+    "question-2027-eco-01": {
+      "answerIndex": 1,
+      "note": "Protectionnisme stratégique et traités suspendus ou renégociés au cas par cas : entre 1 et 2, réponse conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+          "title": "Reprendre la main sur notre production",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Un protectionnisme stratégique est appliqué par de nombreux États et permet de garder un contrôle souverain sur certains secteurs d’activité"
+        },
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+          "title": "Reprendre la main sur notre production",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Au cas par cas, les traités de libre-échange sont donc suspendus, ou renégociés pour assurer le respect de ces clauses."
+        }
+      ]
+    },
+    "question-2027-eco-02": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+          "title": "Reprendre la main sur notre production",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Une stratégie de relocalisation & maintien industriel est établie pour nos secteurs les plus stratégiques, avec une coordination au niveau européen."
+        }
+      ]
+    },
+    "question-2027-eco-04": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 0,
+      "note": "Le programme 2027 passe par la commande publique et des aides conditionnées, et préserve explicitement la liberté d'entreprendre : pas de planification dirigée de la production.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+          "title": "Reprendre la main sur notre production",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Les aides publiques aux entreprises sont suivies et évaluées, permettant d’assurer leur efficacité. Les politiques mises en œuvre incitent leurs partenaires étrangers à s’inscrire dans le même cadre. La liberté d’entreprendre est préservée."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+          "title": "Reprendre la main sur notre production",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Protéger et développer nos secteurs stratégiques : commande publique tournée vers la souveraineté, aides aux entreprises sous conditions, usines installées en accord avec les élus."
+        }
+      ]
+    },
+    "question-2027-eco-05": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Le constat du programme 2027 juge la France moins compétitive que ses voisins sur le plan industriel : elle perd du terrain dans certains secteurs.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+          "title": "Reprendre la main sur notre production",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "De nombreuses contraintes rendent le pays moins compétitif que ses voisins sur le plan industriel"
+        }
+      ]
+    },
+    "question-2027-eco-07": {
+      "answerIndex": 3,
+      "note": "Maîtrise française ou européenne des productions les plus stratégiques, avec une liste large de secteurs vitaux (alimentation, énergie, santé, numérique…) : entre 2 et 3, réponse conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+          "title": "Reprendre la main sur notre production",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "La France et l’Europe maîtrisent les productions de biens et services les plus stratégiques pour assurer leur souveraineté, leur résilience et le respect des limites planétaires"
+        }
+      ]
+    },
+    "question-2027-fin-01": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/08/Manifeste-du-parti-Equinoxe-Pour-en-finir-avec-la-demesure.pdf",
+          "title": "En finir avec la démesure. Manifeste pour le monde qui vient",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-08",
+          "kind": "programme",
+          "quote": "Nous accélérons la déconnexion entre la finance et l’économie réelle et nous voyons le pouvoir économique se concentrer entre les mains de quelques oligarques."
+        }
+      ]
+    },
+    "question-2027-fin-02": {
+      "answerIndex": 1,
+      "note": "Une taxe sur les transactions financières contre la spéculation, relevée de 0,4 % à 0,5 % : encadrement net, sans aller jusqu'à l'interdiction ; réponse conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "La taxe sur les transactions financières passe de 0,4% à 0,5% (0,7)."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/europeennes-2024/",
+          "title": "Élections européennes 2024",
+          "publisher": "Parti Équinoxe",
+          "date": "2023-12-17",
+          "kind": "programme",
+          "quote": "Créer une taxe sur les transactions financières pour lutter contre la spéculation"
+        }
+      ]
+    },
+    "question-2027-fin-05": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous demandons 31,8 milliards d’euros d’effort aux ménages, et en particulier aux plus aisés : 9,5 sur les grands héritages"
+        }
+      ]
+    },
+    "question-2027-gouv-01": {
+      "answerIndex": 1,
+      "note": "Le programme réduit fortement le rôle du Président (mandat unique, rôle de représentation) mais parle de rééquilibrer les institutions, sans appeler à changer de République.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/operation-montesquieu-partage-du-pouvoir/",
+          "title": "Réforme des institutions : Montesquieu",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "le renforcement du rôle du Parlement et la responsabilité du gouvernement devant l’Assemblée nationale permettent de rééquilibrer le fonctionnement des institutions, en réduisant la concentration du pouvoir autour de la présidence de la République."
+        }
+      ]
+    },
+    "question-2027-gouv-03": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Le programme 2027 propose un scrutin mixte (une partie des sièges à la proportionnelle nationale, l'autre en circonscription), pas la proportionnelle intégrale.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/operation-montesquieu-partage-du-pouvoir/",
+          "title": "Réforme des institutions : Montesquieu",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Une partie des sièges est ainsi attribuée à la proportionnelle à l’échelle nationale, l’autre partie selon les résultats en circonscription"
+        }
+      ]
+    },
+    "question-2027-gouv-04": {
+      "answerIndex": 1,
+      "note": "Le RIC est cité parmi d'autres outils, sans révocation des élus ni RIC sur tous les sujets.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/operation-montesquieu-partage-du-pouvoir/",
+          "title": "Réforme des institutions : Montesquieu",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Ils peuvent prendre différentes formes : référendums d’initiative citoyenne, conventions citoyennes délibératives ou renforcement du référendum d’initiative partagée, entre autres."
+        }
+      ]
+    },
+    "question-2027-gouv-05": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Le programme 2027 fait de la simplification une mesure à part entière et décrit des normes qui freinent les initiatives.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/sortir-du-labyrinthe-administratif/",
+          "title": "Simplification administrative des démarches",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "L’accumulation de règles, parfois redondantes ou contradictoires, peut freiner les initiatives et compliquer leur application."
+        }
+      ]
+    },
+    "question-2027-ia-10": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 5,
+      "note": "Le contre-budget 2027 d'Équinoxe ajoute 0,7 milliard d'euros pour l'IA et le numérique (calcul, recherche, cybersécurité).",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Investir dans l’IA et le numérique : +0,7 Md d’euros […] Nous finançons des infrastructures de calcul et de données (0,25), la recherche (0,2), la cybersécurité (0,2) et le déploiement de l’IA dans les services publics (0,05)."
+        }
+      ]
+    },
+    "question-2027-ia-11": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 4,
+      "note": "Équinoxe veut rapatrier les datacenters en Europe et finance des infrastructures de calcul et de données dans son contre-budget 2027.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
+          "title": "Positionnement Russie-Ukraine",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-03-31",
+          "kind": "programme",
+          "quote": "Sur le plan technologique, Équinoxe souligne l’urgence de déployer un cloud européen, conforme au Data Act 2025, ainsi que le rapatriement stratégique des datacenters sur le territoire européen, pour mieux maîtriser ses données et réduire sa surface d’attaque"
+        },
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Investir dans l’IA et le numérique : +0,7 Md d’euros […] Nous finançons des infrastructures de calcul et de données (0,25)"
+        }
+      ]
+    },
+    "question-2027-ia-12": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 5,
+      "note": "Le programme 2027 régule les chatbots IA et soumet les compagnons IA à autorisation parentale avant 16 ans : des règles en plus de l'AI Act.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/ne-laisser-personne-seul/",
+          "title": "Lutte contre la solitude : le lien social",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "dark patterns, chatbots IA…) sont régulées. L’usage des compagnons IA (chatbots spécifiquement conçus pour simuler une relation sociale) par les utilisateurs de moins de 16 ans est soumis à une autorisation parentale."
+        }
+      ]
+    },
+    "question-2027-log-02b": {
+      "answerIndex": 1,
+      "note": "Proposition d'Équinoxe (2023), rien de plus récent : encadrement limité aux zones en tension.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/la-france-un-pays-de-mal-lotis-partie-2/",
+          "title": "La France : un pays de mal-lotis ? (Partie 2)",
+          "publisher": "Parti Équinoxe",
+          "date": "2023-12-13",
+          "kind": "programme",
+          "quote": "Encadrer les loyers dans les zones en tension et assurer le respect de cet encadrement"
+        }
+      ]
+    },
+    "question-2027-log-03": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-logement/",
+          "title": "Programme législatives 2024 : Logement",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-23",
+          "kind": "programme",
+          "quote": "Limiter fortement les locations de vacances dans les zones en tensions locatives (grandes métropoles)."
+        }
+      ]
+    },
+    "question-2027-log-04": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/une-competence-un-echelon-un-budget/",
+          "title": "Réforme territoriale : un seul responsable",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Un plan de développement des pays de France garantit qu'à l'horizon 2040, chaque pays dispose d'un réseau hospitalier et d'urgence, d'une gare connectée et d'un pôle universitaire et de formation."
+        }
+      ]
+    },
+    "question-2027-log-05": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous proposons un milliard d'euros de budget pour renforcer MaPrimeRénov' (0,6), accélérer la rénovation du parc social (0,2) et financer les contrôles de qualité des travaux"
+        }
+      ]
+    },
+    "question-2027-log-09": {
+      "answerIndex": 3,
+      "note": "Construire plus de logements sociaux, mais aucune hausse des quotas SRU n'est demandée : réponse gardée par défaut.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-logement/",
+          "title": "Programme législatives 2024 : Logement",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-23",
+          "kind": "programme",
+          "quote": "Investir les amendes liées aux sanctions du non respect des quotas dans la construction de logements sociaux."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/la-france-un-pays-de-mal-lotis-partie-2/",
+          "title": "La France : un pays de mal-lotis ? (Partie 2)",
+          "publisher": "Parti Équinoxe",
+          "date": "2023-12-13",
+          "kind": "programme",
+          "quote": "Construire plus de logements sociaux"
+        }
+      ]
+    },
+    "question-2027-log-07": {
+      "answerIndex": 3,
+      "note": "Article d'Équinoxe (2023) qui oppose la hausse des prix à celle des salaires.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/la-france-un-pays-de-mal-lotis/",
+          "title": "La France : un pays de mal-lotis ?",
+          "publisher": "Parti Équinoxe",
+          "date": "2023-11-23",
+          "kind": "declaration",
+          "quote": "En prenant les prix de l'immobilier, l'Insee observe une augmentation moyenne de 154% contre 13% pour les salaires en une vingtaine d'années."
+        }
+      ]
+    },
+    "question-2027-log-11": {
+      "answerIndex": 3,
+      "note": "Le contre-budget 2027 indexe les APL sur l'inflation (entre maintien et revalorisation) ; celui de 2026 proposait de les réduire en zones tendues : réponse actuelle gardée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Parti-Equinoxe-Contre-budget-2027.pdf",
+          "title": "Contre-budget 2027 (PDF)",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11",
+          "kind": "programme",
+          "quote": "les prestations sociales (famille, AAH, prime d'activité, APL, RSA, invalidité) sont revalorisées de l'inflation en 2027"
+        }
+      ]
+    },
+    "question-2027-log-14": {
+      "answerIndex": 1,
+      "note": "Regrette la fin du Pinel mais veut supprimer le statut LMNP en zone tendue : position ciblée, sans proposition explicite.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-logement/",
+          "title": "Programme législatives 2024 : Logement",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-23",
+          "kind": "programme",
+          "quote": "Supprimer la niche fiscale LMNP dans les zones tendues pour limiter le développement du parc AirBNB."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/la-france-un-pays-de-mal-lotis-partie-2/",
+          "title": "La France : un pays de mal-lotis ? (Partie 2)",
+          "publisher": "Parti Équinoxe",
+          "date": "2023-12-13",
+          "kind": "declaration",
+          "quote": "Coupes budgétaires supplémentaires avec la suppression du dispositif Pinel (qui avait le mérite de créer des logements locatifs). Supprimé sans être remplacé"
+        }
+      ]
+    },
+    "question-2027-num-01": {
+      "answerIndex": 3,
+      "note": "Le manifeste voit l’IA comme une menace, mais le contre-budget finance aussi son déploiement dans les services publics : la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/08/Manifeste-du-parti-Equinoxe-Pour-en-finir-avec-la-demesure.pdf",
+          "title": "En finir avec la démesure. Manifeste pour le monde qui vient",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-08",
+          "kind": "programme",
+          "quote": "La technologie devient menaçante. Les moyens d’information et de communication numériques y contribuent pour beaucoup. Les algorithmes nous enferment dans des bulles informationnelles."
+        }
+      ]
+    },
+    "question-2027-num-02": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-numerique/",
+          "title": "Programme législatives 2024 : Numérique",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-23",
+          "kind": "programme",
+          "quote": "Imposer aux plateformes numériques de vérifier l’âge des utilisateurs pour empêcher les mineurs d’accéder à des contenus inappropriés."
+        }
+      ]
+    },
+    "question-2027-num-04": {
+      "answerIndex": 2,
+      "note": "La commande publique « privilégie » la souveraineté numérique sans la réserver aux acteurs français ou européens : la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+          "title": "Reprendre la main sur notre production",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "La commande publique française et européenne privilégie la souveraineté, en particulier pour la défense, l’énergie et le numérique."
+        }
+      ]
+    },
+    "question-2027-num-05": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 3,
+      "note": "Le parti garde des guichets physiques pour ceux qui en ont besoin tout en développant les démarches pré-remplies, sans remettre des humains partout.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/sortir-du-labyrinthe-administratif/",
+          "title": "Sortir du labyrinthe administratif",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Les guichets physiques de France Services et les dispositifs d’accompagnement téléphonique permettent à chacun et chacune d’être accompagné dans ses démarches, notamment les personnes allophones, en situation de handicap, vulnérables ou éloignées du numérique."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-numerique/",
+          "title": "Programme législatives 2024 : Numérique",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-23",
+          "kind": "programme",
+          "quote": "Assurer la présence de guichets physiques dans les administrations pour permettre aux personnes ne maîtrisant pas les outils numériques d’effectuer leurs démarches en personne"
+        }
+      ]
+    },
+    "question-2027-pol-01": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Équinoxe dénonce un maintien de l'ordre « brutal » et demande de revoir en profondeur sa doctrine et de réformer l'IGPN : un problème de pratiques à réformer, au-delà de sanctions insuffisantes.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/notre-plan-pour-sortir-de-la-violence/",
+          "title": "Notre plan pour sortir de la violence",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-15",
+          "kind": "communique",
+          "quote": "Mieux sanctionner les dérives policières, en réformant l’IGPN. Revoir en profondeur la doctrine du maintien de l’ordre, notamment les nasses et l’utilisation d’armes dangereuses."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/rompre-avec-la-spirale-de-la-violence/",
+          "title": "Rompre avec la spirale de la violence",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-19",
+          "kind": "communique",
+          "quote": "le gouvernement porte une responsabilité écrasante. D’une part car sa stratégie de maintien de l’ordre est obsolète et inefficace"
+        }
+      ]
+    },
+    "question-2027-pol-03": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Réduire les délais de la justice : +1,9 Md d’euros (Équinoxe, PLF). Nous finançons des magistrats et des greffiers supplémentaires pour réduire les délais de jugement"
+        }
+      ]
+    },
+    "question-2027-pol-04": {
+      "answerIndex": 2,
+      "note": "Source de 2024 qui penche vers les peines alternatives tout en investissant dans les prisons ; la réponse « équilibre » est gardée faute de position plus récente et plus nette.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-cohesion/",
+          "title": "Programme législatives 2024 : Cohésion",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-24",
+          "kind": "programme",
+          "quote": "Investir dans les prisons pour améliorer les conditions de détention, et les conditions de travail des agents pénitenciers. Adapter le parcours carcéral aux particularités de chaque détenu […] et développer les structures et peines alternatives à l’incarcération."
+        }
+      ]
+    },
+    "question-2027-pol-06": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/legitime-defense-une-loi-qui-manque-sa-cible/",
+          "title": "Légitime défense : une loi qui manque sa cible",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-20",
+          "kind": "communique",
+          "quote": "Apporter un réel soutien aux forces de l’ordre pour améliorer leur quotidien au travail, en renforçant leur formation initiale et continue, leurs effectifs et en mettant fin au recours aux contractuels."
+        }
+      ]
+    },
+    "question-2027-pol-17": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/rompre-avec-la-spirale-de-la-violence/",
+          "title": "Rompre avec la spirale de la violence",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-19",
+          "kind": "communique",
+          "quote": "Suivi éducatif systématique pour les mineurs interpellés, et leur famille, en plus de la réponse judiciaire."
+        }
+      ]
+    },
+    "question-2027-pol-10": {
+      "answerIndex": 2,
+      "note": "Équinoxe aurait voté contre la loi et propose à la place une protection fonctionnelle effective et un suivi des agents : entre « juste milieu » et opposition de principe, la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/legitime-defense-une-loi-qui-manque-sa-cible/",
+          "title": "Légitime défense : une loi qui manque sa cible",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-20",
+          "kind": "communique",
+          "quote": "Nous aurions voté contre la loi présentée au Sénat aujourd’hui. […] Mettre en place une protection fonctionnelle effective."
+        }
+      ]
+    },
+    "question-2027-pol-11": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Renforcer notre Sécurité civile : +1 Md d’euros (Équinoxe). Nous finançons des véhicules et des avions bombardiers d’eau (0,4 milliard d’euros), nous recrutons 5 000 sapeurs-pompiers professionnels (0,2)"
+        }
+      ]
+    },
+    "question-2027-pol-12": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Équinoxe condamne les violences mais les explique en partie par un gouvernement qui n'écoute pas les mobilisations pacifiques et un maintien de l'ordre inefficace.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/rompre-avec-la-spirale-de-la-violence/",
+          "title": "Rompre avec la spirale de la violence",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-19",
+          "kind": "communique",
+          "quote": "Si les premiers responsables restent bien sûr les casseurs, le gouvernement porte une responsabilité écrasante. […] en n’écoutant jamais les mobilisations pacifiques, il pousse de fait à l’extrémisation des mouvements sociaux."
+        }
+      ]
+    },
+    "question-2027-pol-13": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Équinoxe veut interpeller et condamner les casseurs à des amendes et des travaux d'intérêt général, sans proposer de durcir les peines encourues.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/notre-plan-pour-sortir-de-la-violence/",
+          "title": "Notre plan pour sortir de la violence",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-15",
+          "kind": "communique",
+          "quote": "Mieux sanctionner la casse côté manifestants, en interpellant les responsables des actes violents et en les condamnant à des amendes et à des travaux d’intérêt général de réparation."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/rompre-avec-la-spirale-de-la-violence/",
+          "title": "Rompre avec la spirale de la violence",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-19",
+          "kind": "communique",
+          "quote": "Peines d’intérêt général pour mettre les casseurs à contribution."
+        }
+      ]
+    },
+    "question-2027-pol-14": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Équinoxe veut revoir les armes utilisées en manifestation, en visant les « armes dangereuses », sans demander de tout retirer : l'option la plus proche est l'interdiction du LBD et des grenades.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/notre-plan-pour-sortir-de-la-violence/",
+          "title": "Notre plan pour sortir de la violence",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-15",
+          "kind": "communique",
+          "quote": "Revoir en profondeur la doctrine du maintien de l’ordre, notamment les nasses et l’utilisation d’armes dangereuses."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/legitime-defense-une-loi-qui-manque-sa-cible/",
+          "title": "Légitime défense : une loi qui manque sa cible",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-20",
+          "kind": "communique",
+          "quote": "Revoir en profondeur la doctrine du maintien de l’ordre, ainsi que les armes utilisées lors des manifestations."
+        }
+      ]
+    },
+    "question-2027-pol-18": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Équinoxe demande l'indépendance de l'IGPN, avec des magistrats indépendants à sa tête.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/rompre-avec-la-spirale-de-la-violence/",
+          "title": "Rompre avec la spirale de la violence",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-19",
+          "kind": "communique",
+          "quote": "Indépendance de l’IGPN, enquête systématique sur chaque fait de violence policière."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-cohesion/",
+          "title": "Programme législatives 2024 : Cohésion",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-24",
+          "kind": "programme",
+          "quote": "Intégrer des magistrats indépendants à la tête de l’IGPN et l’IGGN, afin de la rendre plus indépendante, plus efficace et renouer le lien de confiance entre la population et les autorités."
+        }
+      ]
+    },
+    "question-2027-pol-15": {
+      "answerIndex": 2,
+      "note": "La réponse au 17 octobre mêle réponse pénale, police de proximité et réponse « surtout sociétale », sans se prononcer sur les couvre-feux ni l'état d'urgence : la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/rompre-avec-la-spirale-de-la-violence/",
+          "title": "Rompre avec la spirale de la violence",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-19",
+          "kind": "communique",
+          "quote": "Nous pensons que les événements de samedi appellent à une réponse de fond, et de long terme, pas seulement sécuritaire mais surtout sociétale."
+        }
+      ]
+    },
+    "question-2027-fisc-01": {
+      "answerIndex": 3,
+      "note": "Hausse nette pour les plus aisés (ISF rétabli, grands héritages) ; « un peu » ou « fortement » reste discutable, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Un effort demandé d’abord aux plus aisés : grands héritages, patrimoine, impôt sur la fortune rétabli, gel du barème de l’impôt sur le revenu et lutte renforcée contre la fraude fiscale."
+        }
+      ]
+    },
+    "question-2027-fisc-02": {
+      "answerIndex": 2,
+      "note": "Le gel du barème de l’IR est une mesure d’urgence limitée à 2027, pas une hausse durable : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "En 2027, le barème de l’impôt sur le revenu n’est pas indexé sur l’inflation. Cette mesure met à contribution l’ensemble des ménages soumis à l’impôt sur le revenu, dans un souci d’équité de l’effort demandé."
+        }
+      ]
+    },
+    "question-2027-fisc-04": {
+      "answerIndex": 1,
+      "note": "Contrôles renforcés et ciblés sur les prix de transfert des multinationales, au niveau national.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Certaines multinationales réduisent leurs impôts en France grâce à des prix de transfert abusifs, notamment via des filiales dans des pays à fiscalité privilégiée. Nous renforçons la documentation exigée et les contrôles ciblés sur ces groupes."
+        }
+      ]
+    },
+    "question-2027-fisc-05": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "L’ISF d’avant 2018 est rétabli et complété par une contribution sur le patrimoine professionnel des très grandes fortunes : c’est un élargissement.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous rétablissons un ISF sur le patrimoine non professionnel, selon le barème d’avant 2018. Une contribution de 0,3% s’applique en plus au patrimoine professionnel des très grandes fortunes."
+        }
+      ]
+    },
+    "question-2027-fisc-06": {
+      "answerIndex": 1,
+      "note": "Hausse modérée du taux de la taxe existante.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "La taxe sur les transactions financières passe de 0,4% à 0,5% (0,7)."
+        }
+      ]
+    },
+    "question-2027-fisc-10": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/recompenser-les-menages-les-plus-sobres/",
+          "title": "Taxe carbone : récompenser la sobriété",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Le prix du carbone est progressivement ajusté pour suivre une trajectoire de réduction des émissions fixée démocratiquement, en visant a minima 100€/tCO2e à horizon 2030."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous orientons la fiscalité vers ce qui pollue le plus ou coûte cher à la collectivité, pour accélérer notre transition bas-carbone."
+        }
+      ]
+    },
+    "question-2027-fisc-11": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Pas de TVA réduite générale sur l’écologique : le contre-budget relève les taux réduits mais épargne seulement la rénovation énergétique et les transports.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Le taux de 10% passe à 12% pour quatre secteurs : la restauration, les travaux hors rénovation énergétique, l’hôtellerie et les campings (2,2). Les transports et les médicaments restent quant à eux à 10%."
+        }
+      ]
+    },
+    "question-2027-fisc-08": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous demandons aux acteurs économiques les plus solides de contribuer à l’effort national : lutte contre l’évasion fiscale, fin des rentes et des niches, recentrage du crédit d’impôt recherche, en limitant l’impact sur les petites et moyennes entreprises."
+        }
+      ]
+    },
+    "question-2027-fisc-09": {
+      "answerIndex": 1,
+      "note": "Contribution ponctuelle ciblée sur un secteur (raffinage) et une année.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "De notre côté, nous ajoutons : une contribution de 25% sur la marge exceptionnelle des raffineurs en 2026 (0,7)"
+        }
+      ]
+    },
+    "question-2027-pa-02b": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Le levier principal est une forte baisse de l’accise sur l’électricité (4,6 Md€), en plus d’un chèque énergie élargi.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Pour les ménages, nous baissons l’accise de 18 euros par MWh (l’accise passe de 30,04 à 12,04€/MWh), soit environ 108€ par an pour un ménage qui consomme 5 MWh."
+        }
+      ]
+    },
+    "question-2027-pa-04": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Le programme 2027 impose la transparence des marges de la grande distribution et leur encadrement sur le bio et le local.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/une-alimentation-saine-locale-abordable/",
+          "title": "Sécurité sociale de l’alimentation pour tous",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Obligation de transparence sur les marges et les approvisionnements de la grande distribution, encadrement des marges sur les produits bio & locaux"
+        }
+      ]
+    },
+    "question-2027-pa-05": {
+      "answerIndex": 2,
+      "note": "Le levier retenu est la baisse du prix de l’énergie (taxe et chèque), proche de l’encadrement des prix de l’essentiel sans en être un : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous combinons au total trois leviers pour sept milliards d’euros : une électricité moins taxée, un chèque énergie plus large et plus élevé, et un accès élargi à une voiture électrique abordable."
+        }
+      ]
+    },
+    "question-2027-pa-06": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Taxe carbone sur les carburants intégralement redistribuée aux ménages (revenu carbone mensuel).",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/recompenser-les-menages-les-plus-sobres/",
+          "title": "Taxe carbone : récompenser la sobriété",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Cela concerne le carburant, le fioul et le gaz, en remplaçant les taxes carbone existantes. Les bénéfices de cette taxe sont intégralement redistribués."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/recompenser-les-menages-les-plus-sobres/",
+          "title": "Taxe carbone : récompenser la sobriété",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "80% des bénéfices de cette taxe sont redistribués aux ménages sous forme d’un revenu carbone mensuel, indépendant de leurs propres émissions."
+        }
+      ]
+    },
+    "question-2027-edu-01b": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/nos-reponses-aux-revendications-lyceennes/",
+          "title": "Nos réponses aux revendications lycéennes",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-20",
+          "kind": "programme",
+          "quote": "Investir massivement dans le premier degré (écoles maternelles et élémentaires) pour réduire les écarts de niveau là où ils se jouent le plus : dans les premières années."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous augmentons de 200€ net par mois (environ 250€ brut) les 366 000 enseignants du premier degré, public et privé sous contrat."
+        }
+      ]
+    },
+    "question-2027-edu-02": {
+      "answerIndex": 1,
+      "note": "Constat d’une école qui ne compense pas les inégalités sociales, sans appel à une refonte complète : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/nos-reponses-aux-revendications-lyceennes/",
+          "title": "Nos réponses aux revendications lycéennes",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-20",
+          "kind": "programme",
+          "quote": "Les enquêtes PISA révèlent que la France fait partie des pays développés au sein desquels l’école ne permet pas de dépasser les inégalités liées à l’origine sociale des élèves."
+        }
+      ]
+    },
+    "question-2027-edu-03": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-education/",
+          "title": "Programme législatives 2024 : Éducation",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-23",
+          "kind": "programme",
+          "quote": "De la maternelle au collège, limiter drastiquement le recours au numérique."
+        }
+      ]
+    },
+    "question-2027-edu-05": {
+      "answerIndex": 1,
+      "note": "Parcoursup est gardé mais rendu plus transparent, avec une place garantie à chaque bachelier.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/nos-reponses-aux-revendications-lyceennes/",
+          "title": "Nos réponses aux revendications lycéennes",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-20",
+          "kind": "programme",
+          "quote": "Rendre l’algorithme plus transparent pour que les lycéens n’aient pas affaire à une boîte noire anxiogène, étudier la réintroduction du classement des vœux."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/nos-reponses-aux-revendications-lyceennes/",
+          "title": "Nos réponses aux revendications lycéennes",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-20",
+          "kind": "programme",
+          "quote": "Garantir une place dans l’enseignement supérieur à tous les bacheliers."
+        }
+      ]
+    },
+    "question-2027-san-01": {
+      "answerIndex": 2,
+      "note": "Ambigu : le contre-budget 2027 prévoit 6 Md€ d'économies sur la santé (prix des médicaments, pertinence, fraude) mais 2,1 Md€ de plus pour l'hôpital public ; réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous réduisons la dépense sans coups de rabot aveugles : nous allons chercher l’argent là où il se perd, et nous demandons des efforts partagés. En parallèle, nous renforçons ce qui protège, comme l’hôpital, l’école ou la protection de l’enfance."
+        }
+      ]
+    },
+    "question-2027-san-02": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous revalorisons les infirmiers, infirmières, aides-soignantes et aides-soignants des établissements publics et privés non lucratifs avec une augmentation de salaire de 100€ net par mois"
+        }
+      ]
+    },
+    "question-2027-san-03b": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Le programme 2027 conditionne l'installation des médecins libéraux aux besoins de chaque territoire et juge les aides financières insuffisantes : c'est une régulation de l'installation.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/un-soignant-pres-de-chez-vous/",
+          "title": "Déserts médicaux : un soignant près de vous",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Dans chaque territoire, les installations de médecins libéraux sont conditionnées aux besoins prioritaires, établis à partir de la consultation des parties prenantes (citoyens, professionnels, élus, etc.)."
+        }
+      ]
+    },
+    "question-2027-san-09": {
+      "answerIndex": 2,
+      "note": "Ne couvre que les séances de psychologue (élargir « Mon soutien psy »), pas l'optique, le dentaire ni l'audition.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/nos-reponses-aux-revendications-lyceennes/",
+          "title": "Nos réponses aux revendications lycéennes",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-20",
+          "kind": "communique",
+          "quote": "Rendre tous les psychologues accessibles par ce dispositif (plus d’offre)."
+        }
+      ]
+    },
+    "question-2027-san-06": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/nos-reponses-aux-revendications-lyceennes/",
+          "title": "Nos réponses aux revendications lycéennes",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-10-20",
+          "kind": "communique",
+          "quote": "Former davantage les infirmiers et infirmières scolaires à ce sujet et prolonger le dispositif mis en place en 2023 par Pap Ndiaye, qui visait à former a minima deux adultes par établissement au secourisme en santé mentale."
+        }
+      ]
+    },
+    "question-2027-san-07b": {
+      "answerIndex": 4,
+      "previousAnswerIndex": 2,
+      "note": "Le programme 2027 va jusqu'aux causes : environnement sain priorité nationale, Défenseur de la santé contre les pollutions, pesticides, interdiction de la publicité pour les produits ultra-transformés.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/prevenir-plutot-que-guerir/",
+          "title": "Prévention en santé : prévenir d’abord",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Garantir un environnement sain à chacun devient une priorité nationale qui se décline à toutes les échelles (ville, département, région) et dans tous les secteurs (bâtiment, agriculture, transport, etc.)."
+        },
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/prevenir-plutot-que-guerir/",
+          "title": "Prévention en santé : prévenir d’abord",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "La publicité pour les produits alimentaires trop gras, salés, sucrés et/ou ultra-transformés est interdite (sur la base des recommandations de l’Anses), au même titre que celle pour le tabac."
+        }
+      ]
+    },
+    "question-2027-san-08": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Plusieurs dépenses peuvent être optimisées, sans dégrader la qualité des soins. D’abord, par la pertinence des prescriptions et des soins : ordonnance numérique, déprescriptions ponctuelles, référentiels de la Haute Autorité de santé"
+        }
+      ]
+    },
+    "question-2027-soc-01": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-cohesion/",
+          "title": "Programme législatives 2024 : Cohésion",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-24",
+          "kind": "programme",
+          "quote": "Le sexisme perdure et ses manifestations les plus violentes s'aggravent en France. En dépit d'une sensibilité toujours plus grande aux inégalités depuis Me too, les clichés et les stéréotypes sexistes perdurent"
+        }
+      ]
+    },
+    "question-2027-soc-03": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-cohesion/",
+          "title": "Programme législatives 2024 : Cohésion",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-24",
+          "kind": "programme",
+          "quote": "Chaque personne, quel que soit son genre, sa religion, son appartenance ethnique ou son statut social, bénéficie des mêmes droits et privilèges. […] Encadrer strictement les financements accordés aux associations religieuses."
+        }
+      ]
+    },
+    "question-2027-soc-08": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/pour-une-ecole-plus-inclusive-plus-adaptee-plus-humaine/",
+          "title": "Pour une école plus inclusive, plus adaptée, plus humaine",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-09-08",
+          "kind": "programme",
+          "quote": "Diminuer le nombre d'élèves par classe et ouvrir plus de places dans les structures spécialisées […] Revoir le statut des AESH pour leur offrir des conditions de travail dignes et un salaire décent"
+        }
+      ]
+    },
+    "question-2027-soc-10b": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Le contre-budget 2027 finance la formation et la spécialisation de toute la police et la justice, en plus de la prévention et de l'éducation.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Mettre fin aux violences sexistes et sexuelles : +1 Md d'euros (Équinoxe). […] justice et police 100% formées et spécialisées (0,3), prévention et éducation (0,3)."
+        }
+      ]
+    },
+    "question-2027-trav-15": {
+      "answerIndex": 2,
+      "note": "Le programme vise la pénibilité des métiers des secteurs vitaux et stratégiques, sans détailler les critères.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-2027/une-production-une-formation-un-emploi/",
+          "title": "Formation professionnelle : un emploi",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-05",
+          "kind": "programme",
+          "quote": "Les métiers associés aux secteurs vitaux et stratégiques font l’objet d’une attention particulière en matière de conditions de travail et de prise en compte de la pénibilité dans le système des retraites."
+        }
+      ]
+    },
+    "question-2027-trav-11": {
+      "answerIndex": 1,
+      "note": "Ambigu : le contre-budget réduit une partie des exonérations de cotisations et prolonge le gel des allègements généraux, sans les supprimer ; réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Les exonérations de cotisations sociales pèsent aujourd’hui environ 80 milliards d’euros. Nous en réduisons une partie, pour toutes les entreprises, de deux façons."
+        }
+      ]
+    },
+    "question-2027-trav-13": {
+      "answerIndex": 2,
+      "note": "Ambigu : la baisse des exonérations vise toutes les entreprises, mais Équinoxe dit limiter l'impact sur les PME ; réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous demandons aux acteurs économiques les plus solides de contribuer à l’effort national : lutte contre l’évasion fiscale, fin des rentes et des niches, recentrage du crédit d’impôt recherche, en limitant l’impact sur les petites et moyennes entreprises."
+        }
+      ]
+    },
+    "question-2027-trav-07": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Le contre-budget 2027 indexe les pensions jusqu'à 1 650 € nets et baisse les pensions au-delà (jusqu'à -10 % vers 2 500 €) : plus proche de « protéger les petites, faire contribuer les hautes » que d'une indexation de toutes.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "title": "Contre-budget 2027",
+          "publisher": "Parti Équinoxe",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Nous demandons un effort aux hautes pensions pour prioriser l’avenir et les générations futures. Les petites pensions sont intégralement préservées et indexées sur l’inflation."
+        }
+      ]
+    },
+    "question-2027-ue-06": {
+      "answerIndex": 2,
+      "note": "Traitement des demandes d'asile aux frontières extérieures de l'UE pour empêcher l'immigration irrégulière : proche de la gestion ordonnée du pacte ; rien sur une répartition entre pays.",
+      "sources": [
+        {
+          "url": "https://parti-equinoxe.fr/programme-legislatives-2024-immigration/",
+          "title": "Programme législatives 2024 : Immigration",
+          "publisher": "Parti Équinoxe",
+          "date": "2024-06-24",
+          "kind": "programme",
+          "quote": "Défendre la prise en charge des demandeurs d’asile en amont, dans les ambassades, les réseaux consulaires ou aux frontières extérieures de l’UE, afin de prévenir les traversées dangereuses, les trafics d’êtres humains, et l’immigration économique irrégulière."
+        }
+      ]
+    }
+  },
+  "unsourced": [
+    "question-2027-ae-03",
+    "question-2027-ae-04",
+    "question-2027-ae-06",
+    "question-2027-ae-07",
+    "question-2027-ae-10b",
+    "question-2027-ae-11",
+    "question-2027-ae-14",
+    "question-2027-ae-15",
+    "question-2027-agri-02b",
+    "question-2027-climat-08",
+    "question-2027-corr-02",
+    "question-2027-corr-03",
+    "question-2027-corr-05",
+    "question-2027-cult-02",
+    "question-2027-cult-03",
+    "question-2027-cult-04",
+    "question-2027-cult-05",
+    "question-2027-cult-06",
+    "question-2027-immi-03b",
+    "question-2027-immi-04",
+    "question-2027-immi-05",
+    "question-2027-immi-07",
+    "question-2027-immi-08",
+    "question-2027-immi-10",
+    "question-2027-immi-11",
+    "question-2027-dep-09",
+    "question-2027-eco-03b",
+    "question-2027-fin-03",
+    "question-2027-fin-04",
+    "question-2027-fin-06",
+    "question-2027-gouv-02b",
+    "question-2027-gouv-06",
+    "question-2027-gouv-07b",
+    "question-2027-gouv-08",
+    "question-2027-gouv-09",
+    "question-2027-ia-03",
+    "question-2027-ia-01",
+    "question-2027-ia-02",
+    "question-2027-ia-04",
+    "question-2027-ia-05",
+    "question-2027-ia-06",
+    "question-2027-ia-07",
+    "question-2027-ia-08",
+    "question-2027-ia-09b",
+    "question-2027-ia-13",
+    "question-2027-ia-14",
+    "question-2027-ia-15",
+    "question-2027-ia-16",
+    "question-2027-ia-17",
+    "question-2027-ia-18",
+    "question-2027-ia-19",
+    "question-2027-log-13",
+    "question-2027-log-08",
+    "question-2027-log-10",
+    "question-2027-log-12",
+    "question-2027-num-03",
+    "question-2027-pol-02",
+    "question-2027-pol-05",
+    "question-2027-pol-07",
+    "question-2027-pol-09",
+    "question-2027-pol-19",
+    "question-2027-pol-16",
+    "question-2027-fisc-03",
+    "question-2027-fisc-12",
+    "question-2027-pa-01",
+    "question-2027-pa-03",
+    "question-2027-edu-04",
+    "question-2027-edu-06",
+    "question-2027-edu-08",
+    "question-2027-edu-07",
+    "question-2027-san-04",
+    "question-2027-san-05",
+    "question-2027-soc-02",
+    "question-2027-soc-04",
+    "question-2027-soc-05b",
+    "question-2027-soc-06",
+    "question-2027-soc-07",
+    "question-2027-soc-09",
+    "question-2027-soc-10c",
+    "question-2027-trav-01",
+    "question-2027-trav-16",
+    "question-2027-trav-17",
+    "question-2027-trav-12",
+    "question-2027-trav-02",
+    "question-2027-trav-09",
+    "question-2027-trav-10",
+    "question-2027-trav-04",
+    "question-2027-trav-05",
+    "question-2027-trav-06b",
+    "question-2027-trav-08b",
+    "question-2027-trav-14",
+    "question-2027-ue-01",
+    "question-2027-ue-02",
+    "question-2027-ue-04",
+    "question-2027-ue-05"
+  ]
+}

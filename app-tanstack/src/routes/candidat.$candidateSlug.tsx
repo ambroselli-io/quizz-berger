@@ -2,13 +2,15 @@ import { createFileRoute, notFound } from '@tanstack/react-router';
 import { getCandidateBySlug } from '@app/utils/seo';
 import { quizzThemesCount } from '@app/utils/quizz';
 import { seoHead } from '@app/utils/seo-head';
+import { loadCandidateSources } from '@app/utils/candidate-sources';
 import CandidatePage from '@app/pages/CandidatePage';
 
 export const Route = createFileRoute('/candidat/$candidateSlug')({
-  loader: ({ params }) => {
+  loader: async ({ params }) => {
     const candidate = getCandidateBySlug(params.candidateSlug);
     if (!candidate) throw notFound();
-    return { candidate };
+    const sources = await loadCandidateSources(candidate.slug);
+    return { candidate, sources };
   },
   head: ({ loaderData }) => {
     const candidate = loaderData?.candidate;

@@ -14,7 +14,7 @@ question-2027-ae-03: Quelle présence militaire française en Afrique ?
 [3] Retirer complètement nos bases et nos troupes
 
 question-2027-ae-04: Comment voyez-vous l'avenir de la construction européenne ?
-[3] Renégocier les traités pour que la France récupère une partie de sa souveraineté
+[4] Sortir de l'Union européenne
 
 question-2027-ae-05: Que pensez-vous d'une armée européenne commune ?
 [0] Chaque pays doit garder son armée indépendante, point final
@@ -54,7 +54,7 @@ Agriculture et alimentation:
 
 
 question-2027-agri-01: Que pensez-vous de l'utilisation des pesticides dans l'agriculture ?
-[0] Il faut les interdire le plus vite possible, c'est une question de santé publique et de survie de la biodiversité
+[1] Il faut en sortir progressivement, sans mettre en danger la production alimentaire
 
 question-2027-agri-02b: Comment la France devrait-elle gérer la crise de l'eau et les sécheresses ?
 [0] Réduire fortement la consommation d'eau de tous les usages (agriculture, industrie, particuliers), quitte à changer en profondeur nos modes de production
@@ -73,16 +73,16 @@ Climat, Énergie et Écologie:
 
 
 question-2027-climat-01: Comment vous positionnez-vous face au changement climatique ?
-[4] Changer radicalement notre économie et nos modes de vie, même si cela veut dire renoncer à la croissance
+[3] Transformer sérieusement notre économie pour aller vers une croissance durable
 
 question-2027-climat-02: Que pensez-vous de l'énergie nucléaire ?
-[3] Sortir progressivement du nucléaire
+[0] Construire massivement de nouvelles centrales nucléaires
 
 question-2027-climat-03: Que pensez-vous des énergies renouvelables (éoliennes, panneaux solaires) ?
-[3] Il faut accélérer massivement leur déploiement, on est en retard
+[1] C'est pas la priorité, il y a des solutions plus efficaces comme le nucléaire
 
 question-2027-climat-04: Que pensez-vous de la voiture individuelle ?
-[0] Sortir de la voiture individuelle autant que possible, au profit des transports en commun et des mobilités douces
+[3] Ne pas ajouter de contraintes sur la voiture, et supprimer les zones à faibles émissions (ZFE)
 
 question-2027-climat-05: Qui devrait faire le plus d'efforts pour le climat ?
 [0] Pas les citoyens : c'est à l'État d'imposer des règles et aux grands pollueurs de payer
@@ -129,7 +129,7 @@ question-2027-cult-02: Que pensez-vous du budget pour la préservation du patrim
 [3] Il faut l'augmenter un peu, notre patrimoine se dégrade
 
 question-2027-cult-03: Que pensez-vous du pass Culture ?
-[4] C'est génial, il faut l'augmenter : la culture doit être accessible à tous
+[0] Il faut le supprimer, c'est du gaspillage d'argent public
 
 question-2027-cult-04: Y a-t-il des inégalités d'accès à la culture en France ?
 [4] Oui, énormément : la culture reste un truc de privilégiés, de Parisiens et de CSP+
@@ -157,7 +157,7 @@ question-2027-immi-04: Que pensez-vous du droit de vote des étrangers résidant
 [3] Ouvrir toutes les élections aux résidents de longue durée
 
 question-2027-immi-05: Faut-il régulariser les personnes étrangères en situation irrégulière ?
-[0] Oui, massivement, sans condition particulière
+[2] Au cas par cas, avec critères stricts
 
 question-2027-immi-07: Que pensez-vous de l'immigration et de la mixité culturelle ?
 [4] La diversité culturelle est une richesse qui nous rend plus forts
@@ -191,13 +191,13 @@ question-2027-dep-04: La dette publique française dépasse les 110% du PIB. Qu'
 [4] Une partie de la dette devrait être annulée ou restructurée
 
 question-2027-dep-05: La France devrait-elle viser un budget à l'équilibre ?
-[0] Il faut dépenser selon les besoins, l'équilibre budgétaire est une obsession inutile
+[3] Il faut être en excédent pour rembourser la dette et préparer l'avenir
 
 question-2027-dep-06: Que devrait faire l'État avec ses dépenses d'investissement (infrastructures, transition écologique, recherche, numérique) ?
 [4] Il faut un plan d'investissement massif : climat, transports, énergie, on a une génération de retard
 
 question-2027-dep-07: Que devrait faire l'État avec les aides sociales (RSA, allocations familiales, aides au logement, minima sociaux) ?
-[4] Il faut une hausse massive et créer de nouveaux droits sociaux pour que personne ne vive dans la précarité
+[1] Il faut mieux les cibler : garder l'essentiel, supprimer les abus et les doublons
 
 question-2027-dep-08: Comment faire évoluer le salaire de la plupart des fonctionnaires (enseignants, infirmiers, policiers, agents administratifs…) ?
 [4] Il faut une revalorisation massive : les salaires sont trop bas, la fonction publique n'attire plus
@@ -222,7 +222,7 @@ question-2027-eco-04: Quel rôle l'État doit-il jouer dans la politique industr
 [0] L'État doit planifier et diriger la production industrielle au service de l'intérêt général
 
 question-2027-eco-05: La France est-elle un pays économiquement attractif ?
-[2] Ni plus ni moins que ses voisins
+[0] Non : les entreprises et les talents partent à l'étranger
 
 question-2027-eco-07: Que pensez-vous de la dépendance de la France aux chaînes d'approvisionnement mondiales ?
 [3] Rapatrier toutes les productions essentielles en France ou en Europe
@@ -266,7 +266,7 @@ question-2027-gouv-04: Que pensez-vous du référendum et de la démocratie dire
 [0] Il faut un référendum d'initiative citoyenne (RIC) sur tous les sujets, y compris pour révoquer un élu
 
 question-2027-gouv-05: Que pensez-vous de la bureaucratie et de l'administration française ?
-[3] L'administration est certes lourde, mais elle protège les citoyens et garantit l'égalité
+[0] Le système est paralysé par la bureaucratie, c'est devenu invivable
 
 question-2027-gouv-06: L'État est-il trop autoritaire ou pas assez ?
 [0] L'État est beaucoup trop autoritaire, on vit dans une société de surveillance
@@ -294,10 +294,10 @@ question-2027-ia-02: Jusqu'où autoriser les implants cérébraux ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-04: Faut-il freiner ou accélérer le remplacement des salariés par l'IA et les robots ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[0] L'accélérer
 
 question-2027-ia-05: Une société où l'on travaillerait beaucoup moins, ça vous fait envie ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[3] Plutôt non
 
 question-2027-ia-06: Si l'IA sait faire la plupart des métiers qualifiés, quelle valeur auront les diplômes sur le marché du travail par rapport à aujourd'hui ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -312,10 +312,10 @@ question-2027-ia-09b: Quel sera l'effet de l'IA sur la croissance française ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-10: Combien d'argent public faut-il mettre dans l'IA et la robotique françaises ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[3] Plus
 
 question-2027-ia-11: Combien de data centers pour l'IA faut-il en France ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[1] Davantage qu'aujourd'hui
 
 question-2027-ia-12: À quel point faut-il encadrer le développement de l'IA ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -327,7 +327,7 @@ question-2027-ia-14: Si une IA obtient de meilleurs résultats qu'un médecin, q
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-15: Qui doit rendre les décisions de justice ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Le juge, assisté par l'IA
 
 question-2027-ia-16: Qui doit prendre les décisions de l'administration (aides sociales, contrôles fiscaux) ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -361,7 +361,7 @@ question-2027-log-13: Que faire de l'interdiction de louer les passoires thermiq
 [3] L'accélérer
 
 question-2027-log-09: Quelle place pour le logement social (HLM) ?
-[4] Majoritaire : la plupart des logements devraient être publics ou sociaux, comme à Vienne en Autriche
+[1] Réduite : le logement social doit être réservé à l'urgence et aux plus précaires
 
 question-2027-log-07: Que pensez-vous du niveau actuel des prix du logement ?
 [4] C'est un scandale, une génération entière est exclue de la propriété et étranglée par le loyer
@@ -370,10 +370,10 @@ question-2027-log-08: Que pensez-vous de la réquisition des logements vacants ?
 [0] Il faut réquisitionner massivement les logements vides en zone tendue
 
 question-2027-log-10: Faut-il assouplir les règles pour construire plus de logements ?
-[3] Non : les règles actuelles protègent les sols et la qualité des logements, il faut les garder
+[4] Non, il faut les durcir : bétonner moins et exiger des normes écologiques plus strictes
 
 question-2027-log-11: Que faire des aides personnelles au logement (APL) ?
-[4] Les augmenter fortement, pour que personne ne consacre plus d'un quart de ses revenus à se loger
+[0] Les supprimer en grande partie
 
 question-2027-log-12: Faut-il aider davantage l'achat d'un premier logement (prêt à taux zéro, frais de notaire) ?
 [2] Les garder telles quelles
@@ -408,19 +408,19 @@ question-2027-pol-01: Que pensez-vous des violences policières ?
 [4] Un vice profond et systémique de l'institution
 
 question-2027-pol-02: La France est-elle un pays sûr ?
-[4] La France est un pays très sûr, le discours sécuritaire est largement exagéré par les médias
+[1] Il y a de vrais problèmes d'insécurité dans certains territoires, l'État doit agir plus fermement
 
 question-2027-pol-03: Que pensez-vous de la justice en France ?
 [3] Trop sévère avec les petits délits, trop laxiste avec les puissants
 
 question-2027-pol-04: Quelle doctrine pénale faut-il privilégier ?
-[4] Tout miser sur la prévention et la réinsertion, la prison est inefficace
+[2] Équilibre entre répression et réinsertion
 
 question-2027-pol-05: Comment lutter contre le terrorisme ?
 [3] Approche sociale (s'attaquer aux causes : pauvreté, exclusion, éducation)
 
 question-2027-pol-06: Que pensez-vous de la formation des policiers ?
-[0] Ils sont très mal formés, ça explique beaucoup de bavures
+[1] La formation est insuffisante, il faut la rallonger et l'améliorer
 
 question-2027-pol-07: Que pensez-vous du cannabis et de sa légalisation ?
 [3] Légaliser et encadrer la vente
@@ -475,7 +475,7 @@ question-2027-fisc-04: Que pensez-vous de l'évasion fiscale des multinationales
 [0] Il faut bloquer la circulation des capitaux et empêcher l'évasion par tous les moyens
 
 question-2027-fisc-05: Faut-il rétablir l'ISF (Impôt de Solidarité sur la Fortune) ?
-[0] Oui, et même l'élargir : il faut taxer la fortune pour financer les services publics
+[1] Oui, il faut rétablir l'ISF tel qu'il existait avant 2018
 
 question-2027-fisc-06: Que pensez-vous d'une taxe sur les transactions financières ?
 [0] Taxer fortement toutes les transactions financières, y compris les produits dérivés et le trading à haute fréquence
@@ -543,7 +543,7 @@ question-2027-edu-08: Faut-il un uniforme à l'école ?
 [0] Non, chaque élève s'habille comme il veut
 
 question-2027-edu-07: Faut-il regrouper les élèves de collège par niveau en français et en maths ?
-[3] Non, classes hétérogènes partout : la mixité sociale et scolaire prime, avec plus de moyens pour le soutien individualisé
+[1] Oui, mais seulement des groupes de besoins ponctuels et ciblés, sans figer les élèves dans un niveau
 
 
 Santé:
@@ -556,13 +556,13 @@ question-2027-san-02: Que pensez-vous de la rémunération du personnel soignant
 [0] Les revaloriser massivement
 
 question-2027-san-03b: Que pensez-vous des déserts médicaux ?
-[2] Des aides financières pour s'installer en zone sous-dotée
+[4] Obliger les jeunes médecins à exercer plusieurs années en zone sous-dotée
 
 question-2027-san-04: Que pensez-vous de la vaccination obligatoire ?
 [1] Les gens devraient être encouragés à se vacciner, mais jamais forcés
 
 question-2027-san-05: Que pensez-vous du remboursement des soins médicaux ?
-[4] Tous les soins devraient être entièrement gratuits, sans exception
+[3] Il faudrait réduire ce qui reste à la charge des patients, sans aller jusqu'à la gratuité totale
 
 question-2027-san-09: Lunettes, soins dentaires, appareils auditifs, psychologue : ces soins restent chers pour beaucoup. Faut-il mieux les rembourser ?
 [3] La Sécurité sociale devrait les prendre entièrement en charge, sans passer par les mutuelles
@@ -571,7 +571,7 @@ question-2027-san-06: La santé mentale des jeunes est-elle un sujet prioritaire
 [0] C'est une urgence nationale, l'une des toutes premières priorités du pays
 
 question-2027-san-07b: Jusqu'où l'État doit-il aller pour éviter qu'on tombe malade ?
-[2] En plus, les promouvoir activement : campagnes de vaccination et de dépistage, bilans de santé, médecine scolaire et médecine du travail
+[4] En plus, s'attaquer aux causes des maladies : pollution de l'air et de l'eau, malbouffe, produits toxiques du quotidien
 
 question-2027-san-08: La France est l'un des plus gros consommateurs de médicaments en Europe. Qu'en pensez-vous ?
 [4] Il faut un pôle public du médicament pour sortir la santé de la logique de marché
@@ -627,7 +627,7 @@ question-2027-trav-16: Faut-il laisser chacun choisir son âge de départ à la 
 [0] Non : garder un âge légal commun à tous
 
 question-2027-trav-17: Faut-il aligner les règles de retraite des fonctionnaires sur celles du privé ?
-[0] Non : garder les règles actuelles de la fonction publique, qui compensent des salaires souvent plus bas et des primes non comptées
+[3] Oui : un régime unique pour tous, public et privé, y compris pour les fonctionnaires déjà en poste
 
 question-2027-trav-12: Comment financer les retraites ?
 [0] Tout par répartition, comme aujourd'hui, et renforcer le système
@@ -642,16 +642,16 @@ question-2027-trav-10: Le travail est-il un droit que l'État doit garantir à c
 [0] Oui : l'État doit donner un emploi à toute personne qui en cherche un, quitte à l'embaucher lui-même
 
 question-2027-trav-11: Faut-il baisser les cotisations payées par les grandes entreprises pour favoriser l'embauche ?
-[0] Non, il faut les augmenter : elles financent la sécurité sociale et les retraites, qui en ont besoin, peu importe l'impact sur l'embauche
+[3] Oui, il faut les baisser un peu : c'est le coût du travail qui freine l'embauche
 
 question-2027-trav-13: Faut-il baisser les cotisations payées par les petites et moyennes entreprises (PME) pour favoriser l'embauche ?
-[0] Non, il faut les augmenter : elles financent la sécurité sociale et les retraites, qui en ont besoin, peu importe l'impact sur l'embauche
+[3] Oui, il faut les baisser un peu : c'est le coût du travail qui freine l'embauche
 
 question-2027-trav-04: Que pensez-vous du RSA conditionné à des heures d'activité ?
 [0] Aller vers un revenu universel, versé à tous sans condition
 
 question-2027-trav-05: Que pensez-vous du SMIC et des bas salaires ?
-[0] Augmentation massive du SMIC (cible 2000 € net)
+[1] Augmentation régulière, indexée sur l'inflation
 
 question-2027-trav-06b: Quel est votre avis sur le télétravail ?
 [0] En faire un droit pour tous les salariés dont le métier le permet
@@ -670,7 +670,7 @@ Union Européenne:
 
 
 question-2027-ue-01: Globalement, que pensez-vous de l'Union européenne ?
-[1] L'UE a de gros défauts mais il faut rester dedans et la réformer en profondeur
+[0] Il faut sortir de l'UE (Frexit) — on a perdu notre souveraineté
 
 question-2027-ue-02: Que pensez-vous du pouvoir de la Commission européenne par rapport aux parlements nationaux ?
 [0] Les parlements nationaux doivent reprendre le pouvoir — la Commission a trop d'influence non élue
@@ -679,7 +679,7 @@ question-2027-ue-04: Que pensez-vous du lobbying et de la corruption au niveau e
 [0] Les lobbies dictent de fait les décisions européennes : il faut tout revoir
 
 question-2027-ue-05: Que pensez-vous de l'euro ?
-[1] L'euro pose des problèmes structurels mais en sortir serait trop risqué — il faut réformer la zone euro
+[0] Il faut revenir au franc — l'euro nous a appauvris et on ne contrôle plus notre monnaie
 
 question-2027-ue-06: Que pensez-vous de la politique migratoire européenne ?
-[0] Accueillir plus largement et créer des voies légales d'immigration
+[3] Chaque pays reprend le contrôle total de ses frontières

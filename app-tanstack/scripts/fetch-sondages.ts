@@ -1,6 +1,6 @@
 /**
  * Refreshes src/content/sondages-2027.json from the MieuxVoter open dataset.
- * Run: npm run fetch-sondages   (weekly, via .github/workflows/refresh-sondages.yml)
+ * Run: npm run fetch-sondages   (daily, via the local routine /routines sondages)
  *
  * Source: https://github.com/MieuxVoter/presidentielle2027 (MIT). One entry per
  * poll hypothesis, each holding the first- or second-round voting intentions of
@@ -11,7 +11,7 @@
  * no business being shipped in the browser bundle.
  */
 
-import { writeFileSync } from 'fs';
+import { readFileSync, writeFileSync } from 'fs';
 import { dirname, resolve } from 'path';
 import { fileURLToPath } from 'url';
 
@@ -23,10 +23,20 @@ const SOURCE_URL =
   'https://raw.githubusercontent.com/MieuxVoter/presidentielle2027/main/presidentielle2027.json';
 const SOURCE_REPO = 'https://github.com/MieuxVoter/presidentielle2027';
 const OUTPUT = resolve(__dirname, '../src/content/sondages-2027.json');
+const EXTRA = resolve(__dirname, '../src/content/sondages-extra.json');
 
 /** Monthly points older than this are dropped: the campaign only became readable in 2025. */
 const FIRST_MONTH = '2025-01';
 const LATEST_POLLS_KEPT = 12;
+/** Rolling window of the current ranking and of the second-round duels, as poll aggregators do. */
+const RECENT_WINDOW_DAYS = 45;
+const RANKING_MIN_HYPOTHESES = 5;
+
+function daysBefore(date: string, days: number): string {
+  const d = new Date(`${date}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() - days);
+  return d.toISOString().slice(0, 10);
+}
 
 interface RawCandidate {
   candidat: string;
@@ -45,6 +55,8 @@ interface RawPoll {
   population?: string;
   tour: string;
   candidats: RawCandidate[];
+  /** Only on hand-added entries of sondages-extra.json: the publication the figures come from. */
+  source?: string;
 }
 
 function slugify(text: string): string {
@@ -67,11 +79,26 @@ async function main() {
   }
   // The dataset moved from a bare array to { source, usage_guidelines, hypotheses, polls } in September 2026.
   const json = (await response.json()) as RawPoll[] | { polls: RawPoll[] };
-  const raw = Array.isArray(json) ? json : json.polls;
-  if (!Array.isArray(raw)) throw new Error('Unexpected dataset shape: no polls array.');
+  const upstream = Array.isArray(json) ? json : json.polls;
+  if (!Array.isArray(upstream)) throw new Error('Unexpected dataset shape: no polls array.');
+  // MieuxVoter is maintained by volunteers and lags by a few days. Polls we added by hand in
+  // sondages-extra.json fill the gap, until upstream carries the same survey (then ours is dropped).
+  const surveyKey = (poll: RawPoll) => `${poll.institut.toLowerCase()}|${poll.fin_enquete}|${poll.tour}`;
+  const upstreamKeys = new Set(upstream.map(surveyKey));
+  const extra = (JSON.parse(readFileSync(EXTRA, 'utf8')) as { polls: RawPoll[] }).polls;
+  const extraKept = extra.filter((poll) => !upstreamKeys.has(surveyKey(poll)));
+  if (extraKept.length < extra.length) {
+    console.log(`sondages-extra.json: ${extra.length - extraKept.length} poll(s) now upstream, remove them from the file.`);
+  }
+  const raw = [...upstream, ...extraKept];
+  // Polls of a specific population (e.g. an LGBTQIA+ sample) would distort a national average.
+  // Both "représentatif de…" and "personnes représentatives de…" (Cluster17, some IFOP) are national samples.
+  const national = (poll: RawPoll) => !poll.population || /représentati/i.test(poll.population);
   const firstRound = raw
-    // Polls of a specific population (e.g. an LGBTQIA+ sample) would distort a national average.
-    .filter((poll) => poll.tour === '1er Tour' && (!poll.population || poll.population.startsWith('représentatif')))
+    .filter((poll) => poll.tour === '1er Tour' && national(poll))
+    .sort((a, b) => a.fin_enquete.localeCompare(b.fin_enquete));
+  const secondRoundPolls = raw
+    .filter((poll) => poll.tour === '2nd Tour' && national(poll) && poll.candidats.length === 2)
     .sort((a, b) => a.fin_enquete.localeCompare(b.fin_enquete));
 
   if (firstRound.length === 0) throw new Error('The dataset holds no first-round poll.');
@@ -139,6 +166,7 @@ async function main() {
       fin: poll.fin_enquete,
       echantillon: poll.echantillon,
       hypothese: poll.hypothese,
+      source: poll.source ?? null,
       resultats: poll.candidats
         .filter((c) => c.intentions != null)
         .sort((a, b) => (b.intentions as number) - (a.intentions as number))
@@ -189,6 +217,75 @@ async function main() {
     }
   }
 
+  // Current ranking: every first-round hypothesis of the last RECENT_WINDOW_DAYS days, averaged.
+  const recentFrom = daysBefore(lastPollDate, RECENT_WINDOW_DAYS);
+  const recentPolls = firstRound.filter((poll) => poll.fin_enquete >= recentFrom);
+  const recentScores = new Map<string, number[]>();
+  for (const poll of recentPolls) {
+    for (const candidate of poll.candidats) {
+      if (candidate.intentions == null) continue;
+      recentScores.set(candidate.candidat, [...(recentScores.get(candidate.candidat) || []), candidate.intentions]);
+    }
+  }
+  const recentRows = [...recentScores.entries()]
+    .map(([name, values]) => ({
+      candidat: name,
+      slug: siteSlugByName.get(slugify(name)) || null,
+      value: average(values),
+      polls: values.length,
+    }))
+    .sort((a, b) => b.value - a.value || a.candidat.localeCompare(b.candidat));
+  const ranking = {
+    from: recentFrom,
+    to: lastPollDate,
+    surveys: new Set(recentPolls.map((poll) => `${poll.institut}|${poll.fin_enquete}`)).size,
+    candidates: recentRows.filter((row) => row.polls >= RANKING_MIN_HYPOTHESES),
+    /** Tested in too few hypotheses to sit in the ranking: two polls at 11 % would outrank 80 at 9 %. */
+    rare: recentRows.filter((row) => row.polls < RANKING_MIN_HYPOTHESES),
+  };
+
+  // Second round: one entry per duel tested in the window, both sides averaged.
+  const secondLast = secondRoundPolls.length ? secondRoundPolls[secondRoundPolls.length - 1].fin_enquete : null;
+  const duels = new Map<string, { names: [string, string]; values: [number[], number[]]; lastDate: string; instituts: Set<string> }>();
+  if (secondLast) {
+    const secondFrom = daysBefore(secondLast, RECENT_WINDOW_DAYS);
+    for (const poll of secondRoundPolls) {
+      if (poll.fin_enquete < secondFrom) continue;
+      const [x, y] = poll.candidats;
+      if (x.intentions == null || y.intentions == null) continue;
+      const [first, second] = x.candidat.localeCompare(y.candidat) <= 0 ? [x, y] : [y, x];
+      const key = `${first.candidat}|${second.candidat}`;
+      const duel = duels.get(key) || {
+        names: [first.candidat, second.candidat] as [string, string],
+        values: [[], []] as [number[], number[]],
+        lastDate: poll.fin_enquete,
+        instituts: new Set<string>(),
+      };
+      duel.values[0].push(first.intentions as number);
+      duel.values[1].push(second.intentions as number);
+      duel.lastDate = poll.fin_enquete;
+      duel.instituts.add(poll.institut);
+      duels.set(key, duel);
+    }
+  }
+  const secondRound = {
+    pollCount: secondRoundPolls.length,
+    lastPollDate: secondLast,
+    from: secondLast ? daysBefore(secondLast, RECENT_WINDOW_DAYS) : null,
+    duels: [...duels.values()]
+      .map((duel) => {
+        const sides = duel.names
+          .map((name, idx) => ({
+            candidat: name,
+            slug: siteSlugByName.get(slugify(name)) || null,
+            value: average(duel.values[idx]),
+          }))
+          .sort((a, b) => b.value - a.value);
+        return { sides, polls: duel.values[0].length, lastDate: duel.lastDate, instituts: [...duel.instituts].sort() };
+      })
+      .sort((a, b) => b.polls - a.polls || b.lastDate.localeCompare(a.lastDate)),
+  };
+
   const instituts = [...new Set(firstRound.map((poll) => poll.institut))].sort();
   const hypothesesCount = new Set(firstRound.map((poll) => poll.hypothese)).size;
 
@@ -205,6 +302,8 @@ async function main() {
     candidates,
     notPolled,
     latestPolls,
+    ranking,
+    secondRound,
   };
 
   writeFileSync(OUTPUT, `${JSON.stringify(output, null, 2)}\n`);

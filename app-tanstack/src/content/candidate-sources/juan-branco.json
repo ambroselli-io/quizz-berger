@@ -1,0 +1,1887 @@
+{
+  "candidate": "juan-branco",
+  "updatedAt": "2026-11-30",
+  "positions": {
+    "question-2027-ae-01": {
+      "answerIndex": 4,
+      "note": "Le programme prévoit l'arrêt des livraisons d'armes et une politique de neutralité ; la médiation avec la Russie n'est pas écrite, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Arrêt des livraisons d’armes à l’Ukraine."
+        }
+      ]
+    },
+    "question-2027-ae-02": {
+      "answerIndex": 0,
+      "note": "Le programme soumet à référendum la sortie de l'OTAN, du commandement intégré ou du Traité : la sortie complète reste l'option la plus proche.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Sortie de l’OTAN (commandement intégré ou du Traité)."
+        }
+      ]
+    },
+    "question-2027-ae-03": {
+      "answerIndex": 3,
+      "note": "« Achèvement du redéploiement » ne dit pas explicitement le retrait total des bases ; réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Achèvement du redéploiement de la présence militaire française sur le continent Africain."
+        }
+      ]
+    },
+    "question-2027-ae-04": {
+      "answerIndex": 4,
+      "previousAnswerIndex": 3,
+      "note": "Le programme propose un référendum sur la sortie de l'UE et prévoit un chapitre de transition après la sortie, pas une renégociation des traités.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Sortie de l’Union Européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen."
+        }
+      ]
+    },
+    "question-2027-ae-05": {
+      "answerIndex": 0,
+      "note": "Le programme retire la France des projets d'armement européens et veut des alliances strictement bilatérales.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Retrait du projet de corvette européenne et relance de la classe Gowind"
+        }
+      ]
+    },
+    "question-2027-ae-07": {
+      "answerIndex": 2,
+      "note": "Le programme supprime l'aide multilatérale mais veut des accords d'État et de grands contrats avec l'Afrique : position ambiguë, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "réduction de l’aide au développement multilatérale aux chantiers prioritaires et transformation des autres crédits en crédits de coopération, appuyés par une politique de ré-étatisation des flux à destination de l’espace africain"
+        }
+      ]
+    },
+    "question-2027-ae-12": {
+      "answerIndex": 3,
+      "note": "Le programme veut intégrer les BRICS tout en affichant une neutralité envers les grandes puissances.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Intégration aux BRICS en tant que tête de file de l’UPF."
+        }
+      ]
+    },
+    "question-2027-ae-15": {
+      "answerIndex": 2,
+      "note": "Le programme modernise les vecteurs de la dissuasion nationale sans parler de l'étendre à des partenaires européens.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Développements de vecteurs hypersoniques à statoréacteurs mixtes en remplacement des M51."
+        }
+      ]
+    },
+    "question-2027-agri-01": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Le programme interdit en cinq ans les pesticides les plus dangereux et réduit les autres : une sortie progressive, pas une interdiction immédiate de tous les pesticides.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Interdiction à horizon quinquennal des pesticides CMR de catégorie 1 […] et réduction des CMR de catégorie 2."
+        }
+      ]
+    },
+    "question-2027-agri-04": {
+      "answerIndex": 3,
+      "note": "La souveraineté alimentaire est inscrite dans la Constitution, au même rang que l'énergie et l'industrie ; le programme interdit aussi progressivement les importations d'aliments pour le bétail.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Contrôle du respect par le gouvernement et le législateur des principes de souveraineté alimentaire, énergétique, industrielle et technologique, inscrits dans la constitution."
+        }
+      ]
+    },
+    "question-2027-agri-05": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Interdiction progressive des élevages en cage et de l’élevage laitier intensif."
+        }
+      ]
+    },
+    "question-2027-climat-01": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 4,
+      "note": "Le programme mise sur l'investissement, le nucléaire et l'électrification, juge la France « émetteur mineur de CO2 » et promet aucune dépense aux ménages sans compensation : rien sur la décroissance.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Il sera mis fin à l’incohérence de nos politiques énergétiques par un investissement massif et ordonné à l’échelle du siècle dans des infrastructures de production durables."
+        }
+      ]
+    },
+    "question-2027-climat-02": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 3,
+      "note": "Le programme prévoit 14 nouveaux réacteurs EPR 2 et une filière de surgénérateurs : l'inverse d'une sortie du nucléaire.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Construction de 14 EPR 2, développement d’une filière intégrée RNR-NA."
+        }
+      ]
+    },
+    "question-2027-climat-03": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 3,
+      "note": "Le programme reproche à la politique passée d'avoir favorisé les énergies intermittentes au détriment du nucléaire et concentre les subventions photovoltaïques sur les emprises déjà existantes.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "la réduction de la part du nucléaire, favorisant les énergies intermittentes a paradoxalement entrainé une importante production importée d’émissions de gaz à effet de serre"
+        }
+      ]
+    },
+    "question-2027-climat-04": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 0,
+      "note": "Seule mesure du programme sur la voiture : l'abolition des ZFE (il finance par ailleurs le rail et les transports en commun, sans contrainte nouvelle sur la voiture).",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Abolition des Zones à Faibles Émissions."
+        }
+      ]
+    },
+    "question-2027-climat-05": {
+      "answerIndex": 0,
+      "note": "Le programme exonère les ménages et vise les industriels (amendes ICPE relevées à 500 000 euros), mais juge aussi la France « émetteur mineur de CO2 » : la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Aucune dépense supplémentaire ne sera imposée aux ménages sans compensation"
+        }
+      ]
+    },
+    "question-2027-climat-07b": {
+      "answerIndex": 3,
+      "note": "Hausse des moyens confirmée, sans calendrier ni chiffrage : l'ampleur (progressive ou massive) n'est pas tranchée, la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Renforcement de la politique de défense civile (UIISC), et lancement d’un programme de dronification de la lutte anti-incendie accompagnée d’un programme de bombardiers d’eau européen."
+        }
+      ]
+    },
+    "question-2027-corr-01": {
+      "answerIndex": 3,
+      "note": "Le programme prévoit des poursuites contre les cabinets de conseil et la réinternalisation des missions de l’État, sans écrire une interdiction : réponse actuelle conservée, entre « réduire fortement » et « interdire ».",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Lancement d’enquêtes et de poursuites sur les cabinets de consultance ayant eu à pratiquer avec les collectivités territoriales, étatiques et les structures hospitalières."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Réinternalisation des missions de l’État transférées à des opérateurs, réduction de l’externalisation des services publics"
+        }
+      ]
+    },
+    "question-2027-corr-03": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Interdiction de tout pantouflage. Exception sous double contrôle parlementaire et pénal."
+        }
+      ]
+    },
+    "question-2027-corr-04": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "La France est à l’agonie et contemple sa mort. Les privilèges, l’impunité, la corruption et le pillage ont mis fin à son indépendance et à sa souveraineté."
+        }
+      ]
+    },
+    "question-2027-corr-05": {
+      "answerIndex": 0,
+      "note": "Une banque publique finance la vie politique sur le modèle Lessig ; le programme ne dit pas si les dons privés disparaissent : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "création d’une banque publique du financement de la vie politique chargée du financement sur le modèle Lessig"
+        }
+      ]
+    },
+    "question-2027-cult-02": {
+      "answerIndex": 3,
+      "note": "Un « grand plan » de restauration, sans montant : hausse un peu ou beaucoup, la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Grand plan de restauration du patrimoine historique, pris en charge par les compagnons, sous le patronage de la Présidence de la République."
+        }
+      ]
+    },
+    "question-2027-cult-03": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 4,
+      "note": "Le programme supprime le pass Culture.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Suppression du Pass culture."
+        }
+      ]
+    },
+    "question-2027-cult-04": {
+      "answerIndex": 4,
+      "note": "Le programme cherche à corriger la concentration territoriale de la culture, sans dire l'ampleur des inégalités : la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Fonte de l’intermittence au sein d’une réforme générale de l’intérim, avec […] un coefficient territorial afin de favoriser la déconcentration culturelle."
+        }
+      ]
+    },
+    "question-2027-cult-05": {
+      "answerIndex": 2,
+      "note": "Le programme recentralise la culture sous l'État et supprime les niches fiscales liées au mécénat.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "assurer un financement citoyen de la création doivent être les préalables à une relance d’une politique d’influence, passant par la formation artistique et financée par la recentralisation des politiques dites culturelles."
+        }
+      ]
+    },
+    "question-2027-immi-05": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 0,
+      "note": "Le programme conditionne les régularisations à des critères d’intégration et à des obligations de service à la nation : ce n’est pas une régularisation « sans condition ».",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Mise en place de critères objectivables d’intégration concernant les étrangers, accompagnée d’obligations de service à la nation, dans le cadre des régularisations de personnes dénuées de titres de séjour."
+        }
+      ]
+    },
+    "question-2027-dep-01": {
+      "answerIndex": 0,
+      "note": "Le programme supprime mutuelles et complémentaires au profit d’une sécurité sociale « intégrale », avec un reste à charge plafonné selon le revenu : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Abolition des complémentaires santé et mutuelles publiques et privées, institutions de prévoyance, complémentaires collectives, etc et absorption au sein d’un grand système unique de sécurité sociale intégrale de tous les dispositifs compensatoires (CSS, etc)."
+        }
+      ]
+    },
+    "question-2027-dep-02": {
+      "answerIndex": 0,
+      "note": "Le programme vise la fin des privilèges des responsables politiques et une baisse générale des dépenses publiques, sans chiffrer le train de vie de l’État : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Révision de l’ensemble des dispositifs de sécurité concernant des politiciens et « personnalités publiques exposées » et fin des privilèges."
+        },
+        {
+          "url": "https://media.ruches.org/livre/juan-branco-reponse-a-philippe-juvin.pdf",
+          "title": "Réponse à Philippe Juvin Député de la République",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-09-11",
+          "kind": "tribune",
+          "quote": "une baisse générale des dépenses publiques recentrées sur les services publics essentiels"
+        }
+      ]
+    },
+    "question-2027-dep-03": {
+      "answerIndex": 4,
+      "note": "Nationalisations de l’électricité, de l’eau, de la santé, des télécoms et des autoroutes, et plan budgétaire quinquennal ; les banques et le logement ne sont pas nationalisés, mais l’option 4 reste la plus proche.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Nationalisation du marché de l’électricité, de l’eau, de la santé, des télécoms et des autoroutes"
+        }
+      ]
+    },
+    "question-2027-dep-04": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://media.ruches.org/livre/juan-branco-reponse-a-philippe-juvin.pdf",
+          "title": "Réponse à Philippe Juvin Député de la République",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-09-11",
+          "kind": "tribune",
+          "quote": "Ces trois conditions réunies permettent d’envisager, le rétablissement du circuit du trésor et des droits de tirage directs, ainsi que le cas échéant, un abandon de créances sans crise inflationniste ni vulnérabilité à l’égard des marchés financiers."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "un changement de la politique allocative aux fins de baisse des dépenses, une baisse des prélèvements obligatoires moyens sur l’ensemble de la population à l’exception du dernier décile, faisant l’objet d’une imposition effective renforcée, et une purge partielle des dettes d’État."
+        }
+      ]
+    },
+    "question-2027-dep-05": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 0,
+      "note": "Il veut des budgets en excédent primaire (lettre du 11 septembre 2026) et un « objectif d’excédent » (programme), à l’opposé de « l’équilibre est une obsession inutile ».",
+      "sources": [
+        {
+          "url": "https://media.ruches.org/livre/juan-branco-reponse-a-philippe-juvin.pdf",
+          "title": "Réponse à Philippe Juvin Député de la République",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-09-11",
+          "kind": "tribune",
+          "quote": "Afin de recouvrer notre souveraineté, il nous faudra bien entendu faire adopter des budgets en excédent primaire, procéder à une dévaluation, assumer des objectifs d’inflation revus à la hausse, et imposer un contrôle des capitaux."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Réduction de la charge fiscale sur les foyers par une maîtrise de la politique budgétaire et un objectif d’excédent"
+        }
+      ]
+    },
+    "question-2027-dep-06": {
+      "answerIndex": 4,
+      "note": "Investissement « massif » dans l’énergie, doublement des budgets de recherche, financé par des obligations d’État citoyennes plutôt que par le déficit : l’option 4 est plus proche que la 3.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Il sera mis fin à l’incohérence de nos politiques énergétiques par un investissement massif et ordonné à l’échelle du siècle dans des infrastructures de production durables."
+        }
+      ]
+    },
+    "question-2027-dep-07": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 4,
+      "note": "Le programme fusionne les allocations en un revenu minimal universel versé automatiquement (RSA dès 18 ans), mais avec un objectif explicite de baisse de la dépense et la suppression de la prime d’activité et des APL : c’est un ciblage, pas une hausse massive.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "un changement de la politique allocative aux fins de baisse des dépenses"
+        },
+        {
+          "url": "https://media.ruches.org/livre/juan-branco-reponse-a-philippe-juvin.pdf",
+          "title": "Réponse à Philippe Juvin Député de la République",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-09-11",
+          "kind": "tribune",
+          "quote": "Ce projet requerra, de tous, d’importants efforts, nous plaçant à l’opposé tant d’un côté de la « gauche de la subvention » que de l’autre des familles politiques appelant à une insertion renforcée au sein de l’Union Européenne"
+        }
+      ]
+    },
+    "question-2027-dep-08": {
+      "answerIndex": 4,
+      "note": "Le programme revalorise les salaires des enseignants et des infirmiers, sans montant ni mesure pour l’ensemble des fonctionnaires : la source ne tranche pas entre 3 et 4, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Revalorisation salariale des enseignants et baisse du nombre d’élèves."
+        }
+      ]
+    },
+    "question-2027-eco-01": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Instauration d’une taxe kilométrique aux frontières de la France pour dissuader les délocalisations et l’importation de produits trop éloignés."
+        }
+      ]
+    },
+    "question-2027-eco-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Réinvestissement d’une politique douanière écologique et sociale, dans le but d’obtenir une réindustrialisation forcée par la destruction des avantages compétitifs artificiellement générés par les déséquilibres normatifs et la mise en libre concurrence de toutes les productions."
+        }
+      ]
+    },
+    "question-2027-eco-03b": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Expropriation des acteurs privés et nationalisation du marché de la distribution de l'électricité : fin de la concurrence dans le secteur énergétique."
+        },
+        {
+          "url": "https://media.ruches.org/livre/juan-branco-reponse-a-philippe-juvin.pdf",
+          "title": "Réponse à Philippe Juvin Député de la République",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-09-11",
+          "kind": "tribune",
+          "quote": "de nationalisations sans indemnisations pour leurs principaux actionnaires concernant un certain nombre de monopoles naturels ayant été sans raison privatisés"
+        }
+      ]
+    },
+    "question-2027-eco-04": {
+      "answerIndex": 0,
+      "note": "Il annonce une « planification industrielle » sur des secteurs ciblés tout en allégeant le poids de l’État sur les petits producteurs : entre 0 et 1, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://media.ruches.org/livre/juan-branco-reponse-a-philippe-juvin.pdf",
+          "title": "Réponse à Philippe Juvin Député de la République",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-09-11",
+          "kind": "tribune",
+          "quote": "Elle s’accompagnera d’une politique de planification industrielle visant la robotique industrielle manufacturière ; l’intelligence artificielle ; le ferroutage ; le renforcement du nucléaire civil ou encore l’enseignement supérieur et la recherche publique française."
+        }
+      ]
+    },
+    "question-2027-eco-05": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 2,
+      "note": "Le programme décrit un appareil productif qui « s’effondre » et une création de valeur « quasiment impossible » pour les PME, loin de « ni plus ni moins que ses voisins ».",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Nos services publics sont en chute libre, notre appareil productif s’effondre, la création de valeur ajoutée est devenue quasiment impossible pour les petites et moyennes entreprises, la fraude s’est généralisée, la bureaucratisation et les charges impositives sont devenues insupportables"
+        }
+      ]
+    },
+    "question-2027-eco-07": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Relance d’une production industrielle nationale, avec relocalisation et reconstruction de filières industrielles intégrées par remontées successives, robotisation et électrification (métallurgie, textile, microélectronique, électroménager…)."
+        }
+      ]
+    },
+    "question-2027-fin-01": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://media.ruches.org/livre/juan-branco-reponse-a-philippe-juvin.pdf",
+          "title": "Réponse à Philippe Juvin Député de la République",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-09-11",
+          "kind": "tribune",
+          "quote": "nous donnerons à la France les moyens de réussir en tant que puissance souveraine dans un système mondial où le capitalisme de connivence, inséré dans la libéralisation financière, n’amène qu’à la ruine."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Reprise de contrôle de la politique monétaire notamment via l’instauration d’une politique de contrôle des changes et capitaux."
+        }
+      ]
+    },
+    "question-2027-fin-02": {
+      "answerIndex": 0,
+      "note": "Interdiction ciblée sur la spéculation sur les matières premières agricoles, avec taxe sur les transactions financières et séparation des banques : entre 0 et 1, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Interdiction aux banques de proposer des placements spéculant sur le prix des matières premières agricoles. Porter cette interdiction au niveau international via un traité."
+        }
+      ]
+    },
+    "question-2027-fin-03": {
+      "answerIndex": 0,
+      "note": "Le programme prévoit aussi une « loi sur la transparence financière et la traçabilité de l’évolution des patrimoines des élus ».",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Publication annuelle des revenus fiscaux de tous les citoyens, sur le modèle finlandais."
+        }
+      ]
+    },
+    "question-2027-fin-05": {
+      "answerIndex": 3,
+      "note": "Programme mixte : fin des droits de succession pour 90 % des foyers, mais taux confiscatoires sur les grands héritages, ISF rétabli et 5 milliards de recettes en plus ; l’objectif affiché de réduire la part héritée du patrimoine garde la réponse 3.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Objectif : retour à 35 % du patrimoine correspondant à une fortune héritée (moyenne en 1970, pour 60% actuellement) ; réduction de la concentration du patrimoine sur les 1% (aujourd’hui portée à 25%)"
+        }
+      ]
+    },
+    "question-2027-gouv-01": {
+      "answerIndex": 0,
+      "note": "Il veut changer de Constitution par une constituante, mais supprime le Premier ministre et allonge le mandat présidentiel à 7 ans : le pouvoir du Président n’est pas réduit, réponse actuelle conservée faute de meilleure option.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Référendum fondé sur l’article 11 de la Constitution proposant la convocation d’une assemblée constituante dotée d’un mandat de 12 mois"
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Suppression du poste de Premier Ministre et transformation de Matignon en ministère de la présidence."
+        }
+      ]
+    },
+    "question-2027-gouv-03": {
+      "answerIndex": 0,
+      "note": "Le programme soumet trois options à la constituante, dont un scrutin mixte majoritairement proportionnel ; la constituante elle-même est élue aux deux tiers à la proportionnelle : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Concernant la chambre basse : élection à scrutin proportionnel sur listes à un tour pour 200 députés, au scrutin uninominal à un tour pour 101 députés sur les circonscriptions départementales"
+        }
+      ]
+    },
+    "question-2027-gouv-04": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Création d’un RIC en toutes matières."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Instauration du principe de mandat révocable"
+        }
+      ]
+    },
+    "question-2027-gouv-05": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 3,
+      "note": "Le programme juge la bureaucratisation « insupportable » et veut lever les « obstacles administratifs et bureaucratiques », loin d’une administration « lourde mais protectrice ».",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "la bureaucratisation et les charges impositives sont devenues insupportables"
+        }
+      ]
+    },
+    "question-2027-gouv-06": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Fermeture des fermes à troll gouvernementales et réduction stricte des prérogatives de surveillance généralisée et offensives."
+        }
+      ]
+    },
+    "question-2027-gouv-08": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Il nous faut donc rendre au peuple sa voix et les instruments de son émancipation."
+        }
+      ]
+    },
+    "question-2027-ia-04": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 5,
+      "note": "Le programme prévoit de financer la robotisation des emplois de service (et un plan de robotisation agricole), soit une accélération voulue du remplacement par les robots ; l'IA n'est pas citée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Lois sur la précarité et la sous-traitance […] finançant la robotisation des emplois de service, et excluant les plateformes étrangères au profit de solutions nationales open source (Uber, Deliveroo…)"
+        }
+      ]
+    },
+    "question-2027-ia-05": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 5,
+      "note": "Le programme fixe un objectif de 1800 heures travaillées par actif, au-dessus de la moyenne actuelle : il vise à travailler plus, pas moins.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Fixation d’un objectif de 1800 heures travaillées par actif et d’augmentation du taux d’emploi des 15-24 ans de 10%."
+        }
+      ]
+    },
+    "question-2027-ia-10": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 5,
+      "note": "Un « investissement majeur dans la robotique » d'État, mais financé en partie par la réorientation des crédits « Startup nation » et sans mention explicite de l'IA : « Plus » plutôt que « Beaucoup plus ».",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Il s’accompagnera d’un investissement majeur dans la robotique, le développement des biotechnologies et la recherche fondamentale."
+        }
+      ]
+    },
+    "question-2027-ia-11": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 4,
+      "note": "Le programme veut développer le stockage de données souverain sur le modèle d'OVH ; il ne parle pas des data centers pour l'IA en particulier.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Plan de développement des solutions de stockages de données souveraines sur le modèle d’OVH."
+        }
+      ]
+    },
+    "question-2027-ia-15": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 4,
+      "note": "Le programme confie à l'IA la transcription de la procédure pénale, un rôle d'appui ; la décision reste au juge.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Transcription par IA de l’ensemble des étapes de la procédure pénale, enregistrement et diffusion systématique des audiences."
+        }
+      ]
+    },
+    "question-2027-log-03": {
+      "answerIndex": 0,
+      "note": "Le programme interdit Airbnb comme plateforme étrangère et triple la surtaxe sur les meublés touristiques en zone tendue : réponse actuelle gardée, la mesure vise la plateforme plus que la location courte en soi.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Interdiction de toutes les plateformes commerciales étrangères (Airbnb, Uber...) se positionnant sur des marchés à vocation monopolistique et création d’alternatives françaises."
+        }
+      ]
+    },
+    "question-2027-log-04": {
+      "answerIndex": 3,
+      "note": "Le programme impose une présence de l'État (4 000 maisons de services publics, obligations d'exercice des médecins en zones sous-dotées) : entre « politiques actives » et « mesures contraignantes », réponse actuelle gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "rétablissant une couverture extensive du territoire via l’ouverture de 4.000 maisons de services publics, absorbant France Services et assurant dans chaque commune de plus de 3000 habitants des services publics de base"
+        }
+      ]
+    },
+    "question-2027-log-05": {
+      "answerIndex": 3,
+      "note": "Le programme suspend MaPrimeRénov' mais confie la rénovation à une agence d'État financée par une surtaxe : ambigu, réponse actuelle gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Moratoire sur l’ensemble des dispositifs d’aide à l’isolation des logements (ma prime rénov’…), réorientation stricte sur l’électrification du chauffage et sur des rénovations globales. […] Affectation de la taxe à la rénovation des logements par une agence d’État."
+        }
+      ]
+    },
+    "question-2027-log-09": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 4,
+      "note": "Le programme étatise le logement social mais en restreint l'attribution aux plus défavorisés, avec un bail limité à 5 ans : un parc réservé aux plus précaires, pas majoritaire.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Étatisation de la gestion des logements sociaux, réforme et restriction des conditions d’attribution au profit des classes les plus défavorisées […] limitation à 5 ans renouvelable une fois du bail d’occupation."
+        }
+      ]
+    },
+    "question-2027-log-07": {
+      "answerIndex": 4,
+      "note": "Le programme parle de bulles spéculatives à éclater, sans trancher entre prix « déconnectés » et « scandale » : réponse actuelle gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "L’adoption de nouvelles politiques monétaires éclatera les bulles spéculatives qui se sont formées dans le secteur du logement et aura pour objectif d’assurer la mixité sociale, et générationnelle, au sein des grandes villes"
+        }
+      ]
+    },
+    "question-2027-log-08": {
+      "answerIndex": 0,
+      "note": "Le programme sanctionne la vacance par une amende et une surtaxe doublée, sans parler de réquisition de logements : ambigu, réponse actuelle gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Obligation de déclaration et de signalement des logements inoccupés pendant une période supérieure à douze mois, sous peine d’amende par mètre courant de façade"
+        }
+      ]
+    },
+    "question-2027-log-10": {
+      "answerIndex": 4,
+      "previousAnswerIndex": 3,
+      "note": "Le programme durcit le ZAN et soumet l'urbanisme à de stricts critères écologiques : il veut durcir les règles, pas seulement les garder.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Plan d’arrêt et de reconversion des sols artificialisés durcissant les ZAN, d’écoconception des produits de consommation et de réorientation massive des friches industrielles existantes."
+        }
+      ]
+    },
+    "question-2027-log-11": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 4,
+      "note": "Le programme supprime les APL, ALF et ALS, en contrepartie d'un plan contre la spéculation immobilière.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Grand plan de lutte contre la spéculation immobilière couplé à une suppression des APL, ALF, ALS, primes au déménagement, PAH, Action logement, Garantie VISALE, LOCA-PASS, MOBILI-JEUNE, MOBILI-PASS, Ma prime adapt’…"
+        }
+      ]
+    },
+    "question-2027-num-03": {
+      "answerIndex": 3,
+      "note": "« Réduction stricte » de la surveillance généralisée, plus un habeas corpus numérique : entre limiter et interdire, la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Fermeture des fermes à troll gouvernementales et réduction stricte des prérogatives de surveillance généralisée et offensives."
+        }
+      ]
+    },
+    "question-2027-num-04": {
+      "answerIndex": 3,
+      "note": "Le programme vise une « autonomie numérique » nationale : stockage de données souverain, alternatives nationales aux GAFAM, commande publique orientée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Imposition de logiciels libres et fonctionnement en source ouverte pour l’Administration."
+        }
+      ]
+    },
+    "question-2027-num-05": {
+      "answerIndex": 3,
+      "note": "Accueil physique obligatoire partout et 4 000 maisons de services publics, mais aussi numérisation de toutes les démarches : la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie – Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Obligation de service duale numérique/physique pour toutes les administrations."
+        }
+      ]
+    },
+    "question-2027-pol-01": {
+      "answerIndex": 4,
+      "note": "Le programme décrit une institution dont la légitimité est remise en question et qui exige une « refondation radicale », et prévoit de poursuivre tous les fonctionnaires ayant participé au maintien de l'ordre.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (programme)",
+          "publisher": "Les Ruches",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "La légitimité des forces de l’ordre est largement remise en question. […] leur instrumentalisation politique, flagrante, s’est ajoutée à des difficultés de fonctionnement majeures […] ont fini d’assombrir ce tableau qui impose une refondation radicale."
+        }
+      ]
+    },
+    "question-2027-pol-02": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 4,
+      "note": "Le programme parle d'une perte de contrôle sur des pans entiers du territoire tenus par des structures mafieuses, ce qui contredit l'idée d'un discours sécuritaire exagéré.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (programme)",
+          "publisher": "Les Ruches",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "La perte de contrôle sur des pans entiers du territoire, gangrénés par des structures mafieuses […] la perte de contrôle liée à l’explosion de la consommation et du trafic de stupéfiants […] impose une refondation radicale."
+        }
+      ]
+    },
+    "question-2027-pol-03": {
+      "answerIndex": 3,
+      "note": "Le programme dénonce des « impunités sélectives » mais ne dit rien d'une sévérité excessive envers les petits délits : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (programme)",
+          "publisher": "Les Ruches",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "L’absence de contrôle démocratique de l’action des magistrats couplé aux dysfonctionnements, compromissions et impunités sélectives ont entrainé une perte de confiance à l’égard des magistrats et une perte d’autorité de l’institution judiciaire."
+        }
+      ]
+    },
+    "question-2027-pol-04": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 4,
+      "note": "Le programme veut en finir avec le « modèle Badinter » (peines réelles, exécution des peines courtes) et prévoit un plan pénitentiaire, tout en limitant les gardes à vue et la rétention de sûreté : ni tout-répressif ni tout-réinsertion.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (programme)",
+          "publisher": "Les Ruches",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Fin du modèle Badinter : peines réelles, exécution des peines courtes, séparation des débats sur les faits et la personnalité ; de la condamnation et de la sentence."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (programme)",
+          "publisher": "Les Ruches",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Réaffirmation du droit à l'encellulement individuel, mais adoption d'un plan pénitentiaire avec des cellules collectives (6 à 12 personnes)."
+        }
+      ]
+    },
+    "question-2027-pol-05": {
+      "answerIndex": 3,
+      "note": "Le programme rejette le régime d'exception antiterroriste mais ne parle pas des causes sociales : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (programme)",
+          "publisher": "Les Ruches",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Normalisation de la procédure antiterroriste : fin des cours d’assises spéciales, des notes blanches, des procès Potemkine."
+        }
+      ]
+    },
+    "question-2027-pol-06": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Le programme relève de graves problèmes de formation et propose d'en allonger la durée, ce qui correspond à la réponse « rallonger et améliorer ».",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (programme)",
+          "publisher": "Les Ruches",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "graves problèmes de formation […] Refonte et renforcement de la politique de formation (accroissement de la durée) et création de structures d’enseignement départementales."
+        }
+      ]
+    },
+    "question-2027-pol-07": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (programme)",
+          "publisher": "Les Ruches",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Création de monopoles d’État relatifs à la distribution d’alcool, cigarettes et toute autre forme de drogue."
+        }
+      ]
+    },
+    "question-2027-pol-13": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (programme)",
+          "publisher": "Les Ruches",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Adoption d’une loi d’amnistie et création d’une commission de réparation pour les gilets jaunes, les militants des convois des libertés, les soignants sanctionnés et les militants politiques réprimés lors des mandatures précédentes."
+        }
+      ]
+    },
+    "question-2027-pol-14": {
+      "answerIndex": 0,
+      "note": "Le programme abandonne les outils « intermédiaires » (LBD, grenades) sans parler du gaz lacrymogène ni des canons à eau : entre les réponses 0 et 1, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (programme)",
+          "publisher": "Les Ruches",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Abandon des outils de maintien de l’ordre « intermédiaires »"
+        }
+      ]
+    },
+    "question-2027-pol-18": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (programme)",
+          "publisher": "Les Ruches",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Création d’un nouveau corps d’inspection indépendant des forces de l’ordre."
+        }
+      ]
+    },
+    "question-2027-fisc-01": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Réduction de la charge fiscale sur les foyers […] une baisse des prélèvements obligatoires moyens sur l’ensemble de la population à l’exception du dernier décile, faisant l’objet d’une imposition effective renforcée"
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Rehaussement des seuils de taxation de l’héritage au-delà de 40 millions d’euros (confiscatoire à partir de 100 millions)"
+        }
+      ]
+    },
+    "question-2027-fisc-02": {
+      "answerIndex": 1,
+      "note": "Le programme baisse les prélèvements de toute la population hors dernier décile, sans chiffrer l'ampleur : « un peu » est conservé.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Réduction de la charge fiscale sur les foyers […] une baisse des prélèvements obligatoires moyens sur l’ensemble de la population à l’exception du dernier décile, faisant l’objet d’une imposition effective renforcée"
+        }
+      ]
+    },
+    "question-2027-fisc-03": {
+      "answerIndex": 0,
+      "note": "Le programme baisse les prélèvements hors dernier décile et automatise les minima sociaux, sans dire qu'il supprime l'impôt des plus modestes : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Déconditionnalisation du RSA, attribution automatique des minima sociaux afin de sortir de la pauvreté ceux qui n’ont même pas les moyens de les réclamer."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Réduction de la charge fiscale sur les foyers […] une baisse des prélèvements obligatoires moyens sur l’ensemble de la population à l’exception du dernier décile, faisant l’objet d’une imposition effective renforcée"
+        }
+      ]
+    },
+    "question-2027-fisc-04": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Reprise de contrôle de la politique monétaire notamment via l’instauration d’une politique de contrôle des changes et capitaux."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Transformation en délit de l’infraction de non-déclaration de comptes à l’étranger"
+        }
+      ]
+    },
+    "question-2027-fisc-05": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Le programme rétablit l'ISF (adossé aux droits de succession) sans parler de l'élargir.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Rétablissement de l’ISF avec un mécanisme de précompte sur les droits de succession."
+        }
+      ]
+    },
+    "question-2027-fisc-06": {
+      "answerIndex": 0,
+      "note": "Le programme annonce une taxe sur les transactions financières sans en préciser l'assiette : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Mise en œuvre d’une taxe sur les transactions financières."
+        }
+      ]
+    },
+    "question-2027-fisc-11": {
+      "answerIndex": 2,
+      "note": "La suppression de TVA ne vise que les produits agricoles en circuits courts : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Défiscalisation intégrale (incluant la TVA) des produits agricoles commercialisés en circuits courts satisfaisant à des critères environnementaux et sociaux."
+        }
+      ]
+    },
+    "question-2027-fisc-08": {
+      "answerIndex": 0,
+      "note": "Le programme supprime les exonérations héritées du CICE mais exonère trois ans les entreprises nouvelles : entre « augmenter » et « rééquilibrer », réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Suppression des exonérations fiscales issues du CICE (RGDU)."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Adoption du « modèle singapourien » : moratoire impositif de trois ans pour les nouvelles entreprises, sous condition d’engagement de la responsabilité personnelle et actionnariale."
+        }
+      ]
+    },
+    "question-2027-pa-02b": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Expropriation des acteurs privés et nationalisation du marché de la distribution de l'électricité : fin de la concurrence dans le secteur énergétique."
+        }
+      ]
+    },
+    "question-2027-edu-01b": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Doublement des budgets de recherche et d’enseignement"
+        }
+      ]
+    },
+    "question-2027-edu-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "L’absence de valorisation des métiers de l’enseignement ont fini de faire perdre tout sens aux promesses méritocratiques républicaines, et amené à des effets d’éviction croissants dans le primaire et le secondaire au profit de structures privées […] à la sélectivité sociale marquée."
+        }
+      ]
+    },
+    "question-2027-edu-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Augmentation immédiate de 30 % des budgets de toutes les structures universitaires et de recherche publiques françaises, financée par la suppression du CIR."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Doublement des budgets de recherche et d’enseignement"
+        }
+      ]
+    },
+    "question-2027-edu-05": {
+      "answerIndex": 0,
+      "note": "Le programme supprime Parcoursup et garantit une proposition à chaque candidat, tout en gardant des filières sélectives à l'université.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Fin des MIG (ex-SNU) et de Parcoursup."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Distribution finale d’une proposition d’admission à tous les candidats à des formations universitaires avant les vacances d’été."
+        }
+      ]
+    },
+    "question-2027-edu-07": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 3,
+      "note": "Le programme prévoit des classes de rattrapage et des mises à niveau ciblées sur les fondamentaux, loin de « classes hétérogènes partout ».",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Création de passerelles systématiques et de classes de rattrapage sur les matières fondamentales éliminatoires sur le modèle suisse."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français (LE PROJET 9)",
+          "publisher": "Les Ruches (mouvement citoyen pour Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Instauration d’une instance de détection et d’évaluation des capacités d’écriture, lecture et calcul, avec mise à niveau si nécessaire afin de détecter les retards scolaires et les élèves à haut potentiel"
+        }
+      ]
+    },
+    "question-2027-san-02": {
+      "answerIndex": 0,
+      "note": "Le programme prévoit une refonte des grilles de rémunération des soignants et une hausse pour les internes, sans en chiffrer l'ampleur : estimation actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Refonte de la fonction hospitalière et des grilles de rémunération des soignants."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Augmentation de la rémunération des internes"
+        }
+      ]
+    },
+    "question-2027-san-03b": {
+      "answerIndex": 4,
+      "previousAnswerIndex": 2,
+      "note": "Le programme prévoit des obligations d'exercice en zones sous-dotées et une régulation de l'installation, au-delà des seules aides financières.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "accompagnés d’obligations d’exercice en zones sous-dotées, d’une régulation de l’installation décennale, et la création d’un corps de médecins généralistes et ambulatoires d’État."
+        }
+      ]
+    },
+    "question-2027-san-04": {
+      "answerIndex": 1,
+      "note": "Le programme demande un audit des vaccinations obligatoires et l'amnistie des soignants sanctionnés, sans trancher le maintien des obligations : estimation actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Audit sur les vaccinations obligatoires."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Adoption d’une loi d’amnistie et création d’une commission de réparation pour les gilets jaunes, les militants des convois des libertés, les soignants sanctionnés"
+        }
+      ]
+    },
+    "question-2027-san-05": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 4,
+      "note": "Le programme supprime forfaits, tickets modérateurs et franchises mais garde un reste à charge plafonné selon le revenu et le patrimoine, pas la gratuité totale.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "remplaçant tous les forfaits hospitaliers, tickets modérateurs, franchises, fixant une limite annuelle à la prise en charge par l’assuré des frais de santé, corrélatif au revenu et au patrimoine."
+        }
+      ]
+    },
+    "question-2027-san-09": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Remboursement intégral des soins dentaires et renforcement des contrôles des praticiens."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Abolition des complémentaires santé et mutuelles publiques et privées"
+        }
+      ]
+    },
+    "question-2027-san-07b": {
+      "answerIndex": 4,
+      "previousAnswerIndex": 2,
+      "note": "Le programme s'attaque aux causes des maladies (produits cancérogènes, pesticides, monopole d'État sur l'alcool et le tabac).",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Inclusion de tous les produits cancérogènes identifiés par le Centre international de recherche sur le cancer parmi les facteurs de maladies professionnelles, y compris les pesticides."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Création de monopoles d’État relatifs à la distribution d’alcool, cigarettes et toute autre forme de drogue."
+        }
+      ]
+    },
+    "question-2027-san-08": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Création d’une industrie pharmaceutique publique à laquelle sera rattaché un pôle public de recherche universitaire national, prise de participation forcée dans les laboratoires de recherche."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Interdiction des visiteurs médicaux et de toute publicité en matière médicamenteuse"
+        }
+      ]
+    },
+    "question-2027-soc-01": {
+      "answerIndex": 3,
+      "note": "Le programme prévoit des mesures fortes (classes et internats réservés aux femmes), sans employer le mot « patriarcat » : réponse actuelle gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Ouverture de classes de lycée réservées aux femmes visant à renforcer leur accès aux filières sélectives. […] politique massive de reféminisation des corps d’élite et de l’enseignement supérieur."
+        }
+      ]
+    },
+    "question-2027-soc-03": {
+      "answerIndex": 3,
+      "note": "Le programme soumet au référendum le choix entre la loi de 1905 et un régime concordataire, sans trancher lui-même : ambigu, réponse actuelle gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Référendum interlocutoire de l’Assemblée constituante proposant la : […] Confirmation de la loi sur la laïcité ou établissement d’un régime concordataire."
+        }
+      ]
+    },
+    "question-2027-soc-08": {
+      "answerIndex": 3,
+      "note": "Le handicap a un chapitre de réforme entier (réétatisation, nationalisation des IME), sans chiffrage d'un plan massif : réponse actuelle gardée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Une réétatisation de la politique d’accompagnement, de soin et d’insertion des personnes souffrant de handicap permettra d’assurer une meilleure prise en charge"
+        }
+      ]
+    },
+    "question-2027-soc-09": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Grand plan vieillesse nationalisant la politique de dépendance et incitant lourdement aux regroupements familiaux, ainsi qu’au logement transgénérationnel. […] Étatisation progressive des EHPAD"
+        }
+      ]
+    },
+    "question-2027-soc-10b": {
+      "answerIndex": 3,
+      "note": "Le programme forme des infirmières scolaires et des magistrats au repérage des violences, sans campagne pour tous les adultes.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Plateforme unique de la médecine scolaire, création d’une filière de formation d’infirmières scolaires visant à la détection des violences sexuelles et intrafamiliales"
+        }
+      ]
+    },
+    "question-2027-trav-17": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 0,
+      "note": "Le programme fusionne les caisses de retraite publiques et privées et aligne régimes et taux de cotisation.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Fin des complémentaires publiques, fusion des caisses de retraites publiques et privées, alignement des régimes et des taux de cotisation, fin de la politique salariale fondée sur les primes."
+        }
+      ]
+    },
+    "question-2027-trav-09": {
+      "answerIndex": 0,
+      "note": "Position mixte : allocations dégressives dès la première année, mais droits ouverts aux démissionnaires et aux indépendants ; estimation actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Dégressivité des allocations chômage à partir de la première année, création d’une caisse de sécurité professionnelle remplaçant les UNEDIC/ASSEDIC/France Travail."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Ouverture de droits à l’assurance chômage de trois mois en cas de démission, avec limitation quinquennale."
+        }
+      ]
+    },
+    "question-2027-trav-10": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Droits opposables au travail et au logement sur une durée limitée."
+        }
+      ]
+    },
+    "question-2027-trav-11": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 0,
+      "note": "Le programme baisse les cotisations sociales sur les salaires, compensées par une TVA sociale, pour une dévaluation interne.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Réduction des cotisations sociales sur les salaires financée par l’adoption d’une TVA sociale sur les bien non-essentiels afin de procéder à une dévaluation interne"
+        }
+      ]
+    },
+    "question-2027-trav-13": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 0,
+      "note": "Le programme baisse les cotisations sociales sur les salaires, sans distinction de taille d'entreprise, compensées par une TVA sociale.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Réduction des cotisations sociales sur les salaires financée par l’adoption d’une TVA sociale sur les bien non-essentiels afin de procéder à une dévaluation interne"
+        }
+      ]
+    },
+    "question-2027-trav-04": {
+      "answerIndex": 0,
+      "note": "Le RSA est déconditionné et étendu aux jeunes sans condition de ressources, à mi-chemin entre un droit sans contrepartie et un revenu universel : estimation actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Déconditionnalisation du RSA, attribution automatique des minima sociaux afin de sortir de la pauvreté ceux qui n’ont même pas les moyens de les réclamer."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Extension du RSA aux jeunes à partir de 18 ans, sans condition de ressources et à condition d’une dissociation du foyer fiscal familial."
+        }
+      ]
+    },
+    "question-2027-trav-05": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 0,
+      "note": "Le programme fixe un plancher national à 1 500 € net, une hausse modérée, loin d'une cible à 2 000 € net.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Ruches Françaises",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Déconcentration du SMIC, avec réhaussement du seuil minimal national à 1500 euros net."
+        }
+      ]
+    },
+    "question-2027-ue-01": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Le programme propose un référendum sur la sortie de l'UE et de l'euro et prépare les politiques de transition qui suivraient.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "La sortie de l’Union Européenne et de l’euro, soumise à référendum, exigera, le cas échéant, de procéder à l’adoption de politiques de transition afin d’éviter tout choc économique, normatif et social."
+        }
+      ]
+    },
+    "question-2027-ue-02": {
+      "answerIndex": 0,
+      "note": "Le programme veut sortir de l'UE et rendre le pouvoir de décision à la nation.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Sortie de l’Union Européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen."
+        }
+      ]
+    },
+    "question-2027-ue-05": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Le programme propose la sortie de l'euro par référendum et la reprise de contrôle de la politique monétaire.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Référendums sur l’appartenance à l’Union européenne et à l’euro"
+        }
+      ]
+    },
+    "question-2027-ue-06": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 0,
+      "note": "Le programme propose la sortie de Schengen et une politique migratoire nationale plus conditionnelle, pas un accueil élargi.",
+      "sources": [
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Sortie de l’Union Européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen."
+        },
+        {
+          "url": "https://ruches.org/projet-1784217879253.pdf",
+          "title": "La Voie - Pour sauver le peuple Français",
+          "publisher": "Les Ruches (mouvement de Juan Branco)",
+          "date": "2026-05-27",
+          "kind": "programme",
+          "quote": "Conditionnalisation du regroupement familial et déconcentration du traitement de l’asile au niveau consulaire."
+        }
+      ]
+    }
+  },
+  "unsourced": [
+    "question-2027-ae-06",
+    "question-2027-ae-08",
+    "question-2027-ae-09",
+    "question-2027-ae-10b",
+    "question-2027-ae-11",
+    "question-2027-ae-13",
+    "question-2027-ae-14",
+    "question-2027-agri-02b",
+    "question-2027-agri-03",
+    "question-2027-climat-06",
+    "question-2027-climat-08",
+    "question-2027-corr-02",
+    "question-2027-corr-06",
+    "question-2027-cult-01",
+    "question-2027-cult-06",
+    "question-2027-immi-01",
+    "question-2027-immi-02",
+    "question-2027-immi-03b",
+    "question-2027-immi-04",
+    "question-2027-immi-07",
+    "question-2027-immi-08",
+    "question-2027-immi-09",
+    "question-2027-immi-10",
+    "question-2027-immi-11",
+    "question-2027-dep-09",
+    "question-2027-fin-04",
+    "question-2027-fin-06",
+    "question-2027-gouv-02b",
+    "question-2027-gouv-07b",
+    "question-2027-gouv-09",
+    "question-2027-ia-03",
+    "question-2027-ia-01",
+    "question-2027-ia-02",
+    "question-2027-ia-06",
+    "question-2027-ia-07",
+    "question-2027-ia-08",
+    "question-2027-ia-09b",
+    "question-2027-ia-12",
+    "question-2027-ia-13",
+    "question-2027-ia-14",
+    "question-2027-ia-16",
+    "question-2027-ia-17",
+    "question-2027-ia-18",
+    "question-2027-ia-19",
+    "question-2027-log-02b",
+    "question-2027-log-13",
+    "question-2027-log-12",
+    "question-2027-log-14",
+    "question-2027-num-01",
+    "question-2027-num-02",
+    "question-2027-pol-17",
+    "question-2027-pol-09",
+    "question-2027-pol-10",
+    "question-2027-pol-11",
+    "question-2027-pol-12",
+    "question-2027-pol-19",
+    "question-2027-pol-15",
+    "question-2027-pol-16",
+    "question-2027-fisc-10",
+    "question-2027-fisc-12",
+    "question-2027-fisc-09",
+    "question-2027-pa-01",
+    "question-2027-pa-03",
+    "question-2027-pa-04",
+    "question-2027-pa-05",
+    "question-2027-pa-06",
+    "question-2027-edu-03",
+    "question-2027-edu-06",
+    "question-2027-edu-08",
+    "question-2027-san-01",
+    "question-2027-san-06",
+    "question-2027-soc-02",
+    "question-2027-soc-04",
+    "question-2027-soc-05b",
+    "question-2027-soc-06",
+    "question-2027-soc-07",
+    "question-2027-soc-10c",
+    "question-2027-trav-01",
+    "question-2027-trav-15",
+    "question-2027-trav-16",
+    "question-2027-trav-12",
+    "question-2027-trav-02",
+    "question-2027-trav-06b",
+    "question-2027-trav-07",
+    "question-2027-trav-08b",
+    "question-2027-trav-14",
+    "question-2027-ue-04"
+  ]
+}

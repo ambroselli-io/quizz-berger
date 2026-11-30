@@ -1,0 +1,103 @@
+{
+  "_comment": "Polls published but not yet in the MieuxVoter dataset. Same shape as theirs, plus `source`. fetch-sondages.ts merges them and drops an entry as soon as MieuxVoter carries the same institut + end date + round, so this file empties itself. Figures copied from the publication; the notice of the Commission des sondages proves the poll exists. A '<1 %' is recorded as 0.5.",
+  "polls": [
+    {
+      "poll_id": "extra-opinionway-cnews-2026-11-26-t1",
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "debut_enquete": "2026-11-25",
+      "fin_enquete": "2026-11-26",
+      "echantillon": 912,
+      "hypothese": "OW-2026-11-26",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "source": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+      "candidats": [
+        { "candidat": "Marine Le Pen", "parti": "Rassemblement National", "intentions": 33 },
+        { "candidat": "Jean-Luc Mélenchon", "parti": "La France Insoumise", "intentions": 16 },
+        { "candidat": "David Lisnard", "parti": "Nouvelle Énergie", "intentions": 12 },
+        { "candidat": "Raphaël Glucksmann", "parti": "Place Publique", "intentions": 10 },
+        { "candidat": "Édouard Philippe", "parti": "Horizons", "intentions": 8 },
+        { "candidat": "Gabriel Attal", "parti": "Renaissance", "intentions": 4 },
+        { "candidat": "Bruno Retailleau", "parti": "Les Républicains", "intentions": 4 },
+        { "candidat": "Éric Zemmour", "parti": "Reconquête", "intentions": 3 },
+        { "candidat": "Dominique de Villepin", "parti": null, "intentions": 2 },
+        { "candidat": "Teddy Riner", "parti": null, "intentions": 2 },
+        { "candidat": "Fabien Roussel", "parti": "Parti Communiste Français", "intentions": 2 },
+        { "candidat": "Nicolas Dupont-Aignan", "parti": "Debout la France", "intentions": 2 },
+        { "candidat": "Marine Tondelier", "parti": "Les Écologistes", "intentions": 1 },
+        { "candidat": "Nathalie Arthaud", "parti": "Lutte Ouvrière", "intentions": 1 },
+        { "candidat": "Karim Bouamrane", "parti": "Parti Socialiste", "intentions": 0.5 }
+      ]
+    },
+    {
+      "poll_id": "extra-opinionway-cnews-2026-11-26-t2-philippe",
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "debut_enquete": "2026-11-25",
+      "fin_enquete": "2026-11-26",
+      "echantillon": 912,
+      "hypothese": "OW-2026-11-26-H2_1",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "source": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+      "candidats": [
+        { "candidat": "Marine Le Pen", "parti": "Rassemblement National", "intentions": 59 },
+        { "candidat": "Édouard Philippe", "parti": "Horizons", "intentions": 41 }
+      ]
+    },
+    {
+      "poll_id": "extra-opinionway-cnews-2026-11-26-t2-melenchon",
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "debut_enquete": "2026-11-25",
+      "fin_enquete": "2026-11-26",
+      "echantillon": 912,
+      "hypothese": "OW-2026-11-26-H2_2",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "source": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+      "candidats": [
+        { "candidat": "Marine Le Pen", "parti": "Rassemblement National", "intentions": 69 },
+        { "candidat": "Jean-Luc Mélenchon", "parti": "La France Insoumise", "intentions": 31 }
+      ]
+    },
+    {
+      "poll_id": "extra-opinionway-cnews-2026-11-26-t2-glucksmann",
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "debut_enquete": "2026-11-25",
+      "fin_enquete": "2026-11-26",
+      "echantillon": 912,
+      "hypothese": "OW-2026-11-26-H2_3",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "source": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+      "candidats": [
+        { "candidat": "Marine Le Pen", "parti": "Rassemblement National", "intentions": 58 },
+        { "candidat": "Raphaël Glucksmann", "parti": "Place Publique", "intentions": 42 }
+      ]
+    },
+    {
+      "poll_id": "extra-opinionway-cnews-2026-11-26-t2-lisnard",
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "debut_enquete": "2026-11-25",
+      "fin_enquete": "2026-11-26",
+      "echantillon": 912,
+      "hypothese": "OW-2026-11-26-H2_4",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "source": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+      "candidats": [
+        { "candidat": "Marine Le Pen", "parti": "Rassemblement National", "intentions": 55 },
+        { "candidat": "David Lisnard", "parti": "Nouvelle Énergie", "intentions": 45 }
+      ]
+    }
+  ]
+}

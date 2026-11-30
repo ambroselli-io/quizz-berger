@@ -21,21 +21,21 @@ exports[`Result (/result) > renders every candidate in the race and locks their 
     ],
   },
   {
-    "percent": 95,
-    "pseudos": [
-      "Juan Branco",
-    ],
-  },
-  {
     "percent": 91,
     "pseudos": [
       "Clémentine Autain",
     ],
   },
   {
-    "percent": 90,
+    "percent": 84,
     "pseudos": [
       "Jean-Luc Mélenchon",
+    ],
+  },
+  {
+    "percent": 81,
+    "pseudos": [
+      "Juan Branco",
     ],
   },
   {
@@ -65,6 +65,12 @@ exports[`Result (/result) > renders every candidate in the race and locks their 
   {
     "percent": 73,
     "pseudos": [
+      "Fabien Roussel",
+    ],
+  },
+  {
+    "percent": 73,
+    "pseudos": [
       "Emmanuel Maurel",
     ],
   },
@@ -72,12 +78,6 @@ exports[`Result (/result) > renders every candidate in the race and locks their 
     "percent": 72,
     "pseudos": [
       "Marine Tondelier",
-    ],
-  },
-  {
-    "percent": 72,
-    "pseudos": [
-      "Fabien Roussel",
     ],
   },
   {
@@ -99,21 +99,16 @@ exports[`Result (/result) > renders every candidate in the race and locks their 
     ],
   },
   {
-    "percent": 65,
-    "pseudos": [
-      "Raphaël Glucksmann",
-    ],
-  },
-  {
     "percent": 63,
     "pseudos": [
       "Parti animaliste",
     ],
   },
   {
-    "percent": 63,
+    "percent": 62,
     "pseudos": [
       "Parti pirate",
+      "Raphaël Glucksmann",
     ],
   },
   {
@@ -129,15 +124,15 @@ exports[`Result (/result) > renders every candidate in the race and locks their 
     ],
   },
   {
-    "percent": 59,
-    "pseudos": [
-      "Antoine Mikolajczak",
-    ],
-  },
-  {
     "percent": 58,
     "pseudos": [
       "Benoît Mathieu",
+    ],
+  },
+  {
+    "percent": 56,
+    "pseudos": [
+      "Antoine Mikolajczak",
     ],
   },
   {
@@ -165,9 +160,9 @@ exports[`Result (/result) > renders every candidate in the race and locks their 
     ],
   },
   {
-    "percent": 52,
+    "percent": 51,
     "pseudos": [
-      "Dominique de Villepin",
+      "François Asselineau",
     ],
   },
   {
@@ -177,9 +172,9 @@ exports[`Result (/result) > renders every candidate in the race and locks their 
     ],
   },
   {
-    "percent": 50,
+    "percent": 49,
     "pseudos": [
-      "François Asselineau",
+      "Dominique de Villepin",
     ],
   },
   {
@@ -243,15 +238,21 @@ exports[`Result (/result) > renders every candidate in the race and locks their 
     ],
   },
   {
-    "percent": 26,
+    "percent": 25,
+    "pseudos": [
+      "Xavier Bertrand",
+    ],
+  },
+  {
+    "percent": 24,
     "pseudos": [
       "Édouard Philippe",
     ],
   },
   {
-    "percent": 25,
+    "percent": 22,
     "pseudos": [
-      "Xavier Bertrand",
+      "Éric Zemmour",
     ],
   },
   {
@@ -261,9 +262,9 @@ exports[`Result (/result) > renders every candidate in the race and locks their 
     ],
   },
   {
-    "percent": 21,
+    "percent": 19,
     "pseudos": [
-      "Éric Zemmour",
+      "David Lisnard",
     ],
   },
   {
@@ -273,13 +274,7 @@ exports[`Result (/result) > renders every candidate in the race and locks their 
     ],
   },
   {
-    "percent": 17,
-    "pseudos": [
-      "David Lisnard",
-    ],
-  },
-  {
-    "percent": 16,
+    "percent": 18,
     "pseudos": [
       "Bruno Retailleau",
     ],

@@ -123,7 +123,7 @@ Culture:
 
 
 question-2027-cult-01: Que pensez-vous du budget alloué à la culture ?
-[1] Il faut l'augmenter un peu, certains secteurs culturels en ont besoin
+[3] Il faut le réduire, il y a des priorités plus urgentes
 
 question-2027-cult-02: Que pensez-vous du budget pour la préservation du patrimoine ?
 [4] Il faut beaucoup l'augmenter, notre patrimoine est notre identité
@@ -185,7 +185,7 @@ question-2027-dep-02: Que penser des frais de fonctionnement de l'État (voiture
 [1] Il faut supprimer les dépenses somptuaires et garder le strict nécessaire
 
 question-2027-dep-03: Quelle place l'État doit-il occuper dans l'économie ?
-[2] L'État joue un rôle suffisant, il faut garder cet équilibre entre régulation et liberté
+[1] L'État doit continuer à se désengager pour favoriser la croissance et réduire ses dépenses
 
 question-2027-dep-04: La dette publique française dépasse les 110% du PIB. Qu'en pensez-vous ?
 [1] C'est préoccupant, il faut la réduire progressivement par des économies
@@ -194,7 +194,7 @@ question-2027-dep-05: La France devrait-elle viser un budget à l'équilibre ?
 [2] Il faudrait viser l'équilibre budgétaire, c'est la base d'une gestion saine
 
 question-2027-dep-06: Que devrait faire l'État avec ses dépenses d'investissement (infrastructures, transition écologique, recherche, numérique) ?
-[2] Le niveau d'investissement actuel est correct
+[1] Il faut recentrer les investissements publics sur quelques priorités et arrêter de tout financer
 
 question-2027-dep-07: Que devrait faire l'État avec les aides sociales (RSA, allocations familiales, aides au logement, minima sociaux) ?
 [1] Il faut mieux les cibler : garder l'essentiel, supprimer les abus et les doublons
@@ -244,7 +244,7 @@ question-2027-fin-04: Que pensez-vous des sommets type Davos et des grands rende
 [1] Des rendez-vous qui servent surtout les plus riches et les multinationales
 
 question-2027-fin-05: Que pensez-vous des droits de succession (héritage) ?
-[1] Il faut les alléger, surtout pour les patrimoines modestes et moyens
+[0] Il faut supprimer les droits de succession : ce que les parents ont gagné appartient à leurs enfants
 
 question-2027-fin-06: Une entreprise qui entre en bourse lève des fonds en vendant des actions. Ensuite, ces actions s'échangent entre investisseurs : l'entreprise ne reçoit rien de plus, mais chacun peut revendre quand il veut. Que pensez-vous de la bourse ?
 [3] Elle est indispensable : elle permet aux entreprises de lever des fonds et à chacun d'investir
@@ -291,7 +291,7 @@ question-2027-ia-01: Quand l'IA sera-t-elle plus intelligente que n'importe quel
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-02: Jusqu'où autoriser les implants cérébraux ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Seulement pour soigner
 
 question-2027-ia-04: Faut-il freiner ou accélérer le remplacement des salariés par l'IA et les robots ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -312,7 +312,7 @@ question-2027-ia-09b: Quel sera l'effet de l'IA sur la croissance française ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-10: Combien d'argent public faut-il mettre dans l'IA et la robotique françaises ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[3] Plus
 
 question-2027-ia-11: Combien de data centers pour l'IA faut-il en France ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -352,7 +352,7 @@ question-2027-log-03: Que pensez-vous des locations touristiques type Airbnb ?
 [2] Il faut les encadrer raisonnablement, mais c'est un complément de revenu utile pour beaucoup
 
 question-2027-log-04: Équilibre territorial : que doit faire l'État pour les zones rurales ?
-[1] Améliorations légères (transports, numérique)
+[2] Politiques actives : maintenir les services publics et attirer des emplois
 
 question-2027-log-05: Quelle aide publique pour rénover les logements insalubres et les passoires thermiques ?
 [1] Quelques incitations fiscales
@@ -376,7 +376,7 @@ question-2027-log-11: Que faire des aides personnelles au logement (APL) ?
 [1] Les réduire et les réserver aux ménages les plus modestes
 
 question-2027-log-12: Faut-il aider davantage l'achat d'un premier logement (prêt à taux zéro, frais de notaire) ?
-[3] Les élargir (prêt à taux zéro pour plus de ménages, dans le neuf comme dans l'ancien)
+[4] Les élargir fortement, et supprimer les frais de notaire pour un premier achat
 
 question-2027-log-14: Faut-il accorder des avantages fiscaux aux particuliers qui achètent un logement pour le louer (comme l'ancien dispositif Pinel) ?
 [3] Oui, et aller plus loin : baisser fortement l'impôt et les prélèvements sociaux sur tous les loyers perçus
@@ -463,7 +463,7 @@ Politique fiscale:
 
 
 question-2027-fisc-01: Que pensez-vous des impôts payés par les 1 % les plus aisés ?
-[1] Il faut les baisser un peu
+[0] Il faut les baisser fortement
 
 question-2027-fisc-02: Que pensez-vous des impôts sur la classe moyenne ?
 [0] Il faut beaucoup les diminuer, la classe moyenne est étranglée
@@ -475,7 +475,7 @@ question-2027-fisc-04: Que pensez-vous de l'évasion fiscale des multinationales
 [2] Seul un accord international peut régler ce problème, il faut continuer à négocier
 
 question-2027-fisc-05: Faut-il rétablir l'ISF (Impôt de Solidarité sur la Fortune) ?
-[3] Non, l'ISF faisait fuir les riches et détruisait de la richesse
+[4] Non, et il faut supprimer tout impôt spécifique aux grandes fortunes
 
 question-2027-fisc-06: Que pensez-vous d'une taxe sur les transactions financières ?
 [2] Seulement avec un accord européen ou international, sinon les opérations iront ailleurs
@@ -515,7 +515,7 @@ question-2027-pa-05: Quel levier prioritaire pour améliorer le pouvoir d'achat 
 [0] Baisser les impôts et charges sur les ménages
 
 question-2027-pa-06: Les prix de l'essence et du diesel s'envolent : que doit faire l'État ?
-[1] Aider seulement les ménages modestes qui ont besoin de leur voiture
+[3] Baisser durablement les taxes sur l'essence et le diesel
 
 
 Recherche et éducation:
@@ -550,7 +550,7 @@ Santé:
 
 
 question-2027-san-01: Que pensez-vous du budget alloué à la santé publique ?
-[1] Le budget est suffisant, il faut surtout mieux le gérer
+[2] Il faut l'augmenter un peu, certains secteurs en ont vraiment besoin
 
 question-2027-san-02: Que pensez-vous de la rémunération du personnel soignant ?
 [1] Les augmenter un peu, surtout pour les infirmiers et aides-soignants
@@ -602,10 +602,10 @@ question-2027-soc-07: Que pensez-vous de la fin de vie et de l'euthanasie ?
 [1] Le cadre actuel (sédation profonde) est suffisant, pas besoin d'aller vers l'euthanasie
 
 question-2027-soc-08: Que pensez-vous de ce que fait l'État pour les personnes handicapées (accessibilité, allocations, école, emploi, accompagnement) ?
-[1] Des progrès ont été faits, il faut continuer sans en faire beaucoup plus
+[2] Il faut faire beaucoup plus pour l'accessibilité, l'accompagnement et l'autonomie des personnes handicapées
 
 question-2027-soc-09: Que pensez-vous de la prise en charge du grand âge (EHPAD, maintien à domicile, dépendance) ?
-[1] Il faut mieux contrôler les EHPAD et améliorer l'existant, sans grosse dépense nouvelle
+[2] Il faut beaucoup plus de moyens : personnel en EHPAD, aide à domicile, soutien aux aidants
 
 question-2027-soc-10c: Que pensez-vous de la loi « intégrale » contre les violences sexistes et sexuelles, examinée à l'Assemblée depuis octobre 2026 ?
 [0] Le texte va trop loin : il faut s'en tenir au droit existant
@@ -618,7 +618,7 @@ Travail, Chômage, Retraite:
 
 
 question-2027-trav-01: Quel doit être l'âge légal de départ à la retraite ?
-[3] 65 ou 66 ans
+[2] 64 ans, comme le prévoit la réforme de 2023 (aujourd'hui suspendue)
 
 question-2027-trav-15: Faut-il permettre de partir plus tôt à la retraite selon le métier ou la carrière ?
 [1] Garder les dispositifs actuels (carrières longues, compte pénibilité)
@@ -630,7 +630,7 @@ question-2027-trav-17: Faut-il aligner les règles de retraite des fonctionnaire
 [2] Oui : aligner progressivement les nouveaux fonctionnaires sur les règles du privé
 
 question-2027-trav-12: Comment financer les retraites ?
-[2] Un socle par répartition, le reste par capitalisation
+[0] Tout par répartition, comme aujourd'hui, et renforcer le système
 
 question-2027-trav-02: Quel devrait être le temps de travail légal en France ?
 [3] Revenir à 39 heures ou augmenter la durée légale
@@ -660,7 +660,7 @@ question-2027-trav-07: Le budget 2027 envisage de ne plus revaloriser certaines 
 [0] Indexer toutes les pensions sur l'inflation, sans aucune exception, même les plus élevées
 
 question-2027-trav-08b: Combien de jours de carence pour les arrêts maladie, dans le public et dans le privé ?
-[4] Plus de 3 jours pour tout le monde
+[3] 3 jours pour tout le monde, public et privé
 
 question-2027-trav-14: Face aux grèves dans les transports, faut-il un service minimum garanti plus strict ?
 [4] Interdire purement et simplement le droit de grève dans les transports et les services essentiels

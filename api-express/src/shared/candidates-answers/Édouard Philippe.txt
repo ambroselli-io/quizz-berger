@@ -38,7 +38,7 @@ question-2027-ae-11: Comment la France doit-elle réagir à l'intervention milit
 [1] Approuver le résultat, mais regretter une intervention menée sans mandat international
 
 question-2027-ae-12: Face à la rivalité stratégique et commerciale entre les États-Unis et la Chine, quelle doit être la position de la France ?
-[2] Défendre une autonomie stratégique européenne et ne pas suivre Washington
+[1] Rester dans le camp occidental, tout en gardant une marge d'autonomie
 
 question-2027-ae-13: Comment la France devrait-elle réagir face aux attaques hybrides russes (cyber, drones, sabotage) visant ses infrastructures ?
 [1] Renforcer massivement la protection des infrastructures critiques et durcir les sanctions contre les États responsables
@@ -66,7 +66,7 @@ question-2027-agri-04: La France devrait-elle viser l'indépendance alimentaire 
 [2] Il faut éviter de dépendre de l'étranger sur les produits essentiels, c'est du bon sens
 
 question-2027-agri-05: Quel rapport devrions-nous avoir avec l'élevage et la consommation de viande ?
-[2] Améliorer les conditions d'élevage (bien-être animal renforcé)
+[4] Alléger les normes et soutenir l'élevage sous toutes ses formes, y compris intensif
 
 
 Climat, Énergie et Écologie:
@@ -160,7 +160,7 @@ question-2027-immi-05: Faut-il régulariser les personnes étrangères en situat
 [2] Au cas par cas, avec critères stricts
 
 question-2027-immi-07: Que pensez-vous de l'immigration et de la mixité culturelle ?
-[2] Elle a des effets positifs et des effets négatifs, selon les situations
+[1] Toute immigration n'est pas un enrichissement : il faut choisir celle qui est compatible avec nos valeurs
 
 question-2027-immi-08: Quel niveau d'intégration faut-il exiger des personnes étrangères ?
 [3] Langue + institutions + adhésion aux valeurs (laïcité, égalité hommes-femmes)
@@ -172,7 +172,7 @@ question-2027-immi-10: Que pensez-vous de l'accord de réadmission des migrants 
 [1] Il faut des accords de réadmission plus stricts et plus rapides avec le Royaume-Uni, en limitant les recours qui bloquent les renvois
 
 question-2027-immi-11: Faut-il revoir le droit du sol (l'acquisition de la nationalité française par la naissance en France) ?
-[1] Il faut maintenir le droit du sol tel qu'il existe aujourd'hui en métropole
+[2] Il faut durcir les conditions de résidence des parents, comme cela a été fait à Mayotte, sans le supprimer
 
 
 Dépenses et dette publiques:
@@ -260,7 +260,7 @@ question-2027-gouv-02b: Que pensez-vous de la dissolution de l'Assemblée nation
 [1] Une erreur
 
 question-2027-gouv-03: Faudrait-il passer à la proportionnelle pour les élections législatives ?
-[1] Oui, au moins une dose de proportionnelle pour que les petits partis soient représentés
+[2] Le scrutin actuel fonctionne bien, il donne des majorités stables pour gouverner
 
 question-2027-gouv-04: Que pensez-vous du référendum et de la démocratie directe ?
 [2] Le référendum est un outil utile, mais à utiliser avec précaution
@@ -294,7 +294,7 @@ question-2027-ia-02: Jusqu'où autoriser les implants cérébraux ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-04: Faut-il freiner ou accélérer le remplacement des salariés par l'IA et les robots ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[1] Le laisser suivre son cours
 
 question-2027-ia-05: Une société où l'on travaillerait beaucoup moins, ça vous fait envie ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -321,10 +321,10 @@ question-2027-ia-12: À quel point faut-il encadrer le développement de l'IA ?
 [1] Moins de règles qu'aujourd'hui
 
 question-2027-ia-13: Quelle part de l'État au capital des entreprises qui créent les IA les plus puissantes ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[1] Minoritaire
 
 question-2027-ia-14: Si une IA obtient de meilleurs résultats qu'un médecin, qui doit décider du soin ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[2] Le médecin, assisté par l'IA
 
 question-2027-ia-15: Qui doit rendre les décisions de justice ?
 [2] Le juge, assisté par l'IA
@@ -364,7 +364,7 @@ question-2027-log-09: Quelle place pour le logement social (HLM) ?
 [2] Stable : il faut garder à peu près la part actuelle et les quotas de la loi SRU
 
 question-2027-log-07: Que pensez-vous du niveau actuel des prix du logement ?
-[2] Les prix sont trop élevés, ça commence à devenir un problème
+[3] Les prix sont déconnectés des revenus, c'est devenu invivable pour beaucoup
 
 question-2027-log-08: Que pensez-vous de la réquisition des logements vacants ?
 [2] La réquisition n'est pas la bonne solution, mieux vaut inciter ou taxer la vacance
@@ -379,7 +379,7 @@ question-2027-log-12: Faut-il aider davantage l'achat d'un premier logement (pr�
 [4] Les élargir fortement, et supprimer les frais de notaire pour un premier achat
 
 question-2027-log-14: Faut-il accorder des avantages fiscaux aux particuliers qui achètent un logement pour le louer (comme l'ancien dispositif Pinel) ?
-[2] Oui : un avantage fiscal stable pour tous les propriétaires qui louent, sans condition de zone
+[3] Oui, et aller plus loin : baisser fortement l'impôt et les prélèvements sociaux sur tous les loyers perçus
 
 
 Numérique:
@@ -389,7 +389,7 @@ question-2027-num-01: Comment voyez-vous l'impact de l'IA sur la société ?
 [1] Plus d'effets positifs que négatifs, à condition d'encadrer
 
 question-2027-num-02: Que faire face aux réseaux sociaux et aux écrans chez les jeunes ?
-[1] Imposer des règles fortes aux plateformes pour protéger les mineurs, sans interdiction générale
+[0] Interdire les réseaux sociaux avant 15 ans, avec un contrôle d'âge strict
 
 question-2027-num-03: Que pensez-vous de la surveillance numérique (caméras, reconnaissance faciale, fichage) ?
 [1] Des outils nécessaires pour la sécurité, à condition de les encadrer
@@ -417,7 +417,7 @@ question-2027-pol-04: Quelle doctrine pénale faut-il privilégier ?
 [0] Tout-répressif : peines plus lourdes, plus de places de prison
 
 question-2027-pol-05: Comment lutter contre le terrorisme ?
-[1] Approche sécuritaire (renseignement, police, peines lourdes)
+[0] Fermeté maximale : expulser les étrangers radicalisés, fermer les lieux et associations extrémistes
 
 question-2027-pol-06: Que pensez-vous de la formation des policiers ?
 [2] La formation est correcte, pas besoin de tout changer
@@ -463,7 +463,7 @@ Politique fiscale:
 
 
 question-2027-fisc-01: Que pensez-vous des impôts payés par les 1 % les plus aisés ?
-[1] Il faut les baisser un peu
+[2] Le niveau actuel est correct
 
 question-2027-fisc-02: Que pensez-vous des impôts sur la classe moyenne ?
 [1] Il faut les diminuer un peu pour redonner du pouvoir d'achat
@@ -515,7 +515,7 @@ question-2027-pa-05: Quel levier prioritaire pour améliorer le pouvoir d'achat 
 [0] Baisser les impôts et charges sur les ménages
 
 question-2027-pa-06: Les prix de l'essence et du diesel s'envolent : que doit faire l'État ?
-[3] Baisser durablement les taxes sur l'essence et le diesel
+[1] Aider seulement les ménages modestes qui ont besoin de leur voiture
 
 
 Recherche et éducation:
@@ -525,7 +525,7 @@ question-2027-edu-01b: Que pensez-vous du budget de l'Éducation nationale ?
 [1] Il faut investir davantage dans l'éducation
 
 question-2027-edu-02: L'école permet-elle vraiment de s'élever socialement ?
-[2] L'école reste un formidable ascenseur social, la méritocratie républicaine fonctionne
+[1] L'école aide un peu, mais les inégalités de départ pèsent encore trop lourd
 
 question-2027-edu-03: Quelle place pour les écrans et l'IA à l'école ?
 [2] Usage modéré, le numérique est un outil parmi d'autres
@@ -556,7 +556,7 @@ question-2027-san-02: Que pensez-vous de la rémunération du personnel soignant
 [1] Les augmenter un peu, surtout pour les infirmiers et aides-soignants
 
 question-2027-san-03b: Que pensez-vous des déserts médicaux ?
-[1] Miser sur la télémédecine et les maisons de santé
+[3] Réguler l'installation : en zone bien dotée, un médecin s'installe seulement à la place d'un médecin qui part
 
 question-2027-san-04: Que pensez-vous de la vaccination obligatoire ?
 [2] Certains vaccins essentiels doivent rester obligatoires, c'est une question de santé publique
@@ -571,7 +571,7 @@ question-2027-san-06: La santé mentale des jeunes est-elle un sujet prioritaire
 [1] C'est un vrai problème, qui mérite plus d'attention et de moyens qu'aujourd'hui
 
 question-2027-san-07b: Jusqu'où l'État doit-il aller pour éviter qu'on tombe malade ?
-[2] En plus, les promouvoir activement : campagnes de vaccination et de dépistage, bilans de santé, médecine scolaire et médecine du travail
+[3] En plus, éduquer à la santé : apprendre dès l'école et rappeler à tous les âges comment bien manger, bouger, dormir et gérer son stress
 
 question-2027-san-08: La France est l'un des plus gros consommateurs de médicaments en Europe. Qu'en pensez-vous ?
 [1] On prescrit sans doute un peu trop, mais c'est aux médecins de réguler leurs pratiques
@@ -624,7 +624,7 @@ question-2027-trav-15: Faut-il permettre de partir plus tôt à la retraite selo
 [1] Garder les dispositifs actuels (carrières longues, compte pénibilité)
 
 question-2027-trav-16: Faut-il laisser chacun choisir son âge de départ à la retraite, avec une pension calculée selon ses cotisations ?
-[2] Passer à un système à points où chacun choisit son âge, au-dessus d'un âge minimum
+[1] Garder un âge légal, avec plus de souplesse (surcote, décote, cumul emploi-retraite)
 
 question-2027-trav-17: Faut-il aligner les règles de retraite des fonctionnaires sur celles du privé ?
 [3] Oui : un régime unique pour tous, public et privé, y compris pour les fonctionnaires déjà en poste

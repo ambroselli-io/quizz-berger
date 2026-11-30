@@ -1,0 +1,1841 @@
+{
+  "candidate": "edouard-philippe",
+  "updatedAt": "2026-11-30",
+  "positions": {
+    "question-2027-ae-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/defense",
+          "title": "Défense — Le programme — Avec Édouard 2027",
+          "publisher": "Édouard Philippe 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Pour Édouard Philippe, l’Ukraine a vocation à intégrer l’OTAN et à être arrimée solidement à l’Union européenne. La France prendra toute sa part dans le soutien financier et opérationnel à l’Ukraine"
+        }
+      ]
+    },
+    "question-2027-ae-02": {
+      "answerIndex": 3,
+      "note": "Il veut l'Ukraine dans l'OTAN et une Europe « plus autonome » qui reste une alliée loyale : rien n'indique une prise de distance avec l'Alliance, la source ne tranche pas entre maintien plein et priorité à la défense européenne.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/defense",
+          "title": "Défense — Le programme — Avec Édouard 2027",
+          "publisher": "Édouard Philippe 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Pour Édouard Philippe, l’Ukraine a vocation à intégrer l’OTAN et à être arrimée solidement à l’Union européenne."
+        },
+        {
+          "url": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
+          "title": "Le moment gaullien de l’Europe",
+          "publisher": "Le Grand Continent",
+          "date": "2026-06-18",
+          "kind": "tribune",
+          "quote": "De Gaulle l’avait compris mieux que personne : on ne rend pas service à ses alliés en devenant leur dépendance. Une Europe plus autonome sera une meilleure alliée, non une alliée moins loyale."
+        }
+      ]
+    },
+    "question-2027-ae-04": {
+      "answerIndex": 1,
+      "note": "Il rejette l'alternative fédéralisme / souverainisme et veut approfondir l'Europe domaine par domaine (IA, énergie, défense, finance), sans toucher aux traités.",
+      "sources": [
+        {
+          "url": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
+          "title": "Le moment gaullien de l’Europe",
+          "publisher": "Le Grand Continent",
+          "date": "2026-06-18",
+          "kind": "tribune",
+          "quote": "Cela n’a rien à voir avec un choix binaire entre deux idéologies réductrices et contraires, qu’il s’agisse du fédéralisme ou du souverainisme. […] Toutes les fois où elle peut être plus forte avec l’Europe, elle doit choisir l’Europe."
+        },
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/",
+          "title": "Discours d'Édouard Philippe lors de son grand meeting à l'Adidas Arena - 5 juillet 2026",
+          "publisher": "Horizons",
+          "date": "2026-07-05",
+          "kind": "declaration",
+          "quote": "Une Europe que nous devons approfondir pour rester libres ! En matière d’IA et de technologies, en matière d’énergie, de défense ou de marchés financiers, nous devons oser construire une souveraineté européenne intégrale"
+        }
+      ]
+    },
+    "question-2027-ae-05": {
+      "answerIndex": 1,
+      "note": "Il propose une préférence européenne pour l'armement et une meilleure coordination des programmes, pas une armée commune sous commandement européen.",
+      "sources": [
+        {
+          "url": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
+          "title": "Le moment gaullien de l’Europe",
+          "publisher": "Le Grand Continent",
+          "date": "2026-06-18",
+          "kind": "tribune",
+          "quote": "Sur la défense, la France proposera d’étendre la préférence européenne dans les achats d’équipements, de repenser des programmes industriels communs réalistes, de mieux coordonner les programmations capacitaires."
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/defense",
+          "title": "Défense — Le programme — Avec Édouard 2027",
+          "publisher": "Édouard Philippe 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Des armements « made in Europe » : au moins 1 % de la richesse nationale des pays de l’Union européenne consacré à des équipements fabriqués en Europe, grâce à une vraie préférence européenne en matière d’armements."
+        }
+      ]
+    },
+    "question-2027-ae-06": {
+      "answerIndex": 2,
+      "note": "Il veut des règles réciproques et une défense commerciale ferme face à la Chine, mais refuse le protectionnisme et ne parle ni de rupture ni de forte réduction des échanges.",
+      "sources": [
+        {
+          "url": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
+          "title": "Le moment gaullien de l’Europe",
+          "publisher": "Le Grand Continent",
+          "date": "2026-06-18",
+          "kind": "tribune",
+          "quote": "Ce non doit être adressé à la Chine lorsqu’elle fausse les règles du commerce mondial […] L’Europe n’a rien à gagner au protectionnisme, mais tout à la réciprocité"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/entreprises",
+          "title": "Entreprises et industrie — Le programme — Avec Édouard 2027",
+          "publisher": "Édouard Philippe 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut protéger le marché européen face à la concurrence déloyale chinoise. Dans les secteurs stratégiques, il propose d’imposer des transferts de technologie, des quotas de production et des coentreprises."
+        }
+      ]
+    },
+    "question-2027-ae-12": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Il écarte explicitement l'équidistance entre Washington et Pékin : la France reste dans le camp démocratique, avec une « voix propre », ce qui correspond à « rester dans le camp occidental avec une marge d'autonomie ».",
+      "sources": [
+        {
+          "url": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
+          "title": "Le moment gaullien de l’Europe",
+          "publisher": "Le Grand Continent",
+          "date": "2026-06-18",
+          "kind": "tribune",
+          "quote": "Nos institutions, nos valeurs, notre histoire et nos intérêts fondamentaux nous rattachent au monde démocratique. Mais précisément parce que nous appartenons à ce camp, nous devons être capables d’y faire entendre une voix propre. L’alliance n’implique pas la subordination."
+        }
+      ]
+    },
+    "question-2027-agri-02b": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+          "title": "Adaptation climatique — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui. Édouard Philippe veut accélérer le stockage de l’eau par les agriculteurs, en plaçant « la protection avant la procédure ». Les agriculteurs ont besoin d’eau pour produire, et stocker l’eau en hiver fait partie des réponses aux sécheresses."
+        }
+      ]
+    },
+    "question-2027-agri-04": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+          "title": "Adaptation climatique — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Empêcher les agriculteurs de stocker et d’utiliser de l’eau, c’est les couper de leur outil de production et à terme affaiblir la souveraineté alimentaire française."
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/entreprises",
+          "title": "Entreprises et industrie — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il propose zéro surtransposition agricole, un grand plan de transmission et de modernisation des exploitations, avec un « super Dutreil agricole » qui défiscalise les transmissions et aide les jeunes à s’installer, 100 territoires de souveraineté alimentaire"
+        }
+      ]
+    },
+    "question-2027-agri-05": {
+      "answerIndex": 4,
+      "previousAnswerIndex": 2,
+      "note": "Au Sommet de l’élevage, il promet moins de normes et plus de liberté pour produire, et non un renforcement des normes de bien-être animal.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/au-sommet-de-l-elevage-edouard-philippe-defend-le-travail-des-agriculteurs",
+          "title": "Sommet de l’Élevage – Édouard Philippe aux côtés des éleveurs",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-10-09",
+          "kind": "communique",
+          "quote": "C’est le sens du choc de compétitivité agricole qu’il propose : plus aucune norme française qui s’ajoute aux normes européennes ; moins de normes, plus de liberté pour produire ;"
+        }
+      ]
+    },
+    "question-2027-climat-01": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/energie",
+          "title": "Énergie — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui. C’est un fait scientifique indéniable : il faut à la fois le limiter et s’adapter à ses conséquences. C’est pourquoi Édouard Philippe veut accélérer la décarbonation du pays"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/energie",
+          "title": "Énergie — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Non. Édouard Philippe veut une écologie qui réduit vraiment les émissions et crée de la croissance."
+        }
+      ]
+    },
+    "question-2027-climat-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/energie",
+          "title": "Énergie — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe propose de lancer 8 EPR supplémentaires, en plus des 6 déjà prévus, soit 14 nouveaux réacteurs."
+        }
+      ]
+    },
+    "question-2027-climat-03": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/energie",
+          "title": "Énergie — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui. Édouard Philippe veut développer les énergies renouvelables aux côtés du nucléaire. Les deux sont nécessaires pour décarboner notre mix énergétique"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/energie",
+          "title": "Énergie — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Relancer le nucléaire et développer les renouvelables là où elles sont efficaces."
+        }
+      ]
+    },
+    "question-2027-climat-06": {
+      "answerIndex": 1,
+      "note": "Le programme ne parle pas de sobriété : il fait de la rénovation une priorité et refuse de multiplier les contraintes, ce qui reste compatible avec la réponse actuelle.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/energie",
+          "title": "Énergie — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe fait de la rénovation l’une des trois priorités de son action de réduction des émissions de gaz à effet de serre, avec le fret et l’industrie lourde"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/energie",
+          "title": "Énergie — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il préfère investir dans le nucléaire, l’électrification, la rénovation et le fret plutôt que multiplier les contraintes."
+        }
+      ]
+    },
+    "question-2027-climat-07b": {
+      "answerIndex": 2,
+      "note": "Il veut des Canadairs français et une réserve de sécurité civile, sans chiffrer ni calendrier : hausse des moyens, rythme non précisé.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+          "title": "Adaptation climatique — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il propose de construire en France nos propres « Canadairs » contre les incendies, de créer dans les communes des réserves de citoyens volontaires formés"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/proteger-adapter-equiper-mon-plan-pour-le-climat",
+          "title": "Protéger, adapter, équiper : le plan d’Édouard Philippe pour le climat",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-09-18",
+          "kind": "communique",
+          "quote": "Produire des Canadairs français pour ne plus dépendre d’une industrie étrangère."
+        }
+      ]
+    },
+    "question-2027-immi-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/immigration",
+          "title": "Immigration — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Diviser l’immigration légale par deux, pour la ramener au niveau d’il y a 15 ans."
+        }
+      ]
+    },
+    "question-2027-immi-02": {
+      "answerIndex": 2,
+      "note": "Il lie l'intégration à une baisse des arrivées et à une exigence ferme, sans parler d'assimilation, tout en défendant une immigration de travail utile : entre les réponses 1 et 2, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite",
+          "title": "Trois principales annonces d'Édouard Philippe à l’Heure de vérité",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-10-08",
+          "kind": "interview",
+          "quote": "Accueillir suppose de pouvoir intégrer, et de faire respecter nos lois, notre langue et nos principes. Ce qui n’est possible que si on accueille moins d’étrangers."
+        },
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/",
+          "title": "Discours d'Édouard Philippe lors de son grand meeting à l'Adidas Arena - 5 juillet 2026",
+          "publisher": "Horizons",
+          "date": "2026-07-05",
+          "kind": "declaration",
+          "quote": "Nous avons raté bien des choses au cours des dernières décennies en matière d’intégration. Mais là aussi c’est un combat républicain qui doit être livré."
+        }
+      ]
+    },
+    "question-2027-immi-05": {
+      "answerIndex": 2,
+      "note": "Refuse toute régularisation massive et préfère des quotas d'immigration de travail, sans détailler de régularisations au cas par cas : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/immigration",
+          "title": "Immigration — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Pas de régularisation massive. Édouard Philippe propose un « verrou Schengen » : aucun État européen ne pourrait engager seul une régularisation massive au-delà d’un seuil défini ensemble, sans l’accord préalable de ses partenaires."
+        }
+      ]
+    },
+    "question-2027-immi-07": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Il veut choisir l'immigration (quotas, immigration de travail) en accueillant « ceux qui respectent la France » et ses valeurs : c'est la réponse « choisir celle qui est compatible avec nos valeurs », plus nette qu'un simple « effets positifs et négatifs ».",
+      "sources": [
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/",
+          "title": "Discours d'Édouard Philippe lors de son grand meeting à l'Adidas Arena - 5 juillet 2026",
+          "publisher": "Horizons",
+          "date": "2026-07-05",
+          "kind": "declaration",
+          "quote": "Mais faisons en sorte de maîtriser ce flux plutôt que de le subir, en accueillant ceux qui respectent la France, ses valeurs de liberté, d’égalité et de fraternité, qui viennent travailler dans des domaines dont nous avons besoins"
+        }
+      ]
+    },
+    "question-2027-immi-08": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/immigration",
+          "title": "Immigration — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Pour Édouard Philippe, l’intégration repose sur trois piliers : la langue, le travail et l’adhésion aux valeurs républicaines, notamment la laïcité et l’égalité entre les femmes et les hommes."
+        }
+      ]
+    },
+    "question-2027-immi-09": {
+      "answerIndex": 1,
+      "note": "Rétablissement de la double peine et expulsion de tout étranger auteur d'un délit ; rien sur les personnes arrivées enfants ou nées en France.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/immigration",
+          "title": "Immigration — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut être intraitable : un étranger qui commet un délit doit être expulsé immédiatement et perdre ses aides sociales."
+        }
+      ]
+    },
+    "question-2027-immi-10": {
+      "answerIndex": 1,
+      "note": "Il veut renégocier les accords du Touquet (et les dénoncer faute d'accord) et renvoyer ceux qui viennent pour passer au Royaume-Uni : un accord plus strict, pas une fermeture unilatérale.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/a-zuydcoote-edouard-philippe-veut-reprendre-la-maitrise-de-la-frontiere-et",
+          "title": "À Zuydcoote, Édouard Philippe veut reprendre la maîtrise de la frontière et combattre les passeurs",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-04",
+          "kind": "declaration",
+          "quote": "Je renégocierai les accords du Touquet et, si nous n’obtenons pas ce que nous voulons, je les dénoncerai. Le Royaume-Uni doit assumer toutes les charges que sa frontière fait peser sur nous"
+        }
+      ]
+    },
+    "question-2027-immi-11": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Il garde le droit du sol mais veut que l'acquisition de la nationalité ne soit plus jamais automatique et le suspendre à Mayotte : c'est un durcissement sans suppression, pas un maintien en l'état.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/immigration",
+          "title": "Immigration — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Non. Sans revenir sur le droit du sol, Édouard Philippe veut que l’acquisition de la nationalité française ne soit plus jamais automatique."
+        }
+      ]
+    },
+    "question-2027-dep-01": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "Non. Édouard Philippe ne propose ni déremboursement général, ni hausse du reste à charge. […] Édouard Philippe rétablira l’équilibre de l’Assurance maladie sans nouvel impôt."
+        }
+      ]
+    },
+    "question-2027-dep-03": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+          "title": "Finances publiques — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui. Édouard Philippe veut fusionner, supprimer ou privatiser une trentaine d’agences et d’opérateurs de l’État qui font doublon, avec par exemple la privatisation de France Travail et la suppression du CESE."
+        }
+      ]
+    },
+    "question-2027-dep-04": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+          "title": "Finances publiques — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d’économies. […] Non. Édouard Philippe propose un redressement progressif, dont un quart viendra de la croissance, et il s’engage à ne créer aucun nouvel impôt."
+        }
+      ]
+    },
+    "question-2027-dep-05": {
+      "answerIndex": 2,
+      "note": "Ambigu : il veut une règle d'or de retour à l'équilibre des comptes, mais son objectif chiffré pour 2032 reste un déficit sous 2,5 % ; la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+          "title": "Finances publiques — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "C’est une règle inscrite dans la Constitution qui contraindra les décideurs publics à suivre une trajectoire de rétablissement des comptes publics. […] ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat."
+        }
+      ]
+    },
+    "question-2027-dep-06": {
+      "answerIndex": 2,
+      "note": "Ambigu : il veut dépenser moins tout en investissant massivement dans l'école, la santé et l'énergie, ce qui se lit entre « recentrer sur des priorités » et « investir davantage » ; la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/",
+          "title": "Discours d’Édouard Philippe lors du Conseil national à Reims - 10 mai 2026",
+          "publisher": "Horizons",
+          "date": "2026-05-10",
+          "kind": "declaration",
+          "quote": "Choix de dépenser moins et mieux pour nous libérer des marchés financiers. Choix d’investir massivement dans l’école pour libérer des déterminismes et des obscurantismes."
+        }
+      ]
+    },
+    "question-2027-dep-07": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+          "title": "Finances publiques — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il veut que le travail paie toujours plus que l’inactivité. Ses choix sont ciblés […] diminuer de 30 % le nombre d’allocataires du RSA en intensifiant le suivi individuel, en améliorant l’insertion dans les métiers en tension et en luttant contre les abus"
+        }
+      ]
+    },
+    "question-2027-dep-08": {
+      "answerIndex": 1,
+      "note": "La source ne couvre que les enseignants (+20 %), alors que le programme supprime 250 000 postes ; rien sur le point d'indice des autres agents, la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/ecole",
+          "title": "École — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "De 20 % en moyenne sur le quinquennat. Édouard Philippe veut porter la rémunération des enseignants au moins au niveau de la moyenne européenne, en particulier en milieu de carrière."
+        }
+      ]
+    },
+    "question-2027-dep-09": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+          "title": "Finances publiques — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "C’est une règle inscrite dans la Constitution qui contraindra les décideurs publics à suivre une trajectoire de rétablissement des comptes publics."
+        }
+      ]
+    },
+    "question-2027-eco-01": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/entreprises",
+          "title": "Entreprises et industrie — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut protéger le marché européen face à la concurrence déloyale chinoise. […] Il veut aussi achever le marché unique en supprimant les spécifications nationales qui agissent comme des droits de douane cachés."
+        }
+      ]
+    },
+    "question-2027-eco-02": {
+      "answerIndex": 2,
+      "note": "Le levier principal est fiscal (baisse des impôts de production) avec une protection commerciale européenne, sans politique de relocalisation pilotée par l'État : la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/entreprises",
+          "title": "Entreprises et industrie — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui. Édouard Philippe veut relancer la production industrielle en France. Il propose de baisser les impôts de production de 50 milliards d’euros et de protéger nos industries face à la concurrence déloyale chinoise"
+        }
+      ]
+    },
+    "question-2027-eco-04": {
+      "answerIndex": 2,
+      "note": "Ambigu : il remplace des aides par une baisse d'impôts (cadre favorable) mais veut imposer transferts de technologie et coentreprises dans les secteurs stratégiques ; la réponse actuelle est conservée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/entreprises",
+          "title": "Entreprises et industrie — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il propose un pacte fiscal inédit : 50 milliards d’euros d’impôts de production en moins, contre 50 milliards d’aides publiques improductives en moins. […] Dans les secteurs stratégiques, il propose d’imposer des transferts de technologie, des quotas de production et des coentreprises."
+        }
+      ]
+    },
+    "question-2027-eco-07": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut accorder une prime aux médicaments dont les principes actifs sont fabriqués dans l’Union européenne"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/mondial-de-l-auto-un-pacte-pour-la-filiere-automobile",
+          "title": "Mondial de l’Auto : Édouard Philippe propose un pacte pour la filière automobile",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-10-15",
+          "kind": "communique",
+          "quote": "Pour Édouard Philippe, l’enjeu est clair : défendre nos emplois et nos savoir-faire, produire en Europe et vendre en Europe, avec nos propres règles."
+        }
+      ]
+    },
+    "question-2027-fin-03": {
+      "answerIndex": 1,
+      "note": "Sa seule déclaration trouvée date de 2017 et penche vers « une déclaration globale suffit » (réponse 2) ; trop ancienne pour changer la réponse sans position récente.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/moralisation-de-la-vie-publique-philippe-prefere-les-regles-claires-a-l",
+          "title": "Moralisation de la vie publique: Philippe préfère « les règles claires » à l’inquisition",
+          "publisher": "Public Sénat",
+          "date": "2017-05-18",
+          "kind": "interview",
+          "quote": "A titre personnel je préfère les règles claires plutôt que l'inquisition […] Il se trouve qu'à titre personnel je n'aime pas beaucoup parler de ma vie privée et que donc l'impératif de transparence absolue ne m'a jamais enchanté à titre personnel"
+        }
+      ]
+    },
+    "question-2027-fin-05": {
+      "answerIndex": 1,
+      "note": "La source porte sur les donations et la transmission d'entreprise, pas sur les droits de succession en général : elle va dans le sens d'un allègement.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/entreprises",
+          "title": "Entreprises et industrie — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui. Édouard Philippe veut doubler les plafonds de donation du vivant aux enfants et aux petits-enfants pendant les trois premières années du quinquennat."
+        }
+      ]
+    },
+    "question-2027-fin-06": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/entreprises",
+          "title": "Entreprises et industrie — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut achever en priorité l’Union des marchés de capitaux pour permettre aux entreprises françaises et européennes de trouver des sources de financement plus facilement"
+        }
+      ]
+    },
+    "question-2027-gouv-01": {
+      "answerIndex": 2,
+      "note": "Il exclut de sortir de la Ve République et ne propose pas de rééquilibrage des pouvoirs ; sa seule révision annoncée est une règle d'or budgétaire : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.sudradio.fr/societe/edouard-philippe-nous-devons-oser-des-reformes-radicales-en-rupture-avec-ce-qui-a-ete-fait-ces-dernieres-annees",
+          "title": "Édouard Philippe propose des réformes radicales pour 2027",
+          "publisher": "Sud Radio (AFP)",
+          "date": "2026-11-18",
+          "kind": "declaration",
+          "quote": "\"Mais je ne veux pas sortir de l'économie de marché, ni de la construction européenne, ni de l'état de droit, ni de la Ve République, ni de l'universalisme républicain\", a ajouté Édouard Philippe"
+        }
+      ]
+    },
+    "question-2027-gouv-02b": {
+      "answerIndex": 1,
+      "note": "Il reproche au président d'avoir « tué la majorité présidentielle » par une décision prise seul, sans aller jusqu'à parler de faute grave : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/elections/legislatives/legislatives-2024-emmanuel-macron-a-decide-de-tuer-la-majorite-presidentielle-fustige-edouard-philippe_6616212.html",
+          "title": "Législatives 2024 : Emmanuel Macron \"a décidé de tuer la majorité présidentielle\", fustige Edouard Philippe",
+          "publisher": "franceinfo",
+          "date": "2024-06-20",
+          "kind": "interview",
+          "quote": "\"C'est le président de la République qui a tué la majorité présidentielle.\" C'est ce qu'a déclaré Edouard Philippe, ancien Premier ministre d'Emmanuel Macron, au micro de TF1, jeudi 20 juin. \"Il a pris sa décision seul\""
+        }
+      ]
+    },
+    "question-2027-gouv-03": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Favorable à une dose de proportionnelle quand il était Premier ministre, il s'y dit désormais plutôt défavorable car elle mènerait à « une absence de majorité » : il défend le scrutin majoritaire.",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/proportionnelle-aux-elections-legislatives-qu-en-pensent-les-differents-partis-politiques_7271859.html",
+          "title": "Proportionnelle aux élections législatives : qu'en pensent les différents partis politiques ?",
+          "publisher": "franceinfo",
+          "date": "2025-05-26",
+          "kind": "interview",
+          "quote": "L'ex-Premier ministre et président du parti Horizons Edouard Philippe est, lui aussi, plutôt défavorable à ce mode de scrutin. Sur le palier de Matignon, il a affirmé que la proportionnelle conduirait à \"une absence de majorité\" et pourrait \"distendre le lien entre l'électeur et le député\""
+        }
+      ]
+    },
+    "question-2027-gouv-04": {
+      "answerIndex": 2,
+      "note": "Il prévoit un référendum ciblé (la règle d'or budgétaire) sans proposer de RIC ni de référendums réguliers : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+          "title": "Finances publiques — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut la faire adopter par référendum dès le début du quinquennat, pour que les Français décident eux-mêmes de rompre avec la facilité budgétaire."
+        }
+      ]
+    },
+    "question-2027-gouv-05": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/",
+          "title": "Discours d’Édouard Philippe lors du Conseil national à Reims - 10 mai 2026",
+          "publisher": "Horizons",
+          "date": "2026-05-10",
+          "kind": "declaration",
+          "quote": "des usines qu’on ne peut pas construire assez vite parce que nos procédures semblent avoir été conçues pour être certain que l’autorisation arrive trop tard (quand elle arrive)"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/a-toulouse-edouard-philippe-defend-un-service-public-plus-simple-et-plus-proche",
+          "title": "À Toulouse, Édouard Philippe défend un service public plus simple et plus proche",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-13",
+          "kind": "declaration",
+          "quote": "J’aime le service public. Et c’est parce que je l’aime que j’enrage de le voir coûter de plus en plus cher et être de moins en moins efficace"
+        }
+      ]
+    },
+    "question-2027-gouv-06": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/",
+          "title": "Discours d’Édouard Philippe lors du Conseil national à Reims - 10 mai 2026",
+          "publisher": "Horizons",
+          "date": "2026-05-10",
+          "kind": "declaration",
+          "quote": "aucun centimètre carré du territoire de notre pays, en métropole ou dans les outre mers, ne doit être soustrait à l’autorité de l’Etat."
+        }
+      ]
+    },
+    "question-2027-gouv-07b": {
+      "answerIndex": 1,
+      "note": "Source ancienne (2018, comme Premier ministre, réforme jamais adoptée) mais sans revirement connu depuis ; une baisse de 30 % est la plus proche de la réforme de 2019 : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.info.gouv.fr/upload/media/default/0001/01/2018_04_discours_de_m._edouard_philippe_premier_ministre_-_reforme_des_institutions_-_mercredi_4_avril_2018.pdf",
+          "title": "Discours de M. Edouard Philippe, Premier ministre – Réforme des institutions",
+          "publisher": "Gouvernement (info.gouv.fr)",
+          "date": "2018-04-04",
+          "kind": "declaration",
+          "quote": "une réduction de 30% du nombre de députés et de sénateurs dans des conditions qui garantissent la représentation de tous les départements et territoires"
+        }
+      ]
+    },
+    "question-2027-gouv-09": {
+      "answerIndex": 1,
+      "note": "Seule déclaration trouvée, de 2022, antérieure au projet d'autonomie de 2024 : il admet un régime juridique et des compétences spécifiques mais veut attendre avant d'aller plus loin, ce qui penche vers la réponse 2 ; trop ancienne pour changer la réponse actuelle.",
+      "sources": [
+        {
+          "url": "https://www.corsenetinfos.corsica/Edouard-Philippe-a-Ajaccio-Prendre-en-compte-la-specificite-de-la-Corse-oui-mais-jusqu-ou_a63031.html",
+          "title": "Edouard Philippe à Ajaccio : \"Prendre en compte la spécificité de la Corse, oui, mais jusqu’où ?\"",
+          "publisher": "Corse Net Infos",
+          "date": "2022-02-16",
+          "kind": "interview",
+          "quote": "Je considère que les caractéristiques de la Corse, son côté insulaire et sa géographie montagneuse justifient un régime juridique et une répartition des compétences spécifiques. […] on pourrait se donner le temps de voir comment ça marche avant de se poser la question d’autres évolutions"
+        }
+      ]
+    },
+    "question-2027-ia-04": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 5,
+      "note": "Le programme accompagne le remplacement par l'IA (reconversion, formation, non-remplacement de fonctionnaires grâce à l'IA) sans proposer de le freiner.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/travail",
+          "title": "Travail et salaires — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il propose d’adapter l’enseignement, le recrutement et la formation continue à l’intelligence artificielle, avec notamment un véritable droit à la reconversion pour les salariés dont le métier est menacé."
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+          "title": "Finances publiques — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Dans les fonctions de bureau, un fonctionnaire sur trois partant à la retraite ne sera pas remplacé, grâce aux gains de productivité générés par l’IA."
+        }
+      ]
+    },
+    "question-2027-ia-10": {
+      "answerIndex": 3,
+      "note": "Le plan Horizon 2050 succède à France 2030 en concentrant l'argent public, sans dire s'il augmente : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+          "title": "Intelligence artificielle — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "C’est le plan d’investissement qui succédera à France 2030, avec un principe : un euro public pour un euro privé. Édouard Philippe veut mettre fin au saupoudrage et concentrer l’argent public sur les fonds propres des acteurs technologiques critiques."
+        }
+      ]
+    },
+    "question-2027-ia-11": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+          "title": "Intelligence artificielle — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Faire de la France le leader européen de la puissance de calcul et des data centers, avec des « zones d’accélération de l’IA »."
+        }
+      ]
+    },
+    "question-2027-ia-12": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+          "title": "Intelligence artificielle — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut simplifier le cadre juridique européen applicable à l’IA, pour que nos entreprises puissent innover. […] Il refuse en revanche de renoncer à une régulation éthique et protectrice des enfants."
+        }
+      ]
+    },
+    "question-2027-ia-13": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 4,
+      "note": "Le programme prévoit que l'État entre au capital (fonds propres) des acteurs technologiques critiques, à parité avec le privé : une part minoritaire.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+          "title": "Intelligence artificielle — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "C’est le plan d’investissement qui succédera à France 2030, avec un principe : un euro public pour un euro privé. Édouard Philippe veut mettre fin au saupoudrage et concentrer l’argent public sur les fonds propres des acteurs technologiques critiques."
+        }
+      ]
+    },
+    "question-2027-ia-14": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 4,
+      "note": "Le programme santé dit que l'assistant IA ne remplacera jamais la décision du médecin et reste sous contrôle humain.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "un assistant médical personnel fondé sur l’intelligence artificielle, gratuit, universel, souverain et hébergé en France, qui ne remplacera jamais la décision du médecin. […] Les soignants disposeront d’outils d’intelligence artificielle évalués scientifiquement, toujours sous contrôle humain."
+        }
+      ]
+    },
+    "question-2027-ia-15": {
+      "answerIndex": 2,
+      "note": "Le programme déploie l'IA pour accélérer l'instruction des dossiers, sans lui confier la décision : cohérent avec le juge assisté par l'IA.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/justice",
+          "title": "Justice — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il propose de créer un comité de simplification qui devra refondre le code de procédure pénale en 100 jours, et de déployer massivement l’intelligence artificielle pour accélérer l’instruction des dossiers."
+        }
+      ]
+    },
+    "question-2027-log-02b": {
+      "answerIndex": 2,
+      "note": "Il laisse aux maires le choix d'encadrer ou non les loyers : ni généralisation ni rejet, la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/logement",
+          "title": "Logement — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-20",
+          "kind": "programme",
+          "quote": "Il veut confier aux maires la responsabilité pleine et entière de mettre en place ou non l’encadrement des loyers"
+        }
+      ]
+    },
+    "question-2027-log-05": {
+      "answerIndex": 1,
+      "note": "La rénovation est l'une de ses trois priorités climatiques et les aides seraient distribuées par les maires, mais aucun montant ni niveau d'aide n'est donné : la réponse actuelle est gardée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/energie",
+          "title": "Énergie — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe fait de la rénovation l’une des trois priorités de son action de réduction des émissions de gaz à effet de serre, avec le fret et l’industrie lourde, parce qu’elle réduit vraiment les émissions et crée de l’activité."
+        }
+      ]
+    },
+    "question-2027-log-13": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/logement",
+          "title": "Logement — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-20",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut un moratoire sur les paliers de la RE2020 et un moratoire sur l’interdiction de location des passoires thermiques pendant la durée du quinquennat."
+        }
+      ]
+    },
+    "question-2027-log-09": {
+      "answerIndex": 2,
+      "note": "Production massive par des foncières regroupant les bailleurs, mais aussi vente des HLM à leurs occupants et surloyers : la position reste proche du maintien de la part actuelle.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/logement",
+          "title": "Logement — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-20",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut regrouper les bailleurs sociaux dans des foncières d’intérêt général de 100 000 logements. Elles produiront massivement du logement social, du logement intermédiaire et des logements libres"
+        }
+      ]
+    },
+    "question-2027-log-07": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Il décrit le logement comme « le pire ennemi du pouvoir d’achat » et la première dépense contrainte des familles : plus fort que « commence à devenir un problème ».",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/logement",
+          "title": "Logement — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-20",
+          "kind": "programme",
+          "quote": "Parce que le logement est devenu le pire ennemi du pouvoir d’achat des Français : c’est la première dépense contrainte de millions de familles et une vraie angoisse pour les jeunes."
+        }
+      ]
+    },
+    "question-2027-log-10": {
+      "answerIndex": 0,
+      "note": "Moratoire de cinq ans sur toutes les normes et zones à normes simplifiées ; le programme ne dit rien du ZAN, la réponse actuelle est gardée faute de pouvoir trancher entre les deux premières options.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/logement",
+          "title": "Logement — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-20",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut un moratoire de cinq ans sur l’ensemble des normes relatives à la construction et à l’habitation des logements."
+        }
+      ]
+    },
+    "question-2027-log-12": {
+      "answerIndex": 4,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/logement",
+          "title": "Logement — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-20",
+          "kind": "programme",
+          "quote": "Il propose de supprimer les « frais de notaire » pour le premier achat des moins de 35 ans, de créer un prêt à taux zéro famille après une naissance"
+        }
+      ]
+    },
+    "question-2027-log-14": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Il propose un prélèvement forfaitaire unique sur tous les loyers de location longue durée, neuf comme ancien, avec amortissement accéléré et suppression de l'IFI sur ces logements : une baisse générale de l'impôt sur les loyers.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/logement",
+          "title": "Logement — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-20",
+          "kind": "programme",
+          "quote": "Il propose un prélèvement forfaitaire unique sur les revenus de la location longue durée, dans le neuf comme dans l’ancien, après déduction des charges et d’un amortissement accéléré par rapport au « Jeanbrun »."
+        }
+      ]
+    },
+    "question-2027-num-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+          "title": "Intelligence artificielle — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut simplifier le cadre juridique européen applicable à l’IA, pour que nos entreprises puissent innover. […] Il refuse en revanche de renoncer à une régulation éthique et protectrice des enfants."
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+          "title": "Intelligence artificielle — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut que la France et l’Europe gagnent la course mondiale à l’intelligence artificielle."
+        }
+      ]
+    },
+    "question-2027-num-02": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Il veut faire adopter une loi d’interdiction des réseaux sociaux aux moins de 15 ans, et ne leur ouvrir que des réseaux « sûrs » à partir de 15 ans.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+          "title": "Protection de l’enfance — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il veut aussi réécrire la loi d’interdiction des réseaux sociaux aux moins de 15 ans, en confiant ce travail à un groupe transpartisan de parlementaires et de juristes, pour faire adopter la loi"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "un téléphone connecté sans réseaux sociaux à partir de treize ans et un accès à des réseaux sociaux sûrs à partir de quinze ans"
+        }
+      ]
+    },
+    "question-2027-num-03": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/securite",
+          "title": "Sécurité — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui, de façon ciblée. Édouard Philippe l’envisage dans le cadre de l’état d’urgence contre le narcotrafic et en cas d’émeutes, donc seulement dans les zones les plus touchées et pour une durée limitée."
+        }
+      ]
+    },
+    "question-2027-num-04": {
+      "answerIndex": 2,
+      "note": "Une « priorité européenne » dans l’achat technologique se situe entre les réponses 2 et 3 ; il ne parle ni de réserver les marchés ni de localiser les données, donc réponse actuelle gardée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+          "title": "Intelligence artificielle — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il propose un « Buy European Tech Act » et des achats technologiques groupés entre États membres, pour faire grandir nos propres entreprises."
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+          "title": "Intelligence artificielle — Le programme",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Un pacte européen de puissance numérique, avec une priorité européenne dans l’achat technologique."
+        }
+      ]
+    },
+    "question-2027-pol-01": {
+      "answerIndex": 2,
+      "note": "Déclaration de 2020 (Premier ministre) qui penche vers « dérapages rares, déjà bien sanctionnés » ; trop ancienne pour changer la réponse, rien de plus récent trouvé.",
+      "sources": [
+        {
+          "url": "https://www.senat.fr/questions/base/2020/qSEQ20061339G.html",
+          "title": "Réponses structurelles à apporter aux pratiques racistes et violentes au sein de la police",
+          "publisher": "Sénat",
+          "date": "2020-06-10",
+          "kind": "declaration",
+          "quote": "La police et la gendarmerie ne sont, je le répète, ni violentes ni racistes. Il s'agit d'institutions qui, à la différence de beaucoup d'autres, sont extrêmement contrôlées […] d'organismes internes d'inspection et de contrôle."
+        }
+      ]
+    },
+    "question-2027-pol-02": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/securite",
+          "title": "Sécurité — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut que l’État soit plus sévère avec les auteurs des incivilités et plus fort contre les trafiquants, les proxénètes et les criminels."
+        }
+      ]
+    },
+    "question-2027-pol-03": {
+      "answerIndex": 0,
+      "note": "Le programme veut une justice « plus ferme » (peines planchers, peines courtes dès la première infraction), même s'il insiste sur la lenteur de la sanction.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/justice",
+          "title": "Justice — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe constate surtout que la sanction arrive trop tard. Plutôt que d’attendre la récidive pour enfermer longtemps, il veut sanctionner dès la première infraction par une peine courte et dissuasive, comme les pays du Nord."
+        }
+      ]
+    },
+    "question-2027-pol-04": {
+      "answerIndex": 0,
+      "note": "Peines planchers et 30 000 places de prison : la ligne la plus répressive, même si le programme privilégie des peines courtes plutôt que longues.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/justice",
+          "title": "Justice — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Le rétablissement des peines planchers. […] Construire 30 000 places de prison pour les peines courtes, avec une loi d’accélération des prisons."
+        }
+      ]
+    },
+    "question-2027-pol-05": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Le programme veut éradiquer les Frères musulmans et les organisations affiliées et expulser immédiatement tout étranger délinquant, ce qui correspond à la fermeté maximale.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/securite",
+          "title": "Sécurité — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut combattre l’islamisme et éradiquer les Frères musulmans et les organisations qui y sont affiliées […] un étranger qui commet un délit doit être expulsé immédiatement, sans discussion aucune."
+        }
+      ]
+    },
+    "question-2027-pol-07": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "Non, ni dépénalisation ni légalisation. Édouard Philippe propose une politique de prévention inspirée du modèle islandais. Il sera très ferme avec les consommateurs, parce que chaque achat finance le narcotrafic : il propose une amende proportionnelle à leurs revenus."
+        }
+      ]
+    },
+    "question-2027-pol-17": {
+      "answerIndex": 3,
+      "note": "Le programme propose une amende pour les parents (réponse 2), mais dans le cadre scolaire et sans parler des aides liées aux enfants : réponse actuelle gardée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/ecole",
+          "title": "École — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut créer une « amende de responsabilisation scolaire », inspirée du modèle britannique, pour les parents d’enfants harceleurs, perturbateurs ou absentéistes, et pour les parents violents."
+        }
+      ]
+    },
+    "question-2027-pol-12": {
+      "answerIndex": 3,
+      "note": "Le manifeste de Horizons (2022) range la violence et l'émeute parmi ce que le parti combat ; aucune déclaration plus récente trouvée.",
+      "sources": [
+        {
+          "url": "https://horizonsleparti.fr/le-manifeste/",
+          "title": "Le Manifeste",
+          "publisher": "Horizons",
+          "date": "2022-12-19",
+          "kind": "programme",
+          "quote": "La tentation antidémocratique qui préfère la voie de la violence et de l’émeute à l’accomplissement des devoirs élémentaires du citoyen."
+        }
+      ]
+    },
+    "question-2027-pol-13": {
+      "answerIndex": 2,
+      "note": "Le programme durcit la réponse aux casseurs surtout par des mesures préventives calquées sur l'antiterrorisme, sans détailler les peines : réponse actuelle gardée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/securite",
+          "title": "Sécurité — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut utiliser contre les casseurs les mêmes mesures de prévention que contre le terrorisme : un fichier dédié sur le modèle du FSPRT, les visites domiciliaires, les mesures individuelles de contrôle administratif et l’assignation à résidence lors des manifestations à risque."
+        }
+      ]
+    },
+    "question-2027-fisc-01": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Il demande aux plus aisés de contribuer au redressement sans créer de nouvel impôt : ni baisse ni hausse, d'où le niveau actuel.",
+      "sources": [
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/",
+          "title": "Discours d'Édouard Philippe lors de son grand meeting à l'Adidas Arena (5 juillet 2026)",
+          "publisher": "Horizons",
+          "date": "2026-07-05",
+          "kind": "declaration",
+          "quote": "Aux catégories les plus aisées, qu’on n’a pas besoin de réinventer des impôts idiots pour leur demander, à elles aussi, de contribuer au redressement national."
+        }
+      ]
+    },
+    "question-2027-fisc-02": {
+      "answerIndex": 1,
+      "note": "Aucun nouvel impôt, et une baisse ciblée de l'impôt sur le revenu pour les jeunes parents des classes moyennes.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite",
+          "title": "Trois principales annonces d'Édouard Philippe à l’Heure de vérité",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-10-08",
+          "kind": "interview",
+          "quote": "les jeunes parents des classes moyennes ne paieront plus d’impôt sur le revenu pendant les trois premières années de leur enfant"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+          "title": "Finances publiques — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Non. Édouard Philippe s’engage à ne créer aucun nouvel impôt pendant tout le quinquennat, et aucune nouvelle norme."
+        }
+      ]
+    },
+    "question-2027-fisc-03": {
+      "answerIndex": 2,
+      "note": "Il refuse l'impôt symbolique pour tous (2019) et veut préserver les salariés modestes (2026).",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/isf-tva-impot-sur-le-revenu-philippe-exprime-des-reserves-sur-des-idees-fiscales",
+          "title": "ISF, TVA, impôt sur le revenu: Philippe exprime des réserves sur des idées fiscales du grand débat",
+          "publisher": "Public Sénat",
+          "date": "2019-03-15",
+          "kind": "interview",
+          "quote": "Quant à l'hypothèse suggérée d'un impôt \"symbolique\" de quelques euros, \"il y a plein de gens pour qui 10 euros ce n'est pas du tout symbolique\", a souligné Edouard Philippe."
+        },
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/",
+          "title": "Discours d'Édouard Philippe lors de son grand meeting à l'Adidas Arena (5 juillet 2026)",
+          "publisher": "Horizons",
+          "date": "2026-07-05",
+          "kind": "declaration",
+          "quote": "Je veux préserver les ouvriers, les salariés modestes, les indépendants."
+        }
+      ]
+    },
+    "question-2027-fisc-05": {
+      "answerIndex": 3,
+      "note": "Il défend la transformation de l'ISF en IFI (proche de la réponse 2) en reprochant à l'ISF d'avoir fait partir les contribuables (réponse 3) : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/isf-tva-impot-sur-le-revenu-philippe-exprime-des-reserves-sur-des-idees-fiscales",
+          "title": "ISF, TVA, impôt sur le revenu: Philippe exprime des réserves sur des idées fiscales du grand débat",
+          "publisher": "Public Sénat",
+          "date": "2019-03-15",
+          "kind": "interview",
+          "quote": "\"l'ISF telle qu'il existait présentait plus d'inconvénients que d'avantages\". La transformation de l'ISF en impôt sur la fortune immobilière (IFI), \"je pense que nous avons bien fait de le faire. Si on veut faire payer les riches, la bonne solution ce n'est pas de les faire partir."
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/isf-philippe-ouvert-a-des-hausses-de-taxes-sur-des-biens-de-luxe-78181",
+          "title": "ISF: Philippe « ouvert » à des hausses de taxes sur des biens de luxe",
+          "publisher": "Public Sénat",
+          "date": "2017-10-03",
+          "kind": "interview",
+          "quote": "\"On supprime l’ISF parce que ça ne marche pas. Parce qu’on a fait fuir le capital\", défend Edouard Philippe dans Libération."
+        }
+      ]
+    },
+    "question-2027-fisc-10": {
+      "answerIndex": 2,
+      "note": "Pas d'écologie punitive et aucun nouvel impôt : il ne propose ni hausse ni baisse des taxes sur la pollution.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/energie",
+          "title": "Énergie — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Non. Édouard Philippe veut une écologie qui réduit vraiment les émissions et crée de la croissance. Il préfère investir dans le nucléaire, l’électrification, la rénovation et le fret plutôt que multiplier les contraintes."
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+          "title": "Finances publiques — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Ne créer aucun nouvel impôt pendant cinq ans."
+        }
+      ]
+    },
+    "question-2027-fisc-12": {
+      "answerIndex": 0,
+      "note": "En 2017 il se disait ouvert à relever les taxes sur les yachts et grosses cylindrées (réponse 1), mais c'est ancien et il exclut tout nouvel impôt en 2026 : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/isf-philippe-ouvert-a-des-hausses-de-taxes-sur-des-biens-de-luxe-78181",
+          "title": "ISF: Philippe « ouvert » à des hausses de taxes sur des biens de luxe",
+          "publisher": "Public Sénat",
+          "date": "2017-10-03",
+          "kind": "interview",
+          "quote": "\"il existe des taxes spécifiques sur ces biens mobiliers, par exemple sur les grosses cylindrées polluantes ou les yachts. On peut parfaitement les augmenter. On est ouvert à la discussion au Parlement\""
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+          "title": "Finances publiques — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Ne créer aucun nouvel impôt pendant cinq ans."
+        }
+      ]
+    },
+    "question-2027-fisc-08": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/entreprises",
+          "title": "Entreprises et industrie — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui. Édouard Philippe propose de baisser de 50 milliards d’euros les impôts de production, en supprimant autant d’aides publiques improductives. Ce serait le plus grand choc de compétitivité jamais réalisé en France, sans creuser le déficit."
+        },
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/",
+          "title": "Discours d'Édouard Philippe lors de son grand meeting à l'Adidas Arena (5 juillet 2026)",
+          "publisher": "Horizons",
+          "date": "2026-07-05",
+          "kind": "declaration",
+          "quote": "Je ne taxerai pas davantage les entreprises qui payent déjà trop d’impôts."
+        }
+      ]
+    },
+    "question-2027-pa-05": {
+      "answerIndex": 0,
+      "note": "Son levier : augmenter le net en baissant cotisations et impôts sur le travail, pas des chèques.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/travail",
+          "title": "Travail et salaires — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui. Édouard Philippe veut réduire l’écart entre le salaire brut et le salaire net pour que les Français aient plus de pouvoir d’achat."
+        },
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/",
+          "title": "Discours d'Édouard Philippe lors du Conseil national à Reims (10 mai 2026)",
+          "publisher": "Horizons",
+          "date": "2026-05-10",
+          "kind": "declaration",
+          "quote": "Pour redonner du pouvoir d’achat aux Français, pas en multipliant les chèques en bois – de toute façon, on l’a vu avec la crise des carburants, on n’en a plus les moyens – mais en encourageant à travailler."
+        }
+      ]
+    },
+    "question-2027-pa-06": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 3,
+      "note": "Face à la hausse des carburants, il défend un doublement des aides ciblées sur les ménages les plus exposés, financé par des économies, pas une baisse des taxes.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/sur-rtl-edouard-philippe-defend-une-aide-aux-carburants-financee-par-des",
+          "title": "RTL – Édouard Philippe défend une aide aux carburants financée par des économies",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-09-24",
+          "kind": "interview",
+          "quote": "Il se dit favorable à un doublement des aides destinées aux personnes les plus exposées, dont il évalue le coût supplémentaire à environ 450 millions d’euros. Il défend ainsi une aide ciblée sur les ménages les plus exposés à la hausse des carburants."
+        }
+      ]
+    },
+    "question-2027-edu-01b": {
+      "answerIndex": 1,
+      "note": "Hausse de 20 % du salaire des enseignants et classes plus petites : plus de moyens, dans un programme d'économies.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/ecole",
+          "title": "École — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Augmenter de 20 % en moyenne le salaire des enseignants pendant le quinquennat."
+        },
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/",
+          "title": "Discours d'Édouard Philippe lors du Conseil national à Reims (10 mai 2026)",
+          "publisher": "Horizons",
+          "date": "2026-05-10",
+          "kind": "declaration",
+          "quote": "Notre programme, il sera massif dans son investissement en faveur de l’école."
+        }
+      ]
+    },
+    "question-2027-edu-02": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Il dit que l'école française est celle de l'OCDE qui reproduit le plus les inégalités, tout en voulant réhabiliter le mérite : entre les réponses 0 et 1, la moins tranchée est retenue.",
+      "sources": [
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/",
+          "title": "Discours d'Édouard Philippe lors du Conseil national à Reims (10 mai 2026)",
+          "publisher": "Horizons",
+          "date": "2026-05-10",
+          "kind": "declaration",
+          "quote": "Nous nous mentons quand nous nous gargarisons de l’école de la République, alors que de tous les pays de l’OCDE, elle est celle qui reproduit le plus les inégalités sociales, et dont le niveau baisse le plus vite."
+        },
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/",
+          "title": "Discours d'Édouard Philippe lors du Conseil national à Reims (10 mai 2026)",
+          "publisher": "Horizons",
+          "date": "2026-05-10",
+          "kind": "declaration",
+          "quote": "c’est parce que j’aime l’école que je veux qu’elle redevienne celle de la réussite et du mérite."
+        }
+      ]
+    },
+    "question-2027-edu-03": {
+      "answerIndex": 2,
+      "note": "Zéro IA avant le collège puis une introduction progressive, IA encouragée pour les professeurs, portable interdit : usage modéré.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/ecole",
+          "title": "École — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "zéro IA avant le collège pour bien former les élèves, une sensibilisation à l’usage responsable de l’IA au collège et son inscription progressive dans la pédagogie au lycée, notamment à l’appui du soutien scolaire. En revanche, pour les professeurs, l’IA sera encouragée"
+        }
+      ]
+    },
+    "question-2027-edu-05": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/ecole",
+          "title": "École — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il assume la sélection à l’université : chaque université décidera de son mode de sélection, les formations aux faibles taux de diplomation et d’insertion seront fermées et les filières scientifiques revalorisées."
+        }
+      ]
+    },
+    "question-2027-edu-06": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.lagazettefrance.fr/article/abaya-a-l-ecole-lfi-accusee-de-trahir-la-laicite-en-voulant-revenir-sur-l-interdiction",
+          "title": "Abaya à l'école : LFI accusée de \"trahir\" la laïcité en voulant revenir sur l'interdiction",
+          "publisher": "La Gazette France (AFP)",
+          "date": "2026-09-07",
+          "kind": "declaration",
+          "quote": "\"La loi qui interdit le port des insignes religieux à l'école (...) est une bonne loi, elle est bien appliquée."
+        }
+      ]
+    },
+    "question-2027-edu-08": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/ecole",
+          "title": "École — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut laisser ce choix à chaque établissement. Les chefs d’établissement auront la liberté d’imposer l’uniforme"
+        }
+      ]
+    },
+    "question-2027-edu-07": {
+      "answerIndex": 2,
+      "note": "Pas de position sur les groupes de niveau ; il veut laisser chaque établissement volontaire organiser ses classes.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/ecole",
+          "title": "École — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Créer un nouveau statut d’école publique autonome : chaque établissement volontaire sera libre d’adapter ses méthodes, ses horaires, l’organisation de ses classes"
+        }
+      ]
+    },
+    "question-2027-san-01": {
+      "answerIndex": 2,
+      "note": "Il veut « investir plus » mais faire progresser les dépenses de l’Assurance maladie au rythme de la richesse nationale : une hausse mesurée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "Investir plus pour la santé, remettre à l’équilibre l’Assurance maladie sans nouvel impôt. […] Ensuite, ses recettes et ses dépenses progresseront au même rythme que la richesse nationale. L’objectif n’est pas de dépenser moins, mais de dépenser mieux"
+        }
+      ]
+    },
+    "question-2027-san-03b": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 1,
+      "note": "Son programme prévoit, faute d’accord avec les médecins sous un an, de conditionner toute installation en zone bien dotée au départ d’un confrère, plus une semaine de solidarité obligatoire par an.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "En cas d’échec, toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ d’un confrère, comme dans d’autres professions de santé."
+        }
+      ]
+    },
+    "question-2027-san-04": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut rendre obligatoire la vaccination contre la grippe pour les soignants et les résidents d’Ehpad, et la vaccination contre les papillomavirus pour les filles comme pour les garçons"
+        }
+      ]
+    },
+    "question-2027-san-05": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "Non. Édouard Philippe ne propose ni déremboursement général, ni hausse du reste à charge."
+        }
+      ]
+    },
+    "question-2027-san-06": {
+      "answerIndex": 1,
+      "note": "Il en fait « le premier combat pour nos enfants » avec des mesures précises ; la formule vise les enfants, pas les priorités du pays, d’où la réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "Édouard Philippe en fait le premier combat pour nos enfants. Chaque enfant aura un bilan de santé mentale à l’école, à six et à douze ans."
+        }
+      ]
+    },
+    "question-2027-san-07b": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Au-delà des vaccinations et dépistages, il veut faire de l’école le premier centre de prévention, rendre le Nutri-Score obligatoire et favoriser le sport à tous les âges ; rien sur la pollution ou les produits toxiques.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut lutter contre le surpoids et l’obésité sans culpabiliser ni faire la morale : repérer le plus tôt possible les situations à risque, rendre obligatoire le Nutri-Score et favoriser le sport dès l’école, puis tout au long de la vie."
+        }
+      ]
+    },
+    "question-2027-san-08": {
+      "answerIndex": 1,
+      "note": "Il veut réduire les « prescriptions inadaptées », sans désigner l’industrie ni proposer de modèle étranger : la source ne tranche pas entre 1 et 2, réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "L’objectif n’est pas de dépenser moins, mais de dépenser mieux : moins d’examens inutiles, de prescriptions inadaptées et d’hospitalisations évitables."
+        }
+      ]
+    },
+    "question-2027-soc-03": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/",
+          "title": "Discours d’Édouard Philippe lors du Conseil national à Reims - 10 mai 2026",
+          "publisher": "Horizons",
+          "date": "2026-05-10",
+          "kind": "declaration",
+          "quote": "Choix d’assurer un strict respect de la laïcité républicaine, pour garantir le libre exercice des cultes, sans prosélytisme, obscurantisme religieux, ni religion d’État."
+        }
+      ]
+    },
+    "question-2027-soc-08": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/handicap",
+          "title": "Handicap — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-20",
+          "kind": "programme",
+          "quote": "Il propose une solution d’accompagnement pour chaque enfant et chaque adulte, une garantie nationale de 15 jours de répit par an pour les aidants, le cumul intégral de l’AAH et des revenus du travail pendant un an après la reprise d’un emploi"
+        }
+      ]
+    },
+    "question-2027-soc-09": {
+      "answerIndex": 2,
+      "note": "Le programme vise le maintien à domicile et le répit des aidants, sans annoncer de grande loi Grand âge.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "title": "Santé — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-26",
+          "kind": "programme",
+          "quote": "Édouard Philippe veut garantir à chaque personne âgée ou en situation de handicap une équipe de soins traitante, coordonnée par son médecin traitant, avec son infirmière et son pharmacien référent."
+        }
+      ]
+    },
+    "question-2027-trav-01": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/retraites",
+          "title": "Retraites — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui, progressivement. Édouard Philippe propose de porter l’âge de départ à 65 ans en moins de dix ans."
+        }
+      ]
+    },
+    "question-2027-trav-15": {
+      "answerIndex": 1,
+      "note": "Il maintient les départs anticipés existants (carrières longues, santé) et renvoie la pénibilité à une négociation des partenaires sociaux, sans promettre de l’élargir.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/retraites",
+          "title": "Retraites — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui. Édouard Philippe maintient les départs anticipés pour carrières longues. […] Édouard Philippe veut que la définition des critères de pénibilité soit négociée avec les partenaires sociaux, qui connaissent le mieux la réalité des métiers."
+        }
+      ]
+    },
+    "question-2027-trav-16": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Son programme garde un âge légal (porté à 65 ans) assorti de retraite progressive et de cumul emploi-retraite, sans système à points.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/retraites",
+          "title": "Retraites — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Édouard Philippe propose de porter l’âge de départ à 65 ans en moins de dix ans. […] Il veut aussi développer la retraite progressive et le cumul emploi-retraite, pour que chacun puisse organiser sa fin de carrière à son rythme."
+        }
+      ]
+    },
+    "question-2027-trav-12": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/retraites",
+          "title": "Retraites — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Non. La capitalisation proposée par Édouard Philippe s’ajoute à la retraite par répartition, qu’il veut sauver."
+        }
+      ]
+    },
+    "question-2027-trav-02": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/travail",
+          "title": "Travail et salaires — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui, il veut qu’elles ne soient plus obligatoires. Édouard Philippe veut permettre aux entreprises de fixer librement leur temps de travail, par accord d’entreprise, de la manière la plus adaptée à leur activité, pour sortir des 35 heures."
+        }
+      ]
+    },
+    "question-2027-trav-09": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/travail",
+          "title": "Travail et salaires — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui, pour les moins de 50 ans. Édouard Philippe propose de limiter l’indemnisation chômage à 12 mois au maximum, contre 18 mois aujourd’hui, comme en Allemagne."
+        }
+      ]
+    },
+    "question-2027-trav-11": {
+      "answerIndex": 3,
+      "note": "Il veut baisser le coût du travail (plus de cotisation patronale au-delà de la 37e heure), sans distinguer la taille des entreprises ni annoncer de baisse massive.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/travail",
+          "title": "Travail et salaires — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui. Édouard Philippe veut alléger le poids des cotisations sur le travail. […] les entreprises ne paieront plus de cotisation patronale au-delà de la 37e heure."
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/entreprises",
+          "title": "Entreprises et industrie — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il va également baisser le coût du travail"
+        }
+      ]
+    },
+    "question-2027-trav-13": {
+      "answerIndex": 3,
+      "note": "Il veut baisser le coût du travail (plus de cotisation patronale au-delà de la 37e heure), sans distinguer la taille des entreprises ni annoncer de baisse massive.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/travail",
+          "title": "Travail et salaires — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Oui. Édouard Philippe veut alléger le poids des cotisations sur le travail. […] les entreprises ne paieront plus de cotisation patronale au-delà de la 37e heure."
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/programme/entreprises",
+          "title": "Entreprises et industrie — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il va également baisser le coût du travail"
+        }
+      ]
+    },
+    "question-2027-trav-08b": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/travail",
+          "title": "Travail et salaires — Le programme — Avec Édouard 2027",
+          "publisher": "Avec Édouard 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Trois. Édouard Philippe veut instaurer trois jours de carence pour tout le monde, dans le privé comme dans le public"
+        }
+      ]
+    },
+    "question-2027-ue-01": {
+      "answerIndex": 2,
+      "note": "Il veut une France « au cœur de l'Europe » et une Europe approfondie, sans réclamer de réforme profonde ni d'État fédéral : la source se situe entre « améliorer » et « plus d'intégration », réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/",
+          "title": "Discours d’Édouard Philippe lors du Conseil national à Reims - 10 mai 2026",
+          "publisher": "Horizons",
+          "date": "2026-05-10",
+          "kind": "declaration",
+          "quote": "Des femmes et des hommes qui veulent une France libre dans une Europe forte. Une France au cœur de l’Europe. Pas à côté. Pas loin. Au cœur."
+        },
+        {
+          "url": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
+          "title": "Le moment gaullien de l’Europe",
+          "publisher": "Le Grand Continent",
+          "date": "2026-06-18",
+          "kind": "tribune",
+          "quote": "L’Union européenne demeure notre principal multiplicateur de puissance. Elle est le cadre privilégié de notre action diplomatique, économique et stratégique."
+        }
+      ]
+    },
+    "question-2027-ue-06": {
+      "answerIndex": 2,
+      "note": "Il s'appuie sur le cadre européen (centres de retour du nouveau règlement, verrou Schengen) plutôt que sur un retour au contrôle national exclusif.",
+      "sources": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/immigration",
+          "title": "Immigration — Le programme — Avec Édouard 2027",
+          "publisher": "Édouard Philippe 2027 (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Il propose d’utiliser les centres de retour prévus par le nouveau règlement européen pour que les décisions d’éloignement soient enfin exécutées. Il veut aussi qu’aucun pays européen ne puisse procéder seul à des régularisations massives de sans-papiers"
+        }
+      ]
+    }
+  },
+  "unsourced": [
+    "question-2027-ae-03",
+    "question-2027-ae-07",
+    "question-2027-ae-08",
+    "question-2027-ae-09",
+    "question-2027-ae-10b",
+    "question-2027-ae-11",
+    "question-2027-ae-13",
+    "question-2027-ae-14",
+    "question-2027-ae-15",
+    "question-2027-agri-01",
+    "question-2027-agri-03",
+    "question-2027-climat-04",
+    "question-2027-climat-05",
+    "question-2027-climat-08",
+    "question-2027-corr-01",
+    "question-2027-corr-02",
+    "question-2027-corr-03",
+    "question-2027-corr-04",
+    "question-2027-corr-05",
+    "question-2027-corr-06",
+    "question-2027-cult-01",
+    "question-2027-cult-02",
+    "question-2027-cult-03",
+    "question-2027-cult-04",
+    "question-2027-cult-05",
+    "question-2027-cult-06",
+    "question-2027-immi-03b",
+    "question-2027-immi-04",
+    "question-2027-dep-02",
+    "question-2027-eco-03b",
+    "question-2027-eco-05",
+    "question-2027-fin-01",
+    "question-2027-fin-02",
+    "question-2027-fin-04",
+    "question-2027-gouv-08",
+    "question-2027-ia-03",
+    "question-2027-ia-01",
+    "question-2027-ia-02",
+    "question-2027-ia-05",
+    "question-2027-ia-06",
+    "question-2027-ia-07",
+    "question-2027-ia-08",
+    "question-2027-ia-09b",
+    "question-2027-ia-16",
+    "question-2027-ia-17",
+    "question-2027-ia-18",
+    "question-2027-ia-19",
+    "question-2027-log-03",
+    "question-2027-log-04",
+    "question-2027-log-08",
+    "question-2027-log-11",
+    "question-2027-num-05",
+    "question-2027-pol-06",
+    "question-2027-pol-09",
+    "question-2027-pol-10",
+    "question-2027-pol-11",
+    "question-2027-pol-14",
+    "question-2027-pol-19",
+    "question-2027-pol-18",
+    "question-2027-pol-15",
+    "question-2027-pol-16",
+    "question-2027-fisc-04",
+    "question-2027-fisc-06",
+    "question-2027-fisc-11",
+    "question-2027-fisc-09",
+    "question-2027-pa-01",
+    "question-2027-pa-02b",
+    "question-2027-pa-03",
+    "question-2027-pa-04",
+    "question-2027-edu-04",
+    "question-2027-san-02",
+    "question-2027-san-09",
+    "question-2027-soc-01",
+    "question-2027-soc-02",
+    "question-2027-soc-04",
+    "question-2027-soc-05b",
+    "question-2027-soc-06",
+    "question-2027-soc-07",
+    "question-2027-soc-10c",
+    "question-2027-soc-10b",
+    "question-2027-trav-17",
+    "question-2027-trav-10",
+    "question-2027-trav-04",
+    "question-2027-trav-05",
+    "question-2027-trav-06b",
+    "question-2027-trav-07",
+    "question-2027-trav-14",
+    "question-2027-ue-02",
+    "question-2027-ue-04",
+    "question-2027-ue-05"
+  ]
+}
