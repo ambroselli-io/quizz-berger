@@ -272,7 +272,14 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
           </div>
         </>
       )}
-      <Dialog open={askEmail} onOpenChange={setAskEmail}>
+      <Dialog
+        open={askEmail}
+        onOpenChange={(open) => {
+          setAskEmail(open);
+          // Closed without an email: the comment already reached us, thank them anyway.
+          if (!open) markSent();
+        }}
+      >
         <DialogContent className="max-w-[440px] bg-white max-lg:w-[calc(100%-32px)] max-lg:rounded-lg">
           <DialogHeader>
             <DialogTitle className="sr-only">Votre email</DialogTitle>
