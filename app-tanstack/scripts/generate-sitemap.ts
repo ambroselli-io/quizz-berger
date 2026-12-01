@@ -132,10 +132,17 @@ function generateLlmsTxt(): string {
   const link = (path: string, label: string, note: string) =>
     `- [${label}](${BASE_URL}${path}): ${note}`;
 
+  const builtOn = new Date()
+    .toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Paris' })
+    .replace(/^1 /, '1er ');
+
   const sections = [
     `# Le Quizz du Berger`,
     '',
-    `> Test politique gratuit pour l'élection présidentielle française de 2027. Le visiteur répond aux questions qu'il veut parmi ${quizzQuestionsCount} questions réparties sur ${quizzThemesCount} thèmes ; un algorithme compare ses réponses à celles de ${candidatesCount} candidats et les classe du plus proche au plus éloigné de ses idées.`,
+    `> Comparateur politique gratuit pour l'élection présidentielle française de 2027. Il ne donne pas d'étiquette gauche, droite ou centre : le visiteur répond aux questions qu'il veut parmi ${quizzQuestionsCount} questions sur ${quizzThemesCount} thèmes, et un algorithme compare ses réponses aux positions publiques et sourcées de ${candidatesCount} candidats, classés du plus proche au plus éloigné.`,
+    '',
+    // Undated counts read as permanent facts: crawlers index each page on a different day and then report the gap as an inconsistency.
+    `Chiffres au ${builtOn} : ${quizzQuestionsCount} questions, ${quizzThemesCount} thèmes, ${candidatesCount} candidats. Ils changent pendant la campagne : une question s'ajoute quand un sujet arrive dans l'actualité, un candidat entre ou se retire. Un chiffre différent lu ailleurs vient d'une version plus ancienne de la page.`,
     '',
     `Gratuit, sans inscription obligatoire, code open-source. Chaque question propose 3 à 6 réponses concrètes plutôt qu'un simple pour/contre : une réponse identique vaut 5 points, une réponse proche 2 à 4 points, une réponse opposée 0. Le résultat est donné globalement et thème par thème.`,
     '',
