@@ -237,7 +237,7 @@ export const candidacies: Candidacy[] = [
     status: 'declared',
     movement: 'Les Écologistes',
     summary:
-      "Marine Tondelier s'est déclarée le 22 octobre 2025. Après l'abandon de la primaire, les adhérents des Écologistes ont validé à 65 % une candidature autonome, qu'elle porte. Le conseil fédéral du parti a cependant reporté le choix final au 13 décembre 2026 : un vote des adhérents tranchera alors entre sa candidature autonome et un soutien à un candidat extérieur au parti. Elle a critiqué la victoire de Raphaël Glucksmann à la primaire socialiste et démocratique le 11 octobre 2026, lui reprochant d'avoir refusé toute primaire élargie à l'ensemble de la gauche et des écologistes. Le 26 octobre 2026, elle a néanmoins ouvert la porte à un retrait en sa faveur « s'il y a un chemin de victoire » à gauche, à quatre conditions. Le 18 novembre 2026, sur France 2, elle s'est dite « prête » à travailler à une « coalition » autour de la candidature de Jean-Luc Mélenchon, après une semaine de négociations avec La France insoumise ; les adhérents des Écologistes trancheront du 10 au 13 décembre.",
+      "Marine Tondelier s'est déclarée le 22 octobre 2025. Après l'abandon de la primaire, les adhérents des Écologistes ont validé à 65 % une candidature autonome, qu'elle porte. Le conseil fédéral du parti a cependant reporté le choix final au 13 décembre 2026 : un vote des adhérents tranchera alors entre sa candidature autonome et un soutien à un candidat extérieur au parti. Elle a critiqué la victoire de Raphaël Glucksmann à la primaire socialiste et démocratique le 11 octobre 2026, lui reprochant d'avoir refusé toute primaire élargie à l'ensemble de la gauche et des écologistes. Le 26 octobre 2026, elle a néanmoins ouvert la porte à un retrait en sa faveur « s'il y a un chemin de victoire » à gauche, à quatre conditions. Le 18 novembre 2026, sur France 2, elle s'est dite « prête » à travailler à une « coalition » autour de la candidature de Jean-Luc Mélenchon, après une semaine de négociations avec La France insoumise ; le 30 novembre, au journal de 20 heures de France 2, elle a annoncé un accord de « coalition gouvernementale, programmatique et législative » avec La France insoumise et appelé à faire campagne pour Jean-Luc Mélenchon. Selon l'AFP, l'accord prévoit 95 circonscriptions pour Les Écologistes aux prochaines législatives. Les adhérents doivent le valider du 10 au 13 décembre ; s'ils le font, elle ne sera plus candidate.",
     events: [
       {
         date: '2025-10-22',
@@ -316,6 +316,24 @@ export const candidacies: Candidacy[] = [
             label: 'LCP',
             url: 'https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-prete-a-une-coalition-autour-de-jean-luc-melenchon',
             date: '2026-11-18',
+          },
+        ],
+      },
+      {
+        date: '2026-11-30',
+        type: 'step',
+        label:
+          "Au journal de 20 heures de France 2, elle annonce un accord de coalition avec La France insoumise et appelle à faire campagne pour Jean-Luc Mélenchon. L'accord, qui prévoit 95 circonscriptions pour Les Écologistes aux législatives selon l'AFP, doit être validé par les adhérents du 10 au 13 décembre ; s'ils le valident, elle ne sera plus candidate.",
+        sources: [
+          {
+            label: 'Ouest-France',
+            url: 'https://www.ouest-france.fr/politique/marine-tondelier/presidentielle-2027-lecologiste-marine-tondelier-annonce-un-accord-de-coalition-avec-jean-luc-melenchon-c80c6f9e-ece2-11f1-bb2d-c71dc7920c2a',
+            date: '2026-11-30',
+          },
+          {
+            label: 'Le Temps (AFP)',
+            url: 'https://www.letemps.ch/monde/france/en-france-la-cheffe-des-ecologistes-marine-tondelier-annonce-un-accord-avec-jean-luc-melenchon',
+            date: '2026-12-01',
           },
         ],
       },
@@ -687,7 +705,7 @@ export const candidacies: Candidacy[] = [
     status: 'declared',
     movement: 'La France insoumise',
     summary:
-      "Jean-Luc Mélenchon a annoncé sa candidature le 3 mai 2026 au journal de 20 heures de TF1. C'est sa quatrième campagne présidentielle. Le NPA-Anticapitaliste a renoncé à présenter un candidat pour le soutenir, et Génération.s a rejoint sa campagne le 23 novembre 2026. Le 7 novembre 2026, il a tenu au Bourget une convention revendiquant 20 000 participants pour présenter la nouvelle édition de son programme, « L'Avenir en commun ».",
+      "Jean-Luc Mélenchon a annoncé sa candidature le 3 mai 2026 au journal de 20 heures de TF1. C'est sa quatrième campagne présidentielle. Le NPA-Anticapitaliste a renoncé à présenter un candidat pour le soutenir, Génération.s a rejoint sa campagne le 23 novembre 2026, et Marine Tondelier a annoncé le 30 novembre un accord de coalition entre Les Écologistes et La France insoumise pour le soutenir, soumis au vote des adhérents écologistes du 10 au 13 décembre. Le 7 novembre 2026, il a tenu au Bourget une convention revendiquant 20 000 participants pour présenter la nouvelle édition de son programme, « L'Avenir en commun ».",
     events: [
       {
         date: '2026-05-03',
@@ -742,6 +760,24 @@ export const candidacies: Candidacy[] = [
             label: 'Le Monde',
             url: 'https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/23/presidentielle-2027-le-mouvement-generation-s-s-engage-dans-la-campagne-de-jean-luc-melenchon_6814385_6205049.html',
             date: '2026-11-23',
+          },
+        ],
+      },
+      {
+        date: '2026-11-30',
+        type: 'step',
+        label:
+          "Marine Tondelier annonce un accord de « coalition gouvernementale, programmatique et législative » entre Les Écologistes et La France insoumise pour soutenir sa candidature, qui doit encore être validé par les adhérents écologistes du 10 au 13 décembre.",
+        sources: [
+          {
+            label: 'Ouest-France',
+            url: 'https://www.ouest-france.fr/politique/marine-tondelier/presidentielle-2027-lecologiste-marine-tondelier-annonce-un-accord-de-coalition-avec-jean-luc-melenchon-c80c6f9e-ece2-11f1-bb2d-c71dc7920c2a',
+            date: '2026-11-30',
+          },
+          {
+            label: 'Le Temps (AFP)',
+            url: 'https://www.letemps.ch/monde/france/en-france-la-cheffe-des-ecologistes-marine-tondelier-annonce-un-accord-avec-jean-luc-melenchon',
+            date: '2026-12-01',
           },
         ],
       },
