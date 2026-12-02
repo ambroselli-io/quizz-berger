@@ -1,0 +1,201 @@
+(() => {
+  const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const byLength = (a, b) => b.length - a.length;
+  const boundary = (alts) => new RegExp(`(?<![\\p{L}\\p{N}])(?:${alts.sort(byLength).map(escape).join('|')})(?![\\p{L}\\p{N}])`, 'gu');
+
+  const nicknameByPattern = new Map();
+  const realNameByPattern = new Map();
+  for (const c of CANDIDATES) {
+    for (const p of c.patterns) {
+      nicknameByPattern.set(p, c.nickname);
+      realNameByPattern.set(p, c.patterns[0]);
+    }
+  }
+  const ignored = new Set(IGNORED);
+  const NAME_RE = boundary([...nicknameByPattern.keys(), ...IGNORED]);
+  // An image is a candidate's when its context names them, before or after renaming.
+  const CONTEXT_RE = boundary([...nicknameByPattern.keys(), ...CANDIDATES.map((c) => c.nickname)]);
+
+  const SKIPPED_TAGS = new Set(['SCRIPT', 'STYLE', 'NOSCRIPT', 'TEXTAREA', 'INPUT', 'SELECT', 'CODE', 'PRE', 'svg']);
+
+  const rename = (text) => text.replace(NAME_RE, (m) => (ignored.has(m) ? m : nicknameByPattern.get(m)));
+
+  // Each nickname becomes a <span title="real name">, so hovering it shows who it is.
+  function renameTextNode(node) {
+    const parent = node.parentElement;
+    if (!parent || SKIPPED_TAGS.has(parent.tagName) || parent.isContentEditable) return;
+    const text = node.nodeValue;
+    NAME_RE.lastIndex = 0;
+    if (!text || !NAME_RE.test(text)) return;
+    NAME_RE.lastIndex = 0; // matchAll starts from the regex's lastIndex, which test() just moved
+    const fragment = document.createDocumentFragment();
+    let last = 0;
+    let replaced = false;
+    for (const match of text.matchAll(NAME_RE)) {
+      const name = match[0];
+      if (ignored.has(name)) continue;
+      fragment.append(text.slice(last, match.index));
+      const span = document.createElement('span');
+      span.textContent = nicknameByPattern.get(name);
+      span.title = realNameByPattern.get(name);
+      fragment.append(span);
+      last = match.index + name.length;
+      replaced = true;
+    }
+    if (!replaced) return;
+    fragment.append(text.slice(last));
+    node.replaceWith(fragment);
+  }
+
+  function renameIn(root) {
+    if (root.nodeType === Node.TEXT_NODE) return renameTextNode(root);
+    if (root.nodeType !== Node.ELEMENT_NODE || SKIPPED_TAGS.has(root.tagName)) return;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    // Collected first: replacing the walker's current node detaches it and ends the walk.
+    const nodes = [];
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) nodes.push(n);
+    nodes.forEach(renameTextNode);
+  }
+
+  // ---------- images ----------
+  const blueSrcByImg = new WeakMap();
+  const queue = [];
+  let running = 0;
+
+  function imageContext(img) {
+    const parts = [img.alt, img.title, img.getAttribute('aria-label')];
+    const figcaption = img.closest('figure')?.querySelector('figcaption');
+    if (figcaption) parts.push(figcaption.textContent);
+    let el = img.parentElement;
+    for (let depth = 0; el && depth < 4; depth++, el = el.parentElement) {
+      const text = el.textContent;
+      if (text && text.length < 400) parts.push(text);
+    }
+    return parts.filter(Boolean).join(' ');
+  }
+
+  function isCandidateImage(img) {
+    CONTEXT_RE.lastIndex = 0;
+    return CONTEXT_RE.test(imageContext(img));
+  }
+
+  // On quizz-du-berger.com, a candidate photo (/candidates/{slug}.png or /candidates/thumbs/{slug}.webp)
+  // is swapped for pictures/{slug}.png when that file exists in the extension.
+  const SITE_PICTURE_RE = /\/candidates\/(?:thumbs\/)?([a-z0-9-]+)\.(?:png|webp|jpe?g)(?:\?|$)/;
+  const customPictureExists = new Map();
+  async function customPictureUrl(slug) {
+    const url = chrome.runtime.getURL(`pictures/${slug}.png`);
+    if (!customPictureExists.has(slug)) {
+      customPictureExists.set(slug, fetch(url).then((r) => r.ok, () => false));
+    }
+    return (await customPictureExists.get(slug)) ? url : null;
+  }
+
+  async function swapSitePicture(img) {
+    const slug = (img.currentSrc || img.src).match(SITE_PICTURE_RE)?.[1];
+    if (!slug) return false;
+    const url = await customPictureUrl(slug);
+    if (!url) return false;
+    img.closest('picture')?.querySelectorAll('source').forEach((s) => s.remove());
+    img.removeAttribute('srcset');
+    img.removeAttribute('sizes');
+    img.src = url;
+    blueSrcByImg.set(img, url);
+    return true;
+  }
+
+  function considerImage(img) {
+    if (blueSrcByImg.get(img) === img.currentSrc || img.dataset.bleuPending) return;
+    if (img.src.startsWith('chrome-extension:')) return;
+    if (!isCandidateImage(img)) return;
+    img.dataset.bleuPending = '1';
+    queue.push(img);
+    pump();
+  }
+
+  function pump() {
+    while (running < 3 && queue.length) {
+      const img = queue.shift();
+      running++;
+      paintBlue(img)
+        .catch((error) => console.debug('[Présidentielle en bleu]', error))
+        .finally(() => {
+          delete img.dataset.bleuPending;
+          running--;
+          pump();
+        });
+    }
+  }
+
+  async function paintBlue(img) {
+    if (await swapSitePicture(img)) return;
+    if (!img.complete || !img.naturalWidth) {
+      await new Promise((resolve) => img.addEventListener('load', resolve, { once: true }));
+    }
+    if (img.naturalWidth < 80 || img.naturalHeight < 80) return;
+    const src = img.currentSrc || img.src;
+    let dataUrl = src;
+    if (!src.startsWith('data:')) {
+      const res = await chrome.runtime.sendMessage({ type: 'fetch-image', url: src });
+      if (!res || res.error) throw new Error(res?.error || 'fetch failed');
+      dataUrl = res.dataUrl;
+    }
+    const blue = await blueifyUrl(dataUrl, BLUE_SETTINGS);
+    // Without this the browser would keep picking the original from srcset / <source>.
+    img.closest('picture')?.querySelectorAll('source').forEach((s) => s.remove());
+    img.removeAttribute('srcset');
+    img.removeAttribute('sizes');
+    img.src = blue;
+    blueSrcByImg.set(img, img.src);
+  }
+
+  function imagesIn(root) {
+    if (root.nodeType !== Node.ELEMENT_NODE) return;
+    if (root.tagName === 'IMG') considerImage(root);
+    root.querySelectorAll?.('img').forEach(considerImage);
+  }
+
+  // ---------- run ----------
+  function run(root) {
+    imagesIn(root); // before renaming: the context still holds the real name (either works)
+    renameIn(root);
+  }
+
+  // Changing the DOM while React (or Vue...) hydrates the server HTML makes it throw
+  // a hydration error and re-render the page: wait until the page is loaded and idle.
+  const whenSettled = () =>
+    new Promise((resolve) => {
+      const idle = () => setTimeout(resolve, 300);
+      if (document.readyState === 'complete') idle();
+      else window.addEventListener('load', idle, { once: true });
+    });
+
+  chrome.storage.local.get({ enabled: true }, async ({ enabled }) => {
+    if (!enabled) return;
+    await whenSettled();
+    document.title = rename(document.title);
+    run(document.body);
+
+    const pending = new Set();
+    let timer = null;
+    const flush = () => {
+      timer = null;
+      for (const node of pending) if (node.isConnected) run(node);
+      pending.clear();
+    };
+    new MutationObserver((mutations) => {
+      for (const m of mutations) {
+        if (m.type === 'childList') m.addedNodes.forEach((n) => pending.add(n));
+        else if (m.type === 'characterData') pending.add(m.target);
+        else if (m.type === 'attributes' && m.target.tagName === 'IMG') pending.add(m.target);
+      }
+      if (!timer) timer = setTimeout(flush, 200);
+    }).observe(document.body, {
+      childList: true,
+      subtree: true,
+      characterData: true,
+      attributes: true,
+      attributeFilter: ['src', 'srcset', 'alt'],
+    });
+  });
+})();

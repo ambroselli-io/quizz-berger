@@ -315,7 +315,7 @@ question-2027-ia-10: Combien d'argent public faut-il mettre dans l'IA et la robo
 [3] Plus
 
 question-2027-ia-11: Combien de data centers pour l'IA faut-il en France ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-12: À quel point faut-il encadrer le développement de l'IA ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis

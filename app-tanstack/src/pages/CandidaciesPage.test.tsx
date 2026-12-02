@@ -84,13 +84,13 @@ describe('Une candidature (/candidature/{slug})', () => {
   });
 
   it('agrees in gender for a declared candidate', async () => {
-    expect(declaredCandidacies.find((c) => c.slug === 'marine-tondelier')?.feminine).toBe(true);
+    expect(declaredCandidacies.find((c) => c.slug === 'nathalie-arthaud')?.feminine).toBe(true);
 
-    params.candidateSlug = 'marine-tondelier';
-    renderWithRouter(<CandidacyPage />, { path: '/candidature/marine-tondelier' });
+    params.candidateSlug = 'nathalie-arthaud';
+    renderWithRouter(<CandidacyPage />, { path: '/candidature/nathalie-arthaud' });
 
     expect(
-      await screen.findByRole('heading', { level: 1, name: /marine tondelier, candidate en 2027/i }),
+      await screen.findByRole('heading', { level: 1, name: /nathalie arthaud, candidate en 2027/i }),
     ).toBeInTheDocument();
     expect(
       screen.getByText(/est candidate à l'élection présidentielle de 2027/),

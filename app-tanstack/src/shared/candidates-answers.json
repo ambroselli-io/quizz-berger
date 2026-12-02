@@ -897,7 +897,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -1929,7 +1929,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -2961,7 +2961,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -3993,7 +3993,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -5025,7 +5025,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -6059,7 +6059,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -7091,7 +7091,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -8125,7 +8125,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -10191,7 +10191,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -11225,7 +11225,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -12259,7 +12259,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -12399,6 +12399,8 @@
     "picture": "candidates/marine-tondelier.png",
     "color": "#00A86B",
     "isCandidate": true,
+    "withdrawn": true,
+    "withdrawnAt": "2026-11-30",
     "themes": [
       "theme-2027-affaires-etrangeres",
       "theme-2027-agriculture",
@@ -13291,7 +13293,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -14323,7 +14325,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -16389,7 +16391,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -17423,7 +17425,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -18457,7 +18459,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -19489,7 +19491,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -20521,7 +20523,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -23617,7 +23619,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -24649,7 +24651,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -27745,7 +27747,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -28327,7 +28329,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -30391,7 +30393,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -31425,7 +31427,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -32459,7 +32461,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -33491,7 +33493,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -34523,7 +34525,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -35555,7 +35557,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -37621,7 +37623,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -38655,7 +38657,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -39689,7 +39691,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -40723,7 +40725,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -41760,7 +41762,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -42792,7 +42794,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -43849,7 +43851,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -44881,7 +44883,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -46333,7 +46335,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -46945,7 +46947,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",
@@ -48397,7 +48399,7 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 4
+        "answerIndex": 5
       },
       {
         "themeId": "theme-2027-ia",

@@ -213,7 +213,7 @@ question-2027-eco-01: Que pensez-vous du libre-échange et de la mondialisation 
 [3] Défendre le libre-échange, l'encadrer raisonnablement
 
 question-2027-eco-02: La France devrait-elle réindustrialiser son territoire ?
-[1] Oui, mais de façon ciblée : l'État doit relocaliser les productions stratégiques (médicaments, énergie, défense, puces…)
+[1] Oui, mais de façon ciblée : l'État doit relocaliser les productions stratégiques
 
 question-2027-eco-03b: Que pensez-vous de la privatisation des grandes entreprises publiques (EDF, SNCF...) ?
 [2] Garder la situation actuelle : EDF et SNCF publiques, mais ouvertes à la concurrence

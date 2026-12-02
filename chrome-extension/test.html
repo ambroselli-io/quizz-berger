@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Réglage de la peau bleue</title>
+    <style>
+      body { font: 14px system-ui, sans-serif; margin: 16px; background: #f4f4f4; }
+      .controls { position: sticky; top: 0; background: #fff; padding: 12px; border-radius: 8px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; box-shadow: 0 1px 4px #0002; z-index: 1; }
+      .controls label { display: flex; flex-direction: column; gap: 4px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin-top: 16px; }
+      .card { background: #fff; border-radius: 8px; padding: 8px; }
+      .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+      .pair img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff; }
+      .name { margin: 4px 0 0; font-weight: 600; }
+      code { background: #eee; padding: 2px 4px; border-radius: 4px; }
+    </style>
+  </head>
+  <body>
+    <div class="controls">
+      <label>Teinte <input type="range" id="hue" min="180" max="240" /></label>
+      <label>Saturation <input type="range" id="saturation" min="0.2" max="1" step="0.05" /></label>
+      <label>Marge <input type="range" id="margin" min="0" max="30" /></label>
+      <label>Chroma min <input type="range" id="minChroma" min="0" max="30" /></label>
+      <label>Luminance min <input type="range" id="minLuma" min="0" max="80" /></label>
+      <label>Une autre photo <input type="file" id="file" accept="image/*" multiple /></label>
+      <span>Réglages actuels : <code id="settings"></code></span>
+    </div>
+    <div class="grid" id="grid"></div>
+    <script src="names.js"></script>
+    <script src="blueify.js"></script>
+    <script src="test.js"></script>
+  </body>
+</html>

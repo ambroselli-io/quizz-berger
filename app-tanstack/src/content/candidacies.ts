@@ -234,10 +234,10 @@ export const candidacies: Candidacy[] = [
   {
     slug: 'marine-tondelier',
     feminine: true,
-    status: 'declared',
+    status: 'withdrawn',
     movement: 'Les Écologistes',
     summary:
-      "Marine Tondelier s'est déclarée le 22 octobre 2025. Après l'abandon de la primaire, les adhérents des Écologistes ont validé à 65 % une candidature autonome, qu'elle porte. Le conseil fédéral du parti a cependant reporté le choix final au 13 décembre 2026 : un vote des adhérents tranchera alors entre sa candidature autonome et un soutien à un candidat extérieur au parti. Elle a critiqué la victoire de Raphaël Glucksmann à la primaire socialiste et démocratique le 11 octobre 2026, lui reprochant d'avoir refusé toute primaire élargie à l'ensemble de la gauche et des écologistes. Le 26 octobre 2026, elle a néanmoins ouvert la porte à un retrait en sa faveur « s'il y a un chemin de victoire » à gauche, à quatre conditions. Le 18 novembre 2026, sur France 2, elle s'est dite « prête » à travailler à une « coalition » autour de la candidature de Jean-Luc Mélenchon, après une semaine de négociations avec La France insoumise ; le 30 novembre, au journal de 20 heures de France 2, elle a annoncé un accord de « coalition gouvernementale, programmatique et législative » avec La France insoumise et appelé à faire campagne pour Jean-Luc Mélenchon. Selon l'AFP, l'accord prévoit 95 circonscriptions pour Les Écologistes aux prochaines législatives. Les adhérents doivent le valider du 10 au 13 décembre ; s'ils le font, elle ne sera plus candidate.",
+      "Marine Tondelier s'est déclarée le 22 octobre 2025. Après l'abandon de la primaire, les adhérents des Écologistes ont validé à 65 % une candidature autonome, qu'elle porte. Le conseil fédéral du parti a cependant reporté le choix final au 13 décembre 2026 : un vote des adhérents tranchera alors entre sa candidature autonome et un soutien à un candidat extérieur au parti. Elle a critiqué la victoire de Raphaël Glucksmann à la primaire socialiste et démocratique le 11 octobre 2026, lui reprochant d'avoir refusé toute primaire élargie à l'ensemble de la gauche et des écologistes. Le 26 octobre 2026, elle a néanmoins ouvert la porte à un retrait en sa faveur « s'il y a un chemin de victoire » à gauche, à quatre conditions. Le 18 novembre 2026, sur France 2, elle s'est dite « prête » à travailler à une « coalition » autour de la candidature de Jean-Luc Mélenchon, après une semaine de négociations avec La France insoumise ; le 30 novembre, au journal de 20 heures de France 2, elle a annoncé un accord de « coalition gouvernementale, programmatique et législative » avec La France insoumise et appelé à faire campagne pour Jean-Luc Mélenchon. Selon l'AFP, l'accord prévoit 95 circonscriptions pour Les Écologistes aux prochaines législatives. Elle se retire ainsi de la course au profit de Jean-Luc Mélenchon ; les adhérents doivent valider l'accord du 10 au 13 décembre.",
     events: [
       {
         date: '2025-10-22',
@@ -321,9 +321,9 @@ export const candidacies: Candidacy[] = [
       },
       {
         date: '2026-11-30',
-        type: 'step',
+        type: 'withdrawal',
         label:
-          "Au journal de 20 heures de France 2, elle annonce un accord de coalition avec La France insoumise et appelle à faire campagne pour Jean-Luc Mélenchon. L'accord, qui prévoit 95 circonscriptions pour Les Écologistes aux législatives selon l'AFP, doit être validé par les adhérents du 10 au 13 décembre ; s'ils le valident, elle ne sera plus candidate.",
+          "Au journal de 20 heures de France 2, elle annonce un accord de coalition avec La France insoumise et appelle à faire campagne pour Jean-Luc Mélenchon. L'accord, qui prévoit 95 circonscriptions pour Les Écologistes aux législatives selon l'AFP, doit être validé par les adhérents du 10 au 13 décembre.",
         sources: [
           {
             label: 'Ouest-France',

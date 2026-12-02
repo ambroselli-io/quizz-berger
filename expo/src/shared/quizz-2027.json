@@ -1236,7 +1236,7 @@
         "help": "https://fr.wikipedia.org/wiki/Désindustrialisation_de_la_France",
         "answers": [
           "Oui, massivement : il faut faire revenir un maximum d'usines, quitte à taxer fortement les importations",
-          "Oui, mais de façon ciblée : l'État doit relocaliser les productions stratégiques (médicaments, énergie, défense, puces…)",
+          "Oui, mais de façon ciblée : l'État doit relocaliser les productions stratégiques",
           "Il faut encourager l'industrie sans forcer : des aides fiscales et un cadre attractif suffisent",
           "La désindustrialisation est normale dans une économie de services, pas besoin de forcer le retour des usines",
           "Ça ne m'intéresse pas / Je n'ai pas d'avis"
@@ -1538,7 +1538,7 @@
           "Il y a trop de lourdeurs administratives, ça freine tout",
           "L'administration fonctionne à peu près, il y a du bon et du moins bon",
           "L'administration est certes lourde, mais elle protège les citoyens et garantit l'égalité",
-          "Notre administration est un pilier essentiel de la République, il faut la défendre et la renforcer",
+          "Notre administration est un pilier essentiel de la République, il faut la défendre et lui donner plus de moyens",
           "Ça ne m'intéresse pas / Je n'ai pas d'avis"
         ],
         "scores": [
@@ -1848,14 +1848,16 @@
           "Davantage qu'aujourd'hui",
           "Pas plus qu'aujourd'hui",
           "Moins qu'aujourd'hui",
+          "Aucun",
           "Ça ne m'intéresse pas / Je n'ai pas d'avis"
         ],
         "scores": [
-          [5, 3, 1, 0, 0],
-          [3, 5, 3, 1, 0],
-          [1, 3, 5, 3, 0],
-          [0, 1, 3, 5, 0],
-          [0, 0, 0, 0, 0]
+          [5, 3, 1, 0, 0, 0],
+          [3, 5, 3, 1, 0, 0],
+          [1, 3, 5, 3, 1, 0],
+          [0, 1, 3, 5, 3, 0],
+          [0, 0, 1, 3, 5, 0],
+          [0, 0, 0, 0, 0, 0]
         ]
       },
       {

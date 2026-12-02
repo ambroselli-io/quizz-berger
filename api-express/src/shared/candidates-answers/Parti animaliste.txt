@@ -213,7 +213,7 @@ question-2027-eco-01: Que pensez-vous du libre-échange et de la mondialisation 
 [1] Limiter le libre-échange à ce qu'on ne peut pas produire nous-mêmes
 
 question-2027-eco-02: La France devrait-elle réindustrialiser son territoire ?
-[1] Oui, mais de façon ciblée : l'État doit relocaliser les productions stratégiques (médicaments, énergie, défense, puces…)
+[1] Oui, mais de façon ciblée : l'État doit relocaliser les productions stratégiques
 
 question-2027-eco-03b: Que pensez-vous de la privatisation des grandes entreprises publiques (EDF, SNCF...) ?
 [2] Garder la situation actuelle : EDF et SNCF publiques, mais ouvertes à la concurrence
@@ -315,7 +315,7 @@ question-2027-ia-10: Combien d'argent public faut-il mettre dans l'IA et la robo
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-11: Combien de data centers pour l'IA faut-il en France ?
-[4] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-12: À quel point faut-il encadrer le développement de l'IA ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
