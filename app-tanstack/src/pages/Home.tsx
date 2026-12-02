@@ -194,7 +194,7 @@ export default function Home() {
             </li>
           </ol>
 
-          <h3 className="mb-4 mt-10 font-[Merriweather] text-2xl font-bold">Questions fréquentes</h3>
+          <h3 id="faq" className="mb-4 mt-10 scroll-mt-28 font-[Merriweather] text-2xl font-bold">Questions fréquentes</h3>
           <div className="divide-y divide-gray-200 overflow-hidden rounded-xl border border-gray-200 bg-white">
             {homeFaq.map((entry) => (
               <details key={entry.question} className="group">
@@ -467,13 +467,28 @@ function TrustLine() {
 }
 
 function FaqAnswer({ entry }: { entry: FaqEntry }) {
-  if (!entry.link) return <>{entry.answer}</>;
-  const [before, after] = entry.answer.split(entry.link.label);
+  if (!entry.links?.length) return <>{entry.answer}</>;
+  const escape = (text: string) => text.replace(/[.*+?^$()|[\]\\{}]/g, '\\$&');
+  const pattern = new RegExp(`(${entry.links.map((l) => escape(l.label)).join('|')})`);
+  const linkClass = 'text-blue-600 underline hover:text-blue-800';
   return (
     <>
-      {before}
-      <Link to={entry.link.to}>{entry.link.label}</Link>
-      {after}
+      {entry.answer.split(pattern).map((part, i) => {
+        const link = entry.links!.find((l) => l.label === part);
+        if (!link) return part;
+        if (link.to.startsWith('http')) {
+          return (
+            <a key={i} href={link.to} target="_blank" rel="noreferrer" className={linkClass}>
+              {part}
+            </a>
+          );
+        }
+        return (
+          <Link key={i} to={link.to} className={linkClass}>
+            {part}
+          </Link>
+        );
+      })}
     </>
   );
 }

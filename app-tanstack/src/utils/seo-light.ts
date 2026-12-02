@@ -678,8 +678,8 @@ export const candidatesAnswersUpdatedAtLabel = new Date(`${candidatesAnswersUpda
 export interface FaqEntry {
   question: string;
   answer: string;
-  /** Rendered as a link where `label` appears in `answer`; the FAQPage JSON-LD keeps the plain text. */
-  link?: { label: string; to: string };
+  /** Each `label` found in `answer` is rendered as a link; the FAQPage JSON-LD keeps the plain text. */
+  links?: { label: string; to: string }[];
 }
 
 /** Rendered on the home page and serialised as its FAQPage JSON-LD: one source, so both stay in sync. */
@@ -697,11 +697,12 @@ export const homeFaq: FaqEntry[] = [
     question: 'Comment fonctionne le test\u00a0?',
     answer:
       "Pour chaque question, chaque candidat reçoit de 0 à 5 points\u00a0: 5 si sa réponse est la même que la vôtre, moins si elle est proche, 0 si elle n'a aucun rapport. Plus vous êtes proches, plus il a de points. Le détail est sur la page Méthodologie.",
-    link: { label: 'Méthodologie', to: '/methodologie' },
+    links: [{ label: 'Méthodologie', to: '/methodologie' }],
   },
   {
     question: 'Combien de questions y a-t-il\u00a0?',
     answer: `${quizzQuestionsCount} questions sur ${quizzThemesCount} thèmes. Le test rapide en pose ${quickQuizzCount}, en trois minutes environ.`,
+    links: [{ label: 'Le test rapide', to: '/quiz-rapide' }],
   },
   {
     question: 'Faut-il répondre à toutes les questions\u00a0?',
@@ -715,12 +716,13 @@ export const homeFaq: FaqEntry[] = [
   {
     question: 'Quels candidats sont comparés\u00a0?',
     answer: `${candidatesCount} personnalités\u00a0: les candidats déclarés, ceux qui pourraient l'être et ceux qui ont renoncé (marqués «\u00a0OUT\u00a0»). La liste est tenue à jour sur la page Qui est candidat en 2027.`,
-    link: { label: 'Qui est candidat en 2027', to: '/qui-est-candidat-2027' },
+    links: [{ label: 'Qui est candidat en 2027', to: '/qui-est-candidat-2027' }],
   },
   {
     question: 'Les candidats ont-ils répondu eux-mêmes\u00a0?',
     answer:
       'Non. Leurs réponses sont établies à partir de leurs programmes officiels, de leurs déclarations publiques et de leurs votes. Chaque page candidat détaille ses réponses, question par question, pour que vous puissiez les vérifier.',
+    links: [{ label: 'Chaque page candidat', to: '/candidats' }],
   },
   {
     question: 'Les positions des candidats sont-elles à jour\u00a0?',
@@ -744,13 +746,16 @@ export const homeFaq: FaqEntry[] = [
     question: 'Le test est-il neutre\u00a0?',
     answer:
       "Chaque question propose plusieurs réponses concrètes, qui couvrent tout l'éventail des opinions, plutôt qu'un pour ou contre. Le test ne classe pas les candidats sur un axe gauche-droite et ne recommande personne\u00a0: il calcule une proximité entre vos réponses et les leurs. La méthode est décrite sur la page Méthodologie.",
-    link: { label: 'Méthodologie', to: '/methodologie' },
+    links: [{ label: 'Méthodologie', to: '/methodologie' }],
   },
   {
     question: 'Qui êtes-vous\u00a0? Êtes-vous orientés politiquement\u00a0?',
     answer:
       "Ni cabinet de sondage, ni école, ni parti, ni média, ni entreprise\u00a0: trois personnes, un projet indépendant et sans but lucratif, dont le code est open-source. Les premières questions ont été écrites par des étudiants de Sciences Po Toulouse, de droite et de gauche, et chaque position de candidat est vérifiable sur sa page. L'équipe est présentée sur la page Qui sommes-nous.",
-    link: { label: 'Qui sommes-nous', to: '/qui-sommes-nous' },
+    links: [
+      { label: 'Qui sommes-nous', to: '/qui-sommes-nous' },
+      { label: 'open-source', to: 'https://github.com/ambroselli-io/quizz-berger' },
+    ],
   },
   {
     question: "Qu'en retirez-vous, vous\u00a0? Un sondage, une étude\u00a0?",
@@ -761,7 +766,7 @@ export const homeFaq: FaqEntry[] = [
     question: 'Quelle différence avec les sondages\u00a0?',
     answer:
       "Un sondage mesure des intentions de vote\u00a0; le test mesure une proximité d'idées, et seulement pour vous. Les intentions de vote sont sur la page Sondages présidentielle 2027.",
-    link: { label: 'Sondages présidentielle 2027', to: '/sondages-presidentielle-2027' },
+    links: [{ label: 'Sondages présidentielle 2027', to: '/sondages-presidentielle-2027' }],
   },
   {
     question: 'En quoi est-il différent des autres tests politiques\u00a0?',
@@ -772,6 +777,7 @@ export const homeFaq: FaqEntry[] = [
     question: 'Le test est-il gratuit\u00a0?',
     answer:
       'Oui, gratuit, sans inscription et sans publicité. Créer un pseudo est facultatif et sert seulement à retrouver vos résultats ou à les comparer avec ceux de vos amis.',
+    links: [{ label: 'Créer un pseudo', to: '/login' }],
   },
   {
     question: 'Puis-je comparer mes résultats avec mes amis\u00a0?',
@@ -781,6 +787,7 @@ export const homeFaq: FaqEntry[] = [
   {
     question: 'Existe-t-il une application\u00a0?',
     answer: "Oui, sur iPhone, dans l'App Store. Elle propose les mêmes questions et les mêmes candidats.",
+    links: [{ label: "dans l'App Store", to: APP_STORE_URL }],
   },
 ];
 
