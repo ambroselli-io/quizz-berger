@@ -2,101 +2,973 @@
   "_comment": "Polls published but not yet in the MieuxVoter dataset. Same shape as theirs, plus `source`. fetch-sondages.ts merges them and drops an entry as soon as MieuxVoter carries the same institut + end date + round, so this file empties itself. Figures copied from the publication; the notice of the Commission des sondages proves the poll exists. A '<1 %' is recorded as 0.5.",
   "polls": [
     {
-      "poll_id": "extra-opinionway-cnews-2026-11-26-t1",
-      "institut": "OpinionWay",
-      "commanditaire": "CNews",
-      "debut_enquete": "2026-11-25",
-      "fin_enquete": "2026-11-26",
-      "echantillon": 912,
-      "hypothese": "OW-2026-11-26",
+      "poll_id": "extra-ifop-lci-2026-11-30-t1",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H1",
       "population": "représentatif de la population française âgée de 18 ans et plus",
       "tour": "1er Tour",
-      "source": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
       "candidats": [
-        { "candidat": "Marine Le Pen", "parti": "Rassemblement National", "intentions": 33 },
-        { "candidat": "Jean-Luc Mélenchon", "parti": "La France Insoumise", "intentions": 16 },
-        { "candidat": "David Lisnard", "parti": "Nouvelle Énergie", "intentions": 12 },
-        { "candidat": "Raphaël Glucksmann", "parti": "Place Publique", "intentions": 10 },
-        { "candidat": "Édouard Philippe", "parti": "Horizons", "intentions": 8 },
-        { "candidat": "Gabriel Attal", "parti": "Renaissance", "intentions": 4 },
-        { "candidat": "Bruno Retailleau", "parti": "Les Républicains", "intentions": 4 },
-        { "candidat": "Éric Zemmour", "parti": "Reconquête", "intentions": 3 },
-        { "candidat": "Dominique de Villepin", "parti": null, "intentions": 2 },
-        { "candidat": "Teddy Riner", "parti": null, "intentions": 2 },
-        { "candidat": "Fabien Roussel", "parti": "Parti Communiste Français", "intentions": 2 },
-        { "candidat": "Nicolas Dupont-Aignan", "parti": "Debout la France", "intentions": 2 },
-        { "candidat": "Marine Tondelier", "parti": "Les Écologistes", "intentions": 1 },
-        { "candidat": "Nathalie Arthaud", "parti": "Lutte Ouvrière", "intentions": 1 },
-        { "candidat": "Karim Bouamrane", "parti": "Parti Socialiste", "intentions": 0.5 }
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 34
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 17
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 15
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 8
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 8
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 3
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 3
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 2
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 2
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Natacha Polony",
+          "parti": null,
+          "intentions": 1
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
       ]
     },
     {
-      "poll_id": "extra-opinionway-cnews-2026-11-26-t2-philippe",
-      "institut": "OpinionWay",
-      "commanditaire": "CNews",
-      "debut_enquete": "2026-11-25",
-      "fin_enquete": "2026-11-26",
-      "echantillon": 912,
-      "hypothese": "OW-2026-11-26-H2_1",
+      "poll_id": "extra-ifop-lci-2026-11-30-t1-4droite",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H2",
       "population": "représentatif de la population française âgée de 18 ans et plus",
-      "tour": "2nd Tour",
-      "source": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+      "tour": "1er Tour",
       "candidats": [
-        { "candidat": "Marine Le Pen", "parti": "Rassemblement National", "intentions": 59 },
-        { "candidat": "Édouard Philippe", "parti": "Horizons", "intentions": 41 }
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 35
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 17.5
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 15
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 8
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 8
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 3
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 2
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
       ]
     },
     {
-      "poll_id": "extra-opinionway-cnews-2026-11-26-t2-melenchon",
-      "institut": "OpinionWay",
-      "commanditaire": "CNews",
-      "debut_enquete": "2026-11-25",
-      "fin_enquete": "2026-11-26",
-      "echantillon": 912,
-      "hypothese": "OW-2026-11-26-H2_2",
+      "poll_id": "extra-ifop-lci-2026-11-30-t1-philippe-lisnard",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H3",
       "population": "représentatif de la population française âgée de 18 ans et plus",
-      "tour": "2nd Tour",
-      "source": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+      "tour": "1er Tour",
       "candidats": [
-        { "candidat": "Marine Le Pen", "parti": "Rassemblement National", "intentions": 69 },
-        { "candidat": "Jean-Luc Mélenchon", "parti": "La France Insoumise", "intentions": 31 }
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 36
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 17.5
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 16.5
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 10
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 9.5
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
       ]
     },
     {
-      "poll_id": "extra-opinionway-cnews-2026-11-26-t2-glucksmann",
-      "institut": "OpinionWay",
-      "commanditaire": "CNews",
-      "debut_enquete": "2026-11-25",
-      "fin_enquete": "2026-11-26",
-      "echantillon": 912,
-      "hypothese": "OW-2026-11-26-H2_3",
+      "poll_id": "extra-ifop-lci-2026-11-30-t1-attal",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H4",
       "population": "représentatif de la population française âgée de 18 ans et plus",
-      "tour": "2nd Tour",
-      "source": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+      "tour": "1er Tour",
       "candidats": [
-        { "candidat": "Marine Le Pen", "parti": "Rassemblement National", "intentions": 58 },
-        { "candidat": "Raphaël Glucksmann", "parti": "Place Publique", "intentions": 42 }
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 39
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 20
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 16
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 13
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 4
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 3
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1.5
+        }
       ]
     },
     {
-      "poll_id": "extra-opinionway-cnews-2026-11-26-t2-lisnard",
-      "institut": "OpinionWay",
-      "commanditaire": "CNews",
-      "debut_enquete": "2026-11-25",
-      "fin_enquete": "2026-11-26",
-      "echantillon": 912,
-      "hypothese": "OW-2026-11-26-H2_4",
+      "poll_id": "extra-ifop-lci-2026-11-30-t1-philippe",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H5",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 36
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 20
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 19
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 13
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 4.5
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 3
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-11-30-t1-retailleau",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H6",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 37
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 21
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 17
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 13
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 4
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-11-30-t1-lisnard",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H7",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 34
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 22
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 20
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 14
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 3
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-11-30-t2-melenchon",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H2_1",
       "population": "représentatif de la population française âgée de 18 ans et plus",
       "tour": "2nd Tour",
-      "source": "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e",
-      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
       "candidats": [
-        { "candidat": "Marine Le Pen", "parti": "Rassemblement National", "intentions": 55 },
-        { "candidat": "David Lisnard", "parti": "Nouvelle Énergie", "intentions": 45 }
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 68
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 32
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-11-30-t2-glucksmann",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H2_2",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 59
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 41
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-11-30-t2-attal",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H2_3",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 60
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 40
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-11-30-t2-philippe",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H2_4",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 57
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 43
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-11-30-t2-retailleau",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H2_5",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 61
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 39
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-11-30-t2-lisnard",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "debut_enquete": "2026-11-27",
+      "fin_enquete": "2026-11-30",
+      "echantillon": 1820,
+      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+      "hypothese": "IFOP-2026-11-30-H2_6",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 53
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 47
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-cluster17-politico-2026-11-26-t1",
+      "institut": "Cluster17",
+      "commanditaire": "Politico",
+      "debut_enquete": "2026-11-24",
+      "fin_enquete": "2026-11-26",
+      "echantillon": 1640,
+      "source": "https://cluster17.com/sondage-exclusif-pour-politico-presidentielle-2027-david-lisnard-se-place-en-troisieme-homme-devant-edouard-philippe/",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430",
+      "hypothese": "C17-2026-11-26-H1",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 28.5
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 20
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 10
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 9
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 8
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 5
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 3
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 2
+        },
+        {
+          "candidat": "Natacha Polony",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 2
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 2
+        },
+        {
+          "candidat": "François Asselineau",
+          "parti": null,
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-cluster17-politico-2026-11-26-t1-classique",
+      "institut": "Cluster17",
+      "commanditaire": "Politico",
+      "debut_enquete": "2026-11-24",
+      "fin_enquete": "2026-11-26",
+      "echantillon": 1640,
+      "source": "https://cluster17.com/sondage-exclusif-pour-politico-presidentielle-2027-david-lisnard-se-place-en-troisieme-homme-devant-edouard-philippe/",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430",
+      "hypothese": "C17-2026-11-26-H2",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 29
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 21
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 11
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 10
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 8.5
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 5.5
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 3
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-cluster17-politico-2026-11-26-t1-philippe-lisnard",
+      "institut": "Cluster17",
+      "commanditaire": "Politico",
+      "debut_enquete": "2026-11-24",
+      "fin_enquete": "2026-11-26",
+      "echantillon": 1640,
+      "source": "https://cluster17.com/sondage-exclusif-pour-politico-presidentielle-2027-david-lisnard-se-place-en-troisieme-homme-devant-edouard-philippe/",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430",
+      "hypothese": "C17-2026-11-26-H3",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 31
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 21
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 14
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 12
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 11
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 3
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-cluster17-politico-2026-11-26-t1-philippe",
+      "institut": "Cluster17",
+      "commanditaire": "Politico",
+      "debut_enquete": "2026-11-24",
+      "fin_enquete": "2026-11-26",
+      "echantillon": 1640,
+      "source": "https://cluster17.com/sondage-exclusif-pour-politico-presidentielle-2027-david-lisnard-se-place-en-troisieme-homme-devant-edouard-philippe/",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430",
+      "hypothese": "C17-2026-11-26-H4",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 35
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 22
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 15.5
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 13
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 5.5
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-cluster17-politico-2026-11-26-t1-lisnard",
+      "institut": "Cluster17",
+      "commanditaire": "Politico",
+      "debut_enquete": "2026-11-24",
+      "fin_enquete": "2026-11-26",
+      "echantillon": 1640,
+      "source": "https://cluster17.com/sondage-exclusif-pour-politico-presidentielle-2027-david-lisnard-se-place-en-troisieme-homme-devant-edouard-philippe/",
+      "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430",
+      "hypothese": "C17-2026-11-26-H5",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 33
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 22
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 18
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 15
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 3
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        }
       ]
     }
   ]
