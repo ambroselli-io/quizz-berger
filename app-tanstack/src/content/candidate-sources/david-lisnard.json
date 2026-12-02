@@ -257,7 +257,9 @@
       ]
     },
     "question-2027-climat-01": {
-      "answerIndex": 3,
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Nouvelle Énergie refuse la décroissance et « l'écologie punitive » et mise sur l'innovation et l'investissement : un traitement progressif, pas une transformation en profondeur de l'économie.",
       "sources": [
         {
           "url": "https://www.unenouvelleenergie.fr/david-lisnard-au-campus-laissez-nous-faire-le-futur-se-construira-par-la-liberte-pas-par-la-nostalgie/",

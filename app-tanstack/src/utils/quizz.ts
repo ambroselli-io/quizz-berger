@@ -1,10 +1,11 @@
 import rawQuizzData from '~/shared/quizz-2027.json';
 import { normalizeWord } from './diacritics';
+import { quizzWithFrenchNbsp } from './french-typography';
 import type { QuizzTheme, QuizzQuestion } from '@app/types/quizz';
 
 // A theme without any question is a placeholder in the JSON. It must never be listed nor counted, otherwise the theme count disagrees from one
 // page to the next.
-const rawQuizz: QuizzTheme[] = (rawQuizzData as QuizzTheme[]).filter((theme) => theme.questions.length > 0);
+const rawQuizz: QuizzTheme[] = quizzWithFrenchNbsp(rawQuizzData as QuizzTheme[]).filter((theme) => theme.questions.length > 0);
 
 const formatQuizzForSearch = (quizzData: QuizzTheme[]) =>
   quizzData.map((theme) => {

@@ -64,9 +64,9 @@ export default function Question() {
     setPendingImportant(!isImportant);
   };
 
-  const [showHelp, setShowHelp] = useState(!!question?.help);
+  const [showHelpText, setShowHelpText] = useState(false);
   useEffect(() => {
-    setShowHelp(!!question?.help);
+    setShowHelpText(false);
   }, [question]);
 
   const [showFeedbackModal, setShowFeedbackModal] = useState(false);
@@ -143,7 +143,7 @@ export default function Question() {
         className="flex flex-col items-center justify-center bg-white px-5 pb-28 pt-10 max-lg:px-2.5 max-lg:pb-24"
       >
         <h2 className="mb-10 text-center text-2xl font-bold">{question?.fr}</h2>
-        {showHelp && question?.help?.startsWith('http') && (
+        {question?.help?.startsWith('http') && (
           <a
             href={question.help}
             target="_blank"
@@ -153,7 +153,16 @@ export default function Question() {
             Cliquez <strong className="underline">ici</strong> pour en savoir plus
           </a>
         )}
-        {showHelp && question?.help && !question.help.startsWith('http') && (
+        {question?.help && !question.help.startsWith('http') && !showHelpText && (
+          <button
+            type="button"
+            onClick={() => setShowHelpText(true)}
+            className="-mt-[30px] mb-10 cursor-pointer border-none bg-transparent text-center text-xs font-normal text-inherit"
+          >
+            Cliquez <strong className="underline">ici</strong> pour en savoir plus
+          </button>
+        )}
+        {question?.help && !question.help.startsWith('http') && showHelpText && (
           <p className="-mt-[30px] mb-10 max-w-2xl text-center text-sm text-gray-600">{question.help}</p>
         )}
         <button
@@ -165,13 +174,13 @@ export default function Question() {
           <Star size={16} fill={isImportant ? 'currentColor' : 'none'} />
           {isImportant ? 'Question importante pour moi' : 'Marquer comme importante pour moi'}
         </button>
-        <div className="flex max-w-[1020px] flex-col items-center gap-4 font-sans">
+        <div className="flex w-full max-w-prose flex-col items-center gap-4 font-sans">
           {question?.answers.map((answer, index) => (
             <button
               key={index}
               data-index={index}
               onClick={sendAnswer}
-              className="w-[500px] cursor-pointer rounded-lg border border-gray-200 px-2.5 py-2.5 text-base tracking-[0.01rem] text-balance max-lg:w-[300px]"
+              className="w-full cursor-pointer rounded-lg border border-gray-200 px-2.5 py-2.5 text-base tracking-[0.01rem] text-balance"
               style={{
                 backgroundColor: currentAnswerIndex === index ? '#111827' : '#ffffff',
                 color: currentAnswerIndex === index ? '#ffffff' : 'black',

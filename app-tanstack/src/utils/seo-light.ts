@@ -9,8 +9,9 @@ import candidatesAnswersMeta from '@app/content/candidates-answers-meta.json';
 import { quizzQuestionsCount, quizzThemesCount } from './quizz';
 import { quickQuizzCount } from './quick-quizz';
 import type { QuizzTheme, QuizzQuestion } from '@app/types/quizz';
+import { quizzWithFrenchNbsp } from './french-typography';
 
-const quizz: QuizzTheme[] = rawQuizzData as QuizzTheme[];
+const quizz: QuizzTheme[] = quizzWithFrenchNbsp(rawQuizzData as QuizzTheme[]);
 
 // --- Native app (App Store) ---
 
