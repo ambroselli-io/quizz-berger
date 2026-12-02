@@ -73,7 +73,7 @@ Climat, Énergie et Écologie:
 
 
 question-2027-climat-01: Comment vous positionnez-vous face au changement climatique ?
-[2] Faire la transition écologique, à un rythme qui ne pénalise pas les ménages modestes
+[2] C'est un vrai problème : il faut le traiter progressivement, sans bouleverser nos vies
 
 question-2027-climat-02: Que pensez-vous de l'énergie nucléaire ?
 [0] Construire massivement de nouvelles centrales nucléaires
@@ -584,7 +584,7 @@ question-2027-soc-01: Que pensez-vous de l'égalité homme-femme en France ?
 [1] La société est déjà suffisamment égalitaire, l'État n'a plus besoin d'intervenir
 
 question-2027-soc-02: Que pensez-vous des droits des personnes LGBT+ ?
-[1] Statu quo, mais l'État ne devrait pas en faire plus
+[1] Garder le mariage pour tous à contrecœur, et ne rien ajouter
 
 question-2027-soc-03: Quelle place pour la religion dans notre société ?
 [1] La France est laïque mais nos valeurs sont judéo-chrétiennes, il faut les protéger

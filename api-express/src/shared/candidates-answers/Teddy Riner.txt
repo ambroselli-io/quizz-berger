@@ -73,7 +73,7 @@ Climat, Énergie et Écologie:
 
 
 question-2027-climat-01: Comment vous positionnez-vous face au changement climatique ?
-[3] Transformer sérieusement notre économie pour aller vers une croissance durable
+[3] C'est grave : il faut transformer en profondeur notre économie
 
 question-2027-climat-02: Que pensez-vous de l'énergie nucléaire ?
 [1] Maintenir et développer modérément le parc existant

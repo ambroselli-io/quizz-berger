@@ -73,7 +73,7 @@ Climat, Énergie et Écologie:
 
 
 question-2027-climat-01: Comment vous positionnez-vous face au changement climatique ?
-[4] Changer radicalement notre économie et nos modes de vie, même si cela veut dire renoncer à la croissance
+[4] C'est une urgence absolue : il faut changer radicalement nos modes de vie, même sans croissance
 
 question-2027-climat-02: Que pensez-vous de l'énergie nucléaire ?
 [4] Sortir du nucléaire le plus vite possible
@@ -213,7 +213,7 @@ question-2027-eco-01: Que pensez-vous du libre-échange et de la mondialisation 
 [1] Limiter le libre-échange à ce qu'on ne peut pas produire nous-mêmes
 
 question-2027-eco-02: La France devrait-elle réindustrialiser son territoire ?
-[1] Oui, il faut une vraie politique industrielle de l'État pour relocaliser les productions stratégiques
+[1] Oui, mais de façon ciblée : l'État doit relocaliser les productions stratégiques (médicaments, énergie, défense, puces…)
 
 question-2027-eco-03b: Que pensez-vous de la privatisation des grandes entreprises publiques (EDF, SNCF...) ?
 [3] Renationaliser les entreprises stratégiques privatisées (autoroutes, aéroports) et recréer un EDF intégré (production, réseau, fourniture) hors du marché européen

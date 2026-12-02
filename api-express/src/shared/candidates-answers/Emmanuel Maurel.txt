@@ -73,7 +73,7 @@ Climat, Énergie et Écologie:
 
 
 question-2027-climat-01: Comment vous positionnez-vous face au changement climatique ?
-[2] Faire la transition écologique, à un rythme qui ne pénalise pas les ménages modestes
+[3] C'est grave : il faut transformer en profondeur notre économie
 
 question-2027-climat-02: Que pensez-vous de l'énergie nucléaire ?
 [0] Construire massivement de nouvelles centrales nucléaires
@@ -213,7 +213,7 @@ question-2027-eco-01: Que pensez-vous du libre-échange et de la mondialisation 
 [0] Protectionnisme fort, sortir de la mondialisation actuelle
 
 question-2027-eco-02: La France devrait-elle réindustrialiser son territoire ?
-[0] Absolument, il faut rapatrier nos usines, quitte à mettre des barrières douanières
+[0] Oui, massivement : il faut faire revenir un maximum d'usines, quitte à taxer fortement les importations
 
 question-2027-eco-03b: Que pensez-vous de la privatisation des grandes entreprises publiques (EDF, SNCF...) ?
 [3] Renationaliser les entreprises stratégiques privatisées (autoroutes, aéroports) et recréer un EDF intégré (production, réseau, fourniture) hors du marché européen
@@ -584,7 +584,7 @@ question-2027-soc-01: Que pensez-vous de l'égalité homme-femme en France ?
 [2] Il y a eu des progrès, mais il reste du chemin à faire, surtout sur les salaires et les violences
 
 question-2027-soc-02: Que pensez-vous des droits des personnes LGBT+ ?
-[2] Le cadre légal actuel (mariage pour tous, PMA) est suffisant
+[2] Le cadre actuel (mariage pour tous, PMA) est une bonne chose et suffit
 
 question-2027-soc-03: Quelle place pour la religion dans notre société ?
 [3] La religion est une affaire strictement privée, l'État doit imposer la sécularisation de l'espace public

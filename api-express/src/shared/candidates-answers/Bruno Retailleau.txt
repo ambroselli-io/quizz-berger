@@ -73,7 +73,7 @@ Climat, Énergie et Écologie:
 
 
 question-2027-climat-01: Comment vous positionnez-vous face au changement climatique ?
-[1] Le climat change, mais il ne faut pas ajouter de contraintes écologiques
+[1] L'homme y contribue, mais ce n'est pas une priorité : pas de nouvelles contraintes
 
 question-2027-climat-02: Que pensez-vous de l'énergie nucléaire ?
 [0] Construire massivement de nouvelles centrales nucléaires

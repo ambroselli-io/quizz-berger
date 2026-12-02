@@ -73,7 +73,7 @@ Climat, Énergie et Écologie:
 
 
 question-2027-climat-01: Comment vous positionnez-vous face au changement climatique ?
-[1] Le climat change, mais il ne faut pas ajouter de contraintes écologiques
+[1] L'homme y contribue, mais ce n'est pas une priorité : pas de nouvelles contraintes
 
 question-2027-climat-02: Que pensez-vous de l'énergie nucléaire ?
 [1] Maintenir et développer modérément le parc existant
@@ -213,7 +213,7 @@ question-2027-eco-01: Que pensez-vous du libre-échange et de la mondialisation 
 [1] Limiter le libre-échange à ce qu'on ne peut pas produire nous-mêmes
 
 question-2027-eco-02: La France devrait-elle réindustrialiser son territoire ?
-[0] Absolument, il faut rapatrier nos usines, quitte à mettre des barrières douanières
+[0] Oui, massivement : il faut faire revenir un maximum d'usines, quitte à taxer fortement les importations
 
 question-2027-eco-03b: Que pensez-vous de la privatisation des grandes entreprises publiques (EDF, SNCF...) ?
 [3] Renationaliser les entreprises stratégiques privatisées (autoroutes, aéroports) et recréer un EDF intégré (production, réseau, fourniture) hors du marché européen
@@ -584,7 +584,7 @@ question-2027-soc-01: Que pensez-vous de l'égalité homme-femme en France ?
 [1] La société est déjà suffisamment égalitaire, l'État n'a plus besoin d'intervenir
 
 question-2027-soc-02: Que pensez-vous des droits des personnes LGBT+ ?
-[1] Statu quo, mais l'État ne devrait pas en faire plus
+[1] Garder le mariage pour tous à contrecœur, et ne rien ajouter
 
 question-2027-soc-03: Quelle place pour la religion dans notre société ?
 [1] La France est laïque mais nos valeurs sont judéo-chrétiennes, il faut les protéger
