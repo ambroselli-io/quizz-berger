@@ -651,7 +651,7 @@ question-2027-trav-04: Que pensez-vous du RSA conditionné à des heures d'activ
 [1] Le RSA doit rester un droit, sans contrepartie d'activité
 
 question-2027-trav-05: Que pensez-vous du SMIC et des bas salaires ?
-[1] Augmentation régulière, indexée sur l'inflation
+[1] Augmentation modérée et régulière (au moins l'inflation)
 
 question-2027-trav-06b: Quel est votre avis sur le télétravail ?
 [0] En faire un droit pour tous les salariés dont le métier le permet
