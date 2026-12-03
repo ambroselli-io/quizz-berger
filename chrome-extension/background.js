@@ -1,5 +1,26 @@
+const SCRIPTS = ['names.js', 'blueify.js', 'content.js'];
+
+// false: quizz-du-berger.com only (first Chrome Web Store submission).
+// true: also any site on an icon click; then add "activeTab" and "scripting" to the manifest's permissions.
+const WORLDWIDE = false;
+const isQuizzSite = (url) => /^https:\/\/([^/]+\.)?quizz-du-berger\.com\//.test(url || '');
+
+// Icon click. On quizz-du-berger.com it flips the on/off setting (same as the header switch).
+// Anywhere else, activeTab grants access to this tab for this click only: inject the scripts now.
+chrome.action.onClicked.addListener(async (tab) => {
+  if (!tab.id) return;
+  if (isQuizzSite(tab.url)) {
+    const { enabled } = await chrome.storage.local.get({ enabled: true });
+    await chrome.storage.local.set({ enabled: !enabled });
+    chrome.tabs.reload(tab.id);
+    return;
+  }
+  if (WORLDWIDE) await chrome.scripting.executeScript({ target: { tabId: tab.id }, files: SCRIPTS });
+});
+
 // Content scripts cannot read the pixels of a cross-origin image (tainted canvas).
-// The service worker has host_permissions, so it downloads the bytes and hands back a data: URL.
+// The service worker downloads the bytes when it has access to the image's host
+// (the active tab's origin, or quizz-du-berger.com), and hands back a data: URL.
 chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
   if (message?.type !== 'fetch-image') return false;
   fetch(message.url, { credentials: 'omit' })

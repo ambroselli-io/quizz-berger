@@ -44,6 +44,8 @@ function blueifyImageData(imageData, settings = BLUE_SETTINGS) {
 // Loads `src` (a data:, blob: or same-origin URL), returns a blue data: URL.
 async function blueifyUrl(src, settings, mimeType = '', maxSide = 1600) {
   const img = new Image();
+  // An image from a CDN that sends CORS headers can still be read without the service worker.
+  if (!src.startsWith('data:') && !src.startsWith('blob:')) img.crossOrigin = 'anonymous';
   img.src = src;
   await img.decode();
   const scale = Math.min(1, maxSide / Math.max(img.naturalWidth, img.naturalHeight));

@@ -41,6 +41,7 @@ const Footer = () => {
             <p className="text-xs font-semibold uppercase tracking-wide text-gray-500">À propos</p>
             <Link to="/qui-sommes-nous" className="text-sm text-gray-300 hover:text-white">Qui sommes-nous ?</Link>
             <Link to="/methodologie" className="text-sm text-gray-300 hover:text-white">Méthodologie</Link>
+            <a href="/qui-sommes-nous#presse" className="text-sm text-gray-300 hover:text-white">Ils parlent de nous</a>
             <Link to="/soutenir" className="text-sm text-gray-300 hover:text-white">Soutenir le projet</Link>
             <Link to="/stats" className="text-sm text-gray-300 hover:text-white">Statistiques</Link>
             <Link to="/contact" className="text-sm text-gray-300 hover:text-white">Nous contacter</Link>

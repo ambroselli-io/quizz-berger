@@ -1,4 +1,8 @@
 (() => {
+  // A second click on the icon injects the scripts again: run once per page.
+  if (window.__presidentielleEnBleu) return;
+  window.__presidentielleEnBleu = true;
+
   const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const byLength = (a, b) => b.length - a.length;
   const boundary = (alts) => new RegExp(`(?<![\\p{L}\\p{N}])(?:${alts.sort(byLength).map(escape).join('|')})(?![\\p{L}\\p{N}])`, 'gu');
@@ -137,8 +141,9 @@
     let dataUrl = src;
     if (!src.startsWith('data:')) {
       const res = await chrome.runtime.sendMessage({ type: 'fetch-image', url: src });
-      if (!res || res.error) throw new Error(res?.error || 'fetch failed');
-      dataUrl = res.dataUrl;
+      // No access to the image's host (a CDN, with activeTab only): try a CORS load instead,
+      // which throws on a tainted canvas when the CDN does not allow it. The image then stays as is.
+      dataUrl = res?.dataUrl || src;
     }
     const blue = await blueifyUrl(dataUrl, BLUE_SETTINGS);
     // Without this the browser would keep picking the original from srcset / <source>.
@@ -210,7 +215,9 @@
     headerList.prepend(li);
   }
 
-  chrome.storage.local.get({ enabled: true }, async ({ enabled }) => {
+  chrome.storage.local.get({ enabled: true }, async (stored) => {
+    // Outside quizz-du-berger.com the scripts only run after a click on the icon: always on.
+    const enabled = IS_QUIZZ_SITE ? stored.enabled : true;
     await whenSettled();
     mountToggle(enabled);
     // React may re-render the header and drop the switch: put it back.

@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Présidentielle en bleu",
-  "version": "1.0.0",
-  "description": "Renomme les candidats à la présidentielle 2027 et leur donne la peau bleue.",
+  "version": "1.1.0",
+  "description": "Le Quizz du Berger version schtroumpf : chaque candidat à la présidentielle 2027 a son surnom et son dessin.",
   "icons": {
     "16": "icons/icon16.png",
     "32": "icons/icon32.png",
@@ -13,23 +13,25 @@
     "storage"
   ],
   "host_permissions": [
-    "<all_urls>"
+    "https://quizz-du-berger.com/*",
+    "https://*.quizz-du-berger.com/*"
   ],
   "background": {
     "service_worker": "background.js"
   },
   "action": {
-    "default_popup": "popup.html",
     "default_icon": {
       "16": "icons/icon16.png",
       "32": "icons/icon32.png",
       "48": "icons/icon48.png"
-    }
+    },
+    "default_title": "Mode schtroumpf (quizz-du-berger.com)"
   },
   "content_scripts": [
     {
       "matches": [
-        "<all_urls>"
+        "https://quizz-du-berger.com/*",
+        "https://*.quizz-du-berger.com/*"
       ],
       "js": [
         "names.js",
@@ -45,7 +47,8 @@
         "pictures/*"
       ],
       "matches": [
-        "<all_urls>"
+        "https://quizz-du-berger.com/*",
+        "https://*.quizz-du-berger.com/*"
       ]
     }
   ]

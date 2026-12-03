@@ -1,6 +1,7 @@
 import { Link } from '@app/lib/router';
 import { quizzQuestionsCount, quizzThemesCount } from '@app/utils/quizz';
 import { candidatesCount } from '@app/utils/seo';
+import { pressMentions } from '@app/content/press';
 
 export default function QuiSommesNous() {
   return (
@@ -50,6 +51,21 @@ export default function QuiSommesNous() {
           réponse, 0 quand elles n'ont aucun rapport. Le calcul complet est détaillé sur la page{' '}
           <Link to="/methodologie">Méthodologie</Link>.
         </p>
+
+        <h2 id="presse" className="scroll-mt-20 font-[Merriweather] text-2xl font-bold text-quizz-dark">
+          Ils parlent de nous
+        </h2>
+        <ul>
+          {pressMentions.map((mention) => (
+            <li key={mention.url}>
+              <b>{mention.outlet}</b>
+              {mention.date && <> ({mention.date})</>}&nbsp;:{' '}
+              <a href={mention.url} target="_blank" rel="noreferrer" lang={mention.lang}>
+                {mention.title}
+              </a>
+            </li>
+          ))}
+        </ul>
 
         <h2 className="font-[Merriweather] text-2xl font-bold text-quizz-dark">Open-source et contact</h2>
         <p>
