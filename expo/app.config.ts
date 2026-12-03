@@ -2,7 +2,7 @@ import { ExpoConfig, ConfigContext } from "expo/config";
 
 const version = "1.2.2";
 const buildNumber = "10";
-
+// bump
 export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
   name: "Quizz du Berger",
