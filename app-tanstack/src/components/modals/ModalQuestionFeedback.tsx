@@ -36,7 +36,7 @@ const ModalQuestionFeedback = ({ isActive, onClose, question, theme, userAnswerI
       `Question: ${question._id}`,
       `Intitulé: ${question.fr}`,
       `Réponses proposées: ${question.answers.join(' | ')}`,
-      `Réponse de l'utilisateur: ${userAnswerIndex !== undefined ? question.answers[userAnswerIndex] : '(pas encore répondu)'}`,
+      `Réponse de l'utilisateur: ${userAnswerIndex !== undefined ? (question.answers[userAnswerIndex] ?? '(question passée)') : '(pas encore répondu)'}`,
       '',
       state.message.trim(),
     ];

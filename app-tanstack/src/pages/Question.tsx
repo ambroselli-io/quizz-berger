@@ -7,6 +7,7 @@ import useUser from '@app/hooks/useUser';
 import useUserAnswers from '@app/hooks/useUserAnswers';
 import ModalQuestionFeedback from '@app/components/modals/ModalQuestionFeedback';
 import { Star } from 'lucide-react';
+import { SKIPPED_ANSWER_INDEX } from '@app/shared/utils/score';
 
 export default function Question() {
   useUser({ redirectOnLoggedOut: '/' });
@@ -97,8 +98,7 @@ export default function Question() {
   const goToThemes = () => navigate('/themes');
 
   const { user } = useUser();
-  const sendAnswer = async (e: React.MouseEvent<HTMLButtonElement>) => {
-    const answerIndex = Number((e.target as HTMLElement).getAttribute('data-index'));
+  const sendAnswer = async (answerIndex: number) => {
     await setAnswer({
       userId: user?._id ?? '',
       themeId: theme._id,
@@ -178,8 +178,7 @@ export default function Question() {
           {question?.answers.map((answer, index) => (
             <button
               key={index}
-              data-index={index}
-              onClick={sendAnswer}
+              onClick={() => sendAnswer(index)}
               className="w-full cursor-pointer rounded-lg border border-gray-200 px-2.5 py-2.5 text-base tracking-[0.01rem] text-balance"
               style={{
                 backgroundColor: currentAnswerIndex === index ? '#111827' : '#ffffff',
@@ -190,6 +189,15 @@ export default function Question() {
               {answer}
             </button>
           ))}
+          <button
+            type="button"
+            onClick={() => sendAnswer(SKIPPED_ANSWER_INDEX)}
+            aria-pressed={currentAnswerIndex === SKIPPED_ANSWER_INDEX}
+            className={`cursor-pointer rounded-lg border border-dashed px-6 py-2 text-sm ${currentAnswerIndex === SKIPPED_ANSWER_INDEX ? 'border-gray-900 bg-gray-900 text-white' : 'border-gray-300 bg-white text-gray-600'}`}
+          >
+            Passer
+            <span className="block text-xs opacity-75">Cette question ne comptera pas dans vos résultats</span>
+          </button>
         </div>
 
         <button

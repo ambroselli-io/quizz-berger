@@ -11,6 +11,9 @@ import type { Question } from "~/types/quizz";
 
 const maxScorePerAnswer = 5;
 
+// "Passer": the user saw the question (it counts in their progress) but it stays out of every score.
+export const SKIPPED_ANSWER_INDEX = -1;
+
 /*
 
 INPUT
@@ -47,7 +50,9 @@ export const getCandidatesScorePerThemes = (
   candidatesAnswers: Array<CandidateAnswer>,
   quizzQuestions: Array<Question>,
 ): Array<UserAnswerWithScorePerThemeAndMax> => {
-  const userAnswersWithScoreLines: Array<UserAnswerWithScoreLine> = userAnswers.map(addScoreLinesToAnswers(quizzQuestions));
+  const userAnswersWithScoreLines: Array<UserAnswerWithScoreLine> = userAnswers
+    .filter((answer) => answer.answerIndex !== SKIPPED_ANSWER_INDEX)
+    .map(addScoreLinesToAnswers(quizzQuestions));
 
   return candidatesAnswers
     .map((candidate) => {

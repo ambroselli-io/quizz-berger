@@ -5,6 +5,7 @@ import { quizz } from '@app/utils/quizz';
 import { isInQuickQuizz } from '@app/utils/quick-quizz';
 import { Avatar } from '@app/components/result/VerticalPodium';
 import type { Answer, QuizzQuestion, QuizzTheme } from '@app/types/quizz';
+import { SKIPPED_ANSWER_INDEX } from '@app/shared/utils/score';
 
 export interface QuestionPerson {
   pseudo: string;
@@ -173,7 +174,9 @@ const QuestionByQuestion = ({ answers, persons }: QuestionByQuestionProps) => {
   const [visible, setVisible] = useState(FIRST_COUNT);
 
   const items = useMemo(() => {
-    const userAnswers = new Map(answers.map((a) => [a.questionId, a.answerIndex]));
+    const userAnswers = new Map(
+      answers.filter((a) => a.answerIndex !== SKIPPED_ANSWER_INDEX).map((a) => [a.questionId, a.answerIndex]),
+    );
     const personAnswers = persons.map((p) => ({
       person: p,
       byQuestion: new Map(p.answers.map((a) => [a.questionId, a.answerIndex])),
