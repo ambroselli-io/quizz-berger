@@ -170,9 +170,52 @@
       else window.addEventListener('load', idle, { once: true });
     });
 
+  // ---------- on/off switch, shown on the page itself ----------
+  function buildToggle(enabled) {
+    const label = document.createElement('label');
+    label.dataset.bleuToggle = '1';
+    label.title = enabled ? 'Désactiver le mode schtroumpf' : 'Activer le mode schtroumpf';
+    label.style.cssText =
+      'display:inline-flex;align-items:center;gap:8px;cursor:pointer;font:600 13px system-ui,sans-serif;' +
+      'color:#fff;user-select:none;white-space:nowrap;';
+    const track = document.createElement('span');
+    track.style.cssText =
+      `position:relative;width:36px;height:20px;border-radius:10px;transition:background .2s;` +
+      `background:${enabled ? '#3b8fd9' : '#6b7280'};`;
+    const knob = document.createElement('span');
+    knob.style.cssText =
+      `position:absolute;top:2px;left:${enabled ? '18px' : '2px'};width:16px;height:16px;` +
+      'border-radius:50%;background:#fff;transition:left .2s;';
+    track.append(knob);
+    const text = document.createElement('span');
+    text.textContent = 'Mode schtroumpf';
+    label.append(track, text);
+    label.addEventListener('click', (e) => {
+      e.preventDefault();
+      chrome.storage.local.set({ enabled: !enabled }, () => location.reload());
+    });
+    return label;
+  }
+
+  // Only in the quizz-du-berger.com header; elsewhere the extension popup does the job.
+  const IS_QUIZZ_SITE = /(^|\.)quizz-du-berger\.com$/.test(location.hostname);
+
+  function mountToggle(enabled) {
+    if (!IS_QUIZZ_SITE || document.querySelector('[data-bleu-toggle]')) return;
+    const headerList = document.querySelector('nav ul');
+    if (!headerList) return;
+    const li = document.createElement('li');
+    li.style.cssText = 'display:flex;align-items:center;';
+    li.append(buildToggle(enabled));
+    headerList.prepend(li);
+  }
+
   chrome.storage.local.get({ enabled: true }, async ({ enabled }) => {
-    if (!enabled) return;
     await whenSettled();
+    mountToggle(enabled);
+    // React may re-render the header and drop the switch: put it back.
+    if (IS_QUIZZ_SITE) setInterval(() => mountToggle(enabled), 1000);
+    if (!enabled) return;
     document.title = rename(document.title);
     run(document.body);
 

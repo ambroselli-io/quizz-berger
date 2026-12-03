@@ -12,3 +12,6 @@ backup
 .claude/commands/
 .claude/routines/
 .claude/tmp-upload/
+
+# Chrome extension package (built for the Chrome Web Store)
+presidentielle-en-bleu-*.zip

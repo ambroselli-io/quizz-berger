@@ -26855,6 +26855,8 @@
     "picture": "candidates/patrick-sebastien.png",
     "color": "#FF6B35",
     "isCandidate": true,
+    "withdrawn": true,
+    "withdrawnAt": "2026-10-28",
     "themes": [
       "theme-2027-affaires-etrangeres",
       "theme-2027-agriculture",

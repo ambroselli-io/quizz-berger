@@ -1811,6 +1811,51 @@ export const candidacies: Candidacy[] = [
       },
     ],
   },
+  {
+    slug: 'francois-hollande',
+    status: 'declared',
+    movement: 'Parti socialiste',
+    summary:
+      "François Hollande, président de la République de 2012 à 2017, ne participe pas à la primaire socialiste d'octobre. Il a publié le livre Unir et avait fixé sa décision au mois de décembre, en assurant qu'il « n'y aura qu'une seule candidature de la gauche sociale-démocrate ». Après la victoire de Raphaël Glucksmann à cette primaire, il fait campagne : déplacements, local de campagne, équipe. Le 28 novembre, il se donne jusqu'en février pour officialiser sa décision.",
+    events: [
+      {
+        date: '2026-09-02',
+        type: 'step',
+        label: "Il assure qu'il n'y aura qu'une seule candidature sociale-démocrate, et renvoie sa décision à décembre.",
+        sources: [
+          {
+            label: 'franceinfo',
+            url: 'https://www.franceinfo.fr/elections/presidentielle/il-n-y-aura-qu-une-seule-candidature-de-la-gauche-social-democrate-a-la-presidentielle-2027-assure-francois-hollande_8173478.html',
+            date: '2026-09-02',
+          },
+        ],
+      },
+      {
+        date: '2026-11-04',
+        type: 'step',
+        label: "Son entourage annonce qu'il repousse sa décision à janvier, le paysage n'étant « pas encore dégagé ».",
+        sources: [
+          {
+            label: 'France 24 (AFP)',
+            url: 'https://www.france24.com/fr/info-en-continu/20261104-pr%C3%A9sidentielle-hollande-ne-l%C3%A2che-rien-malgr%C3%A9-la-victoire-de-glucksmann',
+            date: '2026-11-04',
+          },
+        ],
+      },
+      {
+        date: '2026-11-28',
+        type: 'step',
+        label: "Il se donne jusqu'en février pour dévoiler ses intentions, entre une candidature et un soutien à Raphaël Glucksmann.",
+        sources: [
+          {
+            label: 'franceinfo',
+            url: 'https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html',
+            date: '2026-11-28',
+          },
+        ],
+      },
+    ],
+  },
   // --- Ils ont renoncé ---
   {
     slug: 'clementine-autain',
@@ -2207,58 +2252,12 @@ export const candidacies: Candidacy[] = [
       },
     ],
   },
-  // --- Pas encore candidats ---
-  {
-    slug: 'francois-hollande',
-    status: 'potential',
-    movement: 'Parti socialiste',
-    summary:
-      "François Hollande, président de la République de 2012 à 2017, ne participe pas à la primaire socialiste d'octobre. Il a publié le livre Unir et avait fixé sa décision au mois de décembre, en assurant qu'il « n'y aura qu'une seule candidature de la gauche sociale-démocrate ». Après la victoire de Raphaël Glucksmann à cette primaire, il poursuit ses déplacements, ouvre un local de campagne et repousse sa décision : le 28 novembre, il se donne jusqu'en février pour dévoiler ses intentions.",
-    events: [
-      {
-        date: '2026-09-02',
-        type: 'step',
-        label: "Il assure qu'il n'y aura qu'une seule candidature sociale-démocrate, et renvoie sa décision à décembre.",
-        sources: [
-          {
-            label: 'franceinfo',
-            url: 'https://www.franceinfo.fr/elections/presidentielle/il-n-y-aura-qu-une-seule-candidature-de-la-gauche-social-democrate-a-la-presidentielle-2027-assure-francois-hollande_8173478.html',
-            date: '2026-09-02',
-          },
-        ],
-      },
-      {
-        date: '2026-11-04',
-        type: 'step',
-        label: "Son entourage annonce qu'il repousse sa décision à janvier, le paysage n'étant « pas encore dégagé ».",
-        sources: [
-          {
-            label: 'France 24 (AFP)',
-            url: 'https://www.france24.com/fr/info-en-continu/20261104-pr%C3%A9sidentielle-hollande-ne-l%C3%A2che-rien-malgr%C3%A9-la-victoire-de-glucksmann',
-            date: '2026-11-04',
-          },
-        ],
-      },
-      {
-        date: '2026-11-28',
-        type: 'step',
-        label: "Il se donne jusqu'en février pour dévoiler ses intentions, entre une candidature et un soutien à Raphaël Glucksmann.",
-        sources: [
-          {
-            label: 'franceinfo',
-            url: 'https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html',
-            date: '2026-11-28',
-          },
-        ],
-      },
-    ],
-  },
   {
     slug: 'patrick-sebastien',
-    status: 'potential',
+    status: 'withdrawn',
     movement: 'Ça suffit',
     summary:
-      "Patrick Sébastien a lancé le mouvement « Ça suffit », une plateforme qui recueille les propositions des Français pour les porter aux candidats de 2027. Interrogé sur une candidature à lui, il répond qu'il ne se présente à rien.",
+      "Patrick Sébastien a lancé le mouvement « Ça suffit », une plateforme qui recueille les propositions des Français pour les porter aux candidats de 2027. Interrogé sur une candidature à lui, il répond qu'il ne se présente à rien. Le 28 octobre 2026, sur Sud Radio, il dit que s'il devait voter aujourd'hui, il voterait pour David Lisnard.",
     quote: {
       text: "Je ne me présente à rien. Je ne veux pas être président de la République.",
       source: {
@@ -2266,8 +2265,22 @@ export const candidacies: Candidacy[] = [
         url: 'https://vl-media.fr/est-ce-que-patrick-sebastien-sera-candidat-a-la-presidentielle-2027/',
       },
     },
-    events: [],
+    events: [
+      {
+        date: '2026-10-28',
+        type: 'withdrawal',
+        label: "Il écarte de nouveau une candidature et dit qu'il voterait aujourd'hui pour David Lisnard.",
+        sources: [
+          {
+            label: 'Sud Radio',
+            url: 'https://www.sudradio.fr/sud-radio/patrick-sebastien-un-2e-tour-glucksmann-lisnard-ca-me-plairait',
+            date: '2026-10-28',
+          },
+        ],
+      },
+    ],
   },
+  // --- Pas encore candidats ---
   {
     slug: 'parti-animaliste',
     status: 'declared',

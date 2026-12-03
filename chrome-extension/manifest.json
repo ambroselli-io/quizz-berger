@@ -1,8 +1,14 @@
 {
   "manifest_version": 3,
   "name": "Présidentielle en bleu",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Renomme les candidats à la présidentielle 2027 et leur donne la peau bleue.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "permissions": [
     "storage"
   ],
@@ -13,7 +19,12 @@
     "service_worker": "background.js"
   },
   "action": {
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
   },
   "content_scripts": [
     {
