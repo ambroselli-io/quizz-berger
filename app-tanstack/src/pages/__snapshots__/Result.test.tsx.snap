@@ -21,7 +21,7 @@ exports[`Result (/result) > renders every candidate in the race and locks their 
     ],
   },
   {
-    "percent": 91,
+    "percent": 92,
     "pseudos": [
       "Clémentine Autain",
     ],
@@ -33,248 +33,253 @@ exports[`Result (/result) > renders every candidate in the race and locks their 
     ],
   },
   {
-    "percent": 81,
+    "percent": 82,
     "pseudos": [
       "Juan Branco",
     ],
   },
   {
-    "percent": 80,
+    "percent": 82,
     "pseudos": [
       "François Ruffin",
     ],
   },
   {
-    "percent": 78,
+    "percent": 80,
     "pseudos": [
       "Sylvain Durif",
     ],
   },
   {
-    "percent": 75,
+    "percent": 77,
     "pseudos": [
       "Lydie Massard",
     ],
   },
   {
-    "percent": 75,
+    "percent": 77,
     "pseudos": [
       "Delphine Batho",
     ],
   },
   {
-    "percent": 73,
-    "pseudos": [
-      "Fabien Roussel",
-    ],
-  },
-  {
-    "percent": 73,
+    "percent": 76,
     "pseudos": [
       "Emmanuel Maurel",
     ],
   },
   {
-    "percent": 72,
+    "percent": 76,
+    "pseudos": [
+      "Fabien Roussel",
+    ],
+  },
+  {
+    "percent": 75,
     "pseudos": [
       "Marine Tondelier",
     ],
   },
   {
-    "percent": 71,
+    "percent": 74,
     "pseudos": [
       "Olivier Faure",
     ],
   },
   {
-    "percent": 70,
+    "percent": 73,
     "pseudos": [
       "Francis Lalanne",
     ],
   },
   {
-    "percent": 65,
+    "percent": 68,
     "pseudos": [
       "Jérôme Guedj",
     ],
   },
   {
-    "percent": 63,
+    "percent": 67,
     "pseudos": [
       "Parti animaliste",
     ],
   },
   {
-    "percent": 62,
+    "percent": 66,
     "pseudos": [
       "Parti pirate",
-      "Raphaël Glucksmann",
     ],
   },
   {
-    "percent": 62,
+    "percent": 65,
     "pseudos": [
       "Ségolène Royal",
     ],
   },
   {
-    "percent": 61,
+    "percent": 65,
+    "pseudos": [
+      "Raphaël Glucksmann",
+    ],
+  },
+  {
+    "percent": 65,
     "pseudos": [
       "Philippe Brun",
     ],
   },
   {
-    "percent": 58,
+    "percent": 62,
     "pseudos": [
       "Benoît Mathieu",
     ],
   },
   {
-    "percent": 56,
-    "pseudos": [
-      "Antoine Mikolajczak",
-    ],
-  },
-  {
-    "percent": 56,
+    "percent": 60,
     "pseudos": [
       "Natacha Polony",
     ],
   },
   {
-    "percent": 54,
+    "percent": 59,
+    "pseudos": [
+      "Antoine Mikolajczak",
+    ],
+  },
+  {
+    "percent": 58,
     "pseudos": [
       "Fabien Verdier",
     ],
   },
   {
-    "percent": 53,
+    "percent": 57,
     "pseudos": [
       "Bernard Cazeneuve",
     ],
   },
   {
-    "percent": 53,
+    "percent": 57,
     "pseudos": [
       "Karim Bouamrane",
     ],
   },
   {
-    "percent": 51,
+    "percent": 55,
     "pseudos": [
       "François Asselineau",
     ],
   },
   {
-    "percent": 50,
+    "percent": 55,
     "pseudos": [
       "François Hollande",
     ],
   },
   {
-    "percent": 49,
-    "pseudos": [
-      "Dominique de Villepin",
-    ],
-  },
-  {
-    "percent": 48,
+    "percent": 53,
     "pseudos": [
       "Florian Philippot",
     ],
   },
   {
-    "percent": 47,
+    "percent": 52,
     "pseudos": [
       "Patrick Sébastien",
     ],
   },
   {
-    "percent": 44,
+    "percent": 50,
+    "pseudos": [
+      "Dominique de Villepin",
+    ],
+  },
+  {
+    "percent": 49,
     "pseudos": [
       "François Bayrou",
     ],
   },
   {
-    "percent": 41,
+    "percent": 47,
     "pseudos": [
       "Clara Egger",
     ],
   },
   {
-    "percent": 38,
+    "percent": 43,
     "pseudos": [
       "Nicolas Dupont-Aignan",
     ],
   },
   {
-    "percent": 36,
-    "pseudos": [
-      "Marine Le Pen",
-    ],
-  },
-  {
-    "percent": 35,
+    "percent": 41,
     "pseudos": [
       "Jordan Bardella",
     ],
   },
   {
-    "percent": 31,
+    "percent": 41,
+    "pseudos": [
+      "Marine Le Pen",
+    ],
+  },
+  {
+    "percent": 38,
     "pseudos": [
       "Olivier Becht",
     ],
   },
   {
-    "percent": 29,
+    "percent": 35,
     "pseudos": [
       "Teddy Riner",
     ],
   },
   {
-    "percent": 28,
+    "percent": 32,
     "pseudos": [
       "Gabriel Attal",
     ],
   },
   {
-    "percent": 25,
+    "percent": 32,
     "pseudos": [
       "Xavier Bertrand",
     ],
   },
   {
-    "percent": 24,
-    "pseudos": [
-      "Édouard Philippe",
-    ],
-  },
-  {
-    "percent": 22,
-    "pseudos": [
-      "Éric Zemmour",
-    ],
-  },
-  {
-    "percent": 22,
+    "percent": 29,
     "pseudos": [
       "Gérald Darmanin",
     ],
   },
   {
-    "percent": 19,
+    "percent": 29,
     "pseudos": [
-      "David Lisnard",
+      "Édouard Philippe",
     ],
   },
   {
-    "percent": 19,
+    "percent": 28,
+    "pseudos": [
+      "Éric Zemmour",
+    ],
+  },
+  {
+    "percent": 27,
     "pseudos": [
       "Laurent Wauquiez",
     ],
   },
   {
-    "percent": 18,
+    "percent": 23,
+    "pseudos": [
+      "David Lisnard",
+    ],
+  },
+  {
+    "percent": 21,
     "pseudos": [
       "Bruno Retailleau",
     ],

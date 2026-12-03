@@ -65,7 +65,11 @@ const addScoreToCandidateAnswer = (
     );
     const isSameAnswer = candidateMatchingAnswer?.answerIndex === userAnswer.answerIndex;
     const isNotInterestedAnswer = !userAnswer.scoreLine.filter(Boolean).length;
-    if (isSameAnswer && isNotInterestedAnswer) continue;
+    // Both "Je n'ai pas d'avis": not a topic for either of them, which is an agreement. Its score line is all zeros.
+    if (isSameAnswer && isNotInterestedAnswer) {
+      toReturn.push({ ...userAnswer, score: maxScorePerAnswer });
+      continue;
+    }
     const politicalPartyMatchingAnswersIndex = candidateMatchingAnswer?.answerIndex;
     toReturn.push({
       ...userAnswer,

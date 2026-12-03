@@ -94,10 +94,13 @@ const addScoreToCandidateAnswer = (
     const candidateMatchingAnswer = candidateAnswers.find(
       (partyAnswer) => partyAnswer.questionId === userAnswer.questionId,
     );
-    // if user answer score is 0 and candidate has the same answer, we ignore it
+    // Both "Je n'ai pas d'avis": not a topic for either of them, which is an agreement. Its score line is all zeros.
     const isSameAnswer = candidateMatchingAnswer?.answerIndex === userAnswer.answerIndex;
     const isNotInterestedAnswer = !userAnswer.scoreLine.filter(Boolean).length;
-    if (isSameAnswer && isNotInterestedAnswer) continue;
+    if (isSameAnswer && isNotInterestedAnswer) {
+      toReturn.push({ ...userAnswer, score: maxScorePerAnswer });
+      continue;
+    }
     const politicalPartyMatchingAnswersIndex = candidateMatchingAnswer?.answerIndex;
     toReturn.push({
       ...userAnswer,
