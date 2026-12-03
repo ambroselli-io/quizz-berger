@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { ChevronDown, ChevronUp } from 'lucide-react';
 import { Link } from '@app/lib/router';
 import { quizz } from '@app/utils/quizz';
+import { getQuestionHelp, helpLinkLabel } from '@app/utils/quizz-help';
 import { isInQuickQuizz } from '@app/utils/quick-quizz';
 import { Avatar } from '@app/components/result/VerticalPodium';
 import type { Answer, QuizzQuestion, QuizzTheme } from '@app/types/quizz';
@@ -69,6 +70,7 @@ interface CardProps {
 const QuestionCard = ({ number, question, theme, userAnswerIndex, personsPerAnswer }: CardProps) => {
   const [open, setOpen] = useState(true);
   const scores = question.scores[userAnswerIndex] ?? [];
+  const { help, helpUrl } = getQuestionHelp(question._id);
   const columns = { gridTemplateColumns: `repeat(${question.answers.length}, minmax(0, 1fr))` };
 
   return (
@@ -76,12 +78,12 @@ const QuestionCard = ({ number, question, theme, userAnswerIndex, personsPerAnsw
       <header className="flex items-start gap-3">
         <div className="flex-1">
           <div className="mb-2 flex flex-wrap items-center gap-2">
-            {question.help?.startsWith('http') && (
+            {helpUrl && (
               <a
-                href={question.help}
+                href={helpUrl}
                 target="_blank"
                 rel="noreferrer"
-                title="En savoir plus"
+                title={help || helpLinkLabel(helpUrl)}
                 className="flex h-7 w-7 items-center justify-center rounded-full border-2 border-gray-700 text-sm font-bold text-gray-700 no-underline"
               >
                 ?

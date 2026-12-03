@@ -8,6 +8,7 @@ import {
   getQuestionSlugById,
 } from '@app/utils/seo';
 import Footer from '@app/components/Footer';
+import { getQuestionHelp } from '@app/utils/quizz-help';
 
 export default function ThemePage() {
   const { themeSlug } = useParams<{ themeSlug: string }>();
@@ -55,6 +56,7 @@ export default function ThemePage() {
           <div className="space-y-8">
             {theme.questions.map((question, idx) => {
               const questionSlug = getQuestionSlugById(question._id);
+              const { help, helpUrl } = getQuestionHelp(question._id);
               return (
                 <div key={question._id} className="rounded-lg border border-gray-200 p-6">
                   <h3 className="mb-4 text-lg font-semibold text-quizz-dark">
@@ -70,6 +72,7 @@ export default function ThemePage() {
                       question.fr
                     )}
                   </h3>
+                  {help && <p className="mb-3 text-sm text-gray-600">{help}</p>}
                   <p className="mb-3 text-sm text-gray-500">Les réponses possibles :</p>
                   <ul className="space-y-2">
                     {question.answers.map((answer, ansIdx) => (
@@ -90,9 +93,9 @@ export default function ThemePage() {
                         Voir les positions des candidats →
                       </Link>
                     )}
-                    {question.help?.startsWith('http') && (
-                      <a href={question.help} target="_blank" rel="noreferrer" className="text-sm text-blue-600 hover:underline">
-                        {question.help.includes('wikipedia.org') ? 'En savoir plus (Wikipedia)' : 'En savoir plus'}
+                    {helpUrl && (
+                      <a href={helpUrl} target="_blank" rel="noreferrer" className="text-sm text-blue-600 hover:underline">
+                        {helpUrl.includes('wikipedia.org') ? 'En savoir plus (Wikipedia)' : 'En savoir plus'}
                       </a>
                     )}
                   </div>

@@ -169,7 +169,7 @@ question-2027-immi-09: Faut-il expulser les personnes étrangères condamnées p
 [2] Oui pour les crimes graves, mais au cas par cas et sous le contrôle du juge
 
 question-2027-immi-10: Que pensez-vous de l'accord de réadmission des migrants de la Manche avec le Royaume-Uni ?
-[2] Le dispositif actuel (« un pour un ») est un compromis raisonnable, il faut le maintenir tel quel
+[2] L'accord « un pour un », arrivé à échéance en octobre 2026, était un compromis raisonnable : il faut le reconduire tel quel
 
 question-2027-immi-11: Faut-il revoir le droit du sol (l'acquisition de la nationalité française par la naissance en France) ?
 [2] Il faut durcir les conditions de résidence des parents, comme cela a été fait à Mayotte, sans le supprimer
@@ -431,7 +431,7 @@ question-2027-pol-17: Dans le cas des mineurs, que pensez-vous du traitement des
 question-2027-pol-09: Que faire face aux rodéos motorisés ?
 [2] Sanctionner les rodéos tout en renforçant en parallèle la prévention et la médiation locale
 
-question-2027-pol-10: Que pensez-vous de la loi sur la présomption de légitime défense pour les forces de l'ordre, adoptée en juillet 2026 ?
+question-2027-pol-10: Que pensez-vous de la loi sur la présomption de légitime défense pour les forces de l'ordre, adoptée définitivement en novembre 2026 ?
 [3] S'opposer à la présomption : le droit commun doit s'appliquer à tous, y compris aux forces de l'ordre, pour éviter tout risque d'impunité
 
 question-2027-pol-11: Face à la crise des pompiers, faut-il augmenter les effectifs et les moyens des services d'incendie et de secours (Sdis) ?

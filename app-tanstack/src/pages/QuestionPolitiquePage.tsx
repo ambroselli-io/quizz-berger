@@ -11,6 +11,7 @@ import {
   comparisonPairs,
 } from '@app/utils/seo';
 import { quizzQuestionsCount } from '@app/utils/quizz';
+import { getQuestionHelp, helpLinkLabel } from '@app/utils/quizz-help';
 import Footer from '@app/components/Footer';
 import { getRouteApi } from '@tanstack/react-router';
 import { SOURCE_KIND_LABEL } from '@app/utils/candidate-sources';
@@ -24,6 +25,7 @@ export default function QuestionPolitiquePage() {
   const { sources } = routeApi.useLoaderData();
 
   if (!question) return null; // loader throws notFound() for unknown slugs
+  const { help, helpUrl } = getQuestionHelp(question.questionId);
 
   const themeSlug = themeSlugMap.find((t) => t.themeId === question.themeId)?.slug;
 
@@ -106,18 +108,16 @@ export default function QuestionPolitiquePage() {
         </section>
 
         {/* Context */}
-        {question.help && (
+        {(help || helpUrl) && (
           <section className="mx-auto w-full max-w-4xl px-5 pt-8">
             <div className="rounded-lg border border-blue-100 bg-blue-50 p-4">
-              {question.help.startsWith('http') ? (
-                <p className="text-sm text-blue-800">
-                  Pour mieux comprendre le contexte de cette question :{' '}
-                  <a href={question.help} target="_blank" rel="noreferrer" className="font-medium underline">
-                    {question.help.includes('wikipedia.org') ? "Lire l'article Wikipedia" : "Lire notre article"}
+              {help && <p className="text-sm text-blue-800">{help}</p>}
+              {helpUrl && (
+                <p className={`text-sm text-blue-800${help ? ' mt-2' : ''}`}>
+                  <a href={helpUrl} target="_blank" rel="noreferrer" className="font-medium underline">
+                    {helpLinkLabel(helpUrl)}
                   </a>
                 </p>
-              ) : (
-                <p className="text-sm text-blue-800">{question.help}</p>
               )}
             </div>
           </section>

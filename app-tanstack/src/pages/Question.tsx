@@ -1,6 +1,7 @@
 import { useEffect, useState, useMemo } from 'react';
 import { useParams, useNavigate, useLocation } from '@app/lib/router';
 import { quizz } from '@app/utils/quizz';
+import { getQuestionHelp, helpLinkLabel } from '@app/utils/quizz-help';
 import { readableTextColor } from '@app/utils/contrast';
 import { QUICK_QUIZZ_SEARCH, isInQuickQuizz, nextQuickQuizzStep, quickQuizzPath } from '@app/utils/quick-quizz';
 import useUser from '@app/hooks/useUser';
@@ -44,6 +45,7 @@ export default function Question() {
     [questions, questionId],
   );
   const question = questions[questionIndex];
+  const { help, helpUrl } = question ? getQuestionHelp(question._id) : {};
 
   const [currentAnswerIndex, setCurrentAnswerIndex] = useState<number | undefined>(
     userAnswers.find((a) => a.questionId === questionId)?.answerIndex,
@@ -143,9 +145,9 @@ export default function Question() {
         className="flex flex-col items-center justify-center bg-white px-5 pb-28 pt-10 max-lg:px-2.5 max-lg:pb-24"
       >
         <h2 className="mb-10 text-center text-2xl font-bold">{question?.fr}</h2>
-        {question?.help?.startsWith('http') && (
+        {!help && helpUrl && (
           <a
-            href={question.help}
+            href={helpUrl}
             target="_blank"
             rel="noreferrer"
             className="-mt-[30px] mb-10 text-center text-xs font-normal"
@@ -153,7 +155,7 @@ export default function Question() {
             Cliquez <strong className="underline">ici</strong> pour en savoir plus
           </a>
         )}
-        {question?.help && !question.help.startsWith('http') && !showHelpText && (
+        {help && !showHelpText && (
           <button
             type="button"
             onClick={() => setShowHelpText(true)}
@@ -162,8 +164,15 @@ export default function Question() {
             Cliquez <strong className="underline">ici</strong> pour en savoir plus
           </button>
         )}
-        {question?.help && !question.help.startsWith('http') && showHelpText && (
-          <p className="-mt-[30px] mb-10 max-w-2xl text-center text-sm text-gray-600">{question.help}</p>
+        {help && showHelpText && (
+          <div className="-mt-[30px] mb-10 max-w-2xl text-center text-sm text-gray-600">
+            <p>{help}</p>
+            {helpUrl && (
+              <a href={helpUrl} target="_blank" rel="noreferrer" className="mt-2 inline-block text-xs underline">
+                {helpLinkLabel(helpUrl)}
+              </a>
+            )}
+          </div>
         )}
         <button
           type="button"

@@ -4,6 +4,7 @@ export interface QuizzQuestion {
   answers: string[];
   scores: number[][];
   help?: string;
+  helpUrl?: string;
 }
 
 export interface QuizzTheme {

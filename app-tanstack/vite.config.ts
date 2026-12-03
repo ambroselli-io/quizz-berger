@@ -4,12 +4,14 @@ import viteReact from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { resolve } from 'path';
 import dayjs from 'dayjs';
+import quizzHelpPlugin from './vite-plugin-quizz-help';
 
 const buildId = JSON.stringify(`${dayjs().format('DD-MM-YYYY')} vers ${dayjs().format('HH')}:00`);
 
 // https://tanstack.com/start
 export default defineConfig({
   plugins: [
+    quizzHelpPlugin(),
     tailwindcss(),
     // tanstackStart must come before the React plugin.
     tanstackStart({

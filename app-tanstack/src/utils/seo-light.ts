@@ -89,7 +89,6 @@ export interface QuestionSlugEntry {
   fr: string;
   answers: string[];
   scores: number[][];
-  help?: string;
   seoTitle: string;
   seoDescription: string;
 }
@@ -466,7 +465,6 @@ function buildQuestionSlugMap(): QuestionSlugEntry[] {
         fr: question.fr,
         answers: question.answers,
         scores: question.scores,
-        help: question.help,
         seoTitle: hotTopic?.seoTitle || searchedQuestionTitles[question._id] || question.fr,
         seoDescription: hotTopic?.seoDescription || `Découvrez les positions des ${candidatesCount} candidats à la présidentielle 2027 : ${question.fr}`,
       });

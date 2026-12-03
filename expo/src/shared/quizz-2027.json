@@ -6,7 +6,8 @@
       {
         "_id": "question-2027-ae-01",
         "fr": "Que devrait faire la France face à la guerre en Ukraine ?",
-        "help": "https://fr.wikipedia.org/wiki/Invasion_de_l%27Ukraine_par_la_Russie",
+        "help": "La Russie a envahi l'Ukraine le 24 février 2022, et la guerre continue fin 2026. La France livre des armes (canons Caesar, missiles), forme des soldats ukrainiens et applique les sanctions européennes contre Moscou. Avec le Royaume-Uni, elle anime une « coalition des volontaires » prête à apporter des garanties de sécurité à l'Ukraine après un cessez-le-feu. Les uns veulent aider davantage, les autres craignent l'escalade et le coût.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Invasion_de_l'Ukraine_par_la_Russie",
         "answers": [
           "Envoyer des troupes françaises au sol si nécessaire",
           "Continuer le soutien militaire fort (armement, formation) et maintenir les sanctions",
@@ -27,7 +28,8 @@
       {
         "_id": "question-2027-ae-02",
         "fr": "Quel avenir pour la relation entre la France et l'OTAN ?",
-        "help": "https://fr.wikipedia.org/wiki/Organisation_du_trait%C3%A9_de_l%27Atlantique_nord",
+        "help": "La France a quitté le commandement intégré de l'OTAN en 1966, sous de Gaulle, et l'a rejoint à nouveau en 2009. En juin 2025, les alliés se sont engagés à porter leurs dépenses de défense à 5 % de leur PIB d'ici 2035, dont 3,5 % pour les armées au sens strict. Les doutes sur l'engagement des États-Unis relancent le débat entre l'alliance atlantique et une défense européenne plus autonome.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Relations_entre_la_France_et_l'OTAN",
         "answers": [
           "Sortir complètement de l'OTAN",
           "Sortir du commandement intégré de l'OTAN, garder le reste",
@@ -48,7 +50,8 @@
       {
         "_id": "question-2027-ae-03",
         "fr": "Quelle présence militaire française en Afrique ?",
-        "help": "https://fr.wikipedia.org/wiki/Politique_africaine_de_la_France",
+        "help": "Entre 2022 et 2025, l'armée française a quitté le Mali, le Burkina Faso, le Niger, le Tchad et le Sénégal, souvent à la demande des pouvoirs en place, et a rendu sa base en Côte d'Ivoire. Il reste une grande base permanente à Djibouti, avec environ 1 500 militaires, et un camp partagé au Gabon. Les uns y voient une perte d'influence au profit de la Russie, les autres la fin d'un héritage colonial.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Forces_armées_françaises_déployées_dans_le_monde",
         "answers": [
           "Renforcer notre présence militaire (lutte anti-terroriste, partenariats stratégiques)",
           "Maintenir le niveau de présence actuel",
@@ -67,7 +70,8 @@
       {
         "_id": "question-2027-ae-04",
         "fr": "Comment voyez-vous l'avenir de la construction européenne ?",
-        "help": "https://fr.wikipedia.org/wiki/Union_européenne",
+        "help": "L'Union européenne compte 27 pays depuis le départ du Royaume-Uni en 2020. Elle fixe déjà beaucoup de règles (commerce, concurrence, agriculture, normes des produits), mais la défense, les impôts et la politique étrangère restent surtout nationales et se décident souvent à l'unanimité. Plusieurs pays, dont l'Ukraine, sont candidats à l'entrée. Le débat oppose ceux qui veulent donner plus de pouvoirs à l'Union et ceux qui veulent en rendre aux États.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Union_européenne",
         "answers": [
           "Il faut aller vers une Europe fédérale avec une vraie constitution commune",
           "Il faut approfondir la coopération européenne sur les grands projets sans perdre notre souveraineté",
@@ -88,7 +92,8 @@
       {
         "_id": "question-2027-ae-05",
         "fr": "Que pensez-vous d'une armée européenne commune ?",
-        "help": "https://fr.wikipedia.org/wiki/Politique_de_s%C3%A9curit%C3%A9_et_de_d%C3%A9fense_commune",
+        "help": "Il n'existe pas d'armée de l'Union européenne : chaque pays garde ses soldats, et l'Union finance surtout des achats et des projets communs. En 2025, elle a lancé le plan « ReArm Europe », qui vise jusqu'à 800 milliards d'euros de dépenses de défense, dont 150 milliards de prêts. Une armée commune pose la question de qui décide d'envoyer des soldats au combat, et de la place de la dissuasion nucléaire française.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Politique_de_sécurité_et_de_défense_commune",
         "answers": [
           "Chaque pays doit garder son armée indépendante, point final",
           "On peut coopérer sur certaines missions, mais chacun garde le commandement de ses troupes",
@@ -105,7 +110,8 @@
       {
         "_id": "question-2027-ae-06",
         "fr": "Face à la montée en puissance de la Chine, que doit faire la France ?",
-        "help": "https://fr.wikipedia.org/wiki/Relations_entre_la_Chine_et_la_France",
+        "help": "En 2024, la France a acheté à la Chine pour environ 47 milliards d'euros de plus qu'elle ne lui a vendu, près de la moitié de son déficit commercial total. La Chine est à la fois un grand marché, un concurrent industriel et un régime à parti unique. En 2024, l'Union européenne a taxé les voitures électriques chinoises, et Pékin a répliqué en visant le cognac français.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Relations_entre_la_Chine_et_la_France",
         "answers": [
           "Rompre avec la Chine : dictature inacceptable",
           "Réduire fortement notre dépendance économique à la Chine",
@@ -124,6 +130,8 @@
       {
         "_id": "question-2027-ae-07",
         "fr": "Quel rôle économique la France doit-elle jouer en Afrique ?",
+        "help": "La part de la France dans les achats de l'Afrique a été à peu près divisée par deux depuis 2000. En Afrique subsaharienne, elle pesait environ 3 % des parts de marché en 2023, contre 17 % pour la Chine. Le franc CFA, utilisé par 14 pays africains et garanti par la France, reste contesté. Les uns veulent regagner du terrain économique, les autres tourner la page de liens hérités de la colonisation.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Franc_CFA",
         "answers": [
           "Renforcer notre influence économique (investissements, échanges, partenariats)",
           "Maintenir le niveau d'engagement actuel",
@@ -142,6 +150,8 @@
       {
         "_id": "question-2027-ae-08",
         "fr": "Dans le conflit Israël / Palestine, où vous situez-vous ?",
+        "help": "Israéliens et Palestiniens se disputent la même terre depuis des décennies : frontières, statut de Jérusalem, colonies en Cisjordanie, retour des réfugiés. Le 7 octobre 2023, l'attaque du Hamas a tué environ 1 200 personnes en Israël. La guerre qui a suivi à Gaza a fait près de 75 000 morts selon le ministère de la Santé de Gaza, dirigé par le Hamas. Un cessez-le-feu fragile est en place depuis octobre 2025.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Conflit_israélo-palestinien",
         "answers": [
           "Soutien sans réserve à Israël : c'est une démocratie qui se défend contre le terrorisme",
           "Plutôt du côté d'Israël, tout en regrettant les pertes civiles palestiniennes",
@@ -162,6 +172,8 @@
       {
         "_id": "question-2027-ae-09",
         "fr": "Que devrait faire la France face au conflit Israël / Palestine ?",
+        "help": "La France défend officiellement la « solution à deux États » : un État israélien et un État palestinien vivant côte à côte, en sécurité. Elle a reconnu l'État de Palestine en septembre 2025. Le débat porte sur les moyens d'agir : sanctions contre Israël ou contre le Hamas, suspension de l'accord commercial entre l'Union européenne et Israël, ventes d'armes, aide humanitaire à Gaza.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Solution_à_deux_États",
         "answers": [
           "Soutenir activement Israël (matériel, diplomatique)",
           "Maintenir une position pro-israélienne tout en appelant à la modération",
@@ -182,6 +194,8 @@
       {
         "_id": "question-2027-ae-10b",
         "fr": "La France a-t-elle bien fait de reconnaître l'État de Palestine ?",
+        "help": "Le 22 septembre 2025, à l'ONU, la France a reconnu l'État de Palestine, en même temps que le Royaume-Uni, le Canada, l'Australie et d'autres pays. Environ trois pays membres de l'ONU sur quatre le reconnaissent désormais. Pour les uns, ce geste relance la paix et la solution à deux États ; pour les autres, il intervient trop tôt, sans accord de paix ni désarmement du Hamas.",
+        "helpUrl": "https://www.diplomatie.gouv.fr/fr/le-ministere-en-action/agir-pour-la-paix-et-le-respect-des-droits-de-l-homme/agir-pour-la-securite-le-desarmement-et-la-non-proliferation/crises-et-conflits/comprendre-la-reconnaissance-par-la-france-de-l-etat-de-palestine",
         "answers": [
           "Oui, c'est un droit du peuple palestinien, elle aurait dû le faire plus tôt",
           "Oui sur le principe, mais avec des conditions plus strictes (libération des otages, désarmement du Hamas)",
@@ -200,7 +214,8 @@
       {
         "_id": "question-2027-ae-11",
         "fr": "Comment la France doit-elle réagir à l'intervention militaire américaine au Venezuela et à la capture du président Maduro ?",
-        "help": "https://fr.wikipedia.org/wiki/Nicol%C3%A1s_Maduro",
+        "help": "Le 3 janvier 2026, des forces spéciales américaines ont capturé le président vénézuélien Nicolás Maduro à Caracas et l'ont emmené à New York, où il est poursuivi pour trafic de drogue. Sa réélection de 2024 était contestée pour fraude, mais l'opération a eu lieu sans mandat de l'ONU, et son secrétaire général a dénoncé un « dangereux précédent ». Le débat oppose la fin d'un régime contesté et le respect de la souveraineté des États.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Enlèvement_de_Nicolás_Maduro_et_Cilia_Flores_par_les_États-Unis",
         "answers": [
           "Soutenir les États-Unis : Maduro était un dictateur et un narcotrafiquant, sa chute est une bonne nouvelle",
           "Approuver le résultat, mais regretter une intervention menée sans mandat international",
@@ -221,7 +236,8 @@
       {
         "_id": "question-2027-ae-12",
         "fr": "Face à la rivalité stratégique et commerciale entre les États-Unis et la Chine, quelle doit être la position de la France ?",
-        "help": "https://fr.wikipedia.org/wiki/Relations_entre_la_Chine_et_les_%C3%89tats-Unis",
+        "help": "Les États-Unis et la Chine, les deux premières économies du monde, s'affrontent sur le commerce, les technologies et la puissance militaire. En avril 2025, ils se sont imposé des droits de douane de plus de 100 %, avant de conclure une trêve. Washington pousse ses alliés à limiter leurs ventes de technologies à Pékin, alors que la Chine reste un débouché important pour les entreprises européennes.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Relations_entre_la_Chine_et_les_États-Unis",
         "answers": [
           "S'aligner sur les États-Unis pour contenir la Chine",
           "Rester dans le camp occidental, tout en gardant une marge d'autonomie",
@@ -240,7 +256,8 @@
       {
         "_id": "question-2027-ae-13",
         "fr": "Comment la France devrait-elle réagir face aux attaques hybrides russes (cyber, drones, sabotage) visant ses infrastructures ?",
-        "help": "https://fr.wikipedia.org/wiki/Guerre_hybride",
+        "help": "En juillet 2026, la France a accusé publiquement le renseignement russe (FSB) de mener depuis des années du cyberespionnage contre ses ministères et son industrie de défense. En août 2026, un drone chargé d'explosifs a été découvert à l'aéroport de Leipzig, en Allemagne, près d'un avion de fret ukrainien. Ces attaques restent sous le seuil de la guerre, ce qui rend la riposte difficile à calibrer.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Guerre_hybride_russe",
         "answers": [
           "Riposter offensivement : lancer des contre-attaques cyber et envisager des frappes ciblées contre les responsables",
           "Renforcer massivement la protection des infrastructures critiques et durcir les sanctions contre les États responsables",
@@ -259,7 +276,8 @@
       {
         "_id": "question-2027-ae-14",
         "fr": "Taïwan se gouverne de façon autonome, mais la Chine la revendique comme une partie de son territoire. Quelle doit être la position de la France ?",
-        "help": "https://fr.wikipedia.org/wiki/Question_de_Ta%C3%AFwan",
+        "help": "Depuis 1964, la France reconnaît la Chine populaire et n'a pas de relations diplomatiques officielles avec Taïwan, mais elle y garde un bureau de représentation et des liens commerciaux. L'île de 23 millions d'habitants fabrique l'essentiel des puces électroniques les plus avancées du monde. Pékin n'exclut pas la force pour en prendre le contrôle, et un conflit dans le détroit bloquerait une partie du commerce mondial.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Statut_de_Taïwan",
         "answers": [
           "Reconnaître officiellement Taïwan comme un État indépendant",
           "Soutenir activement Taïwan face aux pressions chinoises, sans la reconnaître officiellement",
@@ -278,7 +296,8 @@
       {
         "_id": "question-2027-ae-15",
         "fr": "Comment la dissuasion nucléaire française devrait-elle évoluer ?",
-        "help": "https://fr.wikipedia.org/wiki/Dissuasion_nucl%C3%A9aire_fran%C3%A7aise",
+        "help": "Depuis 2008, l'arsenal français comptait moins de 300 têtes nucléaires, portées par des sous-marins et des avions Rafale, et seul le président décide de leur emploi. Le 2 mars 2026, il a annoncé une hausse du nombre de têtes, qui ne sera plus rendu public, et une « dissuasion avancée » associant des pays européens comme l'Allemagne ou la Pologne. Le débat porte sur le coût, le désarmement et le partage d'une décision souveraine.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Force_de_dissuasion_nucléaire_française",
         "answers": [
           "Désarmer unilatéralement : démanteler l'arsenal nucléaire militaire français",
           "Engager un désarmement multilatéral négocié (TNP, traité TIAN), en gardant l'arsenal tant qu'il n'est pas encadré",
@@ -305,7 +324,8 @@
       {
         "_id": "question-2027-agri-01",
         "fr": "Que pensez-vous de l'utilisation des pesticides dans l'agriculture ?",
-        "help": "https://fr.wikipedia.org/wiki/Pesticide",
+        "help": "La loi Duplomb de 2025 voulait réautoriser l'acétamipride, un insecticide interdit en France depuis 2018 mais permis ailleurs en Europe. Une pétition contre ce texte a dépassé 2 millions de signatures, et le Conseil constitutionnel a censuré cette mesure en août 2025. Les agriculteurs dénoncent une concurrence déloyale, les opposants des risques pour la santé et pour les abeilles. Le plan Écophyto vise à diviser par deux l'usage des pesticides d'ici 2030.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Loi_Duplomb",
         "answers": [
           "Il faut les interdire le plus vite possible, c'est une question de santé publique et de survie de la biodiversité",
           "Il faut en sortir progressivement, sans mettre en danger la production alimentaire",
@@ -324,7 +344,8 @@
       {
         "_id": "question-2027-agri-02b",
         "fr": "Comment la France devrait-elle gérer la crise de l'eau et les sécheresses ?",
-        "help": "https://fr.wikipedia.org/wiki/Sécheresse_en_France",
+        "help": "L'agriculture représente environ 58 % de l'eau consommée en France, c'est-à-dire l'eau qui ne retourne pas aux rivières et aux nappes, surtout pour l'irrigation en été. Le plan Eau de 2023 vise 10 % de prélèvements en moins d'ici 2030. Les « bassines » stockent de l'eau l'hiver pour irriguer l'été : leurs partisans y voient une sécurité pour les récoltes, leurs opposants une ressource commune réservée à quelques exploitations.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Sécheresse_en_France",
         "answers": [
           "Réduire fortement la consommation d'eau de tous les usages (agriculture, industrie, particuliers), quitte à changer en profondeur nos modes de production",
           "Mieux partager l'eau entre les usages, recycler les eaux usées, et appliquer des restrictions plus strictes pendant les sécheresses",
@@ -345,7 +366,8 @@
       {
         "_id": "question-2027-agri-03",
         "fr": "Quelle place pour l'agriculture biologique en France ?",
-        "help": "https://fr.wikipedia.org/wiki/Agriculture_biologique",
+        "help": "Fin 2025, environ 10 % des terres agricoles françaises sont cultivées en bio, une part qui stagne depuis 2021, et les surfaces reculent depuis trois ans. La loi fixe un objectif de 21 % en 2030. Le bio interdit les pesticides et les engrais de synthèse, mais ses rendements sont plus faibles et ses prix plus élevés. Après plusieurs années de baisse, les achats de produits bio sont repartis à la hausse en 2025.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Agriculture_biologique_en_France",
         "answers": [
           "L'État ne doit pas encourager le bio : il coûte plus cher et produit moins",
           "Le bio a sa place, mais l'agriculture conventionnelle reste indispensable pour les rendements",
@@ -364,7 +386,8 @@
       {
         "_id": "question-2027-agri-04",
         "fr": "La France devrait-elle viser l'indépendance alimentaire ?",
-        "help": "https://fr.wikipedia.org/wiki/Souveraineté_alimentaire",
+        "help": "En 2025, la France a importé plus de produits agricoles et alimentaires qu'elle n'en a exporté, pour la première fois depuis la fin des années 1970. Elle vend beaucoup de vins, de spiritueux et de céréales, mais elle importe près de la moitié des fruits et légumes qu'elle consomme. Les uns veulent produire davantage sur place pour moins dépendre de l'étranger, les autres rappellent que l'agriculture française vit aussi de ses exportations.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Souveraineté_alimentaire",
         "answers": [
           "C'est contre-productif, le commerce international permet de se procurer ce qu'on ne produit pas",
           "On s'en sort bien avec le système actuel, pas besoin de s'inquiéter",
@@ -383,7 +406,8 @@
       {
         "_id": "question-2027-agri-05",
         "fr": "Quel rapport devrions-nous avoir avec l'élevage et la consommation de viande ?",
-        "help": "https://fr.wikipedia.org/wiki/Élevage_en_France",
+        "help": "En 2024, un Français a consommé en moyenne environ 85 kg de viande (poids de la carcasse), et la volaille est devenue la viande la plus consommée, devant le porc et le bœuf. L'élevage fait vivre de nombreuses zones rurales, mais il émet des gaz à effet de serre et pose la question du bien-être des animaux, surtout dans les grands élevages en bâtiment. Une partie importante du poulet mangé en France est importée.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Élevage_en_France",
         "answers": [
           "Mettre fin à l'élevage : l'exploitation animale est inacceptable",
           "Interdire l'élevage intensif (mais accepter les autres formes)",
@@ -410,7 +434,8 @@
       {
         "_id": "question-2027-climat-01",
         "fr": "Comment vous positionnez-vous face au changement climatique ?",
-        "help": "https://fr.wikipedia.org/wiki/Réchauffement_climatique",
+        "help": "Le GIEC, qui réunit les travaux des scientifiques du climat, attribue l'essentiel du réchauffement actuel aux activités humaines, surtout à la combustion du charbon, du pétrole et du gaz. La France prépare son adaptation à un réchauffement de 4 °C en 2100 sur son territoire, si les politiques mondiales ne changent pas. Ses émissions baissent, à environ 364 millions de tonnes d'équivalent CO2 en 2025, mais moins vite que ses objectifs.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Changement_climatique_en_France",
         "answers": [
           "Le changement climatique n'est pas causé par l'homme : inutile de changer quoi que ce soit",
           "L'homme y contribue, mais ce n'est pas une priorité : pas de nouvelles contraintes",
@@ -431,7 +456,8 @@
       {
         "_id": "question-2027-climat-02",
         "fr": "Que pensez-vous de l'énergie nucléaire ?",
-        "help": "https://fr.wikipedia.org/wiki/Énergie_nucléaire_en_France",
+        "help": "La France compte 57 réacteurs nucléaires, qui ont produit environ 68 % de son électricité en 2025. En 2022, l'État a décidé de construire six nouveaux réacteurs EPR2, dont le premier n'est pas attendu avant la fin des années 2030. Le nucléaire émet très peu de CO2 et produit en continu, mais ses coûts, les retards du chantier de Flamanville et ses déchets radioactifs à vie longue font débat.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Industrie_nucléaire_en_France",
         "answers": [
           "Construire massivement de nouvelles centrales nucléaires",
           "Maintenir et développer modérément le parc existant",
@@ -452,7 +478,8 @@
       {
         "_id": "question-2027-climat-03",
         "fr": "Que pensez-vous des énergies renouvelables (éoliennes, panneaux solaires) ?",
-        "help": "https://fr.wikipedia.org/wiki/Énergie_renouvelable_en_France",
+        "help": "Les éoliennes et les panneaux solaires produisent une électricité qui émet peu de CO2, mais qui dépend du vent et du soleil. En 2020, la France a été le seul pays de l'Union européenne à manquer son objectif d'énergies renouvelables : 19 % de sa consommation d'énergie au lieu de 23 %. Leurs partisans veulent rattraper ce retard ; leurs opposants critiquent le coût des aides publiques, l'effet sur les paysages et une production irrégulière.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Programmation_pluriannuelle_de_l'énergie",
         "answers": [
           "Elles n'ont aucune utilité sérieuse, c'est du gaspillage d'argent public",
           "C'est pas la priorité, il y a des solutions plus efficaces comme le nucléaire",
@@ -473,6 +500,8 @@
       {
         "_id": "question-2027-climat-04",
         "fr": "Que pensez-vous de la voiture individuelle ?",
+        "help": "Les transports émettent environ un tiers des gaz à effet de serre de la France. L'Union européenne avait prévu d'arrêter la vente de voitures neuves essence et diesel en 2035, et discute depuis fin 2025 d'un assouplissement. En 2026, le Parlement a voté la suppression des zones à faibles émissions (ZFE), mais le Conseil constitutionnel l'a annulée pour une raison de procédure. Hors des villes, beaucoup de ménages n'ont pas d'autre moyen de transport.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Zone_à_faibles_émissions",
         "answers": [
           "Sortir de la voiture individuelle autant que possible, au profit des transports en commun et des mobilités douces",
           "Réduire nettement la place de la voiture partout (zones à faibles émissions, fin des voitures thermiques neuves en 2035)",
@@ -491,6 +520,8 @@
       {
         "_id": "question-2027-climat-05",
         "fr": "Qui devrait faire le plus d'efforts pour le climat ?",
+        "help": "La France émet environ 1 % des gaz à effet de serre mondiaux, la Chine environ 30 %. Mais en comptant les produits importés, l'empreinte carbone d'un Français atteint environ 8 tonnes par an en 2024, au-dessus de la moyenne mondiale. Les émissions varient aussi beaucoup selon les revenus, car les ménages les plus aisés prennent plus l'avion et consomment davantage. Le débat porte sur le partage de l'effort entre pays, entreprises et citoyens.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Empreinte_carbone",
         "answers": [
           "Pas les citoyens : c'est à l'État d'imposer des règles et aux grands pollueurs de payer",
           "Tout le monde doit faire sa part, mais les plus gros pollueurs d'abord",
@@ -509,7 +540,8 @@
       {
         "_id": "question-2027-climat-06",
         "fr": "Que pensez-vous de la sobriété énergétique (consommer moins d'énergie) ?",
-        "help": "https://fr.wikipedia.org/wiki/Sobriété_énergétique",
+        "help": "À l'automne 2022, après la flambée des prix de l'énergie liée à la guerre en Ukraine, le gouvernement a lancé un plan de sobriété : chauffage à 19 °C, éclairage réduit la nuit. Selon le gouvernement, l'objectif de baisser de 10 % la consommation de gaz et d'électricité en deux ans, par rapport à 2019, a été dépassé, en partie à cause de la hausse des prix. Consommer moins réduit les factures et les émissions, mais peut peser sur le confort et l'activité.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Sobriété_énergétique",
         "answers": [
           "C'est indispensable : il faut consommer beaucoup moins, même si cela change nos habitudes",
           "C'est une bonne idée si c'est bien accompagné, avec des aides pour isoler les logements par exemple",
@@ -528,7 +560,8 @@
       {
         "_id": "question-2027-climat-07b",
         "fr": "Face aux feux de forêt, faut-il augmenter les moyens nationaux de la sécurité civile (pompiers, avions bombardiers d'eau) ?",
-        "help": "https://fr.wikipedia.org/wiki/Feux_de_for%C3%AAt_de_2026_en_Gironde_et_dans_les_Landes",
+        "help": "En juillet 2026, les incendies de Gironde et des Landes ont brûlé environ 47 000 hectares et entraîné l'évacuation de dizaines de milliers d'habitants. Selon les pilotes et le ministère de l'Intérieur, seuls cinq à sept des 12 Canadair de l'État étaient alors disponibles, plusieurs étant en maintenance, et la France a fait appel à des avions de pays voisins. Avec le réchauffement, la saison des feux s'allonge et touche de nouvelles régions. Le débat porte sur le coût d'avions et de pompiers supplémentaires.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Incendies_de_2026_dans_la_forêt_des_Landes",
         "answers": [
           "Non, les moyens actuels suffisent : il ne faut pas dépenser davantage",
           "Mieux utiliser les moyens existants, sans hausse du budget",
@@ -547,6 +580,8 @@
       {
         "_id": "question-2027-climat-08",
         "fr": "Celui qui abîme la nature (eau, sols, forêts...) doit-il payer pour la réparer ?",
+        "help": "La Charte de l'environnement, qui a valeur constitutionnelle depuis 2005, oblige chacun à contribuer à réparer les dommages qu'il cause à l'environnement. Depuis 2016, le Code civil reconnaît le « préjudice écologique » : une atteinte à la nature elle-même doit être réparée, même sans victime humaine. Le débat porte sur l'étendue de cette règle, en particulier pour les dégâts causés par des activités légales et autorisées.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Principe_du_pollueur-payeur",
         "answers": [
           "Non : respecter la loi suffit, il n'a rien de plus à payer",
           "Seulement en cas de pollution illégale ou d'accident",
@@ -571,7 +606,8 @@
       {
         "_id": "question-2027-corr-01",
         "fr": "Que pensez-vous du recours aux cabinets de conseil privés (type McKinsey) par l'État ?",
-        "help": "https://fr.wikipedia.org/wiki/Affaire_McKinsey",
+        "help": "En 2022, une commission d'enquête du Sénat a chiffré à plus d'un milliard d'euros les dépenses de conseil de l'État et de ses agences en 2021, et a révélé que McKinsey n'avait pas payé d'impôt sur les bénéfices en France pendant dix ans. Une enquête judiciaire a été ouverte. Les uns y voient un apport d'expertise rapide, les autres une perte de savoir-faire dans l'administration et un risque de conflits d'intérêts.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Affaire_McKinsey",
         "answers": [
           "C'est normal, l'État a besoin d'expertise extérieure comme n'importe quelle organisation",
           "Ça peut se justifier ponctuellement, avec des cabinets sans conflit d'intérêts et de la transparence sur les coûts, les missions et les résultats",
@@ -590,7 +626,8 @@
       {
         "_id": "question-2027-corr-02",
         "fr": "Que pensez-vous du lobbying auprès des élus et des institutions ?",
-        "help": "https://fr.wikipedia.org/wiki/Lobbying",
+        "help": "Depuis la loi Sapin 2 de 2016, les représentants d'intérêts doivent s'inscrire sur un répertoire public tenu par la Haute Autorité pour la transparence de la vie publique (HATVP) et déclarer leurs actions. Fin 2025, 3 526 organisations y étaient inscrites : entreprises, fédérations professionnelles, mais aussi syndicats et associations. Les uns jugent ce cadre trop léger, les autres y voient une part normale de la vie démocratique.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Lobbying",
         "answers": [
           "Il faut interdire le lobbying auprès des élus et des institutions",
           "Il faut encadrer bien plus strictement le lobbying et rendre publiques toutes les rencontres entre lobbies et élus",
@@ -609,7 +646,8 @@
       {
         "_id": "question-2027-corr-03",
         "fr": "Que pensez-vous des allers-retours entre la politique et le secteur privé (les « portes tournantes ») ?",
-        "help": "https://fr.wikipedia.org/wiki/Porte_tournante_(politique)",
+        "help": "Un ancien ministre ou un haut fonctionnaire qui part dans le privé doit faire contrôler son projet par la Haute Autorité pour la transparence de la vie publique (HATVP), pendant trois ans. Elle peut émettre des réserves ou juger le projet incompatible. Ce « pantouflage » apporte au privé une connaissance de l'État, mais peut créer des conflits d'intérêts quand une personne rejoint une entreprise qu'elle contrôlait ou avec laquelle elle négociait.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Pantouflage",
         "answers": [
           "Il faut interdire aux anciens ministres et hauts fonctionnaires de rejoindre le privé dans leur secteur pendant au moins 10 ans",
           "Il faut un délai de carence sérieux (5 ans minimum) et des contrôles stricts",
@@ -628,6 +666,8 @@
       {
         "_id": "question-2027-corr-04",
         "fr": "Pensez-vous que le système politique français est globalement honnête ?",
+        "help": "Dans l'indice 2025 de Transparency International sur la corruption perçue, la France obtient 66 sur 100 et se classe 27e sur 182 pays. Depuis l'affaire Cahuzac en 2013, ministres et parlementaires doivent déclarer leur patrimoine et leurs intérêts à une autorité indépendante. Plusieurs responsables politiques ont été condamnés ces dernières années pour détournement de fonds publics ou financement illégal de campagne.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Corruption_en_France",
         "answers": [
           "Non : la corruption et les conflits d'intérêts sont généralisés",
           "Il y a de vrais problèmes de corruption : il faut des règles et des contrôles beaucoup plus stricts",
@@ -646,7 +686,8 @@
       {
         "_id": "question-2027-corr-05",
         "fr": "Comment devrait-on financer les campagnes électorales ?",
-        "help": "https://fr.wikipedia.org/wiki/Financement_des_campagnes_électorales_en_France",
+        "help": "À la présidentielle de 2022, chaque candidat pouvait dépenser au plus 16,9 millions d'euros au premier tour. L'État rembourse jusqu'à 47,5 % de ce plafond aux candidats qui dépassent 5 % des voix, et dix fois moins aux autres. Un particulier peut donner au plus 4 600 € à un candidat, et les entreprises n'ont plus le droit de financer la vie politique depuis 1995. Les candidats doivent souvent emprunter, et certains peinent à obtenir un prêt bancaire.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Commission_nationale_des_comptes_de_campagne_et_des_financements_politiques",
         "answers": [
           "Uniquement par de l'argent public, à parts égales pour tous les candidats : c'est le seul moyen d'avoir une vraie démocratie",
           "Principalement par de l'argent public, avec un plafond très bas pour les dons privés",
@@ -665,7 +706,8 @@
       {
         "_id": "question-2027-corr-06",
         "fr": "Un élu condamné pour atteinte à la probité (détournement de fonds, corruption...) doit-il être immédiatement inéligible ?",
-        "help": "https://www.leclubdesjuristes.com/justice/affaire-le-pen-ineligibilite-et-execution-provisoire-ce-que-dit-vraiment-le-droit-7978/",
+        "help": "Depuis la loi de 2017 pour la confiance dans la vie politique, un élu condamné pour corruption ou détournement de fonds publics reçoit en principe une peine d'inéligibilité, sauf si le juge motive son refus. Le juge peut la rendre applicable tout de suite, sans attendre l'appel : c'est l'« exécution provisoire ». Cette possibilité fait débat depuis des décisions récentes visant des responsables politiques de premier plan.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Lois_pour_la_confiance_dans_la_vie_politique",
         "answers": [
           "Oui, et il faudrait aller plus loin : inéligibilité à vie pour toute atteinte à la probité",
           "Oui : la loi doit s'appliquer aux élus comme à tout le monde, sans attendre la fin des recours",
@@ -690,7 +732,8 @@
       {
         "_id": "question-2027-cult-01",
         "fr": "Que pensez-vous du budget alloué à la culture ?",
-        "help": "https://fr.wikipedia.org/wiki/Minist%C3%A8re_de_la_Culture_(France)#Budget",
+        "help": "Le ministère de la Culture prévoit environ 4,4 milliards d'euros de crédits dans le projet de budget pour 2027, moins de 1 % des dépenses de l'État. En comptant les aides fiscales, l'État consacre près de 10 milliards d'euros par an à la culture, et les communes en financent aussi une large part. Les crédits ont été réduits en 2026 pour limiter le déficit public, ce qui inquiète musées, théâtres et festivals.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Ministère_de_la_Culture_(France)#Budget",
         "answers": [
           "Il faut beaucoup l'augmenter, la culture est aussi essentielle que l'éducation",
           "Il faut l'augmenter un peu, certains secteurs culturels en ont besoin",
@@ -711,7 +754,8 @@
       {
         "_id": "question-2027-cult-02",
         "fr": "Que pensez-vous du budget pour la préservation du patrimoine ?",
-        "help": "https://fr.wikipedia.org/wiki/Patrimoine_culturel",
+        "help": "La France compte plus de 46 000 monuments historiques protégés, dont beaucoup appartiennent à des propriétaires privés ou à de petites communes. Selon le ministère de la Culture, près d'un sur quatre est en mauvais état ou en péril. Depuis 2018, le Loto du patrimoine aide à en restaurer une partie. Dans le budget 2026, le patrimoine a été le secteur de la culture le plus touché par les économies.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Monument_historique_(France)",
         "answers": [
           "Il faut beaucoup le diminuer, on a d'autres priorités",
           "Il faut le diminuer un peu",
@@ -732,7 +776,8 @@
       {
         "_id": "question-2027-cult-03",
         "fr": "Que pensez-vous du pass Culture ?",
-        "help": "https://fr.wikipedia.org/wiki/Pass_Culture",
+        "help": "Le pass Culture donne aux jeunes un crédit à dépenser en livres, places de cinéma, concerts ou cours de musique. Depuis 2025, il est de 50 € à 17 ans et de 150 € à 18 ans, contre 300 € auparavant à 18 ans. Une part collective finance aussi des sorties scolaires. Ses défenseurs soulignent qu'il touche presque tous les jeunes de 18 ans, ses critiques qu'il paie surtout des achats que les jeunes auraient faits sans lui.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Pass_Culture",
         "answers": [
           "Il faut le supprimer, c'est du gaspillage d'argent public",
           "On peut le garder mais réduire le montant et mieux cibler les bénéficiaires",
@@ -753,6 +798,8 @@
       {
         "_id": "question-2027-cult-04",
         "fr": "Y a-t-il des inégalités d'accès à la culture en France ?",
+        "help": "Les enquêtes du ministère de la Culture sur les pratiques culturelles montrent que les cadres et les diplômés vont nettement plus souvent au théâtre, au musée ou au concert que les ouvriers. Les salles et les grands équipements se concentrent dans les villes, surtout à Paris. Les écrans, la musique en ligne et les jeux vidéo ont réduit certains écarts chez les jeunes. Le pass Culture et l'éducation artistique à l'école visent aussi à réduire ces inégalités.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Démocratisation_culturelle",
         "answers": [
           "Non, tout le monde y a accès, c'est une question de volonté personnelle",
           "Pas vraiment, les dispositifs actuels permettent un accès assez large",
@@ -773,6 +820,8 @@
       {
         "_id": "question-2027-cult-05",
         "fr": "Quelle est votre vision du rôle de l'État dans la culture ?",
+        "help": "La France a créé un ministère de la Culture en 1959, avec André Malraux, et l'État y pèse plus que dans la plupart des pays. Il finance musées, théâtres et opéras, impose aux radios des quotas de chansons en français, et le cinéma est aidé par une taxe prélevée sur les billets. Les partisans de ce modèle y voient une protection de la création face aux géants américains, ses critiques un coût élevé et des choix laissés à l'administration.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Politique_culturelle_française",
         "answers": [
           "La culture est une industrie comme les autres, elle doit être rentable et compétitive, l'État n'a pas à s'en mêler",
           "L'État doit financer la culture en complément du privé",
@@ -789,7 +838,8 @@
       {
         "_id": "question-2027-cult-06",
         "fr": "Le service public audiovisuel doit-il confier une chronique régulière à des commentateurs venus de médias ou partis classés à l'extrême droite ou à l'extrême gauche ?",
-        "help": "https://www.france24.com/fr/france/20260912-deux-jours-de-gr%C3%A8ve-%C3%A0-radio-france-pour-contrer-l-arriv%C3%A9e-d-un-responsable-de-valeurs-actuelles",
+        "help": "En septembre 2026, France Inter a confié une chronique politique hebdomadaire à un responsable de l'hebdomadaire Valeurs actuelles, ce qui a provoqué deux jours de grève à Radio France. La direction invoque le pluralisme, les syndicats jugent ce journal incompatible avec le service public. Depuis une décision du Conseil d'État de 2024, l'Arcom doit vérifier le pluralisme en tenant compte de tous les intervenants, chroniqueurs compris.",
+        "helpUrl": "https://www.france24.com/fr/france/20260912-deux-jours-de-gr%C3%A8ve-%C3%A0-radio-france-pour-contrer-l-arriv%C3%A9e-d-un-responsable-de-valeurs-actuelles",
         "answers": [
           "Oui, sans aucune restriction : le pluralisme doit couvrir toutes les sensibilités politiques légales, extrêmes comprises, à égalité de temps de parole",
           "Oui, mais seulement si un temps de parole équivalent est garanti au camp opposé pour assurer le contradictoire",
@@ -814,7 +864,8 @@
       {
         "_id": "question-2027-immi-01",
         "fr": "De manière générale, que pensez-vous de l'immigration en France ?",
-        "help": "https://fr.wikipedia.org/wiki/Immigration_en_France",
+        "help": "En 2025, environ 8 millions d'immigrés vivent en France, soit 11,6 % de la population (chiffre provisoire de l'Insee). Un tiers d'entre eux sont devenus français. La France a délivré environ 384 000 premiers titres de séjour en 2025, 11 % de plus qu'en 2024, et les études en sont le premier motif.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Immigration_en_France",
         "answers": [
           "Il faut stopper l'immigration et fermer les frontières",
           "Il faut réduire l'immigration",
@@ -835,6 +886,8 @@
       {
         "_id": "question-2027-immi-02",
         "fr": "Comment considérez-vous l'impact de l'immigration sur la société française ?",
+        "help": "Selon l'Insee, les immigrés de 15 à 64 ans sont plus souvent au chômage que le reste de la population : 12 à 13 % contre 7 %. L'écart est surtout fort chez les femmes : 54 % des immigrées ont un emploi, contre 69 % des autres femmes. Les uns insistent sur l'apport des immigrés au travail, notamment dans les métiers qui peinent à recruter, les autres sur les difficultés d'intégration à l'école ou dans certains quartiers.",
+        "helpUrl": "https://www.insee.fr/fr/statistiques/3633212",
         "answers": [
           "L'immigration est un danger pour notre identité et notre culture, on risque de ne plus se reconnaître chez nous",
           "L'immigration pose des problèmes réels d'intégration qu'il faut traiter fermement avec de vraies politiques d'assimilation",
@@ -855,7 +908,8 @@
       {
         "_id": "question-2027-immi-03b",
         "fr": "Que pensez-vous de la politique migratoire européenne (Schengen) ?",
-        "help": "https://fr.wikipedia.org/wiki/Espace_Schengen",
+        "help": "L'espace Schengen réunit 29 pays européens où l'on passe d'un pays à l'autre sans contrôle systématique. La France a pourtant rétabli des contrôles à ses frontières intérieures après les attentats de 2015, et les renouvelle tous les six mois depuis. Depuis juin 2026, le pacte européen sur la migration et l'asile prévoit un filtrage des personnes qui arrivent aux frontières extérieures de l'Union.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Espace_Schengen",
         "answers": [
           "Sortir de Schengen et rétablir le contrôle national de toutes les frontières",
           "Rester dans Schengen, mais garder durablement les contrôles aux frontières intérieures et durcir fortement les frontières extérieures",
@@ -876,7 +930,8 @@
       {
         "_id": "question-2027-immi-04",
         "fr": "Que pensez-vous du droit de vote des étrangers résidant en France ?",
-        "help": "https://fr.wikipedia.org/wiki/Droit_de_vote_des_%C3%A9trangers_en_France",
+        "help": "En France, seuls les Français votent à toutes les élections. Depuis le traité de Maastricht (1992), les citoyens d'un autre pays de l'Union européenne qui vivent en France peuvent voter aux municipales et aux européennes. Les autres étrangers ne votent à aucune élection : changer cette règle demande de réviser la Constitution, ce qui a été promis plusieurs fois depuis 1981 sans jamais aboutir.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Droit_de_vote_des_étrangers_en_France",
         "answers": [
           "Non, à aucune élection : le vote doit être réservé aux Français",
           "Garder la règle actuelle : seuls les citoyens européens votent aux municipales et aux européennes",
@@ -895,6 +950,8 @@
       {
         "_id": "question-2027-immi-05",
         "fr": "Faut-il régulariser les personnes étrangères en situation irrégulière ?",
+        "help": "Une personne sans titre de séjour peut obtenir des papiers au cas par cas, sur décision du préfet. Depuis janvier 2025, une circulaire retient en général sept ans de présence en France, contre cinq auparavant, et met l'accent sur le travail dans les métiers où les employeurs peinent à recruter. Environ 28 600 personnes ont été régularisées en 2025, 10 % de moins qu'en 2024.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Séjour_irrégulier_en_France",
         "answers": [
           "Oui, massivement, sans condition particulière",
           "Oui, pour celles qui travaillent et sont installées depuis longtemps",
@@ -913,6 +970,8 @@
       {
         "_id": "question-2027-immi-07",
         "fr": "Que pensez-vous de l'immigration et de la mixité culturelle ?",
+        "help": "Près de la moitié des immigrés vivant en France sont nés en Afrique, 30 % en Europe et 14 % en Asie (Insee, 2025). Environ 7,5 millions de personnes nées en France ont au moins un parent immigré, soit 12 % de la population. Pour les uns, ce mélange apporte échanges et vitalité ; pour les autres, il fait courir un risque de repli communautaire et de perte de repères communs.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Multiculturalisme",
         "answers": [
           "Elle menace notre culture et notre identité nationale",
           "Toute immigration n'est pas un enrichissement : il faut choisir celle qui est compatible avec nos valeurs",
@@ -933,6 +992,8 @@
       {
         "_id": "question-2027-immi-08",
         "fr": "Quel niveau d'intégration faut-il exiger des personnes étrangères ?",
+        "help": "Un étranger qui s'installe durablement signe un contrat d'intégration républicaine, avec des cours de français et une formation civique. Depuis le 1er janvier 2026, il faut un niveau de français A2 et la réussite d'un examen civique pour obtenir une carte de séjour de plusieurs années, et le niveau B2 pour devenir français. Le débat porte sur ce qu'on peut exiger en plus : partager des valeurs, ou renoncer à des habitudes du pays d'origine.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Loi_du_26_janvier_2024_pour_contrôler_l'immigration,_améliorer_l'intégration",
         "answers": [
           "Aucune exigence particulière, chacun garde sa culture",
           "Apprendre le français, ça suffit",
@@ -953,7 +1014,8 @@
       {
         "_id": "question-2027-immi-09",
         "fr": "Faut-il expulser les personnes étrangères condamnées pour un délit ou un crime ?",
-        "help": "https://fr.wikipedia.org/wiki/Double_peine",
+        "help": "Un juge peut déjà ajouter une interdiction du territoire français à une peine de prison, et le préfet peut expulser un étranger qui menace gravement l'ordre public. Certaines personnes étaient protégées, par exemple celles arrivées en France enfant ou parents d'un enfant français ; la loi immigration de janvier 2024 a réduit ces protections pour les faits les plus graves. Les partisans y voient une question de sécurité, les opposants une « double peine ».",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Expulsion_des_étrangers_condamnés",
         "answers": [
           "Oui, systématiquement dès la première condamnation, y compris pour celles arrivées enfants ou nées en France",
           "Oui pour tout crime ou délit grave, en supprimant les protections qui l'empêchent aujourd'hui",
@@ -974,11 +1036,12 @@
       {
         "_id": "question-2027-immi-10",
         "fr": "Que pensez-vous de l'accord de réadmission des migrants de la Manche avec le Royaume-Uni ?",
-        "help": "https://www.infomigrants.net/fr/post/71722/manche--laccord-migratoire-un-pour-un-entre-la-france-et-le-royaumeuni-prolonge-jusquen-octobre-2026",
+        "help": "Environ 41 500 personnes ont traversé la Manche en petit bateau vers le Royaume-Uni en 2025. Pour les en dissuader, Paris et Londres ont lancé en août 2025 l'accord « un pour un » : le Royaume-Uni renvoyait en France une personne arrivée par bateau et accueillait en échange une personne venue légalement depuis la France. L'expérience a pris fin le 1er octobre 2026, sans nouvelle prolongation.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Traversées_de_la_Manche_par_des_migrants_depuis_2018",
         "answers": [
           "Il faut fermer unilatéralement la frontière côté français, sans chercher d'accord avec Londres",
           "Il faut des accords de réadmission plus stricts et plus rapides avec le Royaume-Uni, en limitant les recours qui bloquent les renvois",
-          "Le dispositif actuel (« un pour un ») est un compromis raisonnable, il faut le maintenir tel quel",
+          "L'accord « un pour un », arrivé à échéance en octobre 2026, était un compromis raisonnable : il faut le reconduire tel quel",
           "Il faut élargir les voies légales vers le Royaume-Uni et réduire les renvois forcés",
           "Il ne faut aucun accord de ce type : chacun doit pouvoir demander l'asile où il le souhaite",
           "Ça ne m'intéresse pas / Je n'ai pas d'avis"
@@ -995,7 +1058,8 @@
       {
         "_id": "question-2027-immi-11",
         "fr": "Faut-il revoir le droit du sol (l'acquisition de la nationalité française par la naissance en France) ?",
-        "help": "https://fr.wikipedia.org/wiki/Droit_du_sol_en_France",
+        "help": "Un enfant né en France de parents étrangers n'est pas français à la naissance. Il le devient à 18 ans s'il a vécu au moins cinq ans en France depuis ses 11 ans, ou plus tôt sur demande. Un enfant né en France d'un parent lui-même né en France est français dès la naissance. À Mayotte, une loi de mai 2025 exige en plus que les deux parents résident légalement en France depuis un an.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Droit_du_sol",
         "answers": [
           "Il faut en élargir l'accès : la naissance en France devrait suffire, sans conditions de résidence des parents",
           "Il faut maintenir le droit du sol tel qu'il existe aujourd'hui en métropole",
@@ -1022,7 +1086,8 @@
       {
         "_id": "question-2027-dep-01",
         "fr": "Que pensez-vous de la Sécurité Sociale et de son financement ?",
-        "help": "https://fr.wikipedia.org/wiki/Sécurité_sociale_en_France",
+        "help": "La Sécurité sociale paie les retraites, les remboursements de soins et les allocations familiales. Ses régimes de base ont fini 2025 avec un déficit de 21,6 milliards d'euros, et la Cour des comptes demande un retour à l'équilibre d'ici 2030. Pour y arriver, il faut dépenser moins, faire payer davantage les patients ou les mutuelles, ou trouver de nouvelles recettes.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Sécurité_sociale_(France)",
         "answers": [
           "La Sécu devrait tout rembourser à 100%, c'est un droit fondamental",
           "Il faut augmenter les remboursements, trop de gens renoncent à se soigner",
@@ -1043,7 +1108,8 @@
       {
         "_id": "question-2027-dep-02",
         "fr": "Que penser des frais de fonctionnement de l'État (voitures officielles, frais de représentation, train de vie des ministères) ?",
-        "help": "https://fr.wikipedia.org/wiki/Finances_publiques_en_France",
+        "help": "Voitures officielles, logements de fonction ou frais de réception pèsent peu dans une dépense publique qui représente 57 % de la richesse produite en France (2025), mais ils comptent pour la confiance des citoyens. En 2025, le gouvernement a mis fin, à partir de 2026, aux avantages à vie (voiture, chauffeur) des anciens Premiers ministres, qui coûtaient environ 4,4 millions d'euros par an. Les uns y voient un exemple à donner, les autres un geste surtout symbolique.",
+        "helpUrl": "https://www.publicsenat.fr/actualites/politique/quels-sont-les-avantages-dont-beneficient-les-anciens-premiers-ministres-et-ministres",
         "answers": [
           "Il faut les réduire drastiquement : l'État vit au-dessus de ses moyens, trop de privilèges",
           "Il faut supprimer les dépenses somptuaires et garder le strict nécessaire",
@@ -1064,7 +1130,8 @@
       {
         "_id": "question-2027-dep-03",
         "fr": "Quelle place l'État doit-il occuper dans l'économie ?",
-        "help": "https://fr.wikipedia.org/wiki/Interventionnisme",
+        "help": "En 2025, les dépenses publiques représentent 57,3 % du PIB en France, l'un des niveaux les plus élevés de l'Union européenne (Insee). L'État est aussi actionnaire de grandes entreprises, comme EDF (à 100 %), la SNCF, Orange, Renault ou Airbus. Les uns veulent qu'il pèse moins pour laisser plus de place aux entreprises privées, les autres qu'il oriente davantage l'économie vers les besoins du pays.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Interventionnisme",
         "answers": [
           "L'État doit se retirer de l'économie et laisser le marché se réguler tout seul",
           "L'État doit continuer à se désengager pour favoriser la croissance et réduire ses dépenses",
@@ -1085,7 +1152,8 @@
       {
         "_id": "question-2027-dep-04",
         "fr": "La dette publique française dépasse les 110% du PIB. Qu'en pensez-vous ?",
-        "help": "https://fr.wikipedia.org/wiki/Dette_publique_de_la_France",
+        "help": "Fin juin 2026, la dette publique atteignait 3 596 milliards d'euros, soit 119 % du PIB, contre 115,6 % fin 2025 (Insee). Les intérêts pèsent de plus en plus : la charge de la dette de l'État était prévue à 58 milliards d'euros en 2026, et le projet de budget 2027 l'estime à près de 72 milliards. Cet argent ne finance ni écoles ni hôpitaux, mais emprunter permet aussi de payer des investissements utiles sur le long terme.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Dette_publique_de_la_France",
         "answers": [
           "C'est une catastrophe, il faut un plan de rigueur pour rembourser cette dette",
           "C'est préoccupant, il faut la réduire progressivement par des économies",
@@ -1106,6 +1174,8 @@
       {
         "_id": "question-2027-dep-05",
         "fr": "La France devrait-elle viser un budget à l'équilibre ?",
+        "help": "La France n'a plus voté de budget à l'équilibre depuis 1974. En 2025, son déficit public a atteint 152,5 milliards d'euros, soit 5,1 % du PIB (Insee). Les règles européennes fixent une limite de 3 %, et l'Union européenne a ouvert en 2024 une procédure contre la France pour déficit excessif. Revenir vite à l'équilibre demande des économies ou des impôts en plus ; y aller lentement fait grossir la dette.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Déficit_public_de_la_France",
         "answers": [
           "Il faut dépenser selon les besoins, l'équilibre budgétaire est une obsession inutile",
           "On peut être en déficit tant que c'est raisonnable et que ça finance des investissements utiles",
@@ -1124,7 +1194,8 @@
       {
         "_id": "question-2027-dep-06",
         "fr": "Que devrait faire l'État avec ses dépenses d'investissement (infrastructures, transition écologique, recherche, numérique) ?",
-        "help": "https://fr.wikipedia.org/wiki/Investissement_public",
+        "help": "En France, plus de la moitié de l'investissement public (54 % en 2024) est réalisée par les communes, départements et régions : routes, écoles, transports. L'État finance aussi le plan France 2030, lancé en 2021 avec 54 milliards d'euros pour l'industrie, l'énergie et l'innovation. Investir peut rapporter plus tard en croissance, mais quand l'argent est emprunté, il faut en payer les intérêts.",
+        "helpUrl": "https://www.vie-publique.fr/fiches/21937-le-role-des-collectivites-territoriales-dans-linvestissement-public",
         "answers": [
           "L'État investit trop : il faut laisser le secteur privé porter les grands projets",
           "Il faut recentrer les investissements publics sur quelques priorités et arrêter de tout financer",
@@ -1145,6 +1216,8 @@
       {
         "_id": "question-2027-dep-07",
         "fr": "Que devrait faire l'État avec les aides sociales (RSA, allocations familiales, aides au logement, minima sociaux) ?",
+        "help": "En 2024, la France a versé 932 milliards d'euros de prestations sociales (retraites, santé, famille, chômage, logement, pauvreté), soit 31,9 % du PIB, contre 27,3 % en moyenne dans l'Union européenne (DREES). La même année, 9,8 millions de personnes vivaient sous le seuil de pauvreté en métropole, fixé à 1 337 € par mois (Insee). Les uns estiment que certaines aides découragent la reprise d'un emploi, les autres qu'elles protègent de la misère.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Protection_sociale_en_France",
         "answers": [
           "Il faut les réduire fortement : elles coûtent trop cher et découragent le travail",
           "Il faut mieux les cibler : garder l'essentiel, supprimer les abus et les doublons",
@@ -1165,6 +1238,8 @@
       {
         "_id": "question-2027-dep-08",
         "fr": "Comment faire évoluer le salaire de la plupart des fonctionnaires (enseignants, infirmiers, policiers, agents administratifs…) ?",
+        "help": "Fin 2024, 5,85 millions de personnes travaillaient dans la fonction publique. Leur salaire dépend en grande partie du point d'indice, augmenté pour la dernière fois de 1,5 % en juillet 2023, puis gelé ; le projet de budget 2027 prévoit un nouveau gel. Selon le gouvernement, une hausse de 1 % coûterait environ 2,4 milliards d'euros par an, et les syndicats dénoncent une perte de pouvoir d'achat face à l'inflation.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Point_d'indice_salarial_en_France",
         "answers": [
           "Il faut baisser les salaires des fonctionnaires : ils sont trop payés par rapport au privé",
           "Il faut geler les salaires pour maîtriser la dépense publique",
@@ -1185,7 +1260,8 @@
       {
         "_id": "question-2027-dep-09",
         "fr": "Faut-il inscrire une « règle d'or » budgétaire dans la Constitution ?",
-        "help": "https://fr.wikipedia.org/wiki/R%C3%A8gle_d%27or_(finances_publiques)",
+        "help": "Une « règle d'or » oblige l'État à voter des budgets sans déficit, ou à revenir vers l'équilibre selon un calendrier fixé. La France a signé en 2012 un traité européen qui la prévoit, mais l'a appliquée par une simple loi, et son déficit atteignait encore 5,1 % du PIB en 2025. Fin novembre 2026, le président de la République a relancé l'idée de l'inscrire dans la Constitution ; ses opposants craignent de priver les élus du choix de la politique budgétaire.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Règle_d'or_budgétaire",
         "answers": [
           "Oui, avec l'interdiction pure et simple de voter un budget en déficit",
           "Oui, avec une trajectoire obligatoire de retour à l'équilibre, contrôlée par le Conseil constitutionnel, et des exceptions en cas de crise",
@@ -1212,7 +1288,8 @@
       {
         "_id": "question-2027-eco-01",
         "fr": "Que pensez-vous du libre-échange et de la mondialisation ?",
-        "help": "https://fr.wikipedia.org/wiki/Libre-échange",
+        "help": "La politique commerciale se décide au niveau de l'Union européenne, pas à Paris seul. En 2025, la France a importé plus de biens qu'elle n'en a exporté, avec un déficit commercial de 69 milliards d'euros (Douanes). Depuis le 1er mai 2026, l'accord de libre-échange entre l'UE et le Mercosur (Brésil, Argentine, Uruguay, Paraguay) s'applique à titre provisoire, contre l'avis de la France, où les agriculteurs redoutent la concurrence.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Libre-échange",
         "answers": [
           "Protectionnisme fort, sortir de la mondialisation actuelle",
           "Limiter le libre-échange à ce qu'on ne peut pas produire nous-mêmes",
@@ -1233,7 +1310,8 @@
       {
         "_id": "question-2027-eco-02",
         "fr": "La France devrait-elle réindustrialiser son territoire ?",
-        "help": "https://fr.wikipedia.org/wiki/Désindustrialisation_de_la_France",
+        "help": "L'industrie manufacturière ne représente plus qu'environ 10 % du PIB en 2025, contre environ 22 % en 1970 (Insee). Entre 1995 et 2017, la France a perdu environ 900 000 emplois dans l'industrie ; depuis 2016, leur nombre s'est à peu près stabilisé. Les pénuries de masques et de médicaments pendant le Covid ont relancé le débat sur la production en France des biens jugés essentiels.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Désindustrialisation_de_la_France",
         "answers": [
           "Oui, massivement : il faut faire revenir un maximum d'usines, quitte à taxer fortement les importations",
           "Oui, mais de façon ciblée : l'État doit relocaliser les productions stratégiques",
@@ -1252,7 +1330,8 @@
       {
         "_id": "question-2027-eco-03b",
         "fr": "Que pensez-vous de la privatisation des grandes entreprises publiques (EDF, SNCF...) ?",
-        "help": "https://fr.wikipedia.org/wiki/Privatisation",
+        "help": "L'État détient 100 % d'EDF depuis 2023, et la SNCF est une société dont tout le capital est public depuis 2020. D'autres entreprises ont été vendues au privé, comme les sociétés d'autoroutes en 2006 ou la Française des jeux en 2019. Les concessions d'autoroutes prennent fin entre 2031 et 2036, ce qui relance le débat sur ce que l'État doit posséder lui-même.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Privatisations_en_France",
         "answers": [
           "Tout privatiser, y compris l'énergie et les transports",
           "Ouvrir largement le capital : l'État garde seulement des participations",
@@ -1273,7 +1352,8 @@
       {
         "_id": "question-2027-eco-04",
         "fr": "Quel rôle l'État doit-il jouer dans la politique industrielle ?",
-        "help": "https://fr.wikipedia.org/wiki/Politique_industrielle_de_la_France",
+        "help": "L'État aide déjà l'industrie par des subventions, par les prêts de sa banque publique Bpifrance et par le plan France 2030, doté de 54 milliards d'euros depuis 2021 pour les batteries, l'hydrogène ou le nucléaire. Il est aussi actionnaire d'entreprises comme EDF, Airbus, Renault ou Naval Group. Le débat porte sur le choix entre soutenir des secteurs précis et baisser impôts et normes pour toutes les entreprises.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Politique_industrielle_de_la_France",
         "answers": [
           "L'État doit planifier et diriger la production industrielle au service de l'intérêt général",
           "L'État doit investir, être actionnaire et piloter les industries stratégiques",
@@ -1292,7 +1372,8 @@
       {
         "_id": "question-2027-eco-05",
         "fr": "La France est-elle un pays économiquement attractif ?",
-        "help": "https://fr.wikipedia.org/wiki/Économie_de_la_France",
+        "help": "Selon le baromètre du cabinet EY publié en mai 2026, la France reste en 2025, pour la septième année de suite, le premier pays d'Europe pour le nombre de projets d'investissement venus de l'étranger, devant le Royaume-Uni et l'Allemagne. Le nombre de ces projets a toutefois baissé de 17 % en un an. Les entreprises citent souvent comme freins l'instabilité politique, le niveau des impôts et le coût du travail.",
+        "helpUrl": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/investissements-etrangers-la-france-conserve-sa-premiere-place-europeenne",
         "answers": [
           "Non : les entreprises et les talents partent à l'étranger",
           "Pas assez : elle perd du terrain dans certains secteurs",
@@ -1311,6 +1392,8 @@
       {
         "_id": "question-2027-eco-07",
         "fr": "Que pensez-vous de la dépendance de la France aux chaînes d'approvisionnement mondiales ?",
+        "help": "Pendant le Covid, la France a manqué de masques, de médicaments et de puces électroniques fabriqués surtout en Asie. En 2025, la Chine, qui raffine l'essentiel des terres rares du monde, en a limité les exportations, ce qui a menacé des usines automobiles européennes. Produire en France ou en Europe rend moins dépendant, mais coûte souvent plus cher qu'acheter au fournisseur le moins cher.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Relocalisation_économique",
         "answers": [
           "Ce n'est pas un problème : le commerce mondial fonctionne bien",
           "C'est un risque théorique, mais les marchés s'autorégulent",
@@ -1335,7 +1418,8 @@
       {
         "_id": "question-2027-fin-01",
         "fr": "Quel rôle la finance joue-t-elle dans notre société ?",
-        "help": "https://fr.wikipedia.org/wiki/Finance",
+        "help": "Banques, assurances et marchés financiers collectent l'épargne et la prêtent ou l'investissent dans les entreprises et les États. La crise de 2008, partie des crédits immobiliers à risque aux États-Unis, a montré qu'une faillite pouvait toucher toute l'économie. Depuis, les banques doivent garder plus de réserves, et les plus grandes banques européennes sont surveillées par la Banque centrale européenne depuis 2014.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Financiarisation",
         "answers": [
           "La finance doit fonctionner librement, le marché s'autorégule très bien",
           "La finance souffre de trop de régulation, il faut la laisser respirer pour qu'elle soit plus efficace",
@@ -1356,7 +1440,8 @@
       {
         "_id": "question-2027-fin-02",
         "fr": "La spéculation financière consiste à parier sur la hausse ou la baisse d'un prix (action, devise, matière première) pour gagner de l'argent sur cette variation, plutôt que sur les revenus de l'actif. Faut-il l'encadrer davantage ?",
-        "help": "https://fr.wikipedia.org/wiki/Spéculation",
+        "help": "En France, l'achat d'actions des grandes entreprises françaises (plus d'un milliard d'euros en Bourse) est taxé à 0,4 % du montant depuis 2025, contre 0,3 % avant. Les produits dérivés, qui permettent de parier sur un prix sans posséder le bien, sont encadrés au niveau européen depuis 2012. Pour leurs défenseurs, ces paris aident à fixer les prix et à se protéger des risques ; pour leurs critiques, ils créent des bulles.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Spéculation_financière",
         "answers": [
           "Oui, jusqu'à l'interdire sur les produits dérivés",
           "Oui, avec l'encadrement le plus strict possible",
@@ -1375,7 +1460,8 @@
       {
         "_id": "question-2027-fin-03",
         "fr": "Les candidats devraient-ils rendre public leur patrimoine financier ?",
-        "help": "https://www.hatvp.fr",
+        "help": "Depuis 2013, ministres, parlementaires et grands élus déclarent leur patrimoine à la Haute Autorité pour la transparence de la vie publique, qui vérifie son évolution entre le début et la fin du mandat. Chaque candidat à l'élection présidentielle remet aussi une déclaration de patrimoine, publiée avant le premier tour. Le débat porte sur le niveau de détail à rendre public et sur la protection de la vie privée.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Haute_Autorité_pour_la_transparence_de_la_vie_publique",
         "answers": [
           "Il faut une transparence totale : revenus, patrimoine, investissements, tout doit être public",
           "Il faut des déclarations régulières et vérifiables, c'est un minimum en démocratie",
@@ -1394,7 +1480,8 @@
       {
         "_id": "question-2027-fin-04",
         "fr": "Que pensez-vous des sommets type Davos et des grands rendez-vous financiers mondiaux ?",
-        "help": "https://fr.wikipedia.org/wiki/Forum_économique_mondial",
+        "help": "Chaque mois de janvier, le Forum économique mondial réunit à Davos, en Suisse, environ 3 000 chefs d'entreprise, dirigeants politiques, économistes et représentants d'associations. Créé en 1971, il ne prend aucune décision officielle, mais sert de lieu de rencontres et de négociations discrètes. Ses critiques y voient un club fermé des plus riches, ses défenseurs un rare lieu de dialogue entre pays et entreprises.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Forum_économique_mondial",
         "answers": [
           "Des lieux où une élite décide à la place des peuples",
           "Des rendez-vous qui servent surtout les plus riches et les multinationales",
@@ -1413,7 +1500,8 @@
       {
         "_id": "question-2027-fin-05",
         "fr": "Que pensez-vous des droits de succession (héritage) ?",
-        "help": "https://www.service-public.fr/particuliers/vosdroits/F14198",
+        "help": "Un enfant peut recevoir 100 000 € de chacun de ses parents sans payer de droits, puis le reste est taxé de 5 à 45 % selon le montant. Entre personnes sans lien de parenté, le taux atteint 60 %. L'assurance-vie et la transmission d'entreprises familiales bénéficient de règles plus favorables. Les droits sur les successions et les donations ont rapporté environ 21 milliards d'euros en 2025 (DGFiP).",
+        "helpUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14198",
         "answers": [
           "Il faut supprimer les droits de succession : ce que les parents ont gagné appartient à leurs enfants",
           "Il faut les alléger, surtout pour les patrimoines modestes et moyens",
@@ -1432,6 +1520,8 @@
       {
         "_id": "question-2027-fin-06",
         "fr": "Une entreprise qui entre en bourse lève des fonds en vendant des actions. Ensuite, ces actions s'échangent entre investisseurs : l'entreprise ne reçoit rien de plus, mais chacun peut revendre quand il veut. Que pensez-vous de la bourse ?",
+        "help": "En 2025, les entreprises du CAC 40 ont reversé environ 107 milliards d'euros à leurs actionnaires, en dividendes et en rachats de leurs propres actions (Lettre Vernimmen). Pour les critiques, la Bourse pousse les entreprises à privilégier les actionnaires plutôt que les salaires ou l'investissement. Pour ses défenseurs, elle finance la croissance des entreprises et fait fructifier l'épargne de millions de Français, notamment via l'assurance-vie.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Bourse_(économie)",
         "answers": [
           "Elle nuit à l'économie : elle pousse les entreprises à servir d'abord leurs actionnaires",
           "Elle a son utilité, mais ses inconvénients pèsent plus lourd",
@@ -1456,7 +1546,8 @@
       {
         "_id": "question-2027-gouv-01",
         "fr": "Que pensez-vous de la Vème République et de sa Constitution ?",
-        "help": "https://fr.wikipedia.org/wiki/Cinquième_République_(France)",
+        "help": "La Constitution de 1958 donne un rôle fort au président, élu au suffrage universel direct depuis 1962 : il nomme le Premier ministre, peut dissoudre l'Assemblée et organiser un référendum. Elle a été révisée 25 fois, la dernière en mars 2024 pour y inscrire la liberté de recourir à l'IVG. Depuis que l'Assemblée n'a plus de majorité, en 2024, certains plaident pour un régime plus parlementaire, d'autres pour un exécutif plus fort.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Cinquième_République_(France)",
         "answers": [
           "Changer de République : un régime parlementaire, avec beaucoup moins de pouvoir pour le Président",
           "Garder la Ve République, mais rééquilibrer les pouvoirs au profit du Parlement",
@@ -1475,7 +1566,8 @@
       {
         "_id": "question-2027-gouv-02b",
         "fr": "Que pensez-vous de la dissolution de l'Assemblée nationale par le Président en 2024 ?",
-        "help": "https://fr.wikipedia.org/wiki/Dissolution_de_l%27Assemblée_nationale_française_de_2024",
+        "help": "Le 9 juin 2024, au soir des élections européennes, le président de la République a dissous l'Assemblée nationale. Les législatives anticipées de juillet 2024 n'ont donné de majorité absolue à aucun camp, une situation inédite sous la Ve République. Depuis, un gouvernement a été renversé par une motion de censure en décembre 2024, une première depuis 1962, et un autre est tombé en septembre 2025 après un vote de confiance perdu.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Dissolution_de_l'Assemblée_nationale_(France)#Dissolution_par_Emmanuel_Macron",
         "answers": [
           "Une faute grave",
           "Une erreur",
@@ -1494,7 +1586,8 @@
       {
         "_id": "question-2027-gouv-03",
         "fr": "Faudrait-il passer à la proportionnelle pour les élections législatives ?",
-        "help": "https://fr.wikipedia.org/wiki/Scrutin_proportionnel",
+        "help": "Les 577 députés sont élus au scrutin majoritaire à deux tours, un par circonscription. La proportionnelle, qui donne à chaque parti un nombre de sièges proche de son score national, n'a servi qu'une fois aux législatives, en 1986. Ses partisans veulent une Assemblée plus fidèle aux votes ; ses opposants craignent qu'aucun parti n'ait de majorité, mais l'Assemblée élue en 2024 au scrutin majoritaire n'en a pas non plus.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Scrutin_proportionnel_plurinominal",
         "answers": [
           "Oui, la proportionnelle intégrale : chaque voix doit compter, c'est ça la vraie démocratie",
           "Oui, au moins une dose de proportionnelle pour que les petits partis soient représentés",
@@ -1513,7 +1606,8 @@
       {
         "_id": "question-2027-gouv-04",
         "fr": "Que pensez-vous du référendum et de la démocratie directe ?",
-        "help": "https://fr.wikipedia.org/wiki/Référendum_d%27initiative_citoyenne",
+        "help": "Le dernier référendum national date de 2005. Depuis 2015, un référendum d'initiative partagée est possible, mais il faut le soutien de 185 parlementaires puis de près de 5 millions d'électeurs, et aucun n'a abouti. Le référendum d'initiative citoyenne (RIC), réclamé par les Gilets jaunes en 2018, permettrait aux citoyens de lancer eux-mêmes un vote. Ses défenseurs parlent de démocratie directe, ses critiques de sujets complexes réduits à un oui ou un non.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Référendum_d'initiative_citoyenne",
         "answers": [
           "Il faut un référendum d'initiative citoyenne (RIC) sur tous les sujets, y compris pour révoquer un élu",
           "Il faudrait organiser des référendums plus souvent, au moins un ou deux par quinquennat",
@@ -1532,7 +1626,8 @@
       {
         "_id": "question-2027-gouv-05",
         "fr": "Que pensez-vous de la bureaucratie et de l'administration française ?",
-        "help": "https://fr.wikipedia.org/wiki/Administration_publique_en_France",
+        "help": "Fin 2024, 5,85 millions de personnes travaillaient dans la fonction publique, soit près d'un emploi sur cinq. Entreprises, agriculteurs et élus locaux se plaignent souvent du nombre de normes et de formulaires, et chaque gouvernement annonce des plans de simplification. Pour d'autres, ces règles protègent la santé, l'environnement ou les droits des usagers, et les difficultés viennent surtout du manque de moyens de certains services.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Administration_publique_française",
         "answers": [
           "Le système est paralysé par la bureaucratie, c'est devenu invivable",
           "Il y a trop de lourdeurs administratives, ça freine tout",
@@ -1553,6 +1648,8 @@
       {
         "_id": "question-2027-gouv-06",
         "fr": "L'État est-il trop autoritaire ou pas assez ?",
+        "help": "La France a vécu deux ans sous état d'urgence après les attentats de 2015, puis sous état d'urgence sanitaire pendant le Covid, et une loi de 2017 a fait entrer plusieurs mesures d'exception dans le droit ordinaire. Le débat porte aussi sur la vidéosurveillance, les interdictions de manifester et l'usage de la force par la police. Pour les uns, ces outils protègent du terrorisme et de la délinquance ; pour les autres, ils réduisent les libertés.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/État_d'urgence_en_France",
         "answers": [
           "L'État est beaucoup trop autoritaire, on vit dans une société de surveillance",
           "L'État empiète trop sur nos libertés individuelles, il faut le remettre à sa place",
@@ -1571,7 +1668,8 @@
       {
         "_id": "question-2027-gouv-07b",
         "fr": "Faut-il réduire le nombre de parlementaires (députés et sénateurs) ?",
-        "help": "https://fr.wikipedia.org/wiki/Projet_de_r%C3%A9vision_constitutionnelle_fran%C3%A7aise_de_2018",
+        "help": "Le Parlement compte 577 députés et 348 sénateurs. Une réforme présentée en 2018, puis revue en 2019, prévoyait de réduire leur nombre de 25 à 30 %, mais elle a été abandonnée sans être votée. Moins d'élus coûterait moins cher ; en contrepartie, chaque député représenterait plus d'habitants, souvent sur de plus vastes territoires ruraux.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Projets_de_lois_pour_un_renouveau_de_la_vie_démocratique",
         "answers": [
           "Oui, fortement : diviser leur nombre par deux environ",
           "Oui, d'environ un quart, comme le prévoyait la réforme de 2019",
@@ -1592,7 +1690,8 @@
       {
         "_id": "question-2027-gouv-08",
         "fr": "La démocratie française respecte-t-elle la volonté des électeurs ?",
-        "help": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_fran%C3%A7ais_sur_le_trait%C3%A9_%C3%A9tablissant_une_Constitution_pour_l%27Europe",
+        "help": "En 2005, près de 55 % des votants ont rejeté par référendum le traité constitutionnel européen ; le traité de Lisbonne, qui en reprenait l'essentiel, a ensuite été ratifié par le Parlement en 2008. Cet épisode, comme l'adoption de la réforme des retraites de 2023 sans vote final des députés grâce au 49.3, nourrit le sentiment que le vote compte peu. D'autres rappellent que les élections sont libres et que le Conseil constitutionnel contrôle les lois.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Référendum_français_sur_le_traité_établissant_une_Constitution_pour_l'Europe",
         "answers": [
           "Non : les citoyens n'ont plus de vrai poids sur les décisions, et avec l'abstention, les élus ne représentent souvent qu'une minorité des inscrits",
           "Pas assez : trop de décisions se prennent contre l'avis d'une majorité d'électeurs",
@@ -1611,7 +1710,8 @@
       {
         "_id": "question-2027-gouv-09",
         "fr": "Faut-il donner un statut d'autonomie à la Corse, avec reconnaissance constitutionnelle et pouvoir normatif ?",
-        "help": "https://www.publicsenat.fr/actualites/politique/statut-de-la-corse-le-senat-rejette-la-reforme-le-camp-autonomiste-claque-la-porte",
+        "help": "Après des violences en Corse en 2022, l'État et les élus corses ont négocié un statut d'autonomie qui permettrait à l'île d'adapter certaines lois à sa situation. La révision de la Constitution a été adoptée par l'Assemblée nationale en juin 2026 (271 voix contre 202), puis rejetée par le Sénat le 26 octobre 2026. Ses partisans y voient la reconnaissance d'une identité, ses opposants une menace pour l'unité de la République.",
+        "helpUrl": "https://www.publicsenat.fr/actualites/politique/statut-de-la-corse-le-senat-rejette-la-reforme-le-camp-autonomiste-claque-la-porte",
         "answers": [
           "Oui, une autonomie large, avec un vrai pouvoir législatif",
           "Oui, un statut d'autonomie adapté à la Corse, avec un pouvoir normatif sur certains sujets, mais sans aller jusqu'au pouvoir législatif",
@@ -1638,7 +1738,8 @@
       {
         "_id": "question-2027-ia-03",
         "fr": "Dans combien de temps pensez-vous que le travail humain aura disparu à cause de l'IA et de la robotisation ?",
-        "help": "https://fr.wikipedia.org/wiki/Chômage_technologique",
+        "help": "Jusqu'ici, les machines ont supprimé des métiers et en ont créé d'autres, sans faire disparaître le travail. Dans un sondage mené en 2023 auprès de 2 778 chercheurs en IA, l'automatisation complète de tous les métiers avait une chance sur dix d'arriver d'ici 2037, et une chance sur deux d'ici 2116. Les prévisions varient énormément d'un expert à l'autre.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Chômage_technologique",
         "answers": [
           "Jamais",
           "Dans 100 ans",
@@ -1659,7 +1760,8 @@
       {
         "_id": "question-2027-ia-01",
         "fr": "Quand l'IA sera-t-elle plus intelligente que n'importe quel humain, dans tous les domaines ?",
-        "help": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_générale",
+        "help": "Les IA dépassent déjà les humains dans certains domaines, comme les échecs ou le jeu de go, mais pas dans tous. Dans un sondage de 2023, 2 778 chercheurs en IA donnaient une chance sur deux pour que les machines fassent mieux que les humains dans toutes les tâches d'ici 2047. Des patrons de laboratoires annoncent une échéance bien plus proche, d'autres chercheurs doutent qu'elle arrive un jour.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_générale",
         "answers": [
           "C'est déjà (presque) le cas",
           "D'ici 5 ans",
@@ -1680,7 +1782,8 @@
       {
         "_id": "question-2027-ia-02",
         "fr": "Jusqu'où autoriser les implants cérébraux ?",
-        "help": "https://fr.wikipedia.org/wiki/Interface_neuronale_directe",
+        "help": "Des implants cérébraux permettent déjà à des personnes paralysées de commander un ordinateur par la pensée ou de remarcher, comme l'a montré en 2023 une équipe de Grenoble et Lausanne. Neuralink, aux États-Unis, a posé son premier implant sur un patient en 2024. Ces implants restent réservés à la recherche médicale. Certains voudraient s'en servir pour augmenter la mémoire, d'autres craignent pour la vie privée des pensées.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Interface_neuronale_directe",
         "answers": [
           "Pour tout le monde, sans limite",
           "Pour augmenter ses capacités, avec un cadre légal",
@@ -1699,7 +1802,8 @@
       {
         "_id": "question-2027-ia-04",
         "fr": "Faut-il freiner ou accélérer le remplacement des salariés par l'IA et les robots ?",
-        "help": "https://fr.wikipedia.org/wiki/Automatisation",
+        "help": "Selon l'OCDE (2019), 14 % des emplois risquent de disparaître avec l'automatisation d'ici 15 à 20 ans, et 32 % d'être profondément transformés. L'IA générative touche cette fois aussi des métiers de bureau qualifiés. Freiner peut protéger des emplois à court terme ; accélérer peut rendre les entreprises plus productives face à la concurrence étrangère.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Chômage_technologique",
         "answers": [
           "L'accélérer",
           "Le laisser suivre son cours",
@@ -1720,7 +1824,8 @@
       {
         "_id": "question-2027-ia-05",
         "fr": "Une société où l'on travaillerait beaucoup moins, ça vous fait envie ?",
-        "help": "https://fr.wikipedia.org/wiki/Réduction_du_temps_de_travail",
+        "help": "Vers 1840, un ouvrier travaillait environ 3 000 heures par an. En 2025, un salarié à temps complet en fait environ 1 650, avec une durée légale de 35 heures par semaine depuis 2000. Certains voient dans l'IA l'occasion de libérer encore du temps ; d'autres rappellent que le travail apporte aussi des relations, un rôle et une place dans la société.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Réduction_du_temps_de_travail_en_France",
         "answers": [
           "Oui, vivement",
           "Plutôt oui",
@@ -1741,6 +1846,8 @@
       {
         "_id": "question-2027-ia-06",
         "fr": "Si l'IA sait faire la plupart des métiers qualifiés, quelle valeur auront les diplômes sur le marché du travail par rapport à aujourd'hui ?",
+        "help": "En France, le diplôme protège encore du chômage : en 2025, 14,7 % des actifs ayant au plus le brevet sont au chômage, contre 5,3 % des diplômés du supérieur (Insee). Les IA savent déjà rédiger, traduire, coder ou résumer un dossier, des tâches confiées jusqu'ici à des diplômés. Certains pensent que les diplômes perdront de leur valeur, d'autres qu'ils compteront davantage pour encadrer ces outils.",
+        "helpUrl": "https://www.insee.fr/fr/statistiques/8733055",
         "answers": [
           "Plus aucune",
           "Beaucoup moins",
@@ -1761,7 +1868,8 @@
       {
         "_id": "question-2027-ia-07",
         "fr": "Si l'IA supprime beaucoup d'emplois, quel revenu verser à tout le monde, sans condition ?",
-        "help": "https://fr.wikipedia.org/wiki/Revenu_de_base",
+        "help": "Un revenu de base serait versé chaque mois à chacun, sans condition de ressources ni obligation de travailler. Aucun pays ne l'applique à grande échelle ; la Finlande l'a testé en 2017 et 2018 sur 2 000 chômeurs, avec 560 € par mois. Ses partisans y voient une protection si l'IA supprime des emplois, ses opposants pointent son coût et le risque de décourager le travail.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Revenu_de_base",
         "answers": [
           "Aucun",
           "Un petit complément",
@@ -1780,7 +1888,8 @@
       {
         "_id": "question-2027-ia-08",
         "fr": "Quel sera l'effet de l'IA sur les inégalités ?",
-        "help": "https://fr.wikipedia.org/wiki/Inégalités_de_revenu",
+        "help": "Selon le FMI (2024), « dans la plupart des scénarios, l'IA aggravera probablement l'inégalité globale », car ses gains iraient d'abord aux propriétaires des entreprises et aux salariés les mieux payés. D'autres études trouvent l'effet inverse dans certains métiers : dans un centre d'appels américain, l'IA a augmenté de 34 % la productivité des débutants, et presque pas celle des plus expérimentés.",
+        "helpUrl": "https://www.imf.org/fr/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
         "answers": [
           "Une forte baisse",
           "Une légère baisse",
@@ -1801,7 +1910,8 @@
       {
         "_id": "question-2027-ia-09b",
         "fr": "Quel sera l'effet de l'IA sur la croissance française ?",
-        "help": "https://fr.wikipedia.org/wiki/Croissance_économique",
+        "help": "Les estimations divergent fortement. Pour l'économiste Philippe Aghion, qui a coprésidé la Commission de l'IA en 2024, l'IA pourrait ajouter près d'un point de croissance de la productivité par an pendant dix ans. Le prix Nobel Daron Acemoglu prévoit un gain bien plus faible, d'environ 1 % de richesse produite en plus au total sur dix ans.",
+        "helpUrl": "https://www.vie-publique.fr/rapport/293444-ia-notre-ambition-pour-la-france",
         "answers": [
           "Une forte hausse",
           "Une légère hausse",
@@ -1822,6 +1932,8 @@
       {
         "_id": "question-2027-ia-10",
         "fr": "Combien d'argent public faut-il mettre dans l'IA et la robotique françaises ?",
+        "help": "Depuis 2018, l'État finance une stratégie nationale pour l'IA : environ 1,5 milliard d'euros pour 2018-2022, puis 1,1 milliard prévu pour 2023-2025, dont 35 % seulement dépensés à la mi-2025 selon la Cour des comptes. En février 2025, le gouvernement a annoncé 109 milliards d'euros d'investissements, surtout privés. Les uns veulent rivaliser avec les États-Unis et la Chine, les autres laisser ce risque au privé.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Stratégie_nationale_pour_l'intelligence_artificielle",
         "answers": [
           "Aucun",
           "Moins qu'aujourd'hui",
@@ -1842,7 +1954,8 @@
       {
         "_id": "question-2027-ia-11",
         "fr": "Combien de data centers pour l'IA faut-il en France ?",
-        "help": "https://fr.wikipedia.org/wiki/Centre_de_données",
+        "help": "La France compte environ 350 centres de données, qui consomment près de 10 TWh d'électricité par an selon l'Ademe, environ 2 % de la consommation du pays. RTE prévoit une consommation deux à trois fois plus forte en 2035, portée par l'IA. Les uns mettent en avant l'électricité nucléaire peu carbonée et les emplois créés, les autres la consommation d'électricité, d'eau et de terrains.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Centre_de_données",
         "answers": [
           "Le plus possible",
           "Davantage qu'aujourd'hui",
@@ -1863,7 +1976,8 @@
       {
         "_id": "question-2027-ia-12",
         "fr": "À quel point faut-il encadrer le développement de l'IA ?",
-        "help": "https://fr.wikipedia.org/wiki/Règlement_sur_l'intelligence_artificielle",
+        "help": "Le règlement européen sur l'IA (AI Act), adopté en 2024, interdit certains usages comme la notation sociale des citoyens, et impose des contrôles aux IA à risque (recrutement, santé, police). En mai 2026, après des critiques sur le poids de ces règles pour les entreprises, l'UE s'est accordée pour repousser une partie des obligations à fin 2027. D'autres demandent au contraire des limites plus strictes pour les modèles les plus puissants.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Règlement_sur_l'intelligence_artificielle",
         "answers": [
           "Aucune règle",
           "Moins de règles qu'aujourd'hui",
@@ -1884,6 +1998,8 @@
       {
         "_id": "question-2027-ia-13",
         "fr": "Quelle part de l'État au capital des entreprises qui créent les IA les plus puissantes ?",
+        "help": "Les IA les plus puissantes sont développées par quelques entreprises privées, surtout américaines et chinoises. En France, Mistral AI était valorisée 11,7 milliards d'euros en septembre 2025, et la banque publique Bpifrance compte parmi ses actionnaires minoritaires. Une part publique donne à l'État un droit de regard sur une technologie stratégique, mais l'expose aux pertes et, selon ses critiques, peut ralentir l'entreprise.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Mistral_AI",
         "answers": [
           "Aucune",
           "Minoritaire",
@@ -1902,7 +2018,8 @@
       {
         "_id": "question-2027-ia-14",
         "fr": "Si une IA obtient de meilleurs résultats qu'un médecin, qui doit décider du soin ?",
-        "help": "https://fr.wikipedia.org/wiki/Santé_numérique",
+        "help": "Des IA aident déjà les médecins à lire des radios ou des mammographies. Depuis la loi de bioéthique de 2021, le patient doit être informé quand un traitement algorithmique sert à son diagnostic ou à son soin, et les soignants doivent pouvoir contrôler ses résultats. La question de la responsabilité en cas d'erreur de l'IA reste débattue.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_dans_la_santé",
         "answers": [
           "L'IA seule",
           "L'IA, sous le contrôle du médecin",
@@ -1921,7 +2038,8 @@
       {
         "_id": "question-2027-ia-15",
         "fr": "Qui doit rendre les décisions de justice ?",
-        "help": "https://fr.wikipedia.org/wiki/Justice_prédictive",
+        "help": "En France, une décision de justice qui apprécie le comportement d'une personne ne peut pas reposer sur un traitement automatisé. Depuis 2019, la loi interdit aussi d'analyser les décisions d'un juge nommé pour prévoir ses jugements, sous peine de 5 ans de prison. Des outils de « justice prédictive » estiment déjà les chances de gagner un procès à partir des décisions publiées.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Justice_prédictive",
         "answers": [
           "L'IA seule",
           "L'IA, avec un recours devant un juge",
@@ -1940,7 +2058,8 @@
       {
         "_id": "question-2027-ia-16",
         "fr": "Qui doit prendre les décisions de l'administration (aides sociales, contrôles fiscaux) ?",
-        "help": "https://fr.wikipedia.org/wiki/Administration_électronique",
+        "help": "Les administrations utilisent déjà des algorithmes : la CAF donne à chaque allocataire un score de risque qui sert à choisir qui contrôler. Depuis 2016, une administration doit signaler qu'une décision a été prise avec un algorithme et l'expliquer si on le demande. En octobre 2024, quinze associations ont saisi le Conseil d'État contre l'algorithme de la CAF, qu'elles accusent de cibler les plus précaires.",
+        "helpUrl": "https://www.banquedesterritoires.fr/allocations-familiales-lalgorithme-anti-fraude-de-la-cnaf-attaque-devant-le-conseil-detat",
         "answers": [
           "L'IA seule",
           "L'IA, avec un recours devant un agent",
@@ -1959,7 +2078,8 @@
       {
         "_id": "question-2027-ia-17",
         "fr": "Une arme peut-elle décider seule de tirer ?",
-        "help": "https://fr.wikipedia.org/wiki/Système_d'armes_létales_autonome",
+        "help": "Des drones capables de choisir et frapper une cible sans intervention humaine sont en développement, et la guerre en Ukraine a accéléré leur usage. La France s'interdit les armes totalement autonomes mais accepte des armes « partiellement autonomes », sous contrôle humain (comité d'éthique de la défense, 2021). En novembre 2026, les États réunis à l'ONU ont seulement convenu d'élaborer des règles d'ici 2028, sans traité contraignant.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Système_d'armes_létales_autonome",
         "answers": [
           "Oui, toujours",
           "Oui, dans certaines situations",
@@ -1978,7 +2098,8 @@
       {
         "_id": "question-2027-ia-18",
         "fr": "Que faut-il autoriser pour les deepfakes (fausses vidéos de personnes réelles) ?",
-        "help": "https://fr.wikipedia.org/wiki/Deepfake",
+        "help": "Depuis la loi du 21 mai 2024, diffuser sans son accord un montage réalisé par IA qui montre une personne est un délit, sauf s'il est évident ou clairement indiqué que c'est un faux. Les deepfakes à caractère sexuel sont punis de deux ans de prison. Le règlement européen sur l'IA impose aussi de signaler ces contenus truqués. Les mêmes outils servent à la satire, au cinéma ou à l'art.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Deepfake",
         "answers": [
           "Tous, librement",
           "Tous, avec la mention « généré par IA »",
@@ -1997,7 +2118,8 @@
       {
         "_id": "question-2027-ia-19",
         "fr": "Les IA peuvent-elles s'entraîner sur les livres, les musiques et les articles existants ?",
-        "help": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_générative",
+        "help": "En Europe, depuis une directive de 2019, une IA peut s'entraîner sur des œuvres accessibles en ligne, sauf si l'auteur ou l'éditeur s'y est opposé de façon explicite. Depuis août 2025, le règlement européen sur l'IA oblige les grands modèles à respecter ces refus et à publier un résumé de leurs données d'entraînement. En mars 2025, des éditeurs et auteurs français ont attaqué Meta en justice pour l'usage de leurs livres sans autorisation.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_générative",
         "answers": [
           "Oui, sans rien demander",
           "Oui, sauf si l'auteur s'y oppose",
@@ -2022,7 +2144,8 @@
       {
         "_id": "question-2027-log-02b",
         "fr": "Que pensez-vous de l'encadrement des loyers ?",
-        "help": "https://fr.wikipedia.org/wiki/Encadrement_des_loyers_en_France",
+        "help": "Paris et environ 70 autres communes (Lille, Lyon, Bordeaux, Montpellier…) plafonnent les loyers : un nouveau bail ne peut pas dépasser un loyer de référence fixé par le préfet. Cette expérimentation devait finir en novembre 2026 ; une loi du 21 novembre 2026 la prolonge jusqu'en 2028, sans nouvelle ville. Ses défenseurs y voient un frein aux hausses de loyers, ses opposants une cause du recul de l'offre à louer.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Contrôle_des_loyers",
         "answers": [
           "Il faut encadrer strictement les loyers partout en France, pas seulement dans quelques villes",
           "C'est une bonne mesure dans les zones où les loyers explosent",
@@ -2043,7 +2166,8 @@
       {
         "_id": "question-2027-log-03",
         "fr": "Que pensez-vous des locations touristiques type Airbnb ?",
-        "help": "https://fr.wikipedia.org/wiki/Airbnb",
+        "help": "Une loi de novembre 2024 permet aux communes de limiter à 90 jours par an, au lieu de 120, la location de sa résidence principale à des touristes, et réduit l'avantage fiscal de ces locations. Dans les villes touristiques, les uns accusent ces meublés de retirer des logements aux habitants et de faire monter les loyers, les autres y voient un complément de revenu et un apport pour le tourisme local.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Loi_Le_Meur",
         "answers": [
           "Il faut interdire Airbnb dans les grandes villes : ça vide les quartiers de leurs habitants",
           "Il faut les limiter strictement : nombre de jours par an, quotas par quartier",
@@ -2062,6 +2186,8 @@
       {
         "_id": "question-2027-log-04",
         "fr": "Équilibre territorial : que doit faire l'État pour les zones rurales ?",
+        "help": "Selon l'Insee, les communes rurales regroupent 88 % des communes et un tiers de la population (2017). Leurs habitants vivent souvent plus loin des médecins, des gares et des services publics, et dépendent davantage de la voiture. L'État y finance des espaces France services et des allègements d'impôts pour les entreprises ; certains réclament des obligations, d'autres plus de liberté locale.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Aménagement_du_territoire_en_France",
         "answers": [
           "Rien, c'est aux gens et aux marchés de s'organiser",
           "Améliorations légères (transports, numérique)",
@@ -2080,7 +2206,8 @@
       {
         "_id": "question-2027-log-05",
         "fr": "Quelle aide publique pour rénover les logements insalubres et les passoires thermiques ?",
-        "help": "https://fr.wikipedia.org/wiki/Passoire_thermique",
+        "help": "MaPrimeRénov' aide les propriétaires à isoler leur logement ou à changer de chauffage, avec des montants plus élevés pour les ménages modestes. En 2025, elle a financé 120 000 rénovations globales et 187 000 travaux isolés, pour 3,8 milliards d'euros. Faute de budget voté, elle a été suspendue début 2026, puis rouverte fin février. Les uns veulent aider davantage pour le climat, les autres jugent la dépense trop lourde.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Rénovation_énergétique",
         "answers": [
           "Aucune : c'est aux propriétaires de payer leurs travaux",
           "Quelques incitations fiscales",
@@ -2099,6 +2226,8 @@
       {
         "_id": "question-2027-log-13",
         "fr": "Que faire de l'interdiction de louer les passoires thermiques (G depuis 2025, F en 2028, E en 2034) ?",
+        "help": "Depuis 2025, un logement classé G au diagnostic de performance énergétique (DPE) ne peut plus être loué lors d'un nouveau bail ou d'un renouvellement. Au 1er janvier 2025, 3,9 millions de résidences principales étaient classées F ou G, soit 12,7 % du parc ; une réforme du DPE en 2026 devait en sortir environ 700 000. Les uns craignent que des bailleurs retirent leurs logements du marché, les autres défendent la santé et les factures des locataires.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Passoire_thermique",
         "answers": [
           "La supprimer",
           "Repousser le calendrier",
@@ -2118,6 +2247,7 @@
         "_id": "question-2027-log-09",
         "fr": "Quelle place pour le logement social (HLM) ?",
         "help": "Environ un logement sur six est aujourd'hui un logement social en France. La loi SRU impose à la plupart des communes urbaines d'en avoir 20 à 25 %.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Logement_social_en_France",
         "answers": [
           "Aucune : l'État doit sortir du logement social et vendre progressivement le parc HLM",
           "Réduite : le logement social doit être réservé à l'urgence et aux plus précaires",
@@ -2138,6 +2268,8 @@
       {
         "_id": "question-2027-log-07",
         "fr": "Que pensez-vous du niveau actuel des prix du logement ?",
+        "help": "De 1998 à 2010, les prix des logements anciens ont augmenté de 141 %, bien plus vite que les revenus des ménages (Insee). Après une nouvelle hausse jusqu'en 2022, ils baissent légèrement : -0,8 % sur un an au 2e trimestre 2026. Les uns jugent ces prix justifiés par la demande et le niveau des taux d'intérêt, les autres estiment qu'ils empêchent beaucoup de jeunes ménages d'acheter.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Marché_immobilier_français",
         "answers": [
           "Les prix sont raisonnables, voire bas dans certaines zones",
           "Les prix sont hauts mais ça reflète la valeur réelle des biens",
@@ -2158,6 +2290,8 @@
       {
         "_id": "question-2027-log-08",
         "fr": "Que pensez-vous de la réquisition des logements vacants ?",
+        "help": "Au 1er janvier 2026, 2,9 millions de logements étaient vacants en France, soit 7,6 % du parc (Insee). Depuis 1945, la loi permet à l'État de réquisitionner un logement vide depuis longtemps pour y loger des personnes mal logées, mais cette procédure est très rarement utilisée. Une taxe frappe aussi les logements vacants dans les villes où l'on manque de logements.",
+        "helpUrl": "https://www.vie-publique.fr/en-bref/292704-plus-de-3-millions-de-logements-vacants-en-france-en-2023",
         "answers": [
           "Il faut réquisitionner massivement les logements vides en zone tendue",
           "Il faut pouvoir réquisitionner en cas d'urgence (sans-abri, mal-logement)",
@@ -2177,6 +2311,7 @@
         "_id": "question-2027-log-10",
         "fr": "Faut-il assouplir les règles pour construire plus de logements ?",
         "help": "Normes de construction, délais des permis de construire, objectif « zéro artificialisation nette » (ZAN) qui limite la construction sur des terres naturelles ou agricoles.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Zéro_artificialisation_nette",
         "answers": [
           "Oui, radicalement : il faut supprimer l'objectif ZAN et la plupart des normes de construction",
           "Oui : il faut simplifier les permis et alléger les normes pour construire plus vite",
@@ -2197,6 +2332,8 @@
       {
         "_id": "question-2027-log-11",
         "fr": "Que faire des aides personnelles au logement (APL) ?",
+        "help": "Les aides personnelles au logement (APL et allocations logement), versées par la CAF, réduisent le loyer ou le remboursement d'emprunt d'environ un ménage sur cinq. Elles coûtent à l'État environ 16 milliards d'euros par an (budget 2025). Leurs défenseurs rappellent qu'elles aident les plus modestes à se loger, leurs critiques estiment qu'une partie de l'aide se retrouve dans des loyers plus élevés.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Aide_au_logement",
         "answers": [
           "Les supprimer en grande partie",
           "Les réduire et les réserver aux ménages les plus modestes",
@@ -2217,6 +2354,8 @@
       {
         "_id": "question-2027-log-12",
         "fr": "Faut-il aider davantage l'achat d'un premier logement (prêt à taux zéro, frais de notaire) ?",
+        "help": "Le prêt à taux zéro permet aux ménages aux revenus modestes ou moyens d'emprunter sans intérêts une partie du prix de leur premier logement. Depuis avril 2025, il couvre tous les logements neufs, partout en France, et l'ancien avec travaux là où le marché est moins tendu. Dans l'ancien, les « frais de notaire » atteignent 7 à 8 % du prix, en grande partie des taxes versées aux départements.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Prêt_à_taux_zéro_en_France",
         "answers": [
           "Supprimer ces aides",
           "Les réduire",
@@ -2237,7 +2376,8 @@
       {
         "_id": "question-2027-log-14",
         "fr": "Faut-il accorder des avantages fiscaux aux particuliers qui achètent un logement pour le louer (comme l'ancien dispositif Pinel) ?",
-        "help": "Périssol, Scellier, Duflot, Pinel… : depuis les années 1980, l'État accorde des réductions d'impôt aux particuliers qui achètent un logement neuf pour le louer. Le Pinel a pris fin en 2024. Les loyers perçus sont soumis à l'impôt sur le revenu et aux prélèvements sociaux.",
+        "help": "Périssol, Scellier, Duflot, Pinel… : depuis les années 1980, l'État accorde des réductions d'impôt aux particuliers qui achètent un logement neuf pour le louer. Le Pinel a pris fin en 2024. Le budget 2026 crée un « statut du bailleur privé » : le propriétaire déduit chaque année une partie du prix du logement de ses loyers imposables, en échange d'un loyer plafonné pendant neuf ans.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Dispositif_Pinel",
         "answers": [
           "Non : supprimer ces avantages, ils coûtent cher à l'État et font surtout monter les prix",
           "Seulement de façon ciblée : dans les zones qui manquent de logements, en échange de loyers plafonnés",
@@ -2262,7 +2402,8 @@
       {
         "_id": "question-2027-num-01",
         "fr": "Comment voyez-vous l'impact de l'IA sur la société ?",
-        "help": "https://fr.wikipedia.org/wiki/Intelligence_artificielle",
+        "help": "En juin 2025, la moitié des Français de 12 ans et plus utilisaient une IA générative comme ChatGPT, contre un tiers un an plus tôt (Baromètre du numérique). Ses partisans attendent des progrès en santé, en science et au travail. Ses critiques s'inquiètent pour l'emploi, la vie privée et la désinformation, et certains chercheurs craignent une perte de contrôle.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Intelligence_artificielle",
         "answers": [
           "L'IA va révolutionner la société positivement",
           "Plus d'effets positifs que négatifs, à condition d'encadrer",
@@ -2283,7 +2424,8 @@
       {
         "_id": "question-2027-num-02",
         "fr": "Que faire face aux réseaux sociaux et aux écrans chez les jeunes ?",
-        "help": "https://fr.wikipedia.org/wiki/Addiction_aux_écrans",
+        "help": "En juillet 2026, le Parlement a voté l'interdiction des réseaux sociaux avant 15 ans. Le 14 août 2026, le Conseil constitutionnel l'a censurée : il a jugé l'atteinte à la liberté d'expression disproportionnée, et le contrôle de l'âge de tous les utilisateurs, adultes compris, trop intrusif. Le gouvernement a transmis une nouvelle version du texte à la Commission européenne.",
+        "helpUrl": "https://www.vie-publique.fr/loi/301799-proteger-les-mineurs-risques-des-reseaux-sociaux-loi-du-24-aout-2026",
         "answers": [
           "Interdire les réseaux sociaux avant 15 ans, avec un contrôle d'âge strict",
           "Imposer des règles fortes aux plateformes pour protéger les mineurs, sans interdiction générale",
@@ -2302,7 +2444,8 @@
       {
         "_id": "question-2027-num-03",
         "fr": "Que pensez-vous de la surveillance numérique (caméras, reconnaissance faciale, fichage) ?",
-        "help": "https://fr.wikipedia.org/wiki/Vidéosurveillance_en_France",
+        "help": "La loi du 20 mars 2026 prolonge jusqu'en 2027 l'expérimentation de la vidéosurveillance algorithmique, testée aux JO de Paris 2024 : des logiciels analysent les images des caméras pour repérer un objet abandonné ou un mouvement de foule. La reconnaissance faciale en temps réel dans la rue n'est autorisée par aucune loi. Les uns y voient un outil de sécurité, les autres un risque pour les libertés.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Vidéosurveillance_algorithmique",
         "answers": [
           "Généraliser la vidéosurveillance et autoriser la reconnaissance faciale dans l'espace public",
           "Des outils nécessaires pour la sécurité, à condition de les encadrer",
@@ -2321,7 +2464,8 @@
       {
         "_id": "question-2027-num-04",
         "fr": "La France et l'Europe devraient-elles avoir leur propre souveraineté numérique ?",
-        "help": "https://fr.wikipedia.org/wiki/Souveraineté_numérique",
+        "help": "En 2024, Amazon, Microsoft et Google détenaient environ 70 % du marché européen du cloud, contre environ 15 % pour les entreprises européennes (Synergy Research). Une loi américaine, le Cloud Act, permet à la justice des États-Unis de réclamer des données gardées par ces entreprises, même en Europe. Les partisans d'une préférence européenne parlent de sécurité, ses opposants craignent des services plus chers ou moins bons.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Souveraineté_numérique",
         "answers": [
           "Non : le numérique est mondial, chacun doit pouvoir choisir les meilleurs services",
           "Encourager les entreprises européennes, sans fermer le marché",
@@ -2340,7 +2484,8 @@
       {
         "_id": "question-2027-num-05",
         "fr": "Que pensez-vous de la dématérialisation des services publics (tout faire en ligne) ?",
-        "help": "https://fr.wikipedia.org/wiki/Administration_électronique",
+        "help": "Impôts, CAF, carte grise : la plupart des démarches se font désormais en ligne. Or, en 2023, 15,7 % des personnes de 15 ans ou plus ne savaient pas ou presque pas se servir d'internet (Insee). Environ 2 800 espaces France services aident les usagers. Les uns voient dans le numérique un gain de temps et d'argent, les autres une source d'exclusion pour les personnes âgées ou précaires.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Administration_électronique",
         "answers": [
           "Tout doit être numérique, c'est plus efficace et moins cher",
           "Le numérique c'est bien pour la plupart des gens, mais il faut garder des guichets physiques pour ceux qui en ont besoin",
@@ -2365,7 +2510,8 @@
       {
         "_id": "question-2027-pol-01",
         "fr": "Que pensez-vous des violences policières ?",
-        "help": "https://fr.wikipedia.org/wiki/Violence_policière_en_France",
+        "help": "Quand un policier ou un gendarme est accusé de violences, le procureur confie le plus souvent l'enquête à l'IGPN ou à l'IGGN. La mort de Nahel, tué par un tir policier à Nanterre en juin 2023, puis les blessures graves de lycéens à l'automne 2026 ont relancé le débat. Pour les uns, ce sont des fautes individuelles ; pour les autres, le problème tient aux méthodes et au contrôle de la police.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Violence_policière_en_France",
         "answers": [
           "Il n'existe pas de violences policières",
           "Quelques dérapages rares, déjà bien sanctionnés",
@@ -2386,7 +2532,8 @@
       {
         "_id": "question-2027-pol-02",
         "fr": "La France est-elle un pays sûr ?",
-        "help": "https://fr.wikipedia.org/wiki/Criminalité_en_France",
+        "help": "En 2025, 23 % des personnes interrogées par le ministère de l'Intérieur disaient se sentir en insécurité dans leur quartier ou leur village, contre 18 % en 2022. La même année, les violences physiques enregistrées par la police et la gendarmerie ont augmenté de 5 %, tandis que les cambriolages de logements ont baissé de 3 %. La situation varie beaucoup d'un territoire à l'autre.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Crime_en_France",
         "answers": [
           "On n'est plus en sécurité nulle part, l'État a complètement failli",
           "Il y a de vrais problèmes d'insécurité dans certains territoires, l'État doit agir plus fermement",
@@ -2407,7 +2554,8 @@
       {
         "_id": "question-2027-pol-03",
         "fr": "Que pensez-vous de la justice en France ?",
-        "help": "https://fr.wikipedia.org/wiki/Système_judiciaire_en_France",
+        "help": "La France compte environ 11 juges professionnels pour 100 000 habitants, deux fois moins que la moyenne européenne (22), selon le Conseil de l'Europe (données 2022). Les délais de jugement sont longs et les prisons sont pleines. Certains jugent les peines trop légères, d'autres estiment que le manque de moyens explique l'essentiel des difficultés.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Organisation_juridictionnelle_en_France",
         "answers": [
           "Trop laxiste, il faut la durcir",
           "Manque de moyens (juges, tribunaux, procédures), il faut investir",
@@ -2426,7 +2574,8 @@
       {
         "_id": "question-2027-pol-04",
         "fr": "Quelle doctrine pénale faut-il privilégier ?",
-        "help": "https://fr.wikipedia.org/wiki/Prison_en_France",
+        "help": "Au 1er octobre 2026, les prisons françaises comptaient en moyenne 143 détenus pour 100 places, un record, et près de 9 000 détenus dormaient sur un matelas posé au sol. Les partisans de peines plus lourdes demandent de nouvelles places de prison. D'autres misent sur les peines alternatives (bracelet électronique, travail d'intérêt général) pour limiter la récidive.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Prison_en_France",
         "answers": [
           "Tout-répressif : peines plus lourdes, plus de places de prison",
           "Plutôt répressif, avec quelques alternatives ciblées",
@@ -2447,7 +2596,8 @@
       {
         "_id": "question-2027-pol-05",
         "fr": "Comment lutter contre le terrorisme ?",
-        "help": "https://fr.wikipedia.org/wiki/Terrorisme_en_France",
+        "help": "En 2015 et 2016, les attentats de Paris, de Saint-Denis et de Nice ont fait plus de 230 morts. La menace reste élevée : en 2025, six attentats ont été déjoués selon le ministre de l'Intérieur. Le débat porte sur la part à donner au renseignement, aux expulsions et aux fermetures de lieux, et celle à donner à la prévention de la radicalisation.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Terrorisme_en_France",
         "answers": [
           "Fermeté maximale : expulser les étrangers radicalisés, fermer les lieux et associations extrémistes",
           "Approche sécuritaire (renseignement, police, peines lourdes)",
@@ -2466,7 +2616,8 @@
       {
         "_id": "question-2027-pol-06",
         "fr": "Que pensez-vous de la formation des policiers ?",
-        "help": "https://fr.wikipedia.org/wiki/Police_nationale_(France)",
+        "help": "Un gardien de la paix passe 12 mois en école avant de prendre son poste. Cette formation avait été réduite à 8 mois en 2020 pour recruter plus vite, puis rallongée à 12 mois en 2022. Le débat porte sur son contenu (gestion des conflits, usage de la force, relation avec le public) et sur la formation continue tout au long de la carrière.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Police_nationale_(France)",
         "answers": [
           "Ils sont très mal formés, ça explique beaucoup de bavures",
           "La formation est insuffisante, il faut la rallonger et l'améliorer",
@@ -2485,7 +2636,8 @@
       {
         "_id": "question-2027-pol-07",
         "fr": "Que pensez-vous du cannabis et de sa légalisation ?",
-        "help": "https://fr.wikipedia.org/wiki/Cannabis_en_France",
+        "help": "Consommer du cannabis est interdit en France. Depuis 2020, un usager majeur pris sur le fait peut payer une amende forfaitaire de 200 € au lieu d'être jugé. Environ 900 000 personnes en consomment chaque jour, selon Santé publique France. Le Canada, l'Allemagne et une partie des États-Unis ont légalisé l'usage récréatif, avec des résultats encore discutés.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Cannabis_en_France",
         "answers": [
           "Renforcer la répression et les peines",
           "Maintenir le cadre actuel",
@@ -2504,7 +2656,8 @@
       {
         "_id": "question-2027-pol-17",
         "fr": "Dans le cas des mineurs, que pensez-vous du traitement des familles de délinquants ?",
-        "help": "https://www.insee.fr/fr/statistiques/4277740?sommaire=4318291#titre-bloc-3",
+        "help": "Les parents doivent réparer les dégâts causés par leur enfant mineur. Un parent qui manque à ses obligations au point de compromettre l'éducation de son enfant commet un délit, puni plus lourdement depuis une loi de juin 2025 quand cela a conduit l'enfant à commettre des infractions. De 2010 à 2013, une loi permettait de suspendre les allocations familiales en cas d'absentéisme scolaire répété.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Justice_des_mineurs_en_France",
         "answers": [
           "Il faut accompagner et aider les familles pour prévenir la récidive",
           "Il y a déjà des dispositifs en place, pas besoin d'en rajouter",
@@ -2523,7 +2676,8 @@
       {
         "_id": "question-2027-pol-09",
         "fr": "Que faire face aux rodéos motorisés ?",
-        "help": "https://fr.wikipedia.org/wiki/Rod%C3%A9o_urbain",
+        "help": "Depuis une loi d'août 2018, le rodéo motorisé est un délit puni d'un an de prison et de 15 000 € d'amende, avec confiscation obligatoire du véhicule. Le nombre de condamnés est passé de 92 en 2018 à 1 383 en 2021. Les riverains dénoncent le bruit et les accidents, et les interpellations restent difficiles sur le moment.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Rodéo_urbain",
         "answers": [
           "Durcir les sanctions : peines de prison systématiques et confiscation immédiate du véhicule",
           "Appliquer les lois existantes : les délits créés depuis 2018 et les amendes renforcées contre les rodéos suffisent",
@@ -2543,8 +2697,9 @@
       },
       {
         "_id": "question-2027-pol-10",
-        "fr": "Que pensez-vous de la loi sur la présomption de légitime défense pour les forces de l'ordre, adoptée en juillet 2026 ?",
-        "help": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/reconnaitre-une-presomption-de-legitime-defense-pour-les-forces-de-l-ordre-dans-l-exercice-de-leurs-fonctions-adoption-de-la-proposition-de-loi",
+        "fr": "Que pensez-vous de la loi sur la présomption de légitime défense pour les forces de l'ordre, adoptée définitivement en novembre 2026 ?",
+        "help": "Votée par l'Assemblée nationale en juillet 2026 puis par le Sénat le 20 novembre 2026, la loi crée une « présomption d'usage légal des armes » pour les policiers et les gendarmes : quand l'un d'eux tire en service, son geste est d'abord présumé conforme à la loi, mais une enquête reste ouverte. Ses partisans veulent mieux protéger les agents, ses opposants craignent l'impunité.",
+        "helpUrl": "https://www.publicsenat.fr/actualites/politique/la-proposition-de-loi-instaurant-une-presomption-de-legitime-defense-pour-les-forces-de-lordre-definitivement-adoptee-par-le-parlement-apres-le-vote-du-senat",
         "answers": [
           "Il faut aller plus loin qu'une présomption : une irresponsabilité pénale totale dès lors qu'un policier ou un gendarme utilise son arme en service",
           "Soutenir la loi telle qu'adoptée : elle protège des policiers qui risquent leur vie, c'est à l'accusation de prouver qu'il n'y a pas eu légitime défense",
@@ -2565,7 +2720,8 @@
       {
         "_id": "question-2027-pol-11",
         "fr": "Face à la crise des pompiers, faut-il augmenter les effectifs et les moyens des services d'incendie et de secours (Sdis) ?",
-        "help": "https://fr.wikipedia.org/wiki/Sapeurs-pompiers_(France)",
+        "help": "La France comptait 258 641 sapeurs-pompiers fin 2025, dont environ 201 000 volontaires, qui ont souvent un autre métier, et 44 300 professionnels. Les services départementaux (Sdis) sont financés surtout par les départements et les communes. En 2026, les syndicats ont réclamé 21 000 professionnels de plus et une réforme du financement ; l'État a présenté un plan pour attirer des volontaires.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Sapeurs-pompiers_(France)",
         "answers": [
           "Un plan de grande ampleur : recrutement massif de pompiers professionnels et volontaires, forte hausse des moyens matériels",
           "Une hausse significative et pérenne des effectifs et des moyens",
@@ -2586,7 +2742,8 @@
       {
         "_id": "question-2027-pol-12",
         "fr": "Que pensez-vous de la violence de certains manifestants ?",
-        "help": "https://fr.wikipedia.org/wiki/Mouvement_lyc%C3%A9en_et_blocus_de_2026_en_France",
+        "help": "À l'automne 2026, le mouvement lycéen puis les journées de mobilisation contre la vie chère ont connu des affrontements et, le 17 octobre, des pillages dans plusieurs villes et l'incendie de l'hôtel de ville de Limoges. Plus de mille membres des forces de l'ordre ont été blessés, et plusieurs lycéens grièvement. Le débat porte sur ce qui peut expliquer ces violences, et sur ce qui peut les justifier.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Mouvement_lycéen_et_étudiant_de_2026_en_France",
         "answers": [
           "Elle peut être légitime : face à un pouvoir qui n'écoute pas et à une police violente, c'est parfois le seul moyen de se faire entendre",
           "Elle n'est pas souhaitable, mais elle se comprend : elle naît de revendications ignorées et d'un maintien de l'ordre qui fait monter la tension",
@@ -2605,7 +2762,8 @@
       {
         "_id": "question-2027-pol-13",
         "fr": "Une fois des violences ou des dégradations commises en manifestation, quelle réponse de la justice ?",
-        "help": "https://fr.wikipedia.org/wiki/Black_bloc",
+        "help": "Les violences et les dégradations commises en manifestation sont des délits, souvent jugés en comparution immédiate. Au 9 octobre 2026, près de 6 900 personnes, dont 86 % de mineurs, avaient été placées en garde à vue pendant le mouvement lycéen, et 2 376 poursuivies. Une amnistie effacerait ces condamnations : la France en a voté plusieurs par le passé, et une proposition vise les mineurs de ce mouvement.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Mouvement_lycéen_et_étudiant_de_2026_en_France",
         "answers": [
           "Amnistier les faits commis lors des mouvements sociaux, hors violences contre les personnes",
           "Poursuivre les auteurs au cas par cas, avec les lois actuelles",
@@ -2624,7 +2782,8 @@
       {
         "_id": "question-2027-pol-14",
         "fr": "Quelles armes la police doit-elle pouvoir utiliser en manifestation ?",
-        "help": "https://fr.wikipedia.org/wiki/Maintien_de_l%27ordre_en_France",
+        "help": "En manifestation, la police peut utiliser du gaz lacrymogène, des canons à eau, des grenades et des lanceurs de balles de défense (LBD). Ces armes ont causé des blessures graves, pendant le mouvement des Gilets jaunes puis le mouvement lycéen de 2026, où un adolescent a perdu une main et d'autres l'usage d'un œil. Les forces de l'ordre les jugent nécessaires pour tenir à distance des groupes violents.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Maintien_de_l'ordre_en_France",
         "answers": [
           "Aucune : retirer LBD, grenades, gaz lacrymogène et canons à eau",
           "Interdire le LBD et les grenades, garder le gaz lacrymogène et les canons à eau",
@@ -2643,7 +2802,8 @@
       {
         "_id": "question-2027-pol-19",
         "fr": "En manifestation, à partir de quand la police peut-elle faire usage de la force ?",
-        "help": "https://fr.wikipedia.org/wiki/Maintien_de_l%27ordre_en_France",
+        "help": "La loi permet de disperser par la force un « attroupement » après deux sommations restées sans effet. Les forces de l'ordre peuvent agir sans sommation si elles sont attaquées ou ne peuvent pas défendre autrement leur position. Dans tous les cas, la force doit être nécessaire et proportionnée. Le débat porte sur le moment d'intervenir : après les premières violences, ou avant, pour les prévenir.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Maintien_de_l'ordre_en_France",
         "answers": [
           "Seulement pour protéger des personnes d'une agression physique en cours",
           "Aussi pour empêcher des dégradations graves, comme des incendies ou des saccages",
@@ -2662,7 +2822,8 @@
       {
         "_id": "question-2027-pol-18",
         "fr": "Quand l'usage de la force par un policier est contesté, qui doit enquêter ?",
-        "help": "https://fr.wikipedia.org/wiki/Inspection_g%C3%A9n%C3%A9rale_de_la_Police_nationale",
+        "help": "Quand un policier est soupçonné de violences, le procureur confie le plus souvent l'enquête à l'IGPN, la « police des polices », un service de la police nationale. Ses détracteurs doutent qu'elle enquête de façon impartiale sur des collègues ; ses défenseurs mettent en avant son expertise et le contrôle d'un magistrat. Au 13 octobre 2026, elle avait ouvert 36 enquêtes liées au mouvement lycéen.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Inspection_générale_de_la_Police_nationale",
         "answers": [
           "Une autorité entièrement indépendante de la police, sans aucun policier dans ses rangs",
           "L'IGPN, mais dirigée par des magistrats ou des personnalités extérieures à la police",
@@ -2681,7 +2842,8 @@
       {
         "_id": "question-2027-pol-15",
         "fr": "Face aux violences urbaines et aux pillages comme ceux du 17 octobre 2026, jusqu'où l'État doit-il aller ?",
-        "help": "https://fr.wikipedia.org/wiki/%C3%89tat_d%27urgence_en_France",
+        "help": "Après les pillages du 17 octobre 2026, le gouvernement a écarté l'état d'urgence et demandé aux préfets d'instaurer des couvre-feux localisés, notamment à Paris, Lyon, Lille, Bordeaux et Nice. L'état d'urgence, créé en 1955 et appliqué lors des émeutes de 2005 et après les attentats de 2015, donne aux préfets des pouvoirs renforcés : assignations à résidence, perquisitions, interdictions de rassemblement.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/État_d'urgence_en_France",
         "answers": [
           "Décréter l'état d'urgence : couvre-feux généralisés et pouvoirs renforcés pour les préfets sur tout le territoire concerné",
           "Des couvre-feux ciblés décidés au cas par cas par les préfets, sans aller jusqu'à l'état d'urgence",
@@ -2700,7 +2862,8 @@
       {
         "_id": "question-2027-pol-16",
         "fr": "À partir de quel niveau de risque l'État peut-il interdire une manifestation ?",
-        "help": "https://www.franceinfo.fr/politique/emmanuel-macron/il-sort-completement-de-son-role-constitutionnel-emmanuel-macron-peut-il-decider-d-interdire-les-manifestations-qui-ne-sont-pas-organisees-par-des-syndicats_8249113.html",
+        "help": "Une manifestation doit être déclarée en préfecture au moins trois jours à l'avance. Le préfet peut l'interdire s'il estime qu'elle menace l'ordre public, mais le juge administratif vérifie que l'interdiction est la seule mesure possible. Le 22 octobre 2026, le chef de l'État a demandé aux préfets de n'autoriser que les cortèges syndicaux, alors que la loi ne fait aucune différence entre organisateurs.",
+        "helpUrl": "https://www.franceinfo.fr/politique/emmanuel-macron/il-sort-completement-de-son-role-constitutionnel-emmanuel-macron-peut-il-decider-d-interdire-les-manifestations-qui-ne-sont-pas-organisees-par-des-syndicats_8249113.html",
         "answers": [
           "Dès que le pays connaît des violences : il vaut mieux interdire largement pour revenir au calme",
           "Dès qu'un risque sérieux de troubles est identifié sur place",
@@ -2726,6 +2889,7 @@
         "_id": "question-2027-fisc-01",
         "fr": "Que pensez-vous des impôts payés par les 1 % les plus aisés ?",
         "help": "Les 1 % les plus aisés, ce sont environ 420 000 foyers. On en fait partie à partir d'environ 214 000 € de revenu fiscal par an et par part (revenus 2024), soit près de 18 000 € par mois pour une personne seule. Ils paient environ 31 % de l'impôt sur le revenu, mais une partie de leurs revenus, laissée dans des holdings, n'est pas imposée à ce titre.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Impôt_sur_le_revenu_(France)",
         "answers": [
           "Il faut les baisser fortement",
           "Il faut les baisser un peu",
@@ -2746,6 +2910,8 @@
       {
         "_id": "question-2027-fisc-02",
         "fr": "Que pensez-vous des impôts sur la classe moyenne ?",
+        "help": "En 2023, la moitié des Français vivaient avec moins de 2 150 € par mois pour une personne seule, selon l'Insee. Les classes moyennes paient l'impôt sur le revenu à 11 % ou 30 % sur la partie haute de leurs revenus, en plus de la CSG et de la TVA. Environ 20 millions de foyers paient l'impôt sur le revenu, soit à peu près un sur deux.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Impôt_sur_le_revenu_(France)",
         "answers": [
           "Il faut beaucoup les diminuer, la classe moyenne est étranglée",
           "Il faut les diminuer un peu pour redonner du pouvoir d'achat",
@@ -2766,6 +2932,8 @@
       {
         "_id": "question-2027-fisc-03",
         "fr": "Que pensez-vous des impôts sur les plus modestes ?",
+        "help": "Environ un foyer sur deux ne paie pas d'impôt sur le revenu. Mais tout le monde paie la TVA : elle représente 12,5 % du revenu des ménages les plus modestes, contre 4,7 % pour les plus aisés, qui épargnent davantage. Les uns veulent que chacun contribue à l'impôt sur le revenu, même un peu ; les autres veulent alléger d'abord les taxes qui pèsent le plus sur les petits budgets.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Taxe_sur_la_valeur_ajoutée_en_France",
         "answers": [
           "Il faut les supprimer et augmenter les aides pour les plus pauvres",
           "Il faut les diminuer fortement",
@@ -2784,7 +2952,8 @@
       {
         "_id": "question-2027-fisc-04",
         "fr": "Que pensez-vous de l'évasion fiscale des multinationales ?",
-        "help": "https://fr.wikipedia.org/wiki/Évasion_fiscale",
+        "help": "Selon le Cepii, les multinationales ont transféré hors de France environ 36 milliards d'euros de bénéfices en 2015, vers des pays où l'impôt est faible. Depuis 2024, un impôt minimum de 15 % s'applique dans l'Union européenne aux groupes de plus de 750 millions d'euros de chiffre d'affaires, issu d'un accord négocié à l'OCDE. Les États-Unis se sont retirés de cet accord début 2025.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Évasion_fiscale",
         "answers": [
           "Il faut bloquer la circulation des capitaux et empêcher l'évasion par tous les moyens",
           "Il faut sanctionner durement les entreprises qui trichent, avec de grosses amendes",
@@ -2805,7 +2974,8 @@
       {
         "_id": "question-2027-fisc-05",
         "fr": "Faut-il rétablir l'ISF (Impôt de Solidarité sur la Fortune) ?",
-        "help": "https://fr.wikipedia.org/wiki/Impôt_de_solidarité_sur_la_fortune",
+        "help": "L'impôt de solidarité sur la fortune (ISF) a été remplacé en 2018 par l'impôt sur la fortune immobilière (IFI), qui ne taxe plus que l'immobilier. L'ISF rapportait environ 5 milliards d'euros par an ; l'IFI a rapporté 2,2 milliards en 2024, payés par 186 000 foyers. Ses partisans y voient une question de justice, ses opposants l'accusent d'avoir poussé des contribuables fortunés à quitter la France.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Impôt_de_solidarité_sur_la_fortune",
         "answers": [
           "Oui, et même l'élargir : il faut taxer la fortune pour financer les services publics",
           "Oui, il faut rétablir l'ISF tel qu'il existait avant 2018",
@@ -2826,7 +2996,8 @@
       {
         "_id": "question-2027-fisc-06",
         "fr": "Que pensez-vous d'une taxe sur les transactions financières ?",
-        "help": "https://fr.wikipedia.org/wiki/Taxe_sur_les_transactions_financières",
+        "help": "Depuis 2012, la France taxe les achats d'actions des entreprises françaises qui valent plus de 1 milliard d'euros en Bourse. Le taux est passé de 0,3 % à 0,4 % en 2025. Les produits dérivés y échappent presque entièrement. Un projet de taxe européenne plus large est discuté depuis 2011 sans aboutir, et certains craignent que les opérations partent vers d'autres places financières.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Taxe_sur_les_transactions_financières",
         "answers": [
           "Taxer fortement toutes les transactions financières, y compris les produits dérivés et le trading à haute fréquence",
           "Élargir un peu la taxe actuelle, limitée aux achats d'actions des grandes entreprises françaises",
@@ -2845,6 +3016,8 @@
       {
         "_id": "question-2027-fisc-10",
         "fr": "Que faire des taxes sur ce qui pollue (carburants, plastique, pesticides, billets d'avion...) ?",
+        "help": "En 2024, les taxes sur l'énergie ont rapporté près de 60 milliards d'euros, TVA comprise. La « composante carbone » des taxes sur les carburants et le chauffage est bloquée à 44,6 € par tonne de CO2 depuis 2018, après le mouvement des Gilets jaunes. Ces taxes doivent pousser à moins polluer, mais pèsent davantage sur les ménages modestes et ceux qui dépendent de leur voiture.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Fiscalité_écologique",
         "answers": [
           "Il faut les supprimer : l'écologie ne doit pas passer par l'impôt",
           "Il faut les baisser, elles pèsent trop sur le budget des gens",
@@ -2865,6 +3038,8 @@
       {
         "_id": "question-2027-fisc-11",
         "fr": "Faut-il baisser la TVA sur ce qui est bon pour l'environnement (train, rénovation énergétique, réparation, produits bio...) ?",
+        "help": "Le taux normal de TVA est de 20 %. Plusieurs achats ont déjà un taux réduit : 5,5 % pour les travaux de rénovation énergétique et pour l'alimentation, bio ou non, 10 % pour les billets de train et de bus. Baisser la TVA rend ces produits moins chers, mais réduit les recettes de l'État, et les vendeurs ne répercutent pas toujours la baisse sur leurs prix.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Taxe_sur_la_valeur_ajoutée_en_France",
         "answers": [
           "Non, l'État n'a pas à favoriser certains produits",
           "Seulement pour quelques achats ciblés, comme la rénovation énergétique",
@@ -2883,6 +3058,8 @@
       {
         "_id": "question-2027-fisc-12",
         "fr": "Faut-il une taxe spéciale sur les consommations de luxe très polluantes (jets privés, yachts...) ?",
+        "help": "Depuis mars 2025, la taxe sur les billets d'avion est beaucoup plus élevée pour les vols en jet privé : jusqu'à 2 100 € par passager pour un vol long. Les grands yachts paient aussi une taxe annuelle depuis 2018. Les partisans d'une taxe plus forte rappellent la pollution par passager de ces vols ; ses opposants jugent l'effet sur le climat faible et craignent que ces dépenses partent à l'étranger.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Taxe_de_solidarité_sur_les_billets_d'avion",
         "answers": [
           "Non, chacun dépense son argent comme il veut",
           "Oui, une taxe modérée, pour le principe",
@@ -2903,7 +3080,8 @@
       {
         "_id": "question-2027-fisc-08",
         "fr": "Que pensez-vous de la fiscalité des entreprises ?",
-        "help": "https://fr.wikipedia.org/wiki/Impôt_sur_les_sociétés_en_France",
+        "help": "Le taux normal de l'impôt sur les sociétés est passé de 33,3 % en 2017 à 25 % en 2022. Les PME paient 15 % sur leurs premiers 42 500 € de bénéfice. Pour réduire le déficit, une surtaxe temporaire touche depuis 2025 les entreprises qui réalisent plus de 1 milliard d'euros de chiffre d'affaires ; elle a été prolongée en 2026. Le patronat met en avant la concurrence fiscale des pays voisins.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Impôt_sur_les_sociétés_en_France",
         "answers": [
           "Il faut augmenter les impôts sur les grandes entreprises pour financer les services publics",
           "Il faut rééquilibrer : moins d'impôts pour les PME, plus pour les multinationales",
@@ -2924,6 +3102,8 @@
       {
         "_id": "question-2027-fisc-09",
         "fr": "Faut-il taxer les superprofits des grandes entreprises ?",
+        "help": "En 2022 et 2023, la France a prélevé une partie des revenus exceptionnels des producteurs d'électricité, gonflés par la flambée des prix. En 2026, la hausse du pétrole liée à la guerre au Moyen-Orient a relancé le débat : TotalEnergies a annoncé 4,96 milliards d'euros de bénéfice au premier trimestre, en hausse de 51 %. Le gouvernement a écarté une taxe nationale, mais se dit ouvert à une taxe européenne.",
+        "helpUrl": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/l-annonce-des-nouveaux-benefices-records-de-totalenergies-relance-le-debat-sur-la-taxation-des-superprofits_7942409.html",
         "answers": [
           "Non : un gros profit récompense le risque et finance l'investissement, il ne faut pas le taxer davantage",
           "Seulement en cas de crise, de façon temporaire et ciblée sur les secteurs qui en profitent (énergie, transport maritime...)",
@@ -2948,7 +3128,8 @@
       {
         "_id": "question-2027-pa-01",
         "fr": "Pour lutter contre l'inflation et la hausse des prix, quelle serait la première chose à faire ?",
-        "help": "https://fr.wikipedia.org/wiki/Inflation_en_France",
+        "help": "Après la forte hausse des prix de 2022 et 2023, l'inflation était redevenue faible en 2025. La guerre au Moyen-Orient, début 2026, a fait flamber l'énergie : les prix ont augmenté de 3,4 % sur un an en octobre 2026, puis de 2,9 % en novembre, selon l'Insee. Les réponses débattues vont du contrôle des prix à la baisse des dépenses publiques, en passant par l'indexation des salaires.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Indice_français_des_prix_à_la_consommation",
         "answers": [
           "Encadrer les marges des entreprises et plafonner les prix des produits essentiels",
           "Indexer les salaires sur l'inflation",
@@ -2969,7 +3150,8 @@
       {
         "_id": "question-2027-pa-02b",
         "fr": "Face à la hausse des factures d'électricité et de gaz, que devrait faire l'État ?",
-        "help": "https://fr.wikipedia.org/wiki/Bouclier_tarifaire",
+        "help": "Pendant la crise de 2022-2023, l'État a limité la hausse du tarif réglementé de l'électricité en baissant presque à zéro la taxe sur l'électricité : c'était le « bouclier tarifaire ». Les tarifs ont ensuite fortement augmenté, avant une baisse de 15 % en février 2025 et une hausse de 2,5 % en août 2026. Le chèque énergie aide les ménages modestes à payer leurs factures.",
+        "helpUrl": "https://www.vie-publique.fr/questions-reponses/283337-le-prix-de-lelectricite-en-7-questions",
         "answers": [
           "Ne pas intervenir : c'est le marché qui fixe les prix",
           "Aider temporairement les ménages modestes (chèque énergie), sans toucher aux prix ni aux taxes",
@@ -2988,6 +3170,8 @@
       {
         "_id": "question-2027-pa-03",
         "fr": "Que pensez-vous du coût des transports au quotidien ?",
+        "help": "En Île-de-France, le passe Navigo mensuel coûte 90,80 € en 2026, et l'employeur en rembourse au moins la moitié à ses salariés. Les billets ne couvrent qu'une partie du coût des transports ; les entreprises et les collectivités paient le reste. Une quarantaine de réseaux sont gratuits, comme Dunkerque depuis 2018. En 2025, la Cour des comptes a jugé que la gratuité coûte cher sans attirer beaucoup d'automobilistes.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Gratuité_des_transports_en_commun",
         "answers": [
           "Les transports en commun devraient être entièrement gratuits pour tous",
           "Il faut baisser le prix des transports en commun",
@@ -3006,6 +3190,8 @@
       {
         "_id": "question-2027-pa-04",
         "fr": "Que pensez-vous des prix dans les supermarchés ?",
+        "help": "Entre janvier 2021 et janvier 2023, les prix de vente des industriels de l'agroalimentaire ont augmenté de près de 30 %, et les prix alimentaires en magasin de 15 %, selon l'Insee. La hausse a ensuite ralenti (+1,2 % en 2025). Les lois EGalim encadrent les négociations entre agriculteurs, industriels et supermarchés, et une commission d'enquête du Sénat a examiné leurs marges en 2026.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Loi_EGalim",
         "answers": [
           "Les prix sont fixés par le marché, il ne faut pas intervenir",
           "Il y a de l'inflation, mais les enseignes font des efforts",
@@ -3024,6 +3210,8 @@
       {
         "_id": "question-2027-pa-05",
         "fr": "Quel levier prioritaire pour améliorer le pouvoir d'achat ?",
+        "help": "Le pouvoir d'achat, c'est ce qu'on peut acheter avec ses revenus une fois la hausse des prix prise en compte. Avec la flambée de l'énergie, l'inflation est remontée à 3,4 % sur un an en octobre 2026. Le SMIC a été relevé automatiquement de 2,41 % le 1er juin 2026, à 1 867 € brut par mois. Chaque levier (salaires, impôts, aides, prix) a un coût différent pour l'État et les entreprises.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Pouvoir_d'achat_en_France",
         "answers": [
           "Baisser les impôts et charges sur les ménages",
           "Augmenter les salaires (notamment le SMIC)",
@@ -3044,7 +3232,8 @@
       {
         "_id": "question-2027-pa-06",
         "fr": "Les prix de l'essence et du diesel s'envolent : que doit faire l'État ?",
-        "help": "https://fr.wikipedia.org/wiki/Taxe_int%C3%A9rieure_de_consommation_sur_les_produits_%C3%A9nerg%C3%A9tiques",
+        "help": "La guerre au Moyen-Orient, débutée fin février 2026, a fait passer le gazole au-dessus de 2 € le litre, avec des records au printemps. Les taxes (accise et TVA) pesaient environ 42 % du prix du gazole en octobre 2026 : l'accise étant fixe par litre, sa part baisse quand le prix monte. En 2022, l'État avait financé une remise à la pompe pour tous ; en novembre 2026, il a puisé dans les stocks stratégiques.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Taxe_intérieure_de_consommation_sur_les_produits_énergétiques",
         "answers": [
           "Rien : des prix élevés poussent à moins utiliser la voiture",
           "Aider seulement les ménages modestes qui ont besoin de leur voiture",
@@ -3071,7 +3260,8 @@
       {
         "_id": "question-2027-edu-01b",
         "fr": "Que pensez-vous du budget de l'Éducation nationale ?",
-        "help": "https://fr.wikipedia.org/wiki/Système_éducatif_en_France",
+        "help": "Le budget de l'Éducation nationale prévu pour 2027 est d'environ 65,5 milliards d'euros, et près de 91 milliards en comptant les retraites des agents. Il a augmenté de 25 % depuis 2019 (avant inflation), mais les enseignants français restent moins payés que la moyenne de l'OCDE. D'ici 2035, l'école devrait perdre 1,5 million d'élèves : les uns veulent en profiter pour alléger les classes, les autres pour faire des économies.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Système_éducatif_en_France",
         "answers": [
           "Il faut une hausse massive du budget",
           "Il faut investir davantage dans l'éducation",
@@ -3090,7 +3280,8 @@
       {
         "_id": "question-2027-edu-02",
         "fr": "L'école permet-elle vraiment de s'élever socialement ?",
-        "help": "https://fr.wikipedia.org/wiki/Mobilité_sociale",
+        "help": "En 2024, parmi les 25-34 ans, 83 % des enfants de cadres ont un diplôme du supérieur, contre 37 % des enfants d'ouvriers (Insee). Aux tests PISA de 2022, l'écart en maths entre le quart des élèves les plus favorisés et le quart le moins favorisé atteint 113 points en France, contre 94 en moyenne dans l'OCDE.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Mobilité_sociale",
         "answers": [
           "L'école reproduit les inégalités : il faut la réformer en profondeur pour la rendre vraiment égalitaire",
           "L'école aide un peu, mais les inégalités de départ pèsent encore trop lourd",
@@ -3109,7 +3300,8 @@
       {
         "_id": "question-2027-edu-03",
         "fr": "Quelle place pour les écrans et l'IA à l'école ?",
-        "help": "https://fr.wikipedia.org/wiki/Technologies_de_l%27information_et_de_la_communication_pour_l%27enseignement",
+        "help": "Depuis la rentrée 2026, le téléphone portable est interdit de l'école jusqu'au lycée, mais tablettes et ordinateurs restent utilisés en classe. Un cadre publié en juin 2025 autorise l'IA à l'école si son usage est encadré et transparent, et une formation à l'IA (Pix IA) est obligatoire en 4e et en seconde depuis la rentrée 2026. Les uns y voient un outil pour mieux apprendre, les autres craignent pour l'attention et la lecture.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Technologies_de_l'information_et_de_la_communication_pour_l'enseignement",
         "answers": [
           "Tout numérique : écrans et IA partout dans l'enseignement",
           "Système hybride (écrans + papier), avec IA pour aider les enseignants",
@@ -3128,7 +3320,8 @@
       {
         "_id": "question-2027-edu-04",
         "fr": "Que pensez-vous du financement de la recherche publique ?",
-        "help": "https://fr.wikipedia.org/wiki/Recherche_publique_(France)",
+        "help": "En 2024, la France a consacré 2,18 % de sa richesse (PIB) à la recherche, public et privé réunis, contre 3,1 % en Allemagne, alors que l'objectif européen est de 3 %. La recherche publique en représente environ un tiers (0,75 % du PIB), le reste vient des entreprises. Une loi de programmation votée en 2020 prévoit d'augmenter les crédits publics jusqu'en 2030.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Recherche_publique_(France)",
         "answers": [
           "Financer la recherche publique est inutile, le privé est plus efficace",
           "Le financement est suffisant, il faut juste mieux cibler les priorités stratégiques",
@@ -3147,7 +3340,8 @@
       {
         "_id": "question-2027-edu-05",
         "fr": "Que pensez-vous de Parcoursup et de l'accès à l'enseignement supérieur ?",
-        "help": "https://fr.wikipedia.org/wiki/Parcoursup",
+        "help": "Depuis 2018, Parcoursup répartit les candidats entre les formations du supérieur. En 2026, plus d'un million de candidats y ont postulé à 25 000 formations, et 91 % des lycéens ont reçu au moins une proposition. Les licences à l'université peuvent classer les candidats quand elles manquent de places : certains y voient une sélection déguisée, d'autres un moyen de limiter les échecs en première année.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Parcoursup",
         "answers": [
           "Supprimer Parcoursup et revenir à un accès non sélectif à l'université",
           "Parcoursup a des défauts, mais le principe de sélection est normal : il faut l'améliorer",
@@ -3166,6 +3360,8 @@
       {
         "_id": "question-2027-edu-06",
         "fr": "Que pensez-vous des signes religieux à l'école ?",
+        "help": "Depuis la loi du 15 mars 2004, les élèves des écoles, collèges et lycées publics n'ont pas le droit de porter des signes religieux ostensibles, comme le voile, la kippa ou une grande croix. Les signes discrets restent permis. En 2023, le ministère a ajouté l'abaya et le qamis aux tenues interdites. La loi ne s'applique pas aux écoles privées.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Loi_sur_les_signes_religieux_dans_les_écoles_publiques_françaises",
         "answers": [
           "Les élèves sont libres de porter les signes religieux qu'ils veulent",
           "Les signes discrets (petite croix, médaille) sont tolérés, les signes visibles (voile, kippa, grande croix) sont interdits : c'est la loi de 2004 et c'est bien comme ça",
@@ -3182,6 +3378,8 @@
       {
         "_id": "question-2027-edu-08",
         "fr": "Faut-il un uniforme à l'école ?",
+        "help": "Aucune loi n'impose d'uniforme à l'école publique en France. De 2024 à 2026, une centaine d'écoles, collèges et lycées ont testé une « tenue commune » ; l'évaluation publiée en 2026 montre peu d'effet sur le comportement et les résultats, et l'État a cessé de la financer. Ses partisans y voient un moyen d'effacer les différences sociales, ses opposants un coût pour les familles et les communes.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Uniforme_scolaire",
         "answers": [
           "Non, chaque élève s'habille comme il veut",
           "Pas d'uniforme, mais une tenue correcte obligatoire, pour les élèves comme pour les enseignants",
@@ -3200,7 +3398,8 @@
       {
         "_id": "question-2027-edu-07",
         "fr": "Faut-il regrouper les élèves de collège par niveau en français et en maths ?",
-        "help": "https://www.lejdd.fr/societe/quest-ce-que-le-choc-des-savoirs-151620",
+        "help": "À la rentrée 2024, le « choc des savoirs » a imposé en 6e et en 5e des groupes en français et en maths qui séparaient les élèves selon leur niveau. Contestée par les syndicats et jugée peu efficace par l'inspection générale en 2025, la mesure a été remplacée à la rentrée 2026 par un « accompagnement pédagogique renforcé » plus souple. Les uns y voient un moyen d'aider chacun à son rythme, les autres un risque d'enfermer les plus faibles.",
+        "helpUrl": "https://www.banquedesterritoires.fr/au-college-les-groupes-de-besoins-sont-remplaces-par-un-accompagnement-pedagogique-renforce",
         "answers": [
           "Oui, généraliser des groupes de niveau stricts et permanents en français et en maths, réévalués selon les résultats",
           "Oui, mais seulement des groupes de besoins ponctuels et ciblés, sans figer les élèves dans un niveau",
@@ -3225,7 +3424,8 @@
       {
         "_id": "question-2027-san-01",
         "fr": "Que pensez-vous du budget alloué à la santé publique ?",
-        "help": "https://fr.wikipedia.org/wiki/Système_de_santé_français",
+        "help": "Pour 2027, le projet de budget de la Sécurité sociale prévoit 278,7 milliards d'euros de dépenses d'assurance maladie, soit 2 % de plus qu'en 2026 : la hausse la plus faible depuis 2017. La branche maladie resterait en déficit, d'environ 7,8 milliards d'euros. Les uns jugent que l'hôpital et la médecine de ville manquent de moyens, les autres que le système peut économiser sans moins bien soigner.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Système_de_santé_français",
         "answers": [
           "Il faut le réduire",
           "Le budget est suffisant, il faut surtout mieux le gérer",
@@ -3246,7 +3446,8 @@
       {
         "_id": "question-2027-san-02",
         "fr": "Que pensez-vous de la rémunération du personnel soignant ?",
-        "help": "https://fr.wikipedia.org/wiki/Hôpital_en_France",
+        "help": "En 2020, après la crise du Covid, le « Ségur de la santé » a accordé 183 € nets de plus par mois aux soignants des hôpitaux publics et des Ehpad, et revalorisé leurs grilles de salaires. Les hôpitaux peinent pourtant toujours à recruter et à garder infirmiers et aides-soignants. Chaque hausse de salaire pèse sur l'Assurance maladie, déjà en déficit.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Ségur_de_la_santé",
         "answers": [
           "Les revaloriser massivement",
           "Les augmenter un peu, surtout pour les infirmiers et aides-soignants",
@@ -3265,7 +3466,8 @@
       {
         "_id": "question-2027-san-03b",
         "fr": "Que pensez-vous des déserts médicaux ?",
-        "help": "https://fr.wikipedia.org/wiki/Désertification_médicale_en_France",
+        "help": "En 2025, environ 6,3 millions d'adultes n'avaient pas de médecin traitant déclaré. Aujourd'hui, un médecin libéral s'installe où il veut. En 2025, l'Assemblée a voté une proposition de loi qui soumettrait l'installation à une autorisation dans les zones bien dotées ; le Sénat préfère demander aux médecins d'exercer une partie de leur temps dans les zones qui en manquent, et l'Ordre des médecins refuse toute contrainte.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Désertification_médicale_en_France",
         "answers": [
           "Ne rien imposer : les médecins restent libres de s'installer où ils veulent",
           "Miser sur la télémédecine et les maisons de santé",
@@ -3286,7 +3488,8 @@
       {
         "_id": "question-2027-san-04",
         "fr": "Que pensez-vous de la vaccination obligatoire ?",
-        "help": "https://fr.wikipedia.org/wiki/Vaccination_en_France",
+        "help": "Depuis 2018, onze vaccins sont obligatoires pour les enfants, contre trois avant (diphtérie, tétanos, polio), et celui contre le méningocoque B s'y ajoute depuis 2025. Sans eux, un enfant ne peut pas être accueilli en crèche ni à l'école. Les partisans de l'obligation rappellent le retour de maladies comme la rougeole quand trop de gens ne sont pas vaccinés ; ses opposants défendent la liberté de chacun sur son corps.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Politique_vaccinale_de_la_France",
         "answers": [
           "La vaccination devrait être un choix totalement libre, l'État n'a pas à imposer quoi que ce soit dans nos corps",
           "Les gens devraient être encouragés à se vacciner, mais jamais forcés",
@@ -3305,7 +3508,8 @@
       {
         "_id": "question-2027-san-05",
         "fr": "Que pensez-vous du remboursement des soins médicaux ?",
-        "help": "https://fr.wikipedia.org/wiki/Assurance_maladie_en_France",
+        "help": "En 2024, les ménages ont payé de leur poche 7,8 % de leurs dépenses de soins et de médicaments, le reste étant pris en charge par la Sécurité sociale et les mutuelles : c'est l'un des taux les plus bas des pays riches. Depuis 2024, le patient paie 1 € par boîte de médicaments et 2 € par consultation. Faire payer davantage les patients rapporte à la Sécu, mais peut pousser les plus modestes à renoncer à des soins.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Assurance_maladie_en_France",
         "answers": [
           "Tous les soins devraient demander une contribution du patient, y compris les urgences",
           "Certains soins aujourd'hui gratuits pourraient être payants pour responsabiliser les patients",
@@ -3326,7 +3530,8 @@
       {
         "_id": "question-2027-san-09",
         "fr": "Lunettes, soins dentaires, appareils auditifs, psychologue : ces soins restent chers pour beaucoup. Faut-il mieux les rembourser ?",
-        "help": "https://fr.wikipedia.org/wiki/Reste_%C3%A0_charge",
+        "help": "Depuis 2021, la réforme « 100 % santé » permet aux personnes qui ont une mutuelle d'obtenir sans rien payer certaines lunettes, prothèses dentaires et aides auditives, choisies dans une liste de modèles. Depuis 2024, jusqu'à 12 séances de psychologue par an sont remboursées, à 50 € la séance. En dehors de ces paniers, ces soins restent surtout payés par les mutuelles et les patients.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Réforme_100_%25_santé",
         "answers": [
           "Non, c'est le rôle des mutuelles et de chacun : la Sécurité sociale doit se concentrer sur les soins lourds",
           "Le dispositif actuel (« 100 % santé », séances de psy remboursées) va déjà assez loin",
@@ -3345,6 +3550,8 @@
       {
         "_id": "question-2027-san-06",
         "fr": "La santé mentale des jeunes est-elle un sujet prioritaire ?",
+        "help": "Les hospitalisations pour automutilation ou tentative de suicide augmentent depuis plusieurs années chez les jeunes, surtout chez les filles et les jeunes femmes. En 2025, elles ont encore progressé de 9 % chez les 18-24 ans, selon Santé publique France. La santé mentale a été déclarée « grande cause nationale » pour 2025 et 2026.",
+        "helpUrl": "https://www.santepubliquefrance.fr/presse/conduites-suicidaires-et-gestes-auto-infliges-une-situation-toujours-preoccupante-chez-les",
         "answers": [
           "C'est une urgence nationale, l'une des toutes premières priorités du pays",
           "C'est un vrai problème, qui mérite plus d'attention et de moyens qu'aujourd'hui",
@@ -3363,7 +3570,8 @@
       {
         "_id": "question-2027-san-07b",
         "fr": "Jusqu'où l'État doit-il aller pour éviter qu'on tombe malade ?",
-        "help": "https://fr.wikipedia.org/wiki/Médecine_préventive",
+        "help": "En 2024, la France a consacré 8,7 milliards d'euros à la prévention (vaccins, dépistages, médecine scolaire et du travail, campagnes), soit 2,6 % de ses dépenses de santé ; le reste va surtout aux soins. Les partisans d'un effort plus fort pensent qu'éviter une maladie coûte moins cher que la soigner. D'autres jugent que la santé relève d'abord des choix de chacun et que l'État n'a pas à trop encadrer les modes de vie.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Médecine_préventive",
         "answers": [
           "Rien : vaccins et dépistages à la charge de chacun, l'argent public va seulement aux soins",
           "Payer, sans plus : rembourser les vaccins et les dépistages, sans campagne ni incitation",
@@ -3384,7 +3592,8 @@
       {
         "_id": "question-2027-san-08",
         "fr": "La France est l'un des plus gros consommateurs de médicaments en Europe. Qu'en pensez-vous ?",
-        "help": "https://fr.wikipedia.org/wiki/Surmédicalisation",
+        "help": "En 2024, la France était le deuxième pays d'Europe le plus consommateur d'antibiotiques, avec plus de 860 prescriptions pour 1 000 habitants en médecine de ville (Santé publique France). Trop d'antibiotiques rend les bactéries résistantes, et cumuler les médicaments augmente le risque d'effets indésirables, surtout chez les personnes âgées. Pour 2027, l'Assurance maladie compte économiser 2,1 milliards d'euros sur les produits de santé.",
+        "helpUrl": "https://www.santepubliquefrance.fr/presse/les-prescriptions-et-la-consommation-dantibiotiques-en-secteur-de-ville-augmentent-en-2024",
         "answers": [
           "Si les médecins prescrivent, c'est qu'il y a besoin : ce n'est pas un problème",
           "On prescrit sans doute un peu trop, mais c'est aux médecins de réguler leurs pratiques",
@@ -3411,7 +3620,8 @@
       {
         "_id": "question-2027-soc-01",
         "fr": "Que pensez-vous de l'égalité homme-femme en France ?",
-        "help": "https://fr.wikipedia.org/wiki/Égalité_des_sexes_en_France",
+        "help": "En 2024, dans le privé, les femmes gagnaient en moyenne 14 % de moins que les hommes à temps de travail égal, et 3,6 % de moins dans le même emploi et la même entreprise (Insee). L'écart vient surtout des métiers exercés et des carrières freinées après la naissance des enfants. En 2025, 111 femmes ont été tuées par leur conjoint ou ex-conjoint.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Inégalités_femmes-hommes_en_France",
         "answers": [
           "On va trop loin dans le féminisme, les différences entre hommes et femmes sont naturelles",
           "La société est déjà suffisamment égalitaire, l'État n'a plus besoin d'intervenir",
@@ -3430,7 +3640,8 @@
       {
         "_id": "question-2027-soc-02",
         "fr": "Que pensez-vous des droits des personnes LGBT+ ?",
-        "help": "https://fr.wikipedia.org/wiki/Droits_LGBT_en_France",
+        "help": "Les couples de même sexe peuvent se marier et adopter depuis 2013, et la PMA est ouverte aux couples de femmes depuis 2021. Depuis 2022, les « thérapies de conversion », qui prétendent changer l'orientation sexuelle, sont interdites. En 2025, police et gendarmerie ont enregistré 4 945 infractions anti-LGBT+, un chiffre en légère hausse ; les débats portent surtout sur les droits des personnes trans.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Droits_LGBT_en_France",
         "answers": [
           "Abroger le mariage pour tous et revenir au modèle familial traditionnel",
           "Garder le mariage pour tous à contrecœur, et ne rien ajouter",
@@ -3451,7 +3662,8 @@
       {
         "_id": "question-2027-soc-03",
         "fr": "Quelle place pour la religion dans notre société ?",
-        "help": "https://fr.wikipedia.org/wiki/Laïcité_en_France",
+        "help": "Depuis la loi de 1905, l'État ne reconnaît et ne paie aucun culte (sauf en Alsace-Moselle) et garantit à chacun la liberté de croire ou de ne pas croire. En 2019-2020, 51 % des 18-59 ans disaient n'avoir aucune religion, 29 % se disaient catholiques et 10 % musulmans (Insee-Ined). Le débat porte sur la place des religions dans l'espace public et sur le poids du christianisme dans l'histoire du pays.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Laïcité_en_France",
         "answers": [
           "Il faut renouer avec les racines chrétiennes de la France et les défendre face à la progression de l'islam",
           "La France est laïque mais nos valeurs sont judéo-chrétiennes, il faut les protéger",
@@ -3470,7 +3682,8 @@
       {
         "_id": "question-2027-soc-04",
         "fr": "Que pensez-vous de la PMA (procréation médicalement assistée) ?",
-        "help": "https://fr.wikipedia.org/wiki/Procréation_médicalement_assistée",
+        "help": "Depuis la loi de bioéthique de 2021, la PMA est ouverte aux couples de femmes et aux femmes seules, et plus seulement aux couples homme-femme infertiles ; la Sécurité sociale la rembourse jusqu'à 43 ans. Les enfants nés d'un don peuvent connaître, à leur majorité, l'identité du donneur. En 2022, le Conseil constitutionnel a jugé conforme à la Constitution l'exclusion des hommes trans.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Procréation_médicalement_assistée_en_France",
         "answers": [
           "Je suis contre la PMA, quelle que soit la situation",
           "Elle devrait être réservée aux couples homme-femme qui ont un problème de fertilité",
@@ -3489,7 +3702,8 @@
       {
         "_id": "question-2027-soc-05b",
         "fr": "Que pensez-vous de la GPA (gestation pour autrui) ?",
-        "help": "https://fr.wikipedia.org/wiki/Gestation_pour_autrui",
+        "help": "La gestation pour autrui (une femme porte un enfant pour d'autres parents) est interdite en France depuis 1994, et servir d'intermédiaire est puni par la loi. Recourir à une GPA à l'étranger, là où elle est légale, n'est pas puni. Après plusieurs condamnations de la France par la Cour européenne des droits de l'homme, la filiation des enfants nés ainsi peut être reconnue, souvent au prix de longues démarches.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Gestation_pour_autrui",
         "answers": [
           "La légaliser et l'encadrer en France",
           "La garder interdite en France, mais reconnaître les enfants nés par GPA à l'étranger",
@@ -3508,7 +3722,8 @@
       {
         "_id": "question-2027-soc-06",
         "fr": "L'IVG est désormais inscrite dans la Constitution. Qu'en pensez-vous ?",
-        "help": "https://fr.wikipedia.org/wiki/Interruption_volontaire_de_grossesse_en_France",
+        "help": "Depuis le 8 mars 2024, la Constitution garantit aux femmes « la liberté » de recourir à une IVG ; la France est le premier pays à l'avoir inscrit dans son texte fondamental. L'IVG est possible jusqu'à 14 semaines de grossesse depuis 2022. En 2025, il y en a eu environ 259 400, 2,9 % de plus qu'en 2024 (DREES).",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Interruption_volontaire_de_grossesse_en_France",
         "answers": [
           "Ce n'est pas suffisant, il faut renforcer ce droit et garantir un vrai accès à l'IVG partout en France",
           "C'est une excellente chose, il fallait protéger ce droit fondamental dans la Constitution",
@@ -3529,7 +3744,8 @@
       {
         "_id": "question-2027-soc-07",
         "fr": "Que pensez-vous de la fin de vie et de l'euthanasie ?",
-        "help": "https://fr.wikipedia.org/wiki/Euthanasie_en_France",
+        "help": "Depuis la loi du 18 août 2026, un adulte atteint d'une maladie grave et incurable en phase avancée ou terminale, qui souffre de façon insupportable et peut exprimer librement sa volonté, peut demander une aide à mourir. Il prend lui-même le produit létal, sauf s'il n'en est pas capable. Avant, la loi permettait seulement une sédation profonde en toute fin de vie. Les opposants craignent des pressions sur les personnes fragiles et demandent d'abord plus de soins palliatifs.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Euthanasie_en_France",
         "answers": [
           "La vie est sacrée, on ne doit jamais aider quelqu'un à mourir",
           "Le cadre actuel (sédation profonde) est suffisant, pas besoin d'aller vers l'euthanasie",
@@ -3548,6 +3764,8 @@
       {
         "_id": "question-2027-soc-08",
         "fr": "Que pensez-vous de ce que fait l'État pour les personnes handicapées (accessibilité, allocations, école, emploi, accompagnement) ?",
+        "help": "À la rentrée 2025, 520 600 élèves handicapés étaient scolarisés en milieu ordinaire, avec environ 138 000 accompagnants (AESH), mais près de 49 000 élèves qui devaient être accompagnés ne l'étaient pas en septembre. Depuis 2023, l'allocation aux adultes handicapés (AAH) ne dépend plus des revenus du conjoint. La loi de 2005 imposait de rendre les lieux publics accessibles en dix ans, un objectif qui n'est pas atteint partout.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Handicap_en_France",
         "answers": [
           "On en fait assez, il y a d'autres priorités budgétaires",
           "Des progrès ont été faits, il faut continuer sans en faire beaucoup plus",
@@ -3566,6 +3784,8 @@
       {
         "_id": "question-2027-soc-09",
         "fr": "Que pensez-vous de la prise en charge du grand âge (EHPAD, maintien à domicile, dépendance) ?",
+        "help": "Fin 2023, les établissements pour personnes âgées offraient 756 000 places, et 85 % de leurs résidents étaient en perte d'autonomie. Avec le vieillissement des générations du baby-boom, il faudrait 150 000 à 200 000 emplois de plus d'ici 2050 pour les accompagner (DREES). La loi « bien vieillir » de 2024 annonçait une loi de programmation sur le grand âge, qu'aucun gouvernement n'a encore présentée.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Établissement_d'hébergement_pour_personnes_âgées_dépendantes",
         "answers": [
           "On en fait assez, il y a d'autres priorités budgétaires",
           "Il faut mieux contrôler les EHPAD et améliorer l'existant, sans grosse dépense nouvelle",
@@ -3584,7 +3804,8 @@
       {
         "_id": "question-2027-soc-10c",
         "fr": "Que pensez-vous de la loi « intégrale » contre les violences sexistes et sexuelles, examinée à l'Assemblée depuis octobre 2026 ?",
-        "help": "https://www.france24.com/fr/info-en-continu/20261001-violences-sexuelles-et-sexistes-les-grandes-lignes-de-la-loi-int%C3%A9grale",
+        "help": "Le 13 octobre 2026, l'Assemblée a adopté à l'unanimité, en première lecture, cette « loi intégrale » ; le Sénat doit l'examiner début 2027. Elle prévoit notamment des unités de police et des juges spécialisés, une ordonnance de protection possible en 24 heures et un entretien régulier de chaque enfant pour repérer les violences. Elle fixe un objectif de 3 milliards d'euros par an de 2027 à 2032, mais l'argent dépendra des budgets votés chaque année.",
+        "helpUrl": "https://lcp.fr/actualites/la-loi-integrale-contre-les-violences-sexuelles-et-sexistes-adoptee-a-l-unanimite-par-l",
         "answers": [
           "Le texte va trop loin : il faut s'en tenir au droit existant",
           "Voter le texte, sans moyens nouveaux",
@@ -3605,6 +3826,8 @@
       {
         "_id": "question-2027-soc-10b",
         "fr": "Jusqu'où l'État doit-il aller pour prévenir les violences sexistes et sexuelles, avant qu'elles arrivent ?",
+        "help": "Depuis 2001, la loi prévoit au moins trois séances par an d'éducation à la sexualité à l'école, longtemps peu appliquées ; un programme national, qui aborde le consentement, existe depuis la rentrée 2025. Le 3919, numéro d'écoute pour les femmes victimes de violences, est gratuit et anonyme. La « loi intégrale » votée par l'Assemblée en octobre 2026 renforce aussi la prévention à l'université, au travail et dans la santé.",
+        "helpUrl": "https://arretonslesviolences.gouv.fr/",
         "answers": [
           "Rien de spécial : éduquer au respect, c'est le rôle des familles",
           "Informer, sans plus : faire connaître la loi, le 3919 et les recours aux victimes",
@@ -3631,7 +3854,8 @@
       {
         "_id": "question-2027-trav-01",
         "fr": "Quel doit être l'âge légal de départ à la retraite ?",
-        "help": "https://fr.wikipedia.org/wiki/R%C3%A9forme_des_retraites_en_France_en_2023",
+        "help": "La réforme de 2023 relève l'âge légal de départ de 62 à 64 ans, de trois mois par génération. Le budget de la Sécurité sociale pour 2026 a suspendu cette hausse jusqu'en janvier 2028 : l'âge reste à 62 ans et 9 mois pour les personnes nées en 1964. Les uns invoquent le financement des retraites face au vieillissement, les autres la fatigue des métiers pénibles et ceux qui ont commencé à travailler tôt.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Réforme_des_retraites_en_France_en_2023",
         "answers": [
           "60 ans ou moins",
           "62 ans",
@@ -3652,6 +3876,8 @@
       {
         "_id": "question-2027-trav-15",
         "fr": "Faut-il permettre de partir plus tôt à la retraite selon le métier ou la carrière ?",
+        "help": "Le dispositif « carrière longue » permet à ceux qui ont commencé à travailler jeunes de partir avant l'âge légal : environ un nouveau retraité du régime général sur cinq en a profité en 2022 (DREES). Le compte professionnel de prévention donne des droits pour six risques, comme le travail de nuit ou le bruit. En 2017, quatre critères en ont été retirés (charges lourdes, postures pénibles, vibrations, produits chimiques), et leur retour fait débat.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Pénibilité_au_travail_en_France",
         "answers": [
           "Non : le même âge pour tout le monde, sans exception",
           "Garder les dispositifs actuels (carrières longues, compte pénibilité)",
@@ -3670,6 +3896,8 @@
       {
         "_id": "question-2027-trav-16",
         "fr": "Faut-il laisser chacun choisir son âge de départ à la retraite, avec une pension calculée selon ses cotisations ?",
+        "help": "Aujourd'hui, on peut partir dès l'âge légal, mais la pension complète dépend aussi du nombre de trimestres cotisés : partir plus tôt entraîne une décote, partir plus tard une surcote, et la décote disparaît à 67 ans. Un système universel par points, où chacun aurait choisi son âge de départ, a été voté en première lecture en 2020 puis abandonné avec la crise du Covid. La Suède applique un système de ce type, avec un âge minimum.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Retraite_par_points",
         "answers": [
           "Non : garder un âge légal commun à tous",
           "Garder un âge légal, avec plus de souplesse (surcote, décote, cumul emploi-retraite)",
@@ -3689,6 +3917,7 @@
         "_id": "question-2027-trav-17",
         "fr": "Faut-il aligner les règles de retraite des fonctionnaires sur celles du privé ?",
         "help": "Aujourd'hui, la pension d'un fonctionnaire est calculée sur son traitement des 6 derniers mois, sans la plupart des primes. Dans le privé, elle est calculée sur les 25 meilleures années, plus une retraite complémentaire (Agirc-Arrco). La réforme de 2023 a fermé la plupart des régimes spéciaux (RATP, industries électriques et gazières…) aux nouveaux embauchés.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Régimes_spéciaux_de_retraite",
         "answers": [
           "Non : garder les règles actuelles de la fonction publique, qui compensent des salaires souvent plus bas et des primes non comptées",
           "Rapprocher certains paramètres, en gardant deux systèmes distincts",
@@ -3707,7 +3936,8 @@
       {
         "_id": "question-2027-trav-12",
         "fr": "Comment financer les retraites ?",
-        "help": "https://fr.wikipedia.org/wiki/Retraite_par_capitalisation",
+        "help": "En France, les retraites sont payées par répartition : les cotisations des actifs d'aujourd'hui financent les pensions des retraités d'aujourd'hui. En 2025, elles ont coûté 422 milliards d'euros, soit 14,1 % de la richesse nationale (COR). Comme il y a de moins en moins d'actifs pour chaque retraité, certains proposent de placer une partie de l'épargne sur les marchés financiers (capitalisation), ce qui peut rapporter plus mais expose aux crises boursières.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Retraite_par_capitalisation",
         "answers": [
           "Tout par répartition, comme aujourd'hui, et renforcer le système",
           "Répartition, avec un fonds collectif placé pour la consolider",
@@ -3726,6 +3956,8 @@
       {
         "_id": "question-2027-trav-02",
         "fr": "Quel devrait être le temps de travail légal en France ?",
+        "help": "La durée légale du travail est de 35 heures par semaine depuis 2000 (2002 pour les petites entreprises). Ce n'est pas un maximum : au-delà, les heures sont payées en heures supplémentaires, et les salariés à temps complet travaillaient en moyenne 38,8 heures par semaine en 2024 (Insee). Les uns veulent travailler plus pour produire davantage et financer les dépenses publiques, les autres moins pour partager l'emploi et mieux vivre.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Réforme_des_35_heures_en_France",
         "answers": [
           "Le réduire à 32 heures par semaine (ou 4 jours)",
           "Maintenir les 35 heures actuelles",
@@ -3746,7 +3978,8 @@
       {
         "_id": "question-2027-trav-09",
         "fr": "Que pensez-vous de l'assurance chômage ?",
-        "help": "https://fr.wikipedia.org/wiki/Assurance_ch%C3%B4mage_en_France",
+        "help": "Depuis 2019, les règles ont été durcies : il faut avoir travaillé environ 6 mois sur les 24 derniers pour être indemnisé, et depuis 2023 la durée des droits baisse de 25 % quand le chômage est bas, soit 18 mois au plus avant 55 ans. En 2026, une loi a aussi réduit l'indemnisation après une rupture conventionnelle. Les uns veulent pousser au retour à l'emploi, les autres protéger le niveau de vie des chômeurs.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Assurance_chômage_en_France",
         "answers": [
           "Il faut l'élargir : indemniser plus longtemps, mieux, et plus de monde (jeunes, démissionnaires, précaires)",
           "Il faut revenir sur les réformes récentes et rétablir les droits d'avant",
@@ -3768,6 +4001,7 @@
         "_id": "question-2027-trav-10",
         "fr": "Le travail est-il un droit que l'État doit garantir à chacun ?",
         "help": "Le préambule de la Constitution de 1946 dit déjà que « chacun a le devoir de travailler et le droit d'obtenir un emploi ». Aujourd'hui, ce droit n'est pas opposable : un chômeur ne peut pas exiger un emploi de l'État.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Territoires_zéro_chômeur_de_longue_durée",
         "answers": [
           "Oui : l'État doit donner un emploi à toute personne qui en cherche un, quitte à l'embaucher lui-même",
           "Oui : le chômage est d'abord la responsabilité de l'État, et il doit tout faire pour le supprimer",
@@ -3788,7 +4022,8 @@
       {
         "_id": "question-2027-trav-11",
         "fr": "Faut-il baisser les cotisations payées par les grandes entreprises pour favoriser l'embauche ?",
-        "help": "https://fr.wikipedia.org/wiki/Cotisations_sociales_en_France",
+        "help": "Les entreprises paient des cotisations sur les salaires pour financer la Sécurité sociale, avec des taux presque identiques quelle que soit leur taille. Pour encourager l'embauche, elles sont fortement réduites sur les bas salaires, jusqu'à 3 Smic depuis 2026 : l'ensemble des exonérations a coûté près de 79 milliards d'euros en 2024. Leurs défenseurs y voient un soutien à l'emploi, leurs critiques un manque à gagner pour la Sécu et un frein aux hausses de salaire.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Cotisations_sociales_en_France",
         "answers": [
           "Non, il faut les augmenter : elles financent la sécurité sociale et les retraites, qui en ont besoin, peu importe l'impact sur l'embauche",
           "Non, il faut garder le niveau actuel, sans les allègements sur les bas salaires : ils n'aident pas l'embauche et bloquent la progression des salaires",
@@ -3809,7 +4044,8 @@
       {
         "_id": "question-2027-trav-13",
         "fr": "Faut-il baisser les cotisations payées par les petites et moyennes entreprises (PME) pour favoriser l'embauche ?",
-        "help": "https://fr.wikipedia.org/wiki/Cotisations_sociales_en_France",
+        "help": "Une PME paie à peu près les mêmes cotisations sociales qu'une grande entreprise ; seules quelques contributions dépendent de seuils de 11 ou 50 salariés. Toutes bénéficient de fortes réductions sur les bas salaires, jusqu'à 3 Smic depuis 2026, et l'ensemble des exonérations a coûté près de 79 milliards d'euros en 2024. Les uns y voient un soutien à l'emploi, les autres un manque à gagner pour la Sécu et un frein aux hausses de salaire.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Cotisations_sociales_en_France",
         "answers": [
           "Non, il faut les augmenter : elles financent la sécurité sociale et les retraites, qui en ont besoin, peu importe l'impact sur l'embauche",
           "Non, il faut garder le niveau actuel, sans les allègements sur les bas salaires : ils n'aident pas l'embauche et bloquent la progression des salaires",
@@ -3830,7 +4066,8 @@
       {
         "_id": "question-2027-trav-04",
         "fr": "Que pensez-vous du RSA conditionné à des heures d'activité ?",
-        "help": "https://fr.wikipedia.org/wiki/Revenu_de_solidarit%C3%A9_active",
+        "help": "Depuis janvier 2025, les allocataires du RSA sont inscrits automatiquement à France Travail et doivent, sauf exception (santé, parent seul sans mode de garde…), faire au moins 15 heures d'activité par semaine : formation, stage, démarches. Le RSA atteint au plus 651,69 € par mois pour une personne seule sans revenu (avril 2026). Les partisans parlent de remise vers l'emploi, les critiques craignent que les plus fragiles renoncent à leurs droits.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Revenu_de_solidarité_active",
         "answers": [
           "Aller vers un revenu universel, versé à tous sans condition",
           "Le RSA doit rester un droit, sans contrepartie d'activité",
@@ -3849,6 +4086,8 @@
       {
         "_id": "question-2027-trav-05",
         "fr": "Que pensez-vous du SMIC et des bas salaires ?",
+        "help": "Depuis juin 2026, le Smic est de 12,31 € brut de l'heure, soit environ 1 478 € net par mois pour un temps plein. Il est revalorisé chaque 1er janvier selon une formule liée à l'inflation et aux salaires, et en cours d'année si les prix montent de plus de 2 %. Les uns veulent l'augmenter pour mieux vivre de son travail, les autres craignent qu'un Smic plus élevé freine l'embauche des moins qualifiés.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Salaire_minimum_interprofessionnel_de_croissance",
         "answers": [
           "Augmentation massive du SMIC (cible 2000 € net)",
           "Augmentation modérée et régulière (au moins l'inflation)",
@@ -3867,6 +4106,8 @@
       {
         "_id": "question-2027-trav-06b",
         "fr": "Quel est votre avis sur le télétravail ?",
+        "help": "En 2025, 20 % des salariés télétravaillaient au moins un jour par semaine : plus d'un cadre sur deux, contre 8 % des employés (Insee). La loi ne donne pas de droit au télétravail : il passe par un accord collectif, une charte de l'entreprise ou un accord avec l'employeur, qui doit justifier un refus. Ses partisans citent les trajets évités et la qualité de vie, ses critiques la perte de lien entre collègues.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Télétravail",
         "answers": [
           "En faire un droit pour tous les salariés dont le métier le permet",
           "Le laisser à la négociation entre employeur et salarié, comme aujourd'hui",
@@ -3885,7 +4126,8 @@
       {
         "_id": "question-2027-trav-07",
         "fr": "Le budget 2027 envisage de ne plus revaloriser certaines pensions de retraite au même rythme que l'inflation. Qu'en pensez-vous ?",
-        "help": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/budget-2027-l-eternel-debat-autour-de-l-indexation-des-retraites_8134154.html",
+        "help": "Les pensions de retraite sont normalement revalorisées chaque 1er janvier au rythme de l'inflation. Pour 2027, le gouvernement a proposé de geler les pensions supérieures à 1 260 € par mois, pour économiser environ 4 milliards d'euros ; le Sénat a supprimé cette mesure le 17 novembre 2026, mais l'Assemblée nationale aura le dernier mot. Les uns jugent normal de demander un effort aux retraités, les autres défendent leur pouvoir d'achat.",
+        "helpUrl": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/budget-2027-l-eternel-debat-autour-de-l-indexation-des-retraites_8134154.html",
         "answers": [
           "Indexer toutes les pensions sur l'inflation, sans aucune exception, même les plus élevées",
           "Indexer intégralement les petites et moyennes pensions, mais geler ou limiter la revalorisation des pensions les plus élevées",
@@ -3906,7 +4148,8 @@
       {
         "_id": "question-2027-trav-08b",
         "fr": "Combien de jours de carence pour les arrêts maladie, dans le public et dans le privé ?",
-        "help": "https://questions.assemblee-nationale.fr/q14/14-71651QE.htm",
+        "help": "Dans la fonction publique, le premier jour d'un arrêt maladie n'est pas payé, et depuis mars 2025 les suivants sont payés à 90 % pendant trois mois. Dans le privé, la Sécurité sociale ne verse rien les trois premiers jours, mais en 2024 près de la moitié des entreprises de 10 salariés ou plus les payaient en tout ou partie (Dares). Les uns y voient un frein aux arrêts courts, les autres une sanction pour les malades.",
+        "helpUrl": "https://www.vie-publique.fr/en-bref/304659-arrets-maladie-quelles-entreprises-indemnisent-les-jours-de-carence",
         "answers": [
           "Aucun jour de carence, ni dans le public ni dans le privé",
           "1 jour pour tout le monde, public et privé",
@@ -3927,7 +4170,8 @@
       {
         "_id": "question-2027-trav-14",
         "fr": "Face aux grèves dans les transports, faut-il un service minimum garanti plus strict ?",
-        "help": "https://www.vie-publique.fr/loi/273143-proposition-de-loi-sur-le-service-minimum-dans-les-transports",
+        "help": "Depuis la loi de 2007, les agents des transports qui veulent faire grève doivent se déclarer 48 heures avant, et l'entreprise doit annoncer un plan de transport adapté. Rien n'oblige à faire rouler un nombre minimum de trains ou de bus. Une proposition de loi votée par le Sénat en 2024, puis adoptée en commission à l'Assemblée en janvier 2026, permettrait d'interdire la grève jusqu'à 30 jours par an ; le droit de grève est protégé par la Constitution.",
+        "helpUrl": "https://www.vie-publique.fr/loi/273143-proposition-de-loi-sur-le-service-minimum-dans-les-transports",
         "answers": [
           "Droit de grève total, sans aucune contrainte, y compris dans les transports et services essentiels",
           "Le cadre actuel (loi de 2007 : préavis de 48h, plan de transport adapté) est suffisant",
@@ -3954,7 +4198,8 @@
       {
         "_id": "question-2027-ue-01",
         "fr": "Globalement, que pensez-vous de l'Union européenne ?",
-        "help": "https://fr.wikipedia.org/wiki/Union_europ%C3%A9enne",
+        "help": "La France est l'un des six pays fondateurs de la construction européenne (1957), et l'Union compte aujourd'hui 27 pays. En 2026, 44 % des Français jugeaient l'appartenance à l'UE comme une bonne chose, contre 58 % en moyenne dans l'Union, et 38 % lui faisaient confiance (Eurobaromètre). Les uns reprochent à l'UE de retirer des pouvoirs aux États, les autres estiment qu'un pays seul pèse peu face aux États-Unis ou à la Chine.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Union_européenne",
         "answers": [
           "Il faut sortir de l'UE (Frexit) — on a perdu notre souveraineté",
           "L'UE a de gros défauts mais il faut rester dedans et la réformer en profondeur",
@@ -3973,6 +4218,8 @@
       {
         "_id": "question-2027-ue-02",
         "fr": "Que pensez-vous du pouvoir de la Commission européenne par rapport aux parlements nationaux ?",
+        "help": "La Commission européenne, dont les 27 membres sont proposés par les gouvernements et approuvés par le Parlement européen, est presque seule à pouvoir proposer les lois européennes. Ces lois sont ensuite votées par le Parlement européen, élu par les citoyens, et par le Conseil, qui réunit les ministres des États. Les parlements nationaux peuvent contester un texte qui empiète sur leur rôle, mais ce « carton jaune » oblige seulement à le réexaminer.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Commission_européenne",
         "answers": [
           "Les parlements nationaux doivent reprendre le pouvoir — la Commission a trop d'influence non élue",
           "Il faut un meilleur équilibre, la Commission va trop loin sur certains sujets",
@@ -3991,7 +4238,8 @@
       {
         "_id": "question-2027-ue-04",
         "fr": "Que pensez-vous du lobbying et de la corruption au niveau européen ?",
-        "help": "https://fr.wikipedia.org/wiki/Qatargate",
+        "help": "En 2026, plus de 17 000 entreprises, syndicats ou ONG étaient inscrites au registre de transparence de l'UE, obligatoire pour rencontrer les membres de la Commission. En décembre 2022, le « Qatargate » a révélé des soupçons de corruption de députés européens par des pays étrangers ; depuis, les eurodéputés doivent publier leurs rendez-vous avec les lobbies. Les uns réclament des règles plus strictes, d'autres rappellent que les lobbies apportent aussi une expertise.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Scandale_de_corruption_par_le_Qatar_au_Parlement_européen",
         "answers": [
           "Les lobbies dictent de fait les décisions européennes : il faut tout revoir",
           "Il y a un vrai problème de lobbying à Bruxelles, il faut des règles beaucoup plus strictes",
@@ -4010,7 +4258,8 @@
       {
         "_id": "question-2027-ue-05",
         "fr": "Que pensez-vous de l'euro ?",
-        "help": "https://fr.wikipedia.org/wiki/Euro",
+        "help": "Créé en 1999, l'euro remplace les pièces et billets en francs depuis 2002, et 21 pays de l'UE l'utilisent depuis l'entrée de la Bulgarie en janvier 2026. La Banque centrale européenne fixe les taux d'intérêt pour toute la zone, et les pays de l'UE doivent respecter des règles communes sur leur déficit et leur dette. Ses partisans citent la stabilité et le poids face au dollar, ses critiques la perte de contrôle sur la monnaie et des économies nationales trop différentes.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Euro",
         "answers": [
           "Il faut revenir au franc — l'euro nous a appauvris et on ne contrôle plus notre monnaie",
           "L'euro pose des problèmes structurels mais en sortir serait trop risqué — il faut réformer la zone euro",
@@ -4029,6 +4278,8 @@
       {
         "_id": "question-2027-ue-06",
         "fr": "Que pensez-vous de la politique migratoire européenne ?",
+        "help": "Le pacte européen sur la migration et l'asile, adopté en 2024, s'applique depuis le 12 juin 2026. Il prévoit un contrôle (« filtrage ») des personnes arrivées sans autorisation aux frontières de l'UE, des procédures d'asile plus rapides et une solidarité obligatoire : chaque pays doit accueillir une partie des demandeurs d'asile arrivés dans les pays les plus exposés, ou payer. Les uns le jugent trop dur pour les exilés, les autres trop faible pour contrôler les arrivées.",
+        "helpUrl": "https://fr.wikipedia.org/wiki/Pacte_sur_la_migration_et_l'asile",
         "answers": [
           "Accueillir plus largement et créer des voies légales d'immigration",
           "Politique commune d'asile avec répartition solidaire entre pays",

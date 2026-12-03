@@ -24,12 +24,13 @@ router.get(
 
     const currentQuestion = currentTheme.questions[Number(req.params.questionIndex) || 0];
 
-    const { answers, fr, help, scores } = currentQuestion;
+    const { answers, fr, help, helpUrl, scores } = currentQuestion;
 
     const newHtml = html
       .replace("{{CURRENT_THEME}}", themeName)
       .replace("{{CURRENT_QUESTION}}", fr)
-      .replace("{{CURRENT_HELP}}", help)
+      .replace("{{CURRENT_HELP}}", help ?? "")
+      .replace("{{CURRENT_HELP_URL}}", helpUrl ?? "")
       .replace(
         "{{ALL_QUESTIONS}}",
         quizz
@@ -170,6 +171,7 @@ router.post(
     quizz[Number(req.params.themeIndex) || 0].fr = body.themeName;
     quizz[Number(req.params.themeIndex) || 0].questions[Number(req.params.questionIndex) || 0].fr = body.questionName;
     quizz[Number(req.params.themeIndex) || 0].questions[Number(req.params.questionIndex) || 0].help = body.help;
+    quizz[Number(req.params.themeIndex) || 0].questions[Number(req.params.questionIndex) || 0].helpUrl = body.helpUrl || undefined;
     quizz[Number(req.params.themeIndex) || 0].questions[Number(req.params.questionIndex) || 0].answers = body.answers;
     quizz[Number(req.params.themeIndex) || 0].questions[Number(req.params.questionIndex) || 0].scores = body.scores;
 

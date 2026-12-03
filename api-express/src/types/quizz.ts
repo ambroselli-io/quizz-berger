@@ -8,6 +8,7 @@ export type Question = {
   _id: string;
   fr: string;
   help?: string;
+  helpUrl?: string;
   answers: Array<string>;
   scores: Array<Array<number>>;
 };

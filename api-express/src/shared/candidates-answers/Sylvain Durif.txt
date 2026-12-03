@@ -431,7 +431,7 @@ question-2027-pol-17: Dans le cas des mineurs, que pensez-vous du traitement des
 question-2027-pol-09: Que faire face aux rodéos motorisés ?
 [3] Privilégier la prévention et les moyens humains (éducateurs, police de proximité) plutôt que de nouvelles sanctions
 
-question-2027-pol-10: Que pensez-vous de la loi sur la présomption de légitime défense pour les forces de l'ordre, adoptée en juillet 2026 ?
+question-2027-pol-10: Que pensez-vous de la loi sur la présomption de légitime défense pour les forces de l'ordre, adoptée définitivement en novembre 2026 ?
 [4] Abroger ce texte, dénoncé comme un « permis de tuer » incompatible avec un État de droit
 
 question-2027-pol-11: Face à la crise des pompiers, faut-il augmenter les effectifs et les moyens des services d'incendie et de secours (Sdis) ?

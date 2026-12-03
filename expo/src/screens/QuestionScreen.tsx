@@ -179,9 +179,9 @@ export default function QuestionScreen() {
           {question.fr}
         </Text>
 
-        {question.help?.startsWith('http') && (
+        {!question.help && !!question.helpUrl && (
           <Pressable
-            onPress={() => Linking.openURL(question.help!)}
+            onPress={() => Linking.openURL(question.helpUrl!)}
             hitSlop={8}
             className="-mt-4 mb-8 items-center"
           >
@@ -190,8 +190,17 @@ export default function QuestionScreen() {
             </Text>
           </Pressable>
         )}
-        {!!question.help && !question.help.startsWith('http') && (
-          <Text className="-mt-4 mb-8 text-center text-sm text-gray-600">{question.help}</Text>
+        {!!question.help && (
+          <View className="-mt-4 mb-8 items-center">
+            <Text className="text-center text-sm text-gray-600">{question.help}</Text>
+            {!!question.helpUrl && (
+              <Pressable onPress={() => Linking.openURL(question.helpUrl!)} hitSlop={8} className="mt-2">
+                <Text className="text-center text-xs text-gray-500 underline">
+                  {question.helpUrl.includes('wikipedia.org') ? "Lire l'article Wikipedia" : 'Lire la source'}
+                </Text>
+              </Pressable>
+            )}
+          </View>
         )}
 
         <Pressable

@@ -13,7 +13,6 @@ export function quizzWithFrenchNbsp(quizz: QuizzTheme[]): QuizzTheme[] {
     questions: theme.questions.map((question) => ({
       ...question,
       fr: frenchNbsp(question.fr),
-      help: question.help && !question.help.startsWith('http') ? frenchNbsp(question.help) : question.help,
       answers: question.answers.map(frenchNbsp),
     })),
   }));

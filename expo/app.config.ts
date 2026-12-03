@@ -1,7 +1,7 @@
 import { ExpoConfig, ConfigContext } from "expo/config";
 
-const version = "1.2.2";
-const buildNumber = "10";
+const version = "1.2.3";
+const buildNumber = "11";
 // bump
 export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
