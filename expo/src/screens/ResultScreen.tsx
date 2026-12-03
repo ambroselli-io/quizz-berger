@@ -78,7 +78,7 @@ export default function ResultScreen() {
           .filter((question) => answersByQuestion.has(question._id))
           .map((question) => {
             const answer = answersByQuestion.get(question._id)!;
-            const answerText = question.answers[answer.answerIndex] ?? "Pas de réponse";
+            const answerText = question.answers[answer.answerIndex] ?? "Question passée";
             return `${question.fr}${answer.isImportant ? " (question importante pour moi)" : ""}\n→ ${answerText}`;
           });
         return lines.length ? `${theme.fr.toUpperCase()}\n\n${lines.join("\n\n")}` : "";

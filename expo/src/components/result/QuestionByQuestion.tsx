@@ -6,6 +6,7 @@ import type { RootStackParamList } from "~/types/navigation";
 import type { Answer, QuizzQuestion, QuizzTheme } from "~/types/quizz";
 import CandidateAvatar from "~/components/CandidateAvatar";
 import { isInQuickQuizz } from "~/utils/quickQuizz";
+import { SKIPPED_ANSWER_INDEX } from "~/shared/utils/score";
 
 type Nav = NativeStackNavigationProp<RootStackParamList>;
 
@@ -138,7 +139,9 @@ const QuestionByQuestion = ({ quizz, answers, persons }: QuestionByQuestionProps
   const [visible, setVisible] = useState(FIRST_COUNT);
 
   const items = useMemo(() => {
-    const userAnswers = new Map(answers.map((a) => [a.questionId, a.answerIndex]));
+    const userAnswers = new Map(
+      answers.filter((a) => a.answerIndex !== SKIPPED_ANSWER_INDEX).map((a) => [a.questionId, a.answerIndex]),
+    );
     const personAnswers = persons.map((p) => ({
       person: p,
       byQuestion: new Map(p.answers.map((a) => [a.questionId, a.answerIndex]))

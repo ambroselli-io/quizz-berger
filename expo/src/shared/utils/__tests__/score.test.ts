@@ -1,4 +1,4 @@
-import { getCandidatesScorePerThemes } from '~/shared/utils/score';
+import { SKIPPED_ANSWER_INDEX, getCandidatesScorePerThemes } from '~/shared/utils/score';
 import { getPodium } from '~/shared/utils/podium';
 import { flattenQuestions } from '~/utils/quizz';
 import bundledQuizz from '~/shared/quizz-2027.json';
@@ -50,6 +50,19 @@ describe('getCandidatesScorePerThemes', () => {
         expect(theme.percent).toBeLessThanOrEqual(100);
       }
     }
+  });
+
+  it('leaves a skipped question out of every score', () => {
+    const answers = answersOf(candidates[0].pseudo);
+    const [skipped, ...rest] = answers;
+    const withSkip = getCandidatesScorePerThemes(
+      [{ ...skipped, answerIndex: SKIPPED_ANSWER_INDEX }, ...rest],
+      candidates,
+      quizzQuestions,
+    );
+    const withoutIt = getCandidatesScorePerThemes(rest, candidates, quizzQuestions);
+
+    expect(withSkip).toEqual(withoutIt);
   });
 
   it('only scores the themes the user answered', () => {

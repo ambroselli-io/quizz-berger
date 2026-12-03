@@ -13,6 +13,7 @@ import useUserAnswers from '~/hooks/useUserAnswers';
 import ProgressBar from '~/components/ProgressBar';
 import storage from '~/utils/storage';
 import { requestAppReviewOnce } from '~/utils/appReview';
+import { SKIPPED_ANSWER_INDEX } from '~/shared/utils/score';
 
 export const FEEDBACK_HINT_SEEN_KEY = 'question-feedback-hint-seen';
 
@@ -235,6 +236,29 @@ export default function QuestionScreen() {
               </Pressable>
             );
           })}
+          <Pressable
+            onPress={() => sendAnswer(SKIPPED_ANSWER_INDEX)}
+            accessibilityRole="button"
+            accessibilityState={{ selected: currentAnswerIndex === SKIPPED_ANSWER_INDEX }}
+            className="items-center self-center rounded-lg border border-dashed px-6 py-2"
+            style={{
+              backgroundColor: currentAnswerIndex === SKIPPED_ANSWER_INDEX ? '#111827' : '#ffffff',
+              borderColor: currentAnswerIndex === SKIPPED_ANSWER_INDEX ? '#111827' : '#d1d5db',
+            }}
+          >
+            <Text
+              className="text-sm"
+              style={{ color: currentAnswerIndex === SKIPPED_ANSWER_INDEX ? '#ffffff' : '#4b5563' }}
+            >
+              Passer
+            </Text>
+            <Text
+              className="text-xs"
+              style={{ color: currentAnswerIndex === SKIPPED_ANSWER_INDEX ? '#e5e7eb' : '#6b7280' }}
+            >
+              Cette question ne comptera pas dans vos résultats
+            </Text>
+          </Pressable>
         </View>
 
         <Pressable onPress={openFeedback} hitSlop={8} className="mt-6 items-center">

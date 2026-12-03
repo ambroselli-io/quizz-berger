@@ -78,7 +78,7 @@ export default function FeedbackScreen() {
       theme: theme.fr,
       fr: found.fr,
       answers: found.answers,
-      userAnswer: answerIndex === undefined ? null : found.answers[answerIndex],
+      userAnswer: answerIndex === undefined ? null : (found.answers[answerIndex] ?? null),
     };
   }, [kind, quizz, themeId, questionId, userAnswers]);
 
