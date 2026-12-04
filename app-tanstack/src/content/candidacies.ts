@@ -185,6 +185,18 @@ export const candidacies: Candidacy[] = [
           },
         ],
       },
+      {
+        date: '2026-11-30',
+        type: 'step',
+        label: "Au dîner organisé par Gérard Larcher avec Gabriel Attal, David Lisnard et Bruno Retailleau, il redit son refus d'une primaire mais accepte le principe de débats entre les quatre.",
+        sources: [
+          {
+            label: 'Sud Radio (AFP)',
+            url: 'https://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre',
+            date: '2026-12-01',
+          },
+        ],
+      },
     ],
   },
   {
@@ -593,6 +605,18 @@ export const candidacies: Candidacy[] = [
           },
         ],
       },
+      {
+        date: '2026-11-30',
+        type: 'step',
+        label: "Au dîner organisé par Gérard Larcher avec Gabriel Attal, Édouard Philippe et Bruno Retailleau, il refuse des débats qui ne seraient pas suivis d'une primaire.",
+        sources: [
+          {
+            label: 'Sud Radio (AFP)',
+            url: 'https://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre',
+            date: '2026-12-01',
+          },
+        ],
+      },
     ],
   },
   {
@@ -673,6 +697,18 @@ export const candidacies: Candidacy[] = [
             label: 'France 24',
             url: 'https://www.france24.com/fr/france/20261117-equipes-attal-retailleau-lisnard-avancent-sur-une-primaire-droite-centre-sans-edouard-philippe-presidentielle-2027-election-candidats-lr-nouvelle-energie-renaissance',
             date: '2026-11-18',
+          },
+        ],
+      },
+      {
+        date: '2026-11-30',
+        type: 'step',
+        label: "Au dîner organisé par Gérard Larcher avec Gabriel Attal, David Lisnard et Édouard Philippe, aucun accord n'est trouvé sur le mode de départage.",
+        sources: [
+          {
+            label: 'Sud Radio (AFP)',
+            url: 'https://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre',
+            date: '2026-12-01',
           },
         ],
       },
@@ -867,6 +903,18 @@ export const candidacies: Candidacy[] = [
           },
         ],
       },
+      {
+        date: '2026-11-30',
+        type: 'step',
+        label: "Au dîner organisé par Gérard Larcher avec Édouard Philippe, David Lisnard et Bruno Retailleau, aucun accord n'est trouvé sur le mode de départage.",
+        sources: [
+          {
+            label: 'Sud Radio (AFP)',
+            url: 'https://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre',
+            date: '2026-12-01',
+          },
+        ],
+      },
     ],
   },
   {
@@ -885,56 +933,6 @@ export const candidacies: Candidacy[] = [
             label: 'franceinfo',
             url: 'https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-cheminot-anasse-kazib-annonce-sa-candidature_8040020.html',
             date: '2026-06-01',
-          },
-        ],
-      },
-    ],
-  },
-  {
-    slug: 'karim-bouamrane',
-    status: 'declared',
-    movement: 'La France humaine et forte',
-    summary:
-      "Karim Bouamrane, maire de Saint-Ouen-sur-Seine, a annoncé sa candidature le 9 juin 2026 sur France Inter, portée par son mouvement La France humaine et forte. Il a confirmé le 26 août qu'il ne participera pas à la primaire socialiste, qu'il juge trop fermée.",
-    quote: {
-      text: "Je suis candidat parce que depuis que je suis en responsabilité, j'ai pris conscience de notre force.",
-      source: {
-        label: 'Le Figaro',
-        url: 'https://www.lefigaro.fr/politique/presidentielle-2027-je-suis-candidat-annonce-karim-bouamrane-ps-20260609',
-        date: '2026-06-09',
-      },
-    },
-    events: [
-      {
-        date: '2026-06-09',
-        type: 'declaration',
-        label: 'Il annonce sa candidature sur France Inter.',
-        sources: [
-          {
-            label: 'Le Figaro',
-            url: 'https://www.lefigaro.fr/politique/presidentielle-2027-je-suis-candidat-annonce-karim-bouamrane-ps-20260609',
-            date: '2026-06-09',
-          },
-          {
-            label: 'CNEWS',
-            url: 'https://www.cnews.fr/france/2026-06-09/karim-bouamrane-maire-ps-de-saint-ouen-annonce-sa-candidature-lelection',
-            date: '2026-06-09',
-          },
-        ],
-      },
-      {
-        date: '2026-08-26',
-        type: 'step',
-        label: "Il confirme qu'il ne participera pas à la primaire socialiste, qu'il juge trop fermée.",
-        sources: [
-          {
-            label: 'CNEWS',
-            url: 'https://www.cnews.fr/france/2026-08-26/presidentielle-2027-karim-bouamrane-ne-participera-pas-la-primaire-socialiste',
-            date: '2026-08-26',
-          },
-          {
-            label: 'Europe 1',
-            url: 'https://www.europe1.fr/politique/elle-ne-mobilise-pas-toute-la-famille-sociale-democrate-karim-bouamrane-explique-pourquoi-il-ne-participera-pas-a-la-primaire-de-la-gauche-1060409',
           },
         ],
       },
@@ -2275,6 +2273,68 @@ export const candidacies: Candidacy[] = [
             label: 'Sud Radio',
             url: 'https://www.sudradio.fr/sud-radio/patrick-sebastien-un-2e-tour-glucksmann-lisnard-ca-me-plairait',
             date: '2026-10-28',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'karim-bouamrane',
+    status: 'withdrawn',
+    movement: 'La France humaine et forte',
+    summary:
+      "Karim Bouamrane, maire de Saint-Ouen-sur-Seine, a annoncé sa candidature le 9 juin 2026 sur France Inter, portée par son mouvement La France humaine et forte. Il a refusé de participer à la primaire socialiste, qu'il jugeait trop fermée. Le 3 décembre 2026, sur BFMTV, il a retiré sa candidature pour soutenir Raphaël Glucksmann.",
+    quote: {
+      text: "Je suis candidat parce que depuis que je suis en responsabilité, j'ai pris conscience de notre force.",
+      source: {
+        label: 'Le Figaro',
+        url: 'https://www.lefigaro.fr/politique/presidentielle-2027-je-suis-candidat-annonce-karim-bouamrane-ps-20260609',
+        date: '2026-06-09',
+      },
+    },
+    events: [
+      {
+        date: '2026-06-09',
+        type: 'declaration',
+        label: 'Il annonce sa candidature sur France Inter.',
+        sources: [
+          {
+            label: 'Le Figaro',
+            url: 'https://www.lefigaro.fr/politique/presidentielle-2027-je-suis-candidat-annonce-karim-bouamrane-ps-20260609',
+            date: '2026-06-09',
+          },
+          {
+            label: 'CNEWS',
+            url: 'https://www.cnews.fr/france/2026-06-09/karim-bouamrane-maire-ps-de-saint-ouen-annonce-sa-candidature-lelection',
+            date: '2026-06-09',
+          },
+        ],
+      },
+      {
+        date: '2026-08-26',
+        type: 'step',
+        label: "Il confirme qu'il ne participera pas à la primaire socialiste, qu'il juge trop fermée.",
+        sources: [
+          {
+            label: 'CNEWS',
+            url: 'https://www.cnews.fr/france/2026-08-26/presidentielle-2027-karim-bouamrane-ne-participera-pas-la-primaire-socialiste',
+            date: '2026-08-26',
+          },
+          {
+            label: 'Europe 1',
+            url: 'https://www.europe1.fr/politique/elle-ne-mobilise-pas-toute-la-famille-sociale-democrate-karim-bouamrane-explique-pourquoi-il-ne-participera-pas-a-la-primaire-de-la-gauche-1060409',
+          },
+        ],
+      },
+      {
+        date: '2026-12-03',
+        type: 'withdrawal',
+        label: 'Il retire sa candidature sur BFMTV et apporte son soutien à Raphaël Glucksmann.',
+        sources: [
+          {
+            label: 'LCP',
+            url: 'https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et',
+            date: '2026-12-03',
           },
         ],
       },
