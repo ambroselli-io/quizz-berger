@@ -1653,8 +1653,8 @@
       ]
     },
     "question-2027-trav-01": {
-      "answerIndex": 2,
-      "note": "Il propose de supprimer l'âge légal au profit de la seule durée de cotisation, ce qui ne correspond à aucun âge proposé : réponse actuelle conservée.",
+      "answerIndex": 5,
+      "previousAnswerIndex": 2,
       "sources": [
         {
           "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",

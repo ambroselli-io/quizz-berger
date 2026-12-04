@@ -618,7 +618,7 @@ Travail, Chômage, Retraite:
 
 
 question-2027-trav-01: Quel doit être l'âge légal de départ à la retraite ?
-[2] 64 ans, comme le prévoit la réforme de 2023 (aujourd'hui suspendue)
+[5] Pas d'âge légal : seule compte la durée de cotisation
 
 question-2027-trav-15: Faut-il permettre de partir plus tôt à la retraite selon le métier ou la carrière ?
 [1] Garder les dispositifs actuels (carrières longues, compte pénibilité)

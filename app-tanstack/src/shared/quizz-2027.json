@@ -3854,7 +3854,7 @@
       {
         "_id": "question-2027-trav-01",
         "fr": "Quel doit être l'âge légal de départ à la retraite ?",
-        "help": "La réforme de 2023 relève l'âge légal de départ de 62 à 64 ans, de trois mois par génération. Le budget de la Sécurité sociale pour 2026 a suspendu cette hausse jusqu'en janvier 2028 : l'âge reste à 62 ans et 9 mois pour les personnes nées en 1964. Les uns invoquent le financement des retraites face au vieillissement, les autres la fatigue des métiers pénibles et ceux qui ont commencé à travailler tôt.",
+        "help": "La réforme de 2023 relève l'âge légal de départ de 62 à 64 ans, de trois mois par génération. Le budget de la Sécurité sociale pour 2026 a suspendu cette hausse jusqu'en janvier 2028 : l'âge reste à 62 ans et 9 mois pour les personnes nées en 1964. Les uns invoquent le financement des retraites face au vieillissement, les autres la fatigue des métiers pénibles et ceux qui ont commencé à travailler tôt. D'autres proposent de supprimer l'âge légal et de ne retenir que la durée de cotisation.",
         "helpUrl": "https://fr.wikipedia.org/wiki/Réforme_des_retraites_en_France_en_2023",
         "answers": [
           "60 ans ou moins",
@@ -3862,15 +3862,17 @@
           "64 ans, comme le prévoit la réforme de 2023 (aujourd'hui suspendue)",
           "65 ou 66 ans",
           "67 ans ou plus",
+          "Pas d'âge légal : seule compte la durée de cotisation",
           "Ça ne m'intéresse pas / Je n'ai pas d'avis"
         ],
         "scores": [
-          [5, 4, 2, 0, 0, 0],
-          [3, 5, 3, 1, 0, 0],
-          [2, 3, 5, 3, 1, 0],
-          [0, 1, 3, 5, 3, 0],
-          [0, 0, 1, 3, 5, 0],
-          [0, 0, 0, 0, 0, 0]
+          [5, 4, 2, 0, 0, 0, 0],
+          [3, 5, 3, 1, 0, 0, 0],
+          [2, 3, 5, 3, 1, 0, 0],
+          [0, 1, 3, 5, 3, 0, 0],
+          [0, 0, 1, 3, 5, 0, 0],
+          [0, 0, 0, 0, 0, 5, 0],
+          [0, 0, 0, 0, 0, 0, 0]
         ]
       },
       {

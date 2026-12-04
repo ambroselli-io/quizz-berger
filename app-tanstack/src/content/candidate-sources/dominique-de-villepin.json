@@ -2251,6 +2251,20 @@
           "quote": "Pause sur Schengen : à moyen terme, nous ne parviendrons pas à autre chose qu’à davantage de déchirures, si les Etats ne sont pas davantage responsabilisés sur le contrôle de leurs frontières. […] le Pacte européen sur la migration et l’asile ne peut être qu’une première étape"
         }
       ]
+    },
+    "question-2027-trav-01": {
+      "answerIndex": 5,
+      "previousAnswerIndex": 2,
+      "sources": [
+        {
+          "url": "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html",
+          "title": "Le moment français",
+          "publisher": "La France humaniste",
+          "date": "2026-03-27",
+          "kind": "declaration",
+          "quote": "Ma préférence va à un système plus souple, plus juste, plus simple. Il supprimerait l’âge légal et reposerait sur une règle de durée de cotisations"
+        }
+      ]
     }
   },
   "unsourced": [
@@ -2315,7 +2329,6 @@
     "question-2027-soc-06",
     "question-2027-soc-07",
     "question-2027-soc-10c",
-    "question-2027-trav-01",
     "question-2027-trav-17",
     "question-2027-trav-04",
     "question-2027-trav-06b",
