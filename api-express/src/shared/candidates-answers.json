@@ -29953,6 +29953,8 @@
     "picture": "candidates/karim-bouamrane.png",
     "color": "#9D174D",
     "isCandidate": true,
+    "withdrawn": true,
+    "withdrawnAt": "2026-12-03",
     "themes": [
       "theme-2027-affaires-etrangeres",
       "theme-2027-agriculture",
