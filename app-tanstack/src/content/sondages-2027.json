@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02",
+  "fetchedAt": "2026-12-04",
   "source": {
     "name": "MieuxVoter / presidentielle2027",
     "url": "https://github.com/MieuxVoter/presidentielle2027",
@@ -18,7 +18,7 @@
     "Verian",
     "YouGov"
   ],
-  "hypothesesCount": 152,
+  "hypothesesCount": 147,
   "spreadExample": {
     "institut": "IFOP",
     "debut": "2026-11-27",
@@ -1673,11 +1673,26 @@
       ]
     },
     {
+      "candidat": "Sébastien Bonnal",
+      "parti": null,
+      "slug": null,
+      "appearances": 1,
+      "latest": 0.5,
+      "latestMonth": "2026-09",
+      "series": [
+        {
+          "month": "2026-09",
+          "value": 0.5,
+          "polls": 1
+        }
+      ]
+    },
+    {
       "candidat": "Karim Bouamrane",
       "parti": "Parti Socialiste",
       "slug": "karim-bouamrane",
-      "appearances": 8,
-      "latest": 0.7,
+      "appearances": 9,
+      "latest": 0.5,
       "latestMonth": "2026-11",
       "series": [
         {
@@ -1692,23 +1707,8 @@
         },
         {
           "month": "2026-11",
-          "value": 0.7,
-          "polls": 3
-        }
-      ]
-    },
-    {
-      "candidat": "Sébastien Bonnal",
-      "parti": null,
-      "slug": null,
-      "appearances": 1,
-      "latest": 0.5,
-      "latestMonth": "2026-09",
-      "series": [
-        {
-          "month": "2026-09",
           "value": 0.5,
-          "polls": 1
+          "polls": 4
         }
       ]
     }
@@ -1798,8 +1798,8 @@
       "debut": "2026-11-27",
       "fin": "2026-11-30",
       "echantillon": 1820,
-      "hypothese": "IFOP-2026-11-30-H7",
-      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "hypothese": "H149",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -1841,8 +1841,8 @@
       "debut": "2026-11-27",
       "fin": "2026-11-30",
       "echantillon": 1820,
-      "hypothese": "IFOP-2026-11-30-H6",
-      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "hypothese": "H148",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -1884,8 +1884,8 @@
       "debut": "2026-11-27",
       "fin": "2026-11-30",
       "echantillon": 1820,
-      "hypothese": "IFOP-2026-11-30-H5",
-      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "hypothese": "H137",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -1927,8 +1927,8 @@
       "debut": "2026-11-27",
       "fin": "2026-11-30",
       "echantillon": 1820,
-      "hypothese": "IFOP-2026-11-30-H4",
-      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "hypothese": "H147",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -1970,8 +1970,8 @@
       "debut": "2026-11-27",
       "fin": "2026-11-30",
       "echantillon": 1820,
-      "hypothese": "IFOP-2026-11-30-H3",
-      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "hypothese": "H146",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -2025,8 +2025,8 @@
       "debut": "2026-11-27",
       "fin": "2026-11-30",
       "echantillon": 1820,
-      "hypothese": "IFOP-2026-11-30-H2",
-      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "hypothese": "H144",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -2088,8 +2088,8 @@
       "debut": "2026-11-27",
       "fin": "2026-11-30",
       "echantillon": 1820,
-      "hypothese": "IFOP-2026-11-30-H1",
-      "source": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
+      "hypothese": "H145",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -2150,6 +2150,81 @@
         {
           "candidat": "Nathalie Arthaud",
           "intentions": 0.5
+        },
+        {
+          "candidat": "Karim Bouamrane",
+          "intentions": 0
+        }
+      ]
+    },
+    {
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "debut": "2026-11-25",
+      "fin": "2026-11-26",
+      "echantillon": 1020,
+      "hypothese": "H142",
+      "source": null,
+      "resultats": [
+        {
+          "candidat": "Marine Le Pen",
+          "intentions": 33
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "intentions": 16
+        },
+        {
+          "candidat": "David Lisnard",
+          "intentions": 12
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "intentions": 10
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "intentions": 8
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "intentions": 4
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "intentions": 4
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "intentions": 3
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "intentions": 2
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "intentions": 2
+        },
+        {
+          "candidat": "Teddy Riner",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "intentions": 1
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "intentions": 1
+        },
+        {
+          "candidat": "Karim Bouamrane",
+          "intentions": 0.5
         }
       ]
     },
@@ -2159,8 +2234,8 @@
       "debut": "2026-11-24",
       "fin": "2026-11-26",
       "echantillon": 1640,
-      "hypothese": "C17-2026-11-26-H5",
-      "source": "https://cluster17.com/sondage-exclusif-pour-politico-presidentielle-2027-david-lisnard-se-place-en-troisieme-homme-devant-edouard-philippe/",
+      "hypothese": "H123",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -2206,8 +2281,8 @@
       "debut": "2026-11-24",
       "fin": "2026-11-26",
       "echantillon": 1640,
-      "hypothese": "C17-2026-11-26-H4",
-      "source": "https://cluster17.com/sondage-exclusif-pour-politico-presidentielle-2027-david-lisnard-se-place-en-troisieme-homme-devant-edouard-philippe/",
+      "hypothese": "H121",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -2253,8 +2328,8 @@
       "debut": "2026-11-24",
       "fin": "2026-11-26",
       "echantillon": 1640,
-      "hypothese": "C17-2026-11-26-H3",
-      "source": "https://cluster17.com/sondage-exclusif-pour-politico-presidentielle-2027-david-lisnard-se-place-en-troisieme-homme-devant-edouard-philippe/",
+      "hypothese": "H118",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -2304,8 +2379,8 @@
       "debut": "2026-11-24",
       "fin": "2026-11-26",
       "echantillon": 1640,
-      "hypothese": "C17-2026-11-26-H2",
-      "source": "https://cluster17.com/sondage-exclusif-pour-politico-presidentielle-2027-david-lisnard-se-place-en-troisieme-homme-devant-edouard-philippe/",
+      "hypothese": "H144",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -2354,81 +2429,6 @@
         {
           "candidat": "Marine Tondelier",
           "intentions": 2
-        },
-        {
-          "candidat": "Nathalie Arthaud",
-          "intentions": 0.5
-        }
-      ]
-    },
-    {
-      "institut": "Cluster17",
-      "commanditaire": "Politico",
-      "debut": "2026-11-24",
-      "fin": "2026-11-26",
-      "echantillon": 1640,
-      "hypothese": "C17-2026-11-26-H1",
-      "source": "https://cluster17.com/sondage-exclusif-pour-politico-presidentielle-2027-david-lisnard-se-place-en-troisieme-homme-devant-edouard-philippe/",
-      "resultats": [
-        {
-          "candidat": "Marine Le Pen",
-          "intentions": 28.5
-        },
-        {
-          "candidat": "Jean-Luc Mélenchon",
-          "intentions": 20
-        },
-        {
-          "candidat": "David Lisnard",
-          "intentions": 10
-        },
-        {
-          "candidat": "Raphaël Glucksmann",
-          "intentions": 9
-        },
-        {
-          "candidat": "Édouard Philippe",
-          "intentions": 8
-        },
-        {
-          "candidat": "Bruno Retailleau",
-          "intentions": 5
-        },
-        {
-          "candidat": "Dominique de Villepin",
-          "intentions": 3
-        },
-        {
-          "candidat": "Gabriel Attal",
-          "intentions": 2.5
-        },
-        {
-          "candidat": "Fabien Roussel",
-          "intentions": 2
-        },
-        {
-          "candidat": "Marine Tondelier",
-          "intentions": 2
-        },
-        {
-          "candidat": "Natacha Polony",
-          "intentions": 2
-        },
-        {
-          "candidat": "Teddy Riner",
-          "intentions": 2
-        },
-        {
-          "candidat": "Nicolas Dupont-Aignan",
-          "intentions": 2
-        },
-        {
-          "candidat": "Éric Zemmour",
-          "intentions": 2
-        },
-        {
-          "candidat": "François Asselineau",
-          "intentions": 1.5
         },
         {
           "candidat": "Nathalie Arthaud",
@@ -2537,6 +2537,12 @@
         "slug": "nathalie-arthaud",
         "value": 0.7,
         "polls": 81
+      },
+      {
+        "candidat": "Karim Bouamrane",
+        "slug": "karim-bouamrane",
+        "value": 0.5,
+        "polls": 5
       }
     ],
     "rare": [
@@ -2557,12 +2563,6 @@
         "slug": "francois-asselineau",
         "value": 1.3,
         "polls": 2
-      },
-      {
-        "candidat": "Karim Bouamrane",
-        "slug": "karim-bouamrane",
-        "value": 0.6,
-        "polls": 4
       }
     ]
   },
