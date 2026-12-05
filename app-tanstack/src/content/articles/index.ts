@@ -30,7 +30,7 @@ import { article as articleGelPointIndiceFonctionnairesFranceCandidats2027 } fro
 import { article as articleReunionElyseeMacronSecuriteEnergieFranceCandidats2027 } from './reunion-elysee-macron-securite-energie-france-candidats-2027';
 import { article as articleCriseMigratoireCeutaFranceCandidats2027 } from './crise-migratoire-ceuta-france-candidats-2027';
 import { article as articleTaxeZucmanFranceCandidats2027 } from './taxe-zucman-france-candidats-2027';
-import { article as articlePluralismeAudiovisuelPublicExtremesFranceCandidats2027 } from './pluralisme-audiovisuel-public-extremes-france-candidats-2027';
+import { article as articlePluralismeAudiovisuelPublicFranceCandidats2027 } from './pluralisme-audiovisuel-public-france-candidats-2027';
 import { article as articleGroupesDeNiveauCollegePisaFranceCandidats2027 } from './groupes-de-niveau-college-pisa-france-candidats-2027';
 import { article as articleAccordMigratoireRoyaumeUniMancheFranceCandidats2027 } from './accord-migratoire-royaume-uni-manche-france-candidats-2027';
 import { article as articleVoileEspacePublicReferendumFranceCandidats2027 } from './voile-espace-public-referendum-france-candidats-2027';
@@ -106,7 +106,7 @@ export const articles: Article[] = [
   articleReunionElyseeMacronSecuriteEnergieFranceCandidats2027,
   articleCriseMigratoireCeutaFranceCandidats2027,
   articleTaxeZucmanFranceCandidats2027,
-  articlePluralismeAudiovisuelPublicExtremesFranceCandidats2027,
+  articlePluralismeAudiovisuelPublicFranceCandidats2027,
   articleGroupesDeNiveauCollegePisaFranceCandidats2027,
   articleAccordMigratoireRoyaumeUniMancheFranceCandidats2027,
   articleVoileEspacePublicReferendumFranceCandidats2027,

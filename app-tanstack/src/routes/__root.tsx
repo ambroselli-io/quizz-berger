@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useEffect, type ReactNode } from 'react';
 import {
   createRootRoute,
   HeadContent,
@@ -14,6 +14,7 @@ import BottomTabBar from '@app/components/BottomTabBar';
 import NotFound from '@app/components/NotFound';
 import UnexpectedError from '@app/components/UnexpectedError';
 import PageViewTracker from '@app/components/PageViewTracker';
+import { capture } from '@app/services/sentry';
 import {
   APP_STORE_ID,
   APP_STORE_URL,
@@ -150,7 +151,11 @@ function RootComponent() {
   );
 }
 
-function RootErrorComponent({ reset }: ErrorComponentProps) {
+function RootErrorComponent({ error, reset }: ErrorComponentProps) {
+  // The router catches loader and render errors itself, so Sentry never sees them otherwise.
+  useEffect(() => {
+    capture(error, { extra: { pathname: window.location.pathname } });
+  }, [error]);
   return (
     <RootDocument>
       <Layout>

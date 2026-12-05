@@ -837,14 +837,14 @@
       },
       {
         "_id": "question-2027-cult-06",
-        "fr": "Le service public audiovisuel doit-il confier une chronique régulière à des commentateurs venus de médias ou partis classés à l'extrême droite ou à l'extrême gauche ?",
+        "fr": "Le service public audiovisuel doit-il ouvrir ses chroniques régulières à toutes les opinions politiques ?",
         "help": "En septembre 2026, France Inter a confié une chronique politique hebdomadaire à un responsable de l'hebdomadaire Valeurs actuelles, ce qui a provoqué deux jours de grève à Radio France. La direction invoque le pluralisme, les syndicats jugent ce journal incompatible avec le service public. Depuis une décision du Conseil d'État de 2024, l'Arcom doit vérifier le pluralisme en tenant compte de tous les intervenants, chroniqueurs compris.",
         "helpUrl": "https://www.france24.com/fr/france/20260912-deux-jours-de-gr%C3%A8ve-%C3%A0-radio-france-pour-contrer-l-arriv%C3%A9e-d-un-responsable-de-valeurs-actuelles",
         "answers": [
-          "Oui, sans aucune restriction : le pluralisme doit couvrir toutes les sensibilités politiques légales, extrêmes comprises, à égalité de temps de parole",
-          "Oui, mais seulement si un temps de parole équivalent est garanti au camp opposé pour assurer le contradictoire",
-          "Seulement de façon ponctuelle (interview, débat électoral), jamais sous la forme d'une chronique récurrente attitrée",
-          "Non, aucune chronique régulière ne doit être confiée à une personnalité issue de médias ou de partis classés extrémistes, quel que soit le bord",
+          "Oui, à toutes les opinions politiques légales, sans exception, avec un temps de parole égal",
+          "Oui, mais à condition qu'un chroniqueur d'une opinion opposée ait une place équivalente",
+          "Les opinions politiques doivent s'exprimer dans des interviews et des débats ponctuels, pas dans des chroniques régulières attitrées",
+          "Non, la rédaction doit rester libre d'écarter les chroniqueurs dont elle juge les idées contraires aux valeurs du service public",
           "Ça ne m'intéresse pas / Je n'ai pas d'avis"
         ],
         "scores": [

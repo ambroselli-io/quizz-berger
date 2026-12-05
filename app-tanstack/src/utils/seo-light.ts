@@ -356,7 +356,7 @@ const hotTopicSlugs: Record<string, { slug: string; seoTitle: string; seoDescrip
     seoDescription: `LBD, grenades, gaz lacrymogène : comparez les positions des ${candidatesCount} candidats à la présidentielle 2027 sur les armes de la police en manifestation.`,
   },
   'question-2027-cult-06': {
-    slug: 'pluralisme-extremes-audiovisuel-public-france',
+    slug: 'pluralisme-chroniqueurs-audiovisuel-public-france',
     seoTitle: 'Affaire Sapin sur France Inter : candidats 2027',
     seoDescription: `Affaire Charles Sapin sur France Inter : comparez les positions des ${candidatesCount} candidats à la présidentielle 2027 sur le pluralisme politique dans l'audiovisuel public.`,
   },
