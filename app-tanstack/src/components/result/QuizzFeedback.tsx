@@ -269,7 +269,7 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
                                     onChange={(e) => chooseExpectedCandidate(e.target.value)}
                                     className="rounded-md border border-gray-300 bg-white px-3 py-2.5 text-base text-quizz-dark"
                                   >
-                                    <option value="">— Choisir un candidat —</option>
+                                    <option value="">Je le garde pour moi</option>
                                     {SORTED_CANDIDATES.map((c) => (
                                       <option key={c.id} value={c.id}>
                                         {c.pseudo}

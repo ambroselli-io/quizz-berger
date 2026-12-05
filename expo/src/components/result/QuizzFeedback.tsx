@@ -24,6 +24,7 @@ const MISMATCH_KEY = "correspondance";
 const SORTED_CANDIDATES = candidatesAnswers
   .map(({ id, pseudo }) => ({ id, pseudo }))
   .sort((a, b) => a.pseudo.localeCompare(b.pseudo, "fr"));
+const KEEP_TO_MYSELF = "Je le garde pour moi";
 const SITE_URL = "https://www.quizz-du-berger.com";
 const SHARE_TEXT = "J'ai fait le Quizz du Berger : à quel candidat de 2027 ressemblent vraiment vos idées ?";
 
@@ -249,9 +250,7 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
                                     onPress={() => setPickCandidate(true)}
                                     className="flex-row items-center justify-between rounded-md border border-gray-300 bg-white px-3 py-2.5"
                                   >
-                                    <Text className={`text-base ${expectedPseudo ? "text-quizz-dark" : "text-gray-500"}`}>
-                                      {expectedPseudo ?? "— Choisir un candidat —"}
-                                    </Text>
+                                    <Text className="text-base text-quizz-dark">{expectedPseudo ?? KEEP_TO_MYSELF}</Text>
                                     <Ionicons name="chevron-down" size={18} color="#6b7280" />
                                   </Pressable>
                                 </View>
@@ -292,7 +291,7 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
         <Pressable className="flex-1 items-center justify-center bg-black/50 px-4" onPress={() => setPickCandidate(false)}>
           <Pressable className="max-h-[80%] w-full max-w-[440px] rounded-lg bg-white py-2" onPress={() => {}}>
             <ScrollView>
-              {SORTED_CANDIDATES.map((c) => (
+              {[{ id: "", pseudo: KEEP_TO_MYSELF }, ...SORTED_CANDIDATES].map((c) => (
                 <Pressable
                   key={c.id}
                   onPress={() => chooseExpectedCandidate(c.id)}
