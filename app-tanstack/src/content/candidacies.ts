@@ -1681,7 +1681,7 @@ export const candidacies: Candidacy[] = [
     status: 'declared',
     movement: 'Sans parti',
     summary:
-      "Le judoka Teddy Riner a annoncé le 9 novembre 2026, dans Le Parisien et dans une vidéo, sa candidature à la présidentielle de 2027. Il se dit ni de droite ni de gauche, sans parti, et doit encore réunir 500 parrainages d'élus.",
+      "Le judoka Teddy Riner a annoncé le 9 novembre 2026, dans Le Parisien et dans une vidéo, sa candidature à la présidentielle de 2027. Il se dit ni de droite ni de gauche, sans parti, et doit encore réunir 500 parrainages d'élus. Fin novembre, plusieurs membres clés de son équipe de campagne la quittent ; il assure aller « au bout ».",
     quote: {
       text: "La résignation n'est pas une option. Face aux difficultés de notre pays, l'heure est venue de prendre ses responsabilités. Je suis candidat à l'élection présidentielle de 2027.",
       source: {
@@ -1723,6 +1723,19 @@ export const candidacies: Candidacy[] = [
             label: 'CNEWS',
             url: 'https://www.cnews.fr/france/2026-11-09/presidentielle-2027-le-judoka-teddy-riner-annonce-sa-candidature-1950691',
             date: '2026-11-09',
+          },
+        ],
+      },
+      {
+        date: '2026-11-29',
+        type: 'step',
+        label:
+          "Au 20 heures de France 2, il dit vouloir aller « au bout » de sa candidature. Dans les jours qui suivent, son responsable des parrainages, sa directrice de la communication et sa chargée des relations presse quittent l'équipe, en désaccord notamment avec ses propos sur l'Ukraine.",
+        sources: [
+          {
+            label: 'LCP',
+            url: 'https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152',
+            date: '2026-12-01',
           },
         ],
       },
