@@ -1,10 +1,11 @@
 import React, { useRef, useState } from "react";
-import { View, Text, Pressable, TextInput, Modal, Alert, Linking, Platform, Share } from "react-native";
+import { View, Text, Pressable, TextInput, Modal, Alert, Linking, Platform, Share, ScrollView } from "react-native";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import API from "~/services/api";
 import useUser from "~/hooks/useUser";
 import storage from "~/utils/storage";
 import { DONATION_URL } from "~/utils/chatModes";
+import candidatesAnswers from "~/shared/candidates-answers.json";
 
 // Mirror of app-tanstack/src/components/result/QuizzFeedback.tsx.
 export const RATINGS = ["Pas du tout", "Plutôt pas", "Mitigé", "Plutôt oui", "Carrément, j'ai adoré !"];
@@ -19,6 +20,10 @@ export const MISSING = [
   { key: "correspondance", label: "Je ne me reconnais pas dans la correspondance avec les candidats" },
   { key: "autre", label: "Autre" }
 ];
+const MISMATCH_KEY = "correspondance";
+const SORTED_CANDIDATES = candidatesAnswers
+  .map(({ id, pseudo }) => ({ id, pseudo }))
+  .sort((a, b) => a.pseudo.localeCompare(b.pseudo, "fr"));
 const SITE_URL = "https://www.quizz-du-berger.com";
 const SHARE_TEXT = "J'ai fait le Quizz du Berger : à quel candidat de 2027 ressemblent vraiment vos idées ?";
 
@@ -51,6 +56,8 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
   const { user } = useUser();
   const [comment, setComment] = useState("");
   const [missing, setMissing] = useState<string[]>([]);
+  const [expectedCandidate, setExpectedCandidate] = useState("");
+  const [pickCandidate, setPickCandidate] = useState(false);
   const [isSending, setIsSending] = useState(false);
   const [showMedia, setShowMedia] = useState(false);
   const [media, setMedia] = useState({ text: "", email: "", sent: false });
@@ -69,7 +76,10 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
   const onRate = async (rating: number) => {
     setState({ ...state, rating });
     const clearMissing = rating >= LIKED_FROM && missing.length > 0;
-    if (clearMissing) setMissing([]);
+    if (clearMissing) {
+      setMissing([]);
+      setExpectedCandidate("");
+    }
     const id = state.id ?? (await creating.current);
     if (id) {
       API.put({ path: `/quizz-feedback/${id}`, body: clearMissing ? { rating, missing: [] } : { rating } });
@@ -85,9 +95,18 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
   const toggleMissing = async (key: string) => {
     const next = missing.includes(key) ? missing.filter((k) => k !== key) : [...missing, key];
     setMissing(next);
+    if (!next.includes(MISMATCH_KEY)) setExpectedCandidate("");
     const id = state.id ?? (await creating.current);
     if (id) API.put({ path: `/quizz-feedback/${id}`, body: { missing: next } });
   };
+
+  const chooseExpectedCandidate = async (candidateId: string) => {
+    setExpectedCandidate(candidateId);
+    setPickCandidate(false);
+    const id = state.id ?? (await creating.current);
+    if (id) API.put({ path: `/quizz-feedback/${id}`, body: { expectedCandidate: candidateId || null } });
+  };
+  const expectedPseudo = SORTED_CANDIDATES.find((c) => c.id === expectedCandidate)?.pseudo;
 
   const liked = state.rating !== null && state.rating >= LIKED_FROM;
   const showComment = liked || missing.includes("autre");
@@ -102,6 +121,7 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
         text: [
           `Note : ${state.rating + 1}/5 - ${RATINGS[state.rating]}`,
           ...(liked ? [] : [`Ce qui a manqué : ${missingLabels.join(", ") || "(rien de coché)"}`]),
+          ...(expectedPseudo ? [`Candidat attendu : ${expectedPseudo}`] : []),
           `Plateforme : app ${Platform.OS}`,
           `Utilisateur : ${user?.pseudo ?? user?._id ?? "(anonyme)"}`,
           `Questions répondues : ${answersCount}`,
@@ -202,24 +222,41 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
                         {MISSING.map(({ key, label }) => {
                           const checked = missing.includes(key);
                           return (
-                            <Pressable
-                              key={key}
-                              role="checkbox"
-                              aria-checked={checked}
-                              onPress={() => toggleMissing(key)}
-                              className={`w-full flex-row items-center gap-3 rounded-lg border px-3 py-2 ${
-                                checked ? "border-quizz-dark bg-gray-50" : "border-gray-200 bg-white"
-                              }`}
-                            >
-                              <View
-                                className={`h-5 w-5 items-center justify-center rounded border ${
-                                  checked ? "border-quizz-dark bg-quizz-dark" : "border-gray-400"
+                            <View key={key} className="gap-1.5">
+                              <Pressable
+                                role="checkbox"
+                                aria-checked={checked}
+                                onPress={() => toggleMissing(key)}
+                                className={`w-full flex-row items-center gap-3 rounded-lg border px-3 py-2 ${
+                                  checked ? "border-quizz-dark bg-gray-50" : "border-gray-200 bg-white"
                                 }`}
                               >
-                                {checked && <Ionicons name="checkmark" size={14} color="white" />}
-                              </View>
-                              <Text className="flex-1 text-base text-black">{label}</Text>
-                            </Pressable>
+                                <View
+                                  className={`h-5 w-5 items-center justify-center rounded border ${
+                                    checked ? "border-quizz-dark bg-quizz-dark" : "border-gray-400"
+                                  }`}
+                                >
+                                  {checked && <Ionicons name="checkmark" size={14} color="white" />}
+                                </View>
+                                <Text className="flex-1 text-base text-black">{label}</Text>
+                              </Pressable>
+                              {key === MISMATCH_KEY && checked && (
+                                <View className="mb-1 ml-8 gap-1">
+                                  <Text className="text-sm font-medium text-gray-700">
+                                    Quel candidat aurait dû vous correspondre, selon vous ?
+                                  </Text>
+                                  <Pressable
+                                    onPress={() => setPickCandidate(true)}
+                                    className="flex-row items-center justify-between rounded-md border border-gray-300 bg-white px-3 py-2.5"
+                                  >
+                                    <Text className={`text-base ${expectedPseudo ? "text-quizz-dark" : "text-gray-500"}`}>
+                                      {expectedPseudo ?? "— Choisir un candidat —"}
+                                    </Text>
+                                    <Ionicons name="chevron-down" size={18} color="#6b7280" />
+                                  </Pressable>
+                                </View>
+                              )}
+                            </View>
                           );
                         })}
                       </View>
@@ -251,6 +288,24 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
           </View>
         </>
       )}
+      <Modal visible={pickCandidate} transparent animationType="fade" onRequestClose={() => setPickCandidate(false)}>
+        <Pressable className="flex-1 items-center justify-center bg-black/50 px-4" onPress={() => setPickCandidate(false)}>
+          <Pressable className="max-h-[80%] w-full max-w-[440px] rounded-lg bg-white py-2" onPress={() => {}}>
+            <ScrollView>
+              {SORTED_CANDIDATES.map((c) => (
+                <Pressable
+                  key={c.id}
+                  onPress={() => chooseExpectedCandidate(c.id)}
+                  className="flex-row items-center justify-between px-5 py-3"
+                >
+                  <Text className="text-base text-black">{c.pseudo}</Text>
+                  {c.id === expectedCandidate && <Ionicons name="checkmark" size={18} color="#111827" />}
+                </Pressable>
+              ))}
+            </ScrollView>
+          </Pressable>
+        </Pressable>
+      </Modal>
       <Modal visible={askEmail} transparent animationType="fade" onRequestClose={() => setAskEmail(false)}>
         <Pressable className="flex-1 items-center justify-center bg-black/50 px-4" onPress={() => setAskEmail(false)}>
           <Pressable className="w-full max-w-[440px] gap-3 rounded-lg bg-white p-5" onPress={() => {}}>

@@ -4,6 +4,7 @@ import { Prisma, type User } from "@prisma/client";
 import prisma from "~/prisma";
 import { catchErrors } from "~/utils/error";
 import { quizzFeedbackLimiter } from "~/utils/rate-limit";
+import candidatesAnswers from "~/shared/candidates-answers.json";
 
 // "Ce quiz vous a plu ?" on /result. The click on a rating creates the row, so a rating counts even when
 // "Envoyer mon avis" is never pressed; changing the rating or adding a comment updates that same row.
@@ -13,6 +14,8 @@ const MAX_RATING = 4;
 const MAX_COMMENT_LENGTH = 2000;
 // "Qu'est-ce qui vous a manqué ?" (below 4/5). Same keys as MISSING in app-tanstack and expo QuizzFeedback.tsx.
 const MISSING_KEYS = ["questions", "impartialite", "trop-de-candidats", "convictions", "correspondance", "autre"];
+
+const CANDIDATE_IDS = new Set(candidatesAnswers.map((candidate) => candidate.id));
 
 const optionalUser = (req: express.Request, res: express.Response, next: express.NextFunction) =>
   passport.authenticate("user", { session: false }, (_err: unknown, user: User | false) => {
@@ -51,7 +54,7 @@ router.put(
   "/:id",
   quizzFeedbackLimiter,
   catchErrors(async (req: express.Request, res: express.Response) => {
-    const data: { rating?: number; comment?: string | null; missing?: string[] } = {};
+    const data: { rating?: number; comment?: string | null; missing?: string[]; expectedCandidate?: string | null } = {};
     if (req.body.rating !== undefined) {
       const rating = parseRating(req.body.rating);
       if (rating === null) {
@@ -68,6 +71,15 @@ router.put(
         return;
       }
       data.missing = missing;
+      if (!missing.includes("correspondance")) data.expectedCandidate = null;
+    }
+    if (req.body.expectedCandidate !== undefined) {
+      const expectedCandidate = req.body.expectedCandidate;
+      if (expectedCandidate !== null && !CANDIDATE_IDS.has(expectedCandidate)) {
+        res.status(400).send({ ok: false, error: "unknown candidate" });
+        return;
+      }
+      data.expectedCandidate = expectedCandidate;
     }
     const { count } = await prisma.quizzFeedback.updateMany({ where: { id: String(req.params.id) }, data });
     if (!count) {
@@ -99,7 +111,7 @@ router.get(
       WHEN f."answersCount" < 200 THEN 3 ELSE 4 END`;
 
     type Row = Record<string, string | number | null>;
-    const [[totals], ratings, timeline, byAnswers, byPlatform, missing, comments, [first]] = await Promise.all([
+    const [[totals], ratings, timeline, byAnswers, byPlatform, missing, expectedCandidates, comments, [first]] = await Promise.all([
       prisma.$queryRaw<Row[]>`
         SELECT COUNT(*)::int AS "count", ROUND(AVG(f."rating") + 1, 2)::float AS "average",
           (COUNT(*) FILTER (WHERE f."comment" IS NOT NULL))::int AS "comments",
@@ -121,8 +133,11 @@ router.get(
           (SELECT COUNT(*)::int FROM "QuizzFeedback" f WHERE ${where} AND cardinality(f."missing") > 0) AS "answered"
         FROM "QuizzFeedback" f, unnest(f."missing") m WHERE ${where} GROUP BY 1 ORDER BY 2 DESC`,
       prisma.$queryRaw<Row[]>`
+        SELECT f."expectedCandidate" AS "id", COUNT(*)::int AS "count" FROM "QuizzFeedback" f
+        WHERE ${where} AND f."expectedCandidate" IS NOT NULL GROUP BY 1 ORDER BY 2 DESC`,
+      prisma.$queryRaw<Row[]>`
         SELECT f."id", to_char(${local}, 'YYYY-MM-DD HH24:MI') AS "date", f."rating" + 1 AS "rating", f."comment",
-          f."missing", f."answersCount", u."pseudo"
+          f."missing", f."expectedCandidate", f."answersCount", u."pseudo"
         FROM "QuizzFeedback" f LEFT JOIN "User" u ON u."id" = f."userId"
         WHERE ${where} AND f."comment" IS NOT NULL ORDER BY f."createdAt" DESC LIMIT 300`,
       prisma.$queryRaw<Row[]>`SELECT to_char(MIN(${local}), 'YYYY-MM-DD') AS "day" FROM "QuizzFeedback" f`,
@@ -130,7 +145,19 @@ router.get(
 
     res.status(200).send({
       ok: true,
-      data: { from, to, firstDay: first?.day ?? null, totals, ratings, timeline, byAnswers, byPlatform, missing, comments },
+      data: {
+        from,
+        to,
+        firstDay: first?.day ?? null,
+        totals,
+        ratings,
+        timeline,
+        byAnswers,
+        byPlatform,
+        missing,
+        expectedCandidates,
+        comments,
+      },
     });
   }),
 );

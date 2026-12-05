@@ -1740,14 +1740,7 @@
         "fr": "Dans combien de temps pensez-vous que le travail humain aura disparu à cause de l'IA et de la robotisation ?",
         "help": "Jusqu'ici, les machines ont supprimé des métiers et en ont créé d'autres, sans faire disparaître le travail. Dans un sondage mené en 2023 auprès de 2 778 chercheurs en IA, l'automatisation complète de tous les métiers avait une chance sur dix d'arriver d'ici 2037, et une chance sur deux d'ici 2116. Les prévisions varient énormément d'un expert à l'autre.",
         "helpUrl": "https://fr.wikipedia.org/wiki/Chômage_technologique",
-        "answers": [
-          "Jamais",
-          "Dans 100 ans",
-          "Dans 20 ans",
-          "Dans 10 ans",
-          "Dans 5 ans",
-          "Ça ne m'intéresse pas / Je n'ai pas d'avis"
-        ],
+        "answers": ["Jamais", "Dans 100 ans", "Dans 20 ans", "Dans 10 ans", "Dans 5 ans", "Ça ne m'intéresse pas / Je n'ai pas d'avis"],
         "scores": [
           [5, 3, 1, 0, 0, 0],
           [3, 5, 3, 1, 0, 0],
@@ -1826,14 +1819,7 @@
         "fr": "Une société où l'on travaillerait beaucoup moins, ça vous fait envie ?",
         "help": "Vers 1840, un ouvrier travaillait environ 3 000 heures par an. En 2025, un salarié à temps complet en fait environ 1 650, avec une durée légale de 35 heures par semaine depuis 2000. Certains voient dans l'IA l'occasion de libérer encore du temps ; d'autres rappellent que le travail apporte aussi des relations, un rôle et une place dans la société.",
         "helpUrl": "https://fr.wikipedia.org/wiki/Réduction_du_temps_de_travail_en_France",
-        "answers": [
-          "Oui, vivement",
-          "Plutôt oui",
-          "Je suis partagé",
-          "Plutôt non",
-          "Non, pas du tout",
-          "Ça ne m'intéresse pas / Je n'ai pas d'avis"
-        ],
+        "answers": ["Oui, vivement", "Plutôt oui", "Je suis partagé", "Plutôt non", "Non, pas du tout", "Ça ne m'intéresse pas / Je n'ai pas d'avis"],
         "scores": [
           [5, 3, 1, 0, 0, 0],
           [3, 5, 3, 1, 0, 0],
@@ -1848,14 +1834,7 @@
         "fr": "Si l'IA sait faire la plupart des métiers qualifiés, quelle valeur auront les diplômes sur le marché du travail par rapport à aujourd'hui ?",
         "help": "En France, le diplôme protège encore du chômage : en 2025, 14,7 % des actifs ayant au plus le brevet sont au chômage, contre 5,3 % des diplômés du supérieur (Insee). Les IA savent déjà rédiger, traduire, coder ou résumer un dossier, des tâches confiées jusqu'ici à des diplômés. Certains pensent que les diplômes perdront de leur valeur, d'autres qu'ils compteront davantage pour encadrer ces outils.",
         "helpUrl": "https://www.insee.fr/fr/statistiques/8733055",
-        "answers": [
-          "Plus aucune",
-          "Beaucoup moins",
-          "Un peu moins",
-          "Autant",
-          "Plus",
-          "Ça ne m'intéresse pas / Je n'ai pas d'avis"
-        ],
+        "answers": ["Plus aucune", "Beaucoup moins", "Un peu moins", "Autant", "Plus", "Ça ne m'intéresse pas / Je n'ai pas d'avis"],
         "scores": [
           [5, 3, 1, 0, 0, 0],
           [3, 5, 3, 1, 0, 0],
@@ -1934,14 +1913,7 @@
         "fr": "Combien d'argent public faut-il mettre dans l'IA et la robotique françaises ?",
         "help": "Depuis 2018, l'État finance une stratégie nationale pour l'IA : environ 1,5 milliard d'euros pour 2018-2022, puis 1,1 milliard prévu pour 2023-2025, dont 35 % seulement dépensés à la mi-2025 selon la Cour des comptes. En février 2025, le gouvernement a annoncé 109 milliards d'euros d'investissements, surtout privés. Les uns veulent rivaliser avec les États-Unis et la Chine, les autres laisser ce risque au privé.",
         "helpUrl": "https://fr.wikipedia.org/wiki/Stratégie_nationale_pour_l'intelligence_artificielle",
-        "answers": [
-          "Aucun",
-          "Moins qu'aujourd'hui",
-          "Autant qu'aujourd'hui",
-          "Plus",
-          "Beaucoup plus",
-          "Ça ne m'intéresse pas / Je n'ai pas d'avis"
-        ],
+        "answers": ["Aucun", "Moins qu'aujourd'hui", "Autant qu'aujourd'hui", "Plus", "Beaucoup plus", "Ça ne m'intéresse pas / Je n'ai pas d'avis"],
         "scores": [
           [5, 3, 1, 0, 0, 0],
           [3, 5, 3, 1, 0, 0],
@@ -2000,13 +1972,7 @@
         "fr": "Quelle part de l'État au capital des entreprises qui créent les IA les plus puissantes ?",
         "help": "Les IA les plus puissantes sont développées par quelques entreprises privées, surtout américaines et chinoises. En France, Mistral AI était valorisée 11,7 milliards d'euros en septembre 2025, et la banque publique Bpifrance compte parmi ses actionnaires minoritaires. Une part publique donne à l'État un droit de regard sur une technologie stratégique, mais l'expose aux pertes et, selon ses critiques, peut ralentir l'entreprise.",
         "helpUrl": "https://fr.wikipedia.org/wiki/Mistral_AI",
-        "answers": [
-          "Aucune",
-          "Minoritaire",
-          "Majoritaire",
-          "Totale",
-          "Ça ne m'intéresse pas / Je n'ai pas d'avis"
-        ],
+        "answers": ["Aucune", "Minoritaire", "Majoritaire", "Totale", "Ça ne m'intéresse pas / Je n'ai pas d'avis"],
         "scores": [
           [5, 3, 1, 0, 0],
           [3, 5, 3, 1, 0],

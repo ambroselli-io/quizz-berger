@@ -4,6 +4,7 @@ import API from '@app/services/api';
 import useUser from '@app/hooks/useUser';
 import { DONATION_URL } from '@app/content/chat-modes';
 import { QUIZZ_FEEDBACK_STORAGE_KEY, setToLocalStorage } from '@app/utils/storage';
+import { candidateSlugMap } from '@app/utils/seo-light';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@app/components/ui/dialog';
 
 export const RATINGS = ['Pas du tout', 'Plutôt pas', 'Mitigé', 'Plutôt oui', "Carrément, j'ai adoré\u00a0!"];
@@ -17,6 +18,8 @@ export const MISSING = [
   { key: 'correspondance', label: 'Je ne me reconnais pas dans la correspondance avec les candidats' },
   { key: 'autre', label: 'Autre' },
 ];
+const MISMATCH_KEY = 'correspondance';
+const SORTED_CANDIDATES = [...candidateSlugMap].sort((a, b) => a.pseudo.localeCompare(b.pseudo, 'fr'));
 const SITE_URL = 'https://www.quizz-du-berger.com';
 const SHARE_TEXT = "J'ai fait le Quizz du Berger\u00a0: à quel candidat de 2027 ressemblent vraiment vos idées\u00a0?";
 
@@ -45,6 +48,7 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
   const { user } = useUser();
   const [comment, setComment] = useState('');
   const [missing, setMissing] = useState<string[]>([]);
+  const [expectedCandidate, setExpectedCandidate] = useState('');
   const [isSending, setIsSending] = useState(false);
   const [showNetworks, setShowNetworks] = useState(false);
   const [showMedia, setShowMedia] = useState(false);
@@ -64,7 +68,10 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
   const onRate = async (rating: number) => {
     setState({ ...state, rating });
     const clearMissing = rating >= LIKED_FROM && missing.length > 0;
-    if (clearMissing) setMissing([]);
+    if (clearMissing) {
+      setMissing([]);
+      setExpectedCandidate('');
+    }
     const id = state.id ?? (await creating.current);
     if (id) {
       API.put({ path: `/quizz-feedback/${id}`, body: clearMissing ? { rating, missing: [] } : { rating } });
@@ -80,8 +87,15 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
   const toggleMissing = async (key: string) => {
     const next = missing.includes(key) ? missing.filter((k) => k !== key) : [...missing, key];
     setMissing(next);
+    if (!next.includes(MISMATCH_KEY)) setExpectedCandidate('');
     const id = state.id ?? (await creating.current);
     if (id) API.put({ path: `/quizz-feedback/${id}`, body: { missing: next } });
+  };
+
+  const chooseExpectedCandidate = async (candidateId: string) => {
+    setExpectedCandidate(candidateId);
+    const id = state.id ?? (await creating.current);
+    if (id) API.put({ path: `/quizz-feedback/${id}`, body: { expectedCandidate: candidateId || null } });
   };
 
   const liked = state.rating !== null && state.rating >= LIKED_FROM;
@@ -90,6 +104,7 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
   const feedbackMail = (text: string, contactEmail?: string) => {
     if (state.rating === null) return;
     const missingLabels = MISSING.filter(({ key }) => missing.includes(key)).map(({ label }) => label);
+    const expectedPseudo = candidateSlugMap.find((c) => c.id === expectedCandidate)?.pseudo;
     return API.post({
       path: '/feedback',
       body: {
@@ -97,6 +112,7 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
         text: [
           `Note : ${state.rating + 1}/5 - ${RATINGS[state.rating]}`,
           ...(liked ? [] : [`Ce qui a manqué : ${missingLabels.join(', ') || '(rien de coché)'}`]),
+          ...(expectedPseudo ? [`Candidat attendu : ${expectedPseudo}`] : []),
           `Utilisateur : ${user?.pseudo ?? user?._id ?? '(anonyme)'}`,
           `Questions répondues : ${answersCount}`,
           `Email : ${contactEmail ?? '(pas encore donné)'}`,
@@ -224,25 +240,45 @@ const QuizzFeedback = ({ state, setState, answersCount }: QuizzFeedbackProps) =>
                         {MISSING.map(({ key, label }) => {
                           const checked = missing.includes(key);
                           return (
-                            <button
-                              key={key}
-                              type="button"
-                              role="checkbox"
-                              aria-checked={checked}
-                              onClick={() => toggleMissing(key)}
-                              className={`flex w-full cursor-pointer items-center gap-3 rounded-lg border px-3 py-2 text-left text-base ${
-                                checked ? 'border-quizz-dark bg-gray-50' : 'border-gray-200 bg-white hover:border-gray-400'
-                              }`}
-                            >
-                              <span
-                                className={`flex size-5 shrink-0 items-center justify-center rounded border ${
-                                  checked ? 'border-quizz-dark bg-quizz-dark text-white' : 'border-gray-400'
+                            <div key={key} className="flex flex-col gap-1.5">
+                              <button
+                                type="button"
+                                role="checkbox"
+                                aria-checked={checked}
+                                onClick={() => toggleMissing(key)}
+                                className={`flex w-full cursor-pointer items-center gap-3 rounded-lg border px-3 py-2 text-left text-base ${
+                                  checked ? 'border-quizz-dark bg-gray-50' : 'border-gray-200 bg-white hover:border-gray-400'
                                 }`}
                               >
-                                {checked && <Check size={14} strokeWidth={3} />}
-                              </span>
-                              {label}
-                            </button>
+                                <span
+                                  className={`flex size-5 shrink-0 items-center justify-center rounded border ${
+                                    checked ? 'border-quizz-dark bg-quizz-dark text-white' : 'border-gray-400'
+                                  }`}
+                                >
+                                  {checked && <Check size={14} strokeWidth={3} />}
+                                </span>
+                                {label}
+                              </button>
+                              {key === MISMATCH_KEY && checked && (
+                                <label className="mb-1 ml-8 flex flex-col gap-1 text-sm">
+                                  <span className="font-medium text-gray-700">
+                                    Quel candidat aurait dû vous correspondre, selon vous&nbsp;?
+                                  </span>
+                                  <select
+                                    value={expectedCandidate}
+                                    onChange={(e) => chooseExpectedCandidate(e.target.value)}
+                                    className="rounded-md border border-gray-300 bg-white px-3 py-2.5 text-base text-quizz-dark"
+                                  >
+                                    <option value="">— Choisir un candidat —</option>
+                                    {SORTED_CANDIDATES.map((c) => (
+                                      <option key={c.id} value={c.id}>
+                                        {c.pseudo}
+                                      </option>
+                                    ))}
+                                  </select>
+                                </label>
+                              )}
+                            </div>
                           );
                         })}
                       </fieldset>

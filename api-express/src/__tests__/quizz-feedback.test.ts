@@ -43,6 +43,19 @@ describe("/quizz-feedback", () => {
     expect(saved.missing).toEqual(["questions", "trop-de-candidats"]);
   });
 
+  it("keeps the expected candidate only while the mismatch box stays checked", async () => {
+    const { body } = await api().post("/quizz-feedback").send({ rating: 1 });
+    const put = (data: object) => api().put(`/quizz-feedback/${body.data.id}`).send(data);
+
+    await put({ missing: ["correspondance"] });
+    expect((await put({ expectedCandidate: "candidate-inconnu" })).status).toBe(400);
+    await put({ expectedCandidate: "candidate-nathalie-arthaud" });
+    expect((await prisma.quizzFeedback.findUniqueOrThrow({ where: { id: body.data.id } })).expectedCandidate).toBe("candidate-nathalie-arthaud");
+
+    await put({ missing: ["questions"] });
+    expect((await prisma.quizzFeedback.findUniqueOrThrow({ where: { id: body.data.id } })).expectedCandidate).toBeNull();
+  });
+
   it("refuses a rating outside 0-4 and an unknown id", async () => {
     expect((await api().post("/quizz-feedback").send({ rating: 5 })).status).toBe(400);
     expect((await api().post("/quizz-feedback").send({ rating: "3" })).status).toBe(400);

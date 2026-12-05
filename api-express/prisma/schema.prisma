@@ -165,13 +165,15 @@ model BotHit {
 // rating goes from 0 ("Pas du tout") to 4 ("Carrément, j'ai adoré !").
 // missing: answers to "Qu'est-ce qui vous a manqué ?", asked below 4/5 (keys in controllers/quizz-feedback.ts).
 model QuizzFeedback {
-  id           String   @id @default(uuid())
-  createdAt    DateTime @default(now())
-  updatedAt    DateTime @updatedAt
-  rating       Int
-  comment      String?
-  missing      String[] @default([])
-  answersCount Int      @default(0)
+  id                String   @id @default(uuid())
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  rating            Int
+  comment           String?
+  missing           String[] @default([])
+  // Candidate id the visitor expected on top, asked with "correspondance" in `missing`.
+  expectedCandidate String?
+  answersCount      Int      @default(0)
 
   // Relations
   user   User?   @relation(fields: [userId], references: [id], onDelete: SetNull)

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Bar, BarChart, CartesianGrid, ComposedChart, Legend, Line, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import API from '@app/services/api';
 import { MISSING } from '@app/components/result/QuizzFeedback';
+import { candidateSlugMap } from '@app/utils/seo-light';
 
 interface AvisData {
   from: string | null;
@@ -13,12 +14,14 @@ interface AvisData {
   byAnswers: { bracket: number; count: number; average: number }[];
   byPlatform: { name: string; count: number; average: number }[];
   missing: { key: string; count: number; answered: number }[];
+  expectedCandidates: { id: string; count: number }[];
   comments: {
     id: string;
     date: string;
     rating: number;
     comment: string;
     missing: string[];
+    expectedCandidate: string | null;
     answersCount: number;
     pseudo: string | null;
   }[];
@@ -50,6 +53,8 @@ const PRESETS: { label: string; days: number | null; single?: boolean }[] = [
 ];
 
 const missingLabel = (key: string) => MISSING.find((m) => m.key === key)?.label ?? key;
+
+const candidateName = (id: string) => candidateSlugMap.find((c) => c.id === id)?.pseudo ?? id;
 
 const formatCount = (n: number) => n.toLocaleString('fr-FR');
 const formatAverage = (n: number | null) => (n === null ? '–' : n.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
@@ -221,6 +226,31 @@ export default function Avis() {
           )}
         </section>
 
+        <section className="flex flex-col gap-3 rounded-xl border border-gray-200 p-4">
+          <h2 className="font-bold">
+            Quel candidat aurait dû vous correspondre&nbsp;?{' '}
+            <span className="font-normal text-gray-500">(quand «&nbsp;{missingLabel('correspondance')}&nbsp;» est coché)</span>
+          </h2>
+          {data.expectedCandidates.length ? (
+            <ul className="flex flex-col gap-1">
+              {data.expectedCandidates.map((row) => (
+                <li key={row.id} className="relative">
+                  <div
+                    className="absolute inset-y-0 left-0 rounded bg-quizz-dark opacity-15"
+                    style={{ width: `${(row.count / data.expectedCandidates[0].count) * 100}%` }}
+                  />
+                  <div className="relative flex items-center justify-between gap-4 px-2 py-1.5 text-sm">
+                    <span>{candidateName(row.id)}</span>
+                    <span className="shrink-0 tabular-nums">{formatCount(row.count)}</span>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="py-6 text-center text-sm text-gray-400">Aucune réponse sur la période</p>
+          )}
+        </section>
+
         <div className="h-72 w-full">
           <ResponsiveContainer width="100%" height="100%">
             <ComposedChart data={data.timeline} margin={{ top: 10, right: 0, left: -10, bottom: 0 }}>
@@ -285,6 +315,11 @@ export default function Avis() {
                           {missingLabel(key)}
                         </span>
                       ))}
+                      {c.expectedCandidate && (
+                        <span className="rounded-full bg-gray-100 px-2 py-0.5 text-xs text-gray-700">
+                          Candidat attendu&nbsp;: {candidateName(c.expectedCandidate)}
+                        </span>
+                      )}
                     </div>
                   )}
                   <p className="mt-2 text-sm whitespace-pre-wrap">{c.comment}</p>
