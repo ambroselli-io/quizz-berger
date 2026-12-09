@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Le troupeau anonyme",
+  "version": "1.0",
+  "description": "Remplace les candidats du Quizz du Berger par des moutons, attribués au hasard à chaque chargement.",
+  "permissions": ["storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Activer / désactiver les moutons" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.quizz-du-berger.com/*", "https://quizz-du-berger.com/*", "http://localhost:5178/*"],
+      "js": ["candidates.js", "sheep.js", "content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["sheep/*.jpg"],
+      "matches": ["https://www.quizz-du-berger.com/*", "https://quizz-du-berger.com/*", "http://localhost:5178/*"]
+    }
+  ]
+}

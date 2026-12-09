@@ -1,0 +1,53 @@
+# Crédits photos (Wikimedia Commons)
+
+À coller dans la description de la vidéo. Les licences CC BY / CC BY-SA demandent de citer l'auteur et la licence.
+
+- Mouton Curieux : kitmasterbloke, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Badger_faced_Welsh_Mountain_sheep.jpg
+- Mouton Gourmand : Sam Sam, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Badgerface_ewe,_Wales.jpg
+- Mouton Pelouse : Melanie Major from London, UK, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Hello,_how_are_ewe_today%3F.jpg
+- Mouton Torticolis : Worldcelt, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Maharan_Torddu._Traditional_Welsh_mountain_ram.jpg
+- Mouton Matricule : John Haslam from Dornoch, Scotland, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Sheep%27s_face,_Malta.jpg
+- Mouton Randonneur : gailhampshire from Cradley, Malvern, U.K, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Sheep_(25355899098).jpg
+- Mouton Panda : Izvora, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Splotch-faced_Sheep_Iz1.JPG
+- Mouton Masqué : Izvora, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Splotch-faced_Sheep_Iz9.JPG
+- Mouton Câlin : Alex Proimos from Sydney, Australia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Family_Sheep_Portrait_(6079902850).jpg
+- Mouton Zen : Jan Schoepe, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Portrait_Of_A_Sheep_(246530019).jpeg
+- Mouton Classique : Eduard Ockel, Public domain, https://commons.wikimedia.org/wiki/File:Portrait_of_a_sheep_in_front_of_a_landscape_(Eduard_Ockel).jpg
+- Mouton Ébouriffé : Francesco Canu, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sardinian_Sheep_portrait.jpg
+- Mouton Méfiant : Kitty Terwolbeck from The Netherlands, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Sheep_double_portrait_(13965231238).jpg
+- Mouton Lune : Kitty Terwolbeck from The Netherlands, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Sheep_portrait_(14151953964).jpg
+- Mouton Doudou : stanze from Eure, France, Normandie,, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Sheep_portrait_-_Flickr_-_stanzebla.jpg
+- Mouton Timide : Fridolin08, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_funny_sheep.jpg
+- Mouton Montagnard : Garst, Warren, 1922-2016, photographer, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:American_bighorn_sheep_standing_close_up_-_DPLA_-_476814877d9a46688f3c18184c9e171d.jpg
+- Mouton Rêveur : Garst, Warren, 1922-2016, photographer, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:American_bighorn_sheep_standing_close_up_-_DPLA_-_484a8b24e143002aa6622d96464a80a5.jpg
+- Mouton Ancien : Paula Krugerud, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Bighorn_Ram_Up_Close_Personal_(225539645).jpeg
+- Mouton Dormeur : Madeleine73, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Coburger_Fuchs_head.JPG
+- Mouton Écossais : Brian Snelson from Hockley, Essex, England, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Dartmoor_inhabitant.jpg
+- Mouton Fier : Andrew Cattoir (Lake Mead National Recreation Area), Public domain, https://commons.wikimedia.org/wiki/File:Desert_Bighorn_Sheep_(28e3d4a7-0118-43ce-8ecb-b418d1a4fc6f).jpg
+- Mouton Sérieux : Andrew Cattoir (Lake Mead National Recreation Area), Public domain, https://commons.wikimedia.org/wiki/File:Desert_Bighorn_Sheep_(9e40edf0-412a-4578-83da-cbc9bf21a98a).jpg
+- Mouton Bigoudi : Andrew Cattoir (Lake Mead National Recreation Area), Public domain, https://commons.wikimedia.org/wiki/File:Desert_Bighorn_Sheep_(f40a6833-4f3b-434e-964c-e98b94ac74f7).jpg
+- Mouton Accoudé : Andrei Niemimäki from Turku, Finland, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Finnsheep_ram_close-up.jpg
+- Mouton Barbu : stephen jones from uk, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Horned_Soay_ram_close-up.jpg
+- Mouton Escargot : Gzen92, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mouton_-_t%C3%AAte_(2).jpg
+- Mouton Têtu : Gzen92, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mouton_-_t%C3%AAte_(3).jpg
+- Mouton Discret : Gzen92, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mouton_-_t%C3%AAte_(5).jpg
+- Mouton Fatigué : Gzen92, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mouton_-_t%C3%AAte_(6).jpg
+- Mouton Soleil : Gzen92, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mouton_-_t%C3%AAte_(7).jpg
+- Mouton Content : Gzen92, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mouton_-_t%C3%AAte_(8).jpg
+- Mouton Grignoteur : Thomon, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mouton_bleu_du_Maine_t%C3%AAte.jpg
+- Mouton Tranquille : Thomon, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mouton_romanov_t%C3%AAte.jpg
+- Mouton Duo : Dr Richard Murray, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Black-Faced_lambs_-_geograph.org.uk_-_792523.jpg
+- Mouton Oreilles : AlexanderKlink, CC BY 4.0, https://commons.wikimedia.org/wiki/File:DE_Stettbach_Coburger_Fuchsschaf_Lamb_Face.jpg
+- Mouton Chaussettes : Brian Robert Marshall, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Lamb_with_a_black_face,_near_Highway,_Wiltshire_-_geograph.org.uk_-_412069.jpg
+- Mouton Rose : Bernard Spragg. NZ from Christchurch, New Zealand, CC0, https://commons.wikimedia.org/wiki/File:Merino_lamb._(16507853662).jpg
+- Mouton Aventurier : Oregon Department of Fish & Wildlife, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Bighorn_Ram_Lostine_7_myatt_odfw_(7591213412).jpg
+- Mouton Hiver : Donald Macleod from Stornoway, Scotland, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Blackface_ram_portrait.jpg
+- Mouton Pensif : Evelyn Simak, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Norfolk_Horn_ram.jpg
+- Mouton Coquet : 4028mdk09, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Portrait_Ouessant-Schaf.JPG
+- Mouton Bavard : lienyuan lee, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Barbados_Blackbelly_Sheep_%E5%B7%B4%E8%B2%9D%E5%A4%9A%E9%BB%91%E8%85%B9%E7%BE%8A_-_panoramio.jpg
+- Mouton Nostalgique : Collins, Tudor Washington, 1898-1970, photographer, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Close_up_portrait_of_a_sheep%27s_face_(AM_77501-1).jpg
+- Mouton Costaud : NPS, Public domain, https://commons.wikimedia.org/wiki/File:Desert_Bighorn_Sheep_close-up_(9dcc2cea-dd4e-4d36-1071-30b4e6efcea2).jpg
+- Mouton Sourire : Jenny from Tallahassee, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Gulf_Coast_native_sheep_close-up.jpg
+- Mouton Forestier : RobbieIanMorrison, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sheep_in_Schlosspark_Charlottenburg_close_up_1.jpg
+- Mouton Mystère : RobbieIanMorrison, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sheep_in_Schlosspark_Charlottenburg_close_up_2.jpg
+- Mouton Museau : TudorTulok, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sheep_of_Boxford_Newbury.jpg
