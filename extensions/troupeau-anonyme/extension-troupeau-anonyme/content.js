@@ -51,8 +51,9 @@
       const name = sheepByPseudo.get(c.pseudo).name;
       replacements.set(c.pseudo, name);
       const space = c.pseudo.indexOf(' ');
-      if (space < 1 || c.pseudo.startsWith('Parti ')) continue;
+      if (space < 1) continue;
       replacements.set(`${c.pseudo[0]}. ${c.pseudo.slice(space + 1)}`, name);
+      if (c.pseudo.startsWith('Parti ')) continue;
       const last = c.pseudo.slice(space + 1).replace(/^de /, '');
       if (!firstNames.has(last)) replacements.set(last, name);
     }
@@ -130,6 +131,9 @@
         el.childElementCount === 0 &&
         !el.textContent.trim() &&
         el.classList.contains('rounded-full') &&
+        el.classList.contains('border-2') &&
+        el.style.width &&
+        el.style.width === el.style.height &&
         candidateColors.has(norm(el.style.backgroundColor))
       );
     }

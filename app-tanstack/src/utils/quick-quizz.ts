@@ -3,9 +3,12 @@ import type { QuizzQuestion } from '@app/types/quizz';
 import quickQuizzIds from '@app/shared/quick-quizz-ids.json';
 
 // "Quiz rapide" (/quiz-rapide): a short path through the quiz, walked in this order, then the result page.
-// Hand-maintained. Picked from production data: the questions users star the most, kept to a subset whose
-// candidate ranking correlates at 0.97 with the ranking over the full quiz. The order alternates themes so
-// the first questions are the ones people care most about. quick-quizz.test.ts fails when an id disappears.
+// Hand-maintained. The first 20 (2026-11-13) are the questions users star the most, kept to a subset whose
+// candidate ranking correlates at 0.97 with the ranking over the full quiz. 10 more joined on 2026-12-09, one
+// every third position, for the axes that are not left/right (direct democracy, authority vs freedom, nuclear,
+// penal policy, purchasing power, debt, welfare, Ukraine, end of life, AI) after "il manque des questions qui
+// suivent mes convictions" feedback. Consecutive questions never share a theme.
+// quick-quizz.test.ts fails when an id disappears.
 // The list lives in shared/quick-quizz-ids.json, copied in api-express/src/shared/ for the /stats split.
 export const quickQuizzQuestionIds: string[] = quickQuizzIds;
 
