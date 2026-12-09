@@ -1191,7 +1191,7 @@ export const candidacies: Candidacy[] = [
     status: 'declared',
     movement: 'Place publique',
     summary:
-      "Raphaël Glucksmann a annoncé sa candidature le 23 août 2026 au journal de 20 heures de TF1. Il accepte de passer par la primaire socialiste et démocratique d'octobre. Le sénateur Yannick Jadot l'a rallié dès le lendemain. Il fait partie des cinq candidats retenus pour la primaire « Choisir 2027 » le 16 septembre 2026, qu'il remporte dès le premier tour le 11 octobre avec 66,13 % des voix, devenant le candidat de la gauche socialiste et démocratique.",
+      "Raphaël Glucksmann a annoncé sa candidature le 23 août 2026 au journal de 20 heures de TF1. Il accepte de passer par la primaire socialiste et démocratique d'octobre. Le sénateur Yannick Jadot l'a rallié dès le lendemain. Il fait partie des cinq candidats retenus pour la primaire « Choisir 2027 » le 16 septembre 2026, qu'il remporte dès le premier tour le 11 octobre avec 66,13 % des voix, devenant le candidat de la gauche socialiste et démocratique. Il tient son premier grand meeting à Paris le 6 décembre 2026.",
     events: [
       {
         date: '2026-08-23',
@@ -1279,6 +1279,19 @@ export const candidacies: Candidacy[] = [
           },
         ],
       },
+      {
+        date: '2026-12-06',
+        type: 'step',
+        label:
+          "Il tient son premier grand meeting de campagne à La Villette, à Paris (12 000 personnes selon son équipe), et promet de faire voter la proportionnelle avant de dissoudre l'Assemblée nationale.",
+        sources: [
+          {
+            label: 'franceinfo',
+            url: 'https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html',
+            date: '2026-12-06',
+          },
+        ],
+      },
     ],
   },
   {
@@ -1286,7 +1299,7 @@ export const candidacies: Candidacy[] = [
     status: 'declared',
     movement: 'Parti communiste français',
     summary:
-      "Fabien Roussel a officialisé sa candidature le 6 septembre 2026 au journal de 20 heures de TF1, après un vote des adhérents du PCF qui l'a validée à 72 %. C'est sa deuxième campagne présidentielle, après 2022.",
+      "Fabien Roussel a officialisé sa candidature le 6 septembre 2026 au journal de 20 heures de TF1, après un vote des adhérents du PCF qui l'a validée à 72 %. C'est sa deuxième campagne présidentielle, après 2022. Il lance sa campagne à Avion (Pas-de-Calais) le 6 décembre 2026, alors que la majorité des députés communistes soutiennent Jean-Luc Mélenchon.",
     events: [
       {
         date: '2026-09-06',
@@ -1302,6 +1315,19 @@ export const candidacies: Candidacy[] = [
             label: 'La Libre',
             url: 'https://www.lalibre.be/international/europe/2026/09/06/election-presidentielle-en-france-fabien-roussel-secretaire-national-du-parti-communiste-officialise-sa-candidature-UEXXRNCWEZCF5OBDGAPWYZWRDE/',
             date: '2026-09-06',
+          },
+        ],
+      },
+      {
+        date: '2026-12-06',
+        type: 'step',
+        label:
+          "Il lance sa campagne à Avion (Pas-de-Calais), dans son fief, alors que la majorité des députés communistes ont choisi de soutenir Jean-Luc Mélenchon.",
+        sources: [
+          {
+            label: 'franceinfo',
+            url: 'https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html',
+            date: '2026-12-06',
           },
         ],
       },
