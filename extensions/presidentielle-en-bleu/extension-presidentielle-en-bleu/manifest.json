@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Présidentielle en bleu",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Le Quizz du Berger version schtroumpf : chaque candidat à la présidentielle 2027 a son surnom et son dessin.",
   "icons": {
     "16": "icons/icon16.png",

@@ -72,10 +72,19 @@
     if (figcaption) parts.push(figcaption.textContent);
     let el = img.parentElement;
     for (let depth = 0; el && depth < 4; depth++, el = el.parentElement) {
-      const text = el.textContent;
+      // textContent glues sibling texts ("1" + "Jean-Luc Mélenchon" + "65%"), and the
+      // letter/digit boundary of CONTEXT_RE then refuses the name: join them with spaces.
+      const text = textWithSpaces(el);
       if (text && text.length < 400) parts.push(text);
     }
     return parts.filter(Boolean).join(' ');
+  }
+
+  function textWithSpaces(el) {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const texts = [];
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) texts.push(n.nodeValue);
+    return texts.join(' ');
   }
 
   function isCandidateImage(img) {
@@ -111,7 +120,9 @@
   function considerImage(img) {
     if (blueSrcByImg.get(img) === img.currentSrc || img.dataset.bleuPending) return;
     if (img.src.startsWith('chrome-extension:')) return;
-    if (!isCandidateImage(img)) return;
+    // A site photo names its candidate in its URL: no need for the surrounding text.
+    const isSitePicture = SITE_PICTURE_RE.test(img.currentSrc || img.src);
+    if (!isSitePicture && !isCandidateImage(img)) return;
     img.dataset.bleuPending = '1';
     queue.push(img);
     pump();
