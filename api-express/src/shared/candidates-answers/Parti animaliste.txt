@@ -272,7 +272,7 @@ question-2027-gouv-06: L'État est-il trop autoritaire ou pas assez ?
 [1] L'État empiète trop sur nos libertés individuelles, il faut le remettre à sa place
 
 question-2027-gouv-07b: Faut-il réduire le nombre de parlementaires (députés et sénateurs) ?
-[3] Non : garder le nombre actuel, et plutôt mieux contrôler le travail des élus
+[3] Non : garder le nombre actuel
 
 question-2027-gouv-08: La démocratie française respecte-t-elle la volonté des électeurs ?
 [1] Pas assez : trop de décisions se prennent contre l'avis d'une majorité d'électeurs

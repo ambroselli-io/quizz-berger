@@ -1,7 +1,8 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useLocation } from '@app/lib/router';
 import Logo from './Logo';
 import QuizzButton from './QuizzButton';
+import GoogleFavoritesButton from './GoogleFavoritesButton';
 import ModalContact from './modals/ModalContact';
 import ModalLegal from './modals/ModalLegal';
 import useUser from '@app/hooks/useUser';
@@ -11,6 +12,11 @@ const Header = () => {
   const location = useLocation();
   const [showContactModal, setShowContactModal] = useState(false);
   const [showLegalModal, setShowLegalModal] = useState(false);
+  const isQuestionPage = location.pathname.startsWith('/question/');
+  const [favoritesMounted, setFavoritesMounted] = useState(false);
+  useEffect(() => {
+    if (isQuestionPage) setFavoritesMounted(true);
+  }, [isQuestionPage]);
 
   const NavItem = ({ href, children, exact }: { href: string; children: React.ReactNode; exact?: boolean }) => {
     const active = exact ? location.pathname === href : location.pathname.startsWith(href);
@@ -30,6 +36,9 @@ const Header = () => {
             <Link to="/" className="ml-2.5 font-[Merriweather] text-xl font-bold text-white max-lg:hidden">Le Quizz du Berger</Link>
           </div>
           <ul className="flex h-full items-center gap-10 text-[0.8rem] font-medium text-white max-lg:hidden">
+            {favoritesMounted && (
+              <li className={`flex h-20 items-center ${isQuestionPage ? '' : 'hidden'}`}><GoogleFavoritesButton /></li>
+            )}
             <NavItem href="/ia">Discuter avec l'IA</NavItem>
             <NavItem href="/themes"><QuizzButton>Quizz</QuizzButton></NavItem>
             <li className="flex h-20 cursor-pointer items-center text-gray-400"><span onClick={() => setShowContactModal(true)}>Nous contacter</span></li>

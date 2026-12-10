@@ -76,7 +76,7 @@ export default function Home() {
             <p className="text-center font-[Merriweather] text-xl font-bold max-lg:text-base">{firstQuestionTheme?.fr}</p>
           </div>
           <div className="flex flex-col items-center px-5 pb-16 pt-10 max-lg:px-2.5 max-lg:pb-12">
-            <h2 className="mb-10 max-w-[620px] text-center text-2xl font-bold">{quickQuizzFirstQuestion.question.fr}</h2>
+            <h2 className="mb-10 max-w-[620px] text-center text-2xl font-bold text-balance">{quickQuizzFirstQuestion.question.fr}</h2>
             <div className="flex w-full max-w-[500px] flex-col items-center gap-4 font-sans">
               {quickQuizzFirstQuestion.question.answers.map((answer, index) => (
                 <button
