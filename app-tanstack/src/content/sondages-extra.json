@@ -1,4 +1,1890 @@
 {
   "_comment": "Polls published but not yet in the MieuxVoter dataset. Same shape as theirs, plus `source`. fetch-sondages.ts merges them and drops an entry as soon as MieuxVoter carries the same institut + end date + round, so this file empties itself. Figures copied from the publication; the notice of the Commission des sondages proves the poll exists. A '<1 %' is recorded as 0.5.",
-  "polls": []
+  "polls": [
+    {
+      "poll_id": "extra-harris-rtl-2026-12-03-t1",
+      "institut": "Harris Interactive",
+      "commanditaire": "M6, RTL, L'Express",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 2103,
+      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-avec-marine-le-pen-au-second-selon-un-nouveau-sondage/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
+      "hypothese": "Harris-2026-12-03-H1",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 31
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 17
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 16
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 9
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 6
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 5
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 5
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 4
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 1
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 1
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-harris-rtl-2026-12-03-t1-attal-philippe",
+      "institut": "Harris Interactive",
+      "commanditaire": "M6, RTL, L'Express",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 2103,
+      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-avec-marine-le-pen-au-second-selon-un-nouveau-sondage/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
+      "hypothese": "Harris-2026-12-03-H2",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 31
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 17
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 16
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 10
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 6
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 5
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 5
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 4
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 1
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-harris-rtl-2026-12-03-t1-philippe-tondelier",
+      "institut": "Harris Interactive",
+      "commanditaire": "M6, RTL, L'Express",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 2103,
+      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-avec-marine-le-pen-au-second-selon-un-nouveau-sondage/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
+      "hypothese": "Harris-2026-12-03-H3",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 32
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 18
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 18
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 10
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 8
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 4
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 3
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 1
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 1
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-harris-rtl-2026-12-03-t1-philippe",
+      "institut": "Harris Interactive",
+      "commanditaire": "M6, RTL, L'Express",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 2103,
+      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-avec-marine-le-pen-au-second-selon-un-nouveau-sondage/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
+      "hypothese": "Harris-2026-12-03-H4",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 32
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 18
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 17
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 10
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 8
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 4
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 4
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-harris-rtl-2026-12-03-t1-attal-tondelier",
+      "institut": "Harris Interactive",
+      "commanditaire": "M6, RTL, L'Express",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 2103,
+      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-avec-marine-le-pen-au-second-selon-un-nouveau-sondage/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
+      "hypothese": "Harris-2026-12-03-H5",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 33
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 17
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 16
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 11
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 6
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 5
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 4
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 1
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-harris-rtl-2026-12-03-t1-attal",
+      "institut": "Harris Interactive",
+      "commanditaire": "M6, RTL, L'Express",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 2103,
+      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-avec-marine-le-pen-au-second-selon-un-nouveau-sondage/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
+      "hypothese": "Harris-2026-12-03-H6",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 33
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 18
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 17
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 11
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 6
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 4
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 4
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-harris-rtl-2026-12-03-t2-melenchon",
+      "institut": "Harris Interactive",
+      "commanditaire": "M6, RTL, L'Express",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 2103,
+      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-avec-marine-le-pen-au-second-selon-un-nouveau-sondage/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
+      "hypothese": "Harris-2026-12-03-H2_1",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 69
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 31
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-harris-rtl-2026-12-03-t2-lisnard",
+      "institut": "Harris Interactive",
+      "commanditaire": "M6, RTL, L'Express",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 2103,
+      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon-au-premier-tour-et-avec-marine-le-pen-au-second-selon-un-nouveau-sondage/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
+      "hypothese": "Harris-2026-12-03-H2_2",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 50
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 50
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ipsos-cevipof-2026-12-03-t1",
+      "institut": "Ipsos BVA",
+      "commanditaire": "CEVIPOF, Le Monde, Fondation Jean Jaurès, Institut Montaigne",
+      "debut_enquete": "2026-11-26",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 12490,
+      "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2444",
+      "hypothese": "Ipsos-2026-12-03-H1",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 29.5
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 17.5
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 13.5
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 11
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 7.5
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 3
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 3
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 2
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Natacha Polony",
+          "parti": null,
+          "intentions": 1
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ipsos-cevipof-2026-12-03-t1-philippe-lisnard",
+      "institut": "Ipsos BVA",
+      "commanditaire": "CEVIPOF, Le Monde, Fondation Jean Jaurès, Institut Montaigne",
+      "debut_enquete": "2026-11-26",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 12490,
+      "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2444",
+      "hypothese": "Ipsos-2026-12-03-H2",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 30
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 17.5
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 15.5
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 12
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 9.5
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 3
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 3
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ipsos-cevipof-2026-12-03-t1-attal-lisnard",
+      "institut": "Ipsos BVA",
+      "commanditaire": "CEVIPOF, Le Monde, Fondation Jean Jaurès, Institut Montaigne",
+      "debut_enquete": "2026-11-26",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 12490,
+      "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2444",
+      "hypothese": "Ipsos-2026-12-03-H3",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 30.5
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 17.5
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 17
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 13
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 6
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 3
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ipsos-cevipof-2026-12-03-t1-philippe-retailleau",
+      "institut": "Ipsos BVA",
+      "commanditaire": "CEVIPOF, Le Monde, Fondation Jean Jaurès, Institut Montaigne",
+      "debut_enquete": "2026-11-26",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 12490,
+      "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2444",
+      "hypothese": "Ipsos-2026-12-03-H4",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 33.5
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 17.5
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 13
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 12
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 7
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 3
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ipsos-cevipof-2026-12-03-t1-attal-retailleau",
+      "institut": "Ipsos BVA",
+      "commanditaire": "CEVIPOF, Le Monde, Fondation Jean Jaurès, Institut Montaigne",
+      "debut_enquete": "2026-11-26",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 12490,
+      "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2444",
+      "hypothese": "Ipsos-2026-12-03-H5",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 34
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 17.5
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 14
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 9
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 7.5
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 4
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 3
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 3
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-odoxa-publicsenat-2026-12-03-t1",
+      "institut": "ODOXA",
+      "commanditaire": "Public Sénat, presse régionale, Le Nouvel Obs",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 1202,
+      "source": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
+      "hypothese": "ODOXA-2026-12-03-H1",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 30.5
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 19.5
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 17.5
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 11.5
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 9
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 3
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 2
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 1
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-odoxa-publicsenat-2026-12-03-t1-philippe",
+      "institut": "ODOXA",
+      "commanditaire": "Public Sénat, presse régionale, Le Nouvel Obs",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 1202,
+      "source": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
+      "hypothese": "ODOXA-2026-12-03-H2",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 37
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 21
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 15.5
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 13
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 5
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 3
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 2
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-odoxa-publicsenat-2026-12-03-t1-lisnard",
+      "institut": "ODOXA",
+      "commanditaire": "Public Sénat, presse régionale, Le Nouvel Obs",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 1202,
+      "source": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
+      "hypothese": "ODOXA-2026-12-03-H3",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 31.5
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 21
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 20
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 14
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 4.5
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 2
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-odoxa-publicsenat-2026-12-03-t2-melenchon",
+      "institut": "ODOXA",
+      "commanditaire": "Public Sénat, presse régionale, Le Nouvel Obs",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 1202,
+      "source": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
+      "hypothese": "ODOXA-2026-12-03-H2_1",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 64
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 36
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-odoxa-publicsenat-2026-12-03-t2-lisnard",
+      "institut": "ODOXA",
+      "commanditaire": "Public Sénat, presse régionale, Le Nouvel Obs",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 1202,
+      "source": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
+      "hypothese": "ODOXA-2026-12-03-H2_2",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 53
+        },
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 47
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-odoxa-publicsenat-2026-12-03-t2-philippe",
+      "institut": "ODOXA",
+      "commanditaire": "Public Sénat, presse régionale, Le Nouvel Obs",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 1202,
+      "source": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
+      "hypothese": "ODOXA-2026-12-03-H2_3",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 53.5
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 46.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-odoxa-publicsenat-2026-12-03-t2-glucksmann",
+      "institut": "ODOXA",
+      "commanditaire": "Public Sénat, presse régionale, Le Nouvel Obs",
+      "debut_enquete": "2026-12-02",
+      "fin_enquete": "2026-12-03",
+      "echantillon": 1202,
+      "source": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
+      "hypothese": "ODOXA-2026-12-03-H2_4",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 54
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 46
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-12-09-t1",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Sud Radio",
+      "debut_enquete": "2026-12-07",
+      "fin_enquete": "2026-12-09",
+      "echantillon": 1884,
+      "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+      "hypothese": "IFOP-2026-12-09-H1",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 31
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 18
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 17
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 10
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 7
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 3
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 2
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Natacha Polony",
+          "parti": null,
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-12-09-t1-4droite",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Sud Radio",
+      "debut_enquete": "2026-12-07",
+      "fin_enquete": "2026-12-09",
+      "echantillon": 1884,
+      "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+      "hypothese": "IFOP-2026-12-09-H2",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 32
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 18.5
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 18
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 11
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 7
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 3
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-12-09-t1-philippe-lisnard",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Sud Radio",
+      "debut_enquete": "2026-12-07",
+      "fin_enquete": "2026-12-09",
+      "echantillon": 1884,
+      "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+      "hypothese": "IFOP-2026-12-09-H3",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 32
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 19
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 18.5
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 12
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 9
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 3
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-12-09-t1-philippe",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Sud Radio",
+      "debut_enquete": "2026-12-07",
+      "fin_enquete": "2026-12-09",
+      "echantillon": 1884,
+      "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+      "hypothese": "IFOP-2026-12-09-H4",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 35
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 20
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 17
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 15.5
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 5
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 3
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-12-09-t1-lisnard",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Sud Radio",
+      "debut_enquete": "2026-12-07",
+      "fin_enquete": "2026-12-09",
+      "echantillon": 1884,
+      "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+      "hypothese": "IFOP-2026-12-09-H5",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 32
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 23
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 21
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 15
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 3
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-12-09-t2-melenchon",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Sud Radio",
+      "debut_enquete": "2026-12-07",
+      "fin_enquete": "2026-12-09",
+      "echantillon": 1884,
+      "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+      "hypothese": "IFOP-2026-12-09-H2_1",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 67
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 33
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-12-09-t2-glucksmann",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Sud Radio",
+      "debut_enquete": "2026-12-07",
+      "fin_enquete": "2026-12-09",
+      "echantillon": 1884,
+      "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+      "hypothese": "IFOP-2026-12-09-H2_2",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 56
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 44
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-12-09-t2-philippe",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Sud Radio",
+      "debut_enquete": "2026-12-07",
+      "fin_enquete": "2026-12-09",
+      "echantillon": 1884,
+      "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+      "hypothese": "IFOP-2026-12-09-H2_3",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 57
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 43
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-ifop-lci-2026-12-09-t2-lisnard",
+      "institut": "IFOP",
+      "commanditaire": "LCI, Sud Radio",
+      "debut_enquete": "2026-12-07",
+      "fin_enquete": "2026-12-09",
+      "echantillon": 1884,
+      "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+      "hypothese": "IFOP-2026-12-09-H2_4",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 50
+        },
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 50
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-opinionway-lesechos-2026-12-09-t1",
+      "institut": "OpinionWay",
+      "commanditaire": "Les Echos, Radio Classique",
+      "debut_enquete": "2026-12-08",
+      "fin_enquete": "2026-12-09",
+      "echantillon": 944,
+      "source": "https://www.commission-des-sondages.fr/medias/fichiers/add/2455",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2455",
+      "hypothese": "OpinionWay-2026-12-09-H1",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 34
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 18
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 16
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 12
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 7
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 3
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 1
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 1
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 1
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-opinionway-lesechos-2026-12-09-t1-philippe",
+      "institut": "OpinionWay",
+      "commanditaire": "Les Echos, Radio Classique",
+      "debut_enquete": "2026-12-08",
+      "fin_enquete": "2026-12-09",
+      "echantillon": 944,
+      "source": "https://www.commission-des-sondages.fr/medias/fichiers/add/2455",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2455",
+      "hypothese": "OpinionWay-2026-12-09-H2",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 34
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 17
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 16
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 12
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 9
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 3
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 1
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "parti": "Europe Écologie Les Verts",
+          "intentions": 1
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-opinionway-lesechos-2026-12-09-t1-philippe-lisnard",
+      "institut": "OpinionWay",
+      "commanditaire": "Les Echos, Radio Classique",
+      "debut_enquete": "2026-12-08",
+      "fin_enquete": "2026-12-09",
+      "echantillon": 944,
+      "source": "https://www.commission-des-sondages.fr/medias/fichiers/add/2455",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2455",
+      "hypothese": "OpinionWay-2026-12-09-H3",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 35
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 18
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 18
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 12
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 8
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 3
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 2
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 1
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 0.5
+        }
+      ]
+    }
+  ]
 }
