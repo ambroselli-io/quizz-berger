@@ -991,7 +991,7 @@ export const candidacies: Candidacy[] = [
     status: 'declared',
     movement: 'Rassemblement national',
     summary:
-      "La cour d'appel de Paris a ramené le 7 juillet 2026 sa peine d'inéligibilité ferme à 15 mois, échue au 30 juin 2026, ce qui la rend éligible au scrutin. Elle a annoncé sa candidature le soir même sur TF1. Jordan Bardella s'est rangé derrière elle le lendemain.",
+      "La cour d'appel de Paris a ramené le 7 juillet 2026 sa peine d'inéligibilité ferme à 15 mois, échue au 30 juin 2026, ce qui la rend éligible au scrutin. Elle a annoncé sa candidature le soir même sur TF1. Jordan Bardella s'est rangé derrière elle le lendemain. Son pourvoi en cassation pourrait être tranché début avril 2027, avant le premier tour du 18 avril.",
     quote: {
       text: "Je suis candidate à l'élection présidentielle.",
       source: {
@@ -1023,6 +1023,19 @@ export const candidacies: Candidacy[] = [
             label: 'Euronews',
             url: 'https://fr.euronews.com/my-europe/2026/07/07/je-suis-candidate-a-lelection-presidentielle-annonce-marine-le-pen-sur-tf1',
             date: '2026-07-07',
+          },
+        ],
+      },
+      {
+        date: '2026-12-10',
+        type: 'step',
+        label:
+          "La Cour de cassation annonce que son pourvoi pourrait être examiné le 4 mars 2027, pour une décision début avril, avant le premier tour. Si une QPC est transmise au Conseil constitutionnel le 16 décembre, l'audience glisserait à juin 2027.",
+        sources: [
+          {
+            label: 'LCP',
+            url: 'https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour',
+            date: '2026-12-11',
           },
         ],
       },
