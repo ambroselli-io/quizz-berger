@@ -154,7 +154,7 @@ function RootComponent() {
 function RootErrorComponent({ error, reset }: ErrorComponentProps) {
   // The router catches loader and render errors itself, so Sentry never sees them otherwise.
   useEffect(() => {
-    capture(error, { extra: { pathname: window.location.pathname } });
+    capture(error instanceof Error ? error : String(error), { extra: { pathname: window.location.pathname } });
   }, [error]);
   return (
     <RootDocument>

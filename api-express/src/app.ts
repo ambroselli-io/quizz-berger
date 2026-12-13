@@ -1,3 +1,5 @@
+// First import: Sentry must init before express and http load, so it can instrument them.
+import "./utils/sentry";
 import dotenv from "dotenv";
 import express from "express";
 import cors from "cors";
@@ -7,7 +9,6 @@ import logger from "morgan";
 import cookieParser from "cookie-parser";
 import { sendError } from "~/utils/error";
 import * as Sentry from "@sentry/node";
-import "./utils/sentry";
 // Import controllers
 import userRoutes from "./controllers/user";
 import answerRoutes from "./controllers/answer";
@@ -25,7 +26,7 @@ import ideasRoutes from "./controllers/ideas";
 import configurePassport from "./passport";
 import { isLoadTest } from "./utils/load-test";
 
-dotenv.config({ path: ".env" });
+dotenv.config({ path: ".env", quiet: true });
 
 // Put together a schema
 const app = express();
@@ -34,9 +35,6 @@ app.set("trust proxy", "loopback");
 app.use(logger("tiny"));
 // Not on /chat: compression buffers the response, and AI replies are streamed word by word.
 app.use(compression({ filter: (req, res) => !req.path.startsWith("/chat") && compression.filter(req, res) }));
-
-app.use(Sentry.Handlers.requestHandler());
-app.use(Sentry.Handlers.tracingHandler());
 
 if (process.env.NODE_ENV === "production") {
   // regex .quizz-du-berger.com
@@ -87,7 +85,7 @@ app.use("/robots.txt", (req, res) => {
   // Twitterbot honours robots.txt for og:image: without the Allow, link cards show no picture.
   res.send(`User-agent: *\nAllow: /og/\nDisallow: /`);
 });
-const sentryErrorHandler = Sentry.Handlers.errorHandler();
+const sentryErrorHandler = Sentry.expressErrorHandler();
 app.use((err: Error, req: express.Request, res: express.Response, next: express.NextFunction) =>
   isLoadTest(req) ? next(err) : sentryErrorHandler(err, req, res, next),
 );

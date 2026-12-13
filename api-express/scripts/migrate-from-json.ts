@@ -12,11 +12,12 @@
  */
 
 import { PrismaClient } from "@prisma/client";
+import { PrismaPg } from "@prisma/adapter-pg";
 import { randomUUID } from "crypto";
 import fs from "fs";
 import path from "path";
 
-const prisma = new PrismaClient();
+const prisma = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL }) });
 
 // Path to backup files
 const BACKUP_DIR = path.resolve(__dirname, "../../../backup_2022-06-08");

@@ -79,7 +79,12 @@ router.post(
         SELECT * FROM updated UNION ALL SELECT * FROM inserted`;
     } catch (error) {
       // Valid token of a deleted user: the insert breaks the Answer → User foreign key.
-      if (error instanceof Prisma.PrismaClientKnownRequestError && error.meta?.code === "23503") {
+      // Prisma 7 (driver adapter) puts the Postgres code under meta.driverAdapterError.cause.
+      const meta =
+        error instanceof Prisma.PrismaClientKnownRequestError
+          ? (error.meta as { driverAdapterError?: { cause?: { originalCode?: string } } })
+          : undefined;
+      if (meta?.driverAdapterError?.cause?.originalCode === "23503") {
         res.sendStatus(401);
         return;
       }
