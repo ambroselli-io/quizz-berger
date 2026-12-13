@@ -1740,7 +1740,14 @@
         "fr": "Dans combien de temps pensez-vous que le travail humain aura disparu à cause de l'IA et de la robotisation ?",
         "help": "Jusqu'ici, les machines ont supprimé des métiers et en ont créé d'autres, sans faire disparaître le travail. Dans un sondage mené en 2023 auprès de 2 778 chercheurs en IA, l'automatisation complète de tous les métiers avait une chance sur dix d'arriver d'ici 2037, et une chance sur deux d'ici 2116. Les prévisions varient énormément d'un expert à l'autre.",
         "helpUrl": "https://fr.wikipedia.org/wiki/Chômage_technologique",
-        "answers": ["Jamais, tout au plus il changera de forme", "Dans 100 ans", "Dans 20 ans", "Dans 10 ans", "Dans 5 ans", "Ça ne m'intéresse pas / Je n'ai pas d'avis"],
+        "answers": [
+          "Jamais, tout au plus il changera de forme",
+          "Dans 100 ans",
+          "Dans 20 ans",
+          "Dans 10 ans",
+          "Dans 5 ans",
+          "Ça ne m'intéresse pas / Je n'ai pas d'avis"
+        ],
         "scores": [
           [5, 3, 1, 0, 0, 0],
           [3, 5, 3, 1, 0, 0],
