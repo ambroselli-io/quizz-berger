@@ -35,7 +35,6 @@ if (import.meta.env.PROD && typeof window !== 'undefined') {
   Sentry.init({
     dsn: 'https://f236c855f25740bcba54f33469b35452@o117731.ingest.us.sentry.io/5991642',
     environment: `quizz-du-berger-${import.meta.env.VITE_ENV}`,
-    sendDefaultPii: true,
     release: __VITE_BUILD_ID__,
     integrations: [Sentry.browserTracingIntegration()],
     maxValueLength: 10000,

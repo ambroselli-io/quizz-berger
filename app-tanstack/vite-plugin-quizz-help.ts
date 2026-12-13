@@ -2,7 +2,8 @@ import { readFileSync } from 'fs';
 import type { Plugin } from 'vite';
 
 const QUIZZ_FILE = /[\\/]src[\\/]shared[\\/]quizz-2027\.json$/;
-const HELP_ID = '\0quizz-help.js';
+// The resolved JSON path rides in the virtual id: resolveId and load may run in different plugin instances (vitest 5).
+const HELP_PREFIX = '\0quizz-help:';
 
 type RawQuestion = { _id: string; help?: string; helpUrl?: string };
 type RawTheme = { questions: RawQuestion[] };
@@ -14,7 +15,6 @@ type RawTheme = { questions: RawQuestion[] };
  * `utils/quizz-help.ts` from page components only, so it lands in a lazy chunk.
  */
 export default function quizzHelpPlugin(): Plugin {
-  let quizzFile = '';
   return {
     name: 'quizz-help-split',
     enforce: 'pre',
@@ -22,11 +22,12 @@ export default function quizzHelpPlugin(): Plugin {
       if (!source.endsWith('quizz-2027.json?help')) return null;
       const resolved = await this.resolve(source.replace(/\?help$/, ''), importer, { skipSelf: true });
       if (!resolved) return null;
-      quizzFile = resolved.id;
-      return HELP_ID;
+      // `.js` suffix: an id ending in .json would go through Vite's JSON plugin.
+      return `${HELP_PREFIX}${resolved.id}.js`;
     },
     load(id) {
-      if (id === HELP_ID) {
+      if (id.startsWith(HELP_PREFIX)) {
+        const quizzFile = id.slice(HELP_PREFIX.length, -'.js'.length);
         this.addWatchFile(quizzFile);
         const quizz: RawTheme[] = JSON.parse(readFileSync(quizzFile, 'utf8'));
         const help: Record<string, { help?: string; helpUrl?: string }> = {};

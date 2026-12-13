@@ -6,8 +6,8 @@ if (process.env.NODE_ENV === "production") {
 
   Sentry.init({
     dsn: "https://c1e9413d48d056873c3ff7d7e9b9fe3a@o117731.ingest.us.sentry.io/4511240810987520",
-    // Off: with it on, the request handler attaches cookies (the jwt) and IPs to every event.
-    sendDefaultPii: false,
+    // No cookies (the jwt), no user IP, no request bodies (passwords on /user/signin and /user/signup).
+    dataCollection: { userInfo: false, cookies: false, httpBodies: [], httpHeaders: { request: { deny: ["authorization", "cookie"] } } },
     environment: `api-express-${ENVIRONMENT}`,
   });
 }
