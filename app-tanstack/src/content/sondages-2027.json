@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-11",
+  "fetchedAt": "2026-12-14",
   "source": {
     "name": "MieuxVoter / presidentielle2027",
     "url": "https://github.com/MieuxVoter/presidentielle2027",
     "licence": "MIT"
   },
-  "pollCount": 355,
-  "lastPollDate": "2026-12-09",
+  "pollCount": 360,
+  "lastPollDate": "2026-12-11",
   "instituts": [
     "Cluster17",
     "ELABE",
@@ -18,15 +18,15 @@
     "Verian",
     "YouGov"
   ],
-  "hypothesesCount": 169,
+  "hypothesesCount": 174,
   "spreadExample": {
-    "institut": "IFOP",
-    "debut": "2026-12-07",
-    "fin": "2026-12-09",
+    "institut": "ELABE",
+    "debut": "2026-12-10",
+    "fin": "2026-12-11",
     "hypotheses": 5,
     "candidat": "Édouard Philippe",
-    "low": 7,
-    "high": 17
+    "low": 6.5,
+    "high": 15.5
   },
   "months": [
     "2025-03",
@@ -117,8 +117,8 @@
       "candidat": "Marine Le Pen",
       "parti": "Rassemblement National",
       "slug": "marine-le-pen",
-      "appearances": 271,
-      "latest": 32.4,
+      "appearances": 276,
+      "latest": 32.5,
       "latestMonth": "2026-12",
       "series": [
         {
@@ -198,8 +198,8 @@
         },
         {
           "month": "2026-12",
-          "value": 32.4,
-          "polls": 22
+          "value": 32.5,
+          "polls": 27
         }
       ]
     },
@@ -207,8 +207,8 @@
       "candidat": "Jean-Luc Mélenchon",
       "parti": "La France Insoumise",
       "slug": "jean-luc-melenchon",
-      "appearances": 355,
-      "latest": 18.3,
+      "appearances": 360,
+      "latest": 18.4,
       "latestMonth": "2026-12",
       "series": [
         {
@@ -293,8 +293,8 @@
         },
         {
           "month": "2026-12",
-          "value": 18.3,
-          "polls": 22
+          "value": 18.4,
+          "polls": 27
         }
       ]
     },
@@ -302,8 +302,8 @@
       "candidat": "David Lisnard",
       "parti": "Nouvelle Énergie",
       "slug": "david-lisnard",
-      "appearances": 82,
-      "latest": 17.3,
+      "appearances": 86,
+      "latest": 17.4,
       "latestMonth": "2026-12",
       "series": [
         {
@@ -338,8 +338,8 @@
         },
         {
           "month": "2026-12",
-          "value": 17.3,
-          "polls": 18
+          "value": 17.4,
+          "polls": 22
         }
       ]
     },
@@ -347,8 +347,8 @@
       "candidat": "Raphaël Glucksmann",
       "parti": "Place Publique",
       "slug": "raphael-glucksmann",
-      "appearances": 275,
-      "latest": 11.9,
+      "appearances": 279,
+      "latest": 12.3,
       "latestMonth": "2026-12",
       "series": [
         {
@@ -433,8 +433,8 @@
         },
         {
           "month": "2026-12",
-          "value": 11.9,
-          "polls": 22
+          "value": 12.3,
+          "polls": 26
         }
       ]
     },
@@ -457,8 +457,8 @@
       "candidat": "Édouard Philippe",
       "parti": "Horizon",
       "slug": "edouard-philippe",
-      "appearances": 242,
-      "latest": 9.1,
+      "appearances": 246,
+      "latest": 9.4,
       "latestMonth": "2026-12",
       "series": [
         {
@@ -543,38 +543,8 @@
         },
         {
           "month": "2026-12",
-          "value": 9.1,
-          "polls": 16
-        }
-      ]
-    },
-    {
-      "candidat": "Gérald Darmanin",
-      "parti": null,
-      "slug": "gerald-darmanin",
-      "appearances": 4,
-      "latest": 8,
-      "latestMonth": "2026-03",
-      "series": [
-        {
-          "month": "2025-09",
-          "value": 7,
-          "polls": 1
-        },
-        {
-          "month": "2025-10",
-          "value": 7,
-          "polls": 1
-        },
-        {
-          "month": "2026-02",
-          "value": 8,
-          "polls": 1
-        },
-        {
-          "month": "2026-03",
-          "value": 8,
-          "polls": 1
+          "value": 9.4,
+          "polls": 20
         }
       ]
     },
@@ -582,9 +552,9 @@
       "candidat": "François Hollande",
       "parti": "Parti Socialiste",
       "slug": "francois-hollande",
-      "appearances": 42,
-      "latest": 7.9,
-      "latestMonth": "2026-10",
+      "appearances": 43,
+      "latest": 8,
+      "latestMonth": "2026-12",
       "series": [
         {
           "month": "2025-04",
@@ -635,6 +605,41 @@
           "month": "2026-10",
           "value": 7.9,
           "polls": 5
+        },
+        {
+          "month": "2026-12",
+          "value": 8,
+          "polls": 1
+        }
+      ]
+    },
+    {
+      "candidat": "Gérald Darmanin",
+      "parti": null,
+      "slug": "gerald-darmanin",
+      "appearances": 4,
+      "latest": 8,
+      "latestMonth": "2026-03",
+      "series": [
+        {
+          "month": "2025-09",
+          "value": 7,
+          "polls": 1
+        },
+        {
+          "month": "2025-10",
+          "value": 7,
+          "polls": 1
+        },
+        {
+          "month": "2026-02",
+          "value": 8,
+          "polls": 1
+        },
+        {
+          "month": "2026-03",
+          "value": 8,
+          "polls": 1
         }
       ]
     },
@@ -655,101 +660,6 @@
           "month": "2026-03",
           "value": 6.5,
           "polls": 1
-        }
-      ]
-    },
-    {
-      "candidat": "Gabriel Attal",
-      "parti": "Renaissance",
-      "slug": "gabriel-attal",
-      "appearances": 171,
-      "latest": 4.7,
-      "latestMonth": "2026-12",
-      "series": [
-        {
-          "month": "2025-03",
-          "value": 20,
-          "polls": 1
-        },
-        {
-          "month": "2025-04",
-          "value": 14.5,
-          "polls": 4
-        },
-        {
-          "month": "2025-05",
-          "value": 15,
-          "polls": 2
-        },
-        {
-          "month": "2025-09",
-          "value": 10,
-          "polls": 1
-        },
-        {
-          "month": "2025-10",
-          "value": 12.1,
-          "polls": 4
-        },
-        {
-          "month": "2025-11",
-          "value": 11,
-          "polls": 1
-        },
-        {
-          "month": "2026-02",
-          "value": 10,
-          "polls": 3
-        },
-        {
-          "month": "2026-03",
-          "value": 13.9,
-          "polls": 4
-        },
-        {
-          "month": "2026-04",
-          "value": 14,
-          "polls": 2
-        },
-        {
-          "month": "2026-05",
-          "value": 12.7,
-          "polls": 13
-        },
-        {
-          "month": "2026-06",
-          "value": 13.2,
-          "polls": 5
-        },
-        {
-          "month": "2026-07",
-          "value": 11.9,
-          "polls": 12
-        },
-        {
-          "month": "2026-08",
-          "value": 11.7,
-          "polls": 9
-        },
-        {
-          "month": "2026-09",
-          "value": 10.5,
-          "polls": 33
-        },
-        {
-          "month": "2026-10",
-          "value": 8.1,
-          "polls": 32
-        },
-        {
-          "month": "2026-11",
-          "value": 6.2,
-          "polls": 28
-        },
-        {
-          "month": "2026-12",
-          "value": 4.7,
-          "polls": 10
         }
       ]
     },
@@ -839,6 +749,101 @@
       ]
     },
     {
+      "candidat": "Gabriel Attal",
+      "parti": "Renaissance",
+      "slug": "gabriel-attal",
+      "appearances": 172,
+      "latest": 4.5,
+      "latestMonth": "2026-12",
+      "series": [
+        {
+          "month": "2025-03",
+          "value": 20,
+          "polls": 1
+        },
+        {
+          "month": "2025-04",
+          "value": 14.5,
+          "polls": 4
+        },
+        {
+          "month": "2025-05",
+          "value": 15,
+          "polls": 2
+        },
+        {
+          "month": "2025-09",
+          "value": 10,
+          "polls": 1
+        },
+        {
+          "month": "2025-10",
+          "value": 12.1,
+          "polls": 4
+        },
+        {
+          "month": "2025-11",
+          "value": 11,
+          "polls": 1
+        },
+        {
+          "month": "2026-02",
+          "value": 10,
+          "polls": 3
+        },
+        {
+          "month": "2026-03",
+          "value": 13.9,
+          "polls": 4
+        },
+        {
+          "month": "2026-04",
+          "value": 14,
+          "polls": 2
+        },
+        {
+          "month": "2026-05",
+          "value": 12.7,
+          "polls": 13
+        },
+        {
+          "month": "2026-06",
+          "value": 13.2,
+          "polls": 5
+        },
+        {
+          "month": "2026-07",
+          "value": 11.9,
+          "polls": 12
+        },
+        {
+          "month": "2026-08",
+          "value": 11.7,
+          "polls": 9
+        },
+        {
+          "month": "2026-09",
+          "value": 10.5,
+          "polls": 33
+        },
+        {
+          "month": "2026-10",
+          "value": 8.1,
+          "polls": 32
+        },
+        {
+          "month": "2026-11",
+          "value": 6.2,
+          "polls": 28
+        },
+        {
+          "month": "2026-12",
+          "value": 4.5,
+          "polls": 11
+        }
+      ]
+    },
+    {
       "candidat": "Philippe de Villiers",
       "parti": null,
       "slug": null,
@@ -857,8 +862,8 @@
       "candidat": "Bruno Retailleau",
       "parti": "Les Républicains",
       "slug": "bruno-retailleau",
-      "appearances": 300,
-      "latest": 4.1,
+      "appearances": 301,
+      "latest": 4,
       "latestMonth": "2026-12",
       "series": [
         {
@@ -943,8 +948,8 @@
         },
         {
           "month": "2026-12",
-          "value": 4.1,
-          "polls": 13
+          "value": 4,
+          "polls": 14
         }
       ]
     },
@@ -952,8 +957,8 @@
       "candidat": "Éric Zemmour",
       "parti": "Reconquête",
       "slug": "eric-zemmour",
-      "appearances": 342,
-      "latest": 3.7,
+      "appearances": 347,
+      "latest": 3.6,
       "latestMonth": "2026-12",
       "series": [
         {
@@ -1038,8 +1043,8 @@
         },
         {
           "month": "2026-12",
-          "value": 3.7,
-          "polls": 22
+          "value": 3.6,
+          "polls": 27
         }
       ]
     },
@@ -1137,8 +1142,8 @@
       "candidat": "Dominique de Villepin",
       "parti": null,
       "slug": "dominique-de-villepin",
-      "appearances": 85,
-      "latest": 2.4,
+      "appearances": 86,
+      "latest": 2.3,
       "latestMonth": "2026-12",
       "series": [
         {
@@ -1198,8 +1203,8 @@
         },
         {
           "month": "2026-12",
-          "value": 2.4,
-          "polls": 17
+          "value": 2.3,
+          "polls": 18
         }
       ]
     },
@@ -1279,101 +1284,11 @@
       ]
     },
     {
-      "candidat": "Marine Tondelier",
-      "parti": "Europe Écologie Les Verts",
-      "slug": "marine-tondelier",
-      "appearances": 302,
-      "latest": 1.9,
-      "latestMonth": "2026-12",
-      "series": [
-        {
-          "month": "2025-03",
-          "value": 3.3,
-          "polls": 6
-        },
-        {
-          "month": "2025-04",
-          "value": 3.9,
-          "polls": 14
-        },
-        {
-          "month": "2025-05",
-          "value": 3.6,
-          "polls": 6
-        },
-        {
-          "month": "2025-10",
-          "value": 4.5,
-          "polls": 10
-        },
-        {
-          "month": "2025-11",
-          "value": 5.8,
-          "polls": 3
-        },
-        {
-          "month": "2026-02",
-          "value": 4.6,
-          "polls": 11
-        },
-        {
-          "month": "2026-03",
-          "value": 4.6,
-          "polls": 9
-        },
-        {
-          "month": "2026-04",
-          "value": 4,
-          "polls": 4
-        },
-        {
-          "month": "2026-05",
-          "value": 3.9,
-          "polls": 23
-        },
-        {
-          "month": "2026-06",
-          "value": 3.8,
-          "polls": 10
-        },
-        {
-          "month": "2026-07",
-          "value": 3.6,
-          "polls": 17
-        },
-        {
-          "month": "2026-08",
-          "value": 3.3,
-          "polls": 13
-        },
-        {
-          "month": "2026-09",
-          "value": 3.8,
-          "polls": 54
-        },
-        {
-          "month": "2026-10",
-          "value": 3,
-          "polls": 53
-        },
-        {
-          "month": "2026-11",
-          "value": 2.6,
-          "polls": 43
-        },
-        {
-          "month": "2026-12",
-          "value": 1.9,
-          "polls": 14
-        }
-      ]
-    },
-    {
       "candidat": "Fabien Roussel",
       "parti": "Parti Communiste Français",
       "slug": "fabien-roussel",
-      "appearances": 336,
-      "latest": 1.8,
+      "appearances": 341,
+      "latest": 1.9,
       "latestMonth": "2026-12",
       "series": [
         {
@@ -1458,28 +1373,98 @@
         },
         {
           "month": "2026-12",
-          "value": 1.8,
-          "polls": 22
+          "value": 1.9,
+          "polls": 27
         }
       ]
     },
     {
-      "candidat": "Teddy Riner",
-      "parti": null,
-      "slug": "teddy-riner",
-      "appearances": 29,
-      "latest": 1.6,
+      "candidat": "Marine Tondelier",
+      "parti": "Europe Écologie Les Verts",
+      "slug": "marine-tondelier",
+      "appearances": 303,
+      "latest": 1.8,
       "latestMonth": "2026-12",
       "series": [
         {
-          "month": "2026-11",
+          "month": "2025-03",
           "value": 3.3,
+          "polls": 6
+        },
+        {
+          "month": "2025-04",
+          "value": 3.9,
+          "polls": 14
+        },
+        {
+          "month": "2025-05",
+          "value": 3.6,
+          "polls": 6
+        },
+        {
+          "month": "2025-10",
+          "value": 4.5,
+          "polls": 10
+        },
+        {
+          "month": "2025-11",
+          "value": 5.8,
+          "polls": 3
+        },
+        {
+          "month": "2026-02",
+          "value": 4.6,
           "polls": 11
         },
         {
+          "month": "2026-03",
+          "value": 4.6,
+          "polls": 9
+        },
+        {
+          "month": "2026-04",
+          "value": 4,
+          "polls": 4
+        },
+        {
+          "month": "2026-05",
+          "value": 3.9,
+          "polls": 23
+        },
+        {
+          "month": "2026-06",
+          "value": 3.8,
+          "polls": 10
+        },
+        {
+          "month": "2026-07",
+          "value": 3.6,
+          "polls": 17
+        },
+        {
+          "month": "2026-08",
+          "value": 3.3,
+          "polls": 13
+        },
+        {
+          "month": "2026-09",
+          "value": 3.8,
+          "polls": 54
+        },
+        {
+          "month": "2026-10",
+          "value": 3,
+          "polls": 53
+        },
+        {
+          "month": "2026-11",
+          "value": 2.6,
+          "polls": 43
+        },
+        {
           "month": "2026-12",
-          "value": 1.6,
-          "polls": 18
+          "value": 1.8,
+          "polls": 15
         }
       ]
     },
@@ -1487,8 +1472,8 @@
       "candidat": "Nicolas Dupont-Aignan",
       "parti": "Debout la France",
       "slug": "nicolas-dupont-aignan",
-      "appearances": 334,
-      "latest": 1.5,
+      "appearances": 339,
+      "latest": 1.8,
       "latestMonth": "2026-12",
       "series": [
         {
@@ -1573,8 +1558,28 @@
         },
         {
           "month": "2026-12",
-          "value": 1.5,
-          "polls": 22
+          "value": 1.8,
+          "polls": 27
+        }
+      ]
+    },
+    {
+      "candidat": "Teddy Riner",
+      "parti": null,
+      "slug": "teddy-riner",
+      "appearances": 30,
+      "latest": 1.6,
+      "latestMonth": "2026-12",
+      "series": [
+        {
+          "month": "2026-11",
+          "value": 3.3,
+          "polls": 11
+        },
+        {
+          "month": "2026-12",
+          "value": 1.6,
+          "polls": 19
         }
       ]
     },
@@ -1590,6 +1595,31 @@
           "month": "2026-11",
           "value": 1.3,
           "polls": 2
+        }
+      ]
+    },
+    {
+      "candidat": "Natacha Polony",
+      "parti": null,
+      "slug": "natacha-polony",
+      "appearances": 10,
+      "latest": 1.2,
+      "latestMonth": "2026-12",
+      "series": [
+        {
+          "month": "2026-10",
+          "value": 1.3,
+          "polls": 2
+        },
+        {
+          "month": "2026-11",
+          "value": 1.6,
+          "polls": 5
+        },
+        {
+          "month": "2026-12",
+          "value": 1.2,
+          "polls": 3
         }
       ]
     },
@@ -1629,35 +1659,10 @@
       ]
     },
     {
-      "candidat": "Natacha Polony",
-      "parti": null,
-      "slug": "natacha-polony",
-      "appearances": 9,
-      "latest": 1,
-      "latestMonth": "2026-12",
-      "series": [
-        {
-          "month": "2026-10",
-          "value": 1.3,
-          "polls": 2
-        },
-        {
-          "month": "2026-11",
-          "value": 1.6,
-          "polls": 5
-        },
-        {
-          "month": "2026-12",
-          "value": 1,
-          "polls": 2
-        }
-      ]
-    },
-    {
       "candidat": "Nathalie Arthaud",
       "parti": "Lutte Ouvrière",
       "slug": "nathalie-arthaud",
-      "appearances": 349,
+      "appearances": 354,
       "latest": 0.8,
       "latestMonth": "2026-12",
       "series": [
@@ -1744,7 +1749,7 @@
         {
           "month": "2026-12",
           "value": 0.8,
-          "polls": 21
+          "polls": 26
         }
       ]
     },
@@ -1868,6 +1873,257 @@
     }
   ],
   "latestPolls": [
+    {
+      "institut": "ELABE",
+      "commanditaire": "BFMTV, La Tribune Dimanche",
+      "debut": "2026-12-10",
+      "fin": "2026-12-11",
+      "echantillon": 1420,
+      "hypothese": "ELABE-2026-12-11-H5",
+      "source": "https://elabe.fr/presidentielle-2027-decembre/",
+      "resultats": [
+        {
+          "candidat": "Marine Le Pen",
+          "intentions": 38.5
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "intentions": 19
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "intentions": 15.5
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "intentions": 15.5
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "intentions": 4
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "intentions": 3
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "institut": "ELABE",
+      "commanditaire": "BFMTV, La Tribune Dimanche",
+      "debut": "2026-12-10",
+      "fin": "2026-12-11",
+      "echantillon": 1420,
+      "hypothese": "ELABE-2026-12-11-H4",
+      "source": "https://elabe.fr/presidentielle-2027-decembre/",
+      "resultats": [
+        {
+          "candidat": "Marine Le Pen",
+          "intentions": 33
+        },
+        {
+          "candidat": "David Lisnard",
+          "intentions": 21
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "intentions": 19
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "intentions": 17
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "intentions": 3
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "institut": "ELABE",
+      "commanditaire": "BFMTV, La Tribune Dimanche",
+      "debut": "2026-12-10",
+      "fin": "2026-12-11",
+      "echantillon": 1420,
+      "hypothese": "ELABE-2026-12-11-H3",
+      "source": "https://elabe.fr/presidentielle-2027-decembre/",
+      "resultats": [
+        {
+          "candidat": "Marine Le Pen",
+          "intentions": 32
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "intentions": 20
+        },
+        {
+          "candidat": "David Lisnard",
+          "intentions": 19.5
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "intentions": 10.5
+        },
+        {
+          "candidat": "François Hollande",
+          "intentions": 8
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "intentions": 3
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "intentions": 3
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "intentions": 3
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "intentions": 1
+        }
+      ]
+    },
+    {
+      "institut": "ELABE",
+      "commanditaire": "BFMTV, La Tribune Dimanche",
+      "debut": "2026-12-10",
+      "fin": "2026-12-11",
+      "echantillon": 1420,
+      "hypothese": "ELABE-2026-12-11-H2",
+      "source": "https://elabe.fr/presidentielle-2027-decembre/",
+      "resultats": [
+        {
+          "candidat": "Marine Le Pen",
+          "intentions": 31
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "intentions": 18.5
+        },
+        {
+          "candidat": "David Lisnard",
+          "intentions": 18
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "intentions": 13
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "intentions": 9.5
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "intentions": 3.5
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "intentions": 3
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "intentions": 2
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "intentions": 1.5
+        }
+      ]
+    },
+    {
+      "institut": "ELABE",
+      "commanditaire": "BFMTV, La Tribune Dimanche",
+      "debut": "2026-12-10",
+      "fin": "2026-12-11",
+      "echantillon": 1420,
+      "hypothese": "ELABE-2026-12-11-H1",
+      "source": "https://elabe.fr/presidentielle-2027-decembre/",
+      "resultats": [
+        {
+          "candidat": "Marine Le Pen",
+          "intentions": 30
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "intentions": 17
+        },
+        {
+          "candidat": "David Lisnard",
+          "intentions": 14.5
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "intentions": 11.5
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "intentions": 6.5
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "intentions": 3
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "intentions": 3
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "intentions": 3
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "intentions": 2.5
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "intentions": 2
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Marine Tondelier",
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Natacha Polony",
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Teddy Riner",
+          "intentions": 1.5
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "intentions": 1
+        }
+      ]
+    },
     {
       "institut": "OpinionWay",
       "commanditaire": "Les Echos, Radio Classique",
@@ -2248,385 +2504,102 @@
           "intentions": 0.5
         }
       ]
-    },
-    {
-      "institut": "IFOP",
-      "commanditaire": "LCI, Sud Radio",
-      "debut": "2026-12-07",
-      "fin": "2026-12-09",
-      "echantillon": 1884,
-      "hypothese": "IFOP-2026-12-09-H1",
-      "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
-      "resultats": [
-        {
-          "candidat": "Marine Le Pen",
-          "intentions": 31
-        },
-        {
-          "candidat": "Jean-Luc Mélenchon",
-          "intentions": 18
-        },
-        {
-          "candidat": "David Lisnard",
-          "intentions": 17
-        },
-        {
-          "candidat": "Raphaël Glucksmann",
-          "intentions": 10
-        },
-        {
-          "candidat": "Édouard Philippe",
-          "intentions": 7
-        },
-        {
-          "candidat": "Gabriel Attal",
-          "intentions": 3
-        },
-        {
-          "candidat": "Éric Zemmour",
-          "intentions": 3
-        },
-        {
-          "candidat": "Fabien Roussel",
-          "intentions": 2
-        },
-        {
-          "candidat": "Bruno Retailleau",
-          "intentions": 2
-        },
-        {
-          "candidat": "Marine Tondelier",
-          "intentions": 1.5
-        },
-        {
-          "candidat": "Dominique de Villepin",
-          "intentions": 1.5
-        },
-        {
-          "candidat": "Nicolas Dupont-Aignan",
-          "intentions": 1.5
-        },
-        {
-          "candidat": "Teddy Riner",
-          "intentions": 1.5
-        },
-        {
-          "candidat": "Natacha Polony",
-          "intentions": 1
-        }
-      ]
-    },
-    {
-      "institut": "ODOXA",
-      "commanditaire": "Public Sénat, presse régionale, Le Nouvel Obs",
-      "debut": "2026-12-02",
-      "fin": "2026-12-03",
-      "echantillon": 1202,
-      "hypothese": "ODOXA-2026-12-03-H3",
-      "source": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
-      "resultats": [
-        {
-          "candidat": "Marine Le Pen",
-          "intentions": 31.5
-        },
-        {
-          "candidat": "Jean-Luc Mélenchon",
-          "intentions": 21
-        },
-        {
-          "candidat": "David Lisnard",
-          "intentions": 20
-        },
-        {
-          "candidat": "Raphaël Glucksmann",
-          "intentions": 14
-        },
-        {
-          "candidat": "Éric Zemmour",
-          "intentions": 4.5
-        },
-        {
-          "candidat": "Teddy Riner",
-          "intentions": 3.5
-        },
-        {
-          "candidat": "Nicolas Dupont-Aignan",
-          "intentions": 2
-        },
-        {
-          "candidat": "Marine Tondelier",
-          "intentions": 1.5
-        },
-        {
-          "candidat": "Nathalie Arthaud",
-          "intentions": 1
-        },
-        {
-          "candidat": "Fabien Roussel",
-          "intentions": 1
-        }
-      ]
-    },
-    {
-      "institut": "ODOXA",
-      "commanditaire": "Public Sénat, presse régionale, Le Nouvel Obs",
-      "debut": "2026-12-02",
-      "fin": "2026-12-03",
-      "echantillon": 1202,
-      "hypothese": "ODOXA-2026-12-03-H2",
-      "source": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
-      "resultats": [
-        {
-          "candidat": "Marine Le Pen",
-          "intentions": 37
-        },
-        {
-          "candidat": "Jean-Luc Mélenchon",
-          "intentions": 21
-        },
-        {
-          "candidat": "Édouard Philippe",
-          "intentions": 15.5
-        },
-        {
-          "candidat": "Raphaël Glucksmann",
-          "intentions": 13
-        },
-        {
-          "candidat": "Éric Zemmour",
-          "intentions": 5
-        },
-        {
-          "candidat": "Teddy Riner",
-          "intentions": 3
-        },
-        {
-          "candidat": "Nicolas Dupont-Aignan",
-          "intentions": 2
-        },
-        {
-          "candidat": "Marine Tondelier",
-          "intentions": 1.5
-        },
-        {
-          "candidat": "Nathalie Arthaud",
-          "intentions": 1
-        },
-        {
-          "candidat": "Fabien Roussel",
-          "intentions": 1
-        }
-      ]
-    },
-    {
-      "institut": "ODOXA",
-      "commanditaire": "Public Sénat, presse régionale, Le Nouvel Obs",
-      "debut": "2026-12-02",
-      "fin": "2026-12-03",
-      "echantillon": 1202,
-      "hypothese": "ODOXA-2026-12-03-H1",
-      "source": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
-      "resultats": [
-        {
-          "candidat": "Marine Le Pen",
-          "intentions": 30.5
-        },
-        {
-          "candidat": "Jean-Luc Mélenchon",
-          "intentions": 19.5
-        },
-        {
-          "candidat": "David Lisnard",
-          "intentions": 17.5
-        },
-        {
-          "candidat": "Raphaël Glucksmann",
-          "intentions": 11.5
-        },
-        {
-          "candidat": "Édouard Philippe",
-          "intentions": 9
-        },
-        {
-          "candidat": "Éric Zemmour",
-          "intentions": 3.5
-        },
-        {
-          "candidat": "Teddy Riner",
-          "intentions": 3
-        },
-        {
-          "candidat": "Marine Tondelier",
-          "intentions": 2
-        },
-        {
-          "candidat": "Nicolas Dupont-Aignan",
-          "intentions": 2
-        },
-        {
-          "candidat": "Fabien Roussel",
-          "intentions": 1
-        },
-        {
-          "candidat": "Nathalie Arthaud",
-          "intentions": 0.5
-        }
-      ]
-    },
-    {
-      "institut": "Ipsos BVA",
-      "commanditaire": "CEVIPOF, Le Monde, Fondation Jean Jaurès, Institut Montaigne",
-      "debut": "2026-11-26",
-      "fin": "2026-12-03",
-      "echantillon": 12490,
-      "hypothese": "Ipsos-2026-12-03-H5",
-      "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf",
-      "resultats": [
-        {
-          "candidat": "Marine Le Pen",
-          "intentions": 34
-        },
-        {
-          "candidat": "Jean-Luc Mélenchon",
-          "intentions": 17.5
-        },
-        {
-          "candidat": "Raphaël Glucksmann",
-          "intentions": 14
-        },
-        {
-          "candidat": "Bruno Retailleau",
-          "intentions": 9
-        },
-        {
-          "candidat": "Gabriel Attal",
-          "intentions": 7.5
-        },
-        {
-          "candidat": "Dominique de Villepin",
-          "intentions": 4
-        },
-        {
-          "candidat": "Éric Zemmour",
-          "intentions": 3.5
-        },
-        {
-          "candidat": "Marine Tondelier",
-          "intentions": 3
-        },
-        {
-          "candidat": "Teddy Riner",
-          "intentions": 3
-        },
-        {
-          "candidat": "Fabien Roussel",
-          "intentions": 2
-        },
-        {
-          "candidat": "Nicolas Dupont-Aignan",
-          "intentions": 2
-        },
-        {
-          "candidat": "Nathalie Arthaud",
-          "intentions": 0.5
-        }
-      ]
     }
   ],
   "ranking": {
-    "from": "2026-10-25",
-    "to": "2026-12-09",
-    "surveys": 18,
+    "from": "2026-10-27",
+    "to": "2026-12-11",
+    "surveys": 19,
     "candidates": [
       {
         "candidat": "Marine Le Pen",
         "slug": "marine-le-pen",
-        "value": 33.4,
-        "polls": 76
+        "value": 33.3,
+        "polls": 81
       },
       {
         "candidat": "Jean-Luc Mélenchon",
         "slug": "jean-luc-melenchon",
         "value": 18.5,
-        "polls": 76
+        "polls": 81
       },
       {
         "candidat": "David Lisnard",
         "slug": "david-lisnard",
-        "value": 13,
-        "polls": 57
+        "value": 13.3,
+        "polls": 61
       },
       {
         "candidat": "Raphaël Glucksmann",
         "slug": "raphael-glucksmann",
-        "value": 11.8,
-        "polls": 76
+        "value": 11.9,
+        "polls": 80
       },
       {
         "candidat": "Édouard Philippe",
         "slug": "edouard-philippe",
         "value": 10.8,
-        "polls": 52
+        "polls": 56
       },
       {
         "candidat": "Gabriel Attal",
         "slug": "gabriel-attal",
         "value": 5.8,
-        "polls": 40
+        "polls": 41
       },
       {
         "candidat": "Bruno Retailleau",
         "slug": "bruno-retailleau",
-        "value": 5.4,
-        "polls": 54
+        "value": 5.3,
+        "polls": 55
       },
       {
         "candidat": "Éric Zemmour",
         "slug": "eric-zemmour",
         "value": 3.5,
-        "polls": 76
+        "polls": 81
       },
       {
         "candidat": "Marine Tondelier",
         "slug": "marine-tondelier",
-        "value": 2.5,
-        "polls": 61
-      },
-      {
-        "candidat": "Teddy Riner",
-        "slug": "teddy-riner",
-        "value": 2.3,
-        "polls": 29
+        "value": 2.4,
+        "polls": 62
       },
       {
         "candidat": "Dominique de Villepin",
         "slug": "dominique-de-villepin",
         "value": 2.2,
-        "polls": 33
+        "polls": 34
+      },
+      {
+        "candidat": "Teddy Riner",
+        "slug": "teddy-riner",
+        "value": 2.2,
+        "polls": 30
       },
       {
         "candidat": "Fabien Roussel",
         "slug": "fabien-roussel",
         "value": 2,
-        "polls": 76
+        "polls": 81
       },
       {
         "candidat": "Nicolas Dupont-Aignan",
         "slug": "nicolas-dupont-aignan",
-        "value": 1.9,
-        "polls": 76
+        "value": 2,
+        "polls": 81
       },
       {
         "candidat": "Natacha Polony",
         "slug": "natacha-polony",
         "value": 1.4,
-        "polls": 7
+        "polls": 8
       },
       {
         "candidat": "Nathalie Arthaud",
         "slug": "nathalie-arthaud",
         "value": 0.8,
-        "polls": 75
+        "polls": 80
       }
     ],
     "rare": [
@@ -2635,6 +2608,12 @@
         "slug": null,
         "value": 11,
         "polls": 2
+      },
+      {
+        "candidat": "François Hollande",
+        "slug": "francois-hollande",
+        "value": 8,
+        "polls": 1
       },
       {
         "candidat": "François Ruffin",
@@ -2657,9 +2636,9 @@
     ]
   },
   "secondRound": {
-    "pollCount": 132,
-    "lastPollDate": "2026-12-09",
-    "from": "2026-10-25",
+    "pollCount": 136,
+    "lastPollDate": "2026-12-11",
+    "from": "2026-10-27",
     "duels": [
       {
         "sides": [
@@ -2671,11 +2650,11 @@
           {
             "candidat": "Jean-Luc Mélenchon",
             "slug": "jean-luc-melenchon",
-            "value": 33.1
+            "value": 33
           }
         ],
-        "polls": 10,
-        "lastDate": "2026-12-09",
+        "polls": 11,
+        "lastDate": "2026-12-11",
         "instituts": [
           "ELABE",
           "Harris Interactive",
@@ -2690,16 +2669,16 @@
           {
             "candidat": "Marine Le Pen",
             "slug": "marine-le-pen",
-            "value": 57.3
+            "value": 57.1
           },
           {
             "candidat": "Raphaël Glucksmann",
             "slug": "raphael-glucksmann",
-            "value": 42.8
+            "value": 42.9
           }
         ],
-        "polls": 8,
-        "lastDate": "2026-12-09",
+        "polls": 9,
+        "lastDate": "2026-12-11",
         "instituts": [
           "ELABE",
           "Harris Interactive",
@@ -2722,8 +2701,8 @@
             "value": 43.8
           }
         ],
-        "polls": 8,
-        "lastDate": "2026-12-09",
+        "polls": 9,
+        "lastDate": "2026-12-11",
         "instituts": [
           "ELABE",
           "Harris Interactive",
@@ -2738,17 +2717,18 @@
           {
             "candidat": "Marine Le Pen",
             "slug": "marine-le-pen",
-            "value": 51
+            "value": 50.8
           },
           {
             "candidat": "David Lisnard",
             "slug": "david-lisnard",
-            "value": 49
+            "value": 49.3
           }
         ],
-        "polls": 5,
-        "lastDate": "2026-12-09",
+        "polls": 6,
+        "lastDate": "2026-12-11",
         "instituts": [
+          "ELABE",
           "Harris Interactive",
           "IFOP",
           "ODOXA",
