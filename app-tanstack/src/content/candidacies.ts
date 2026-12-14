@@ -249,7 +249,7 @@ export const candidacies: Candidacy[] = [
     status: 'withdrawn',
     movement: 'Les Écologistes',
     summary:
-      "Marine Tondelier s'est déclarée le 22 octobre 2025. Après l'abandon de la primaire, les adhérents des Écologistes ont validé à 65 % une candidature autonome, qu'elle porte. Le conseil fédéral du parti a cependant reporté le choix final au 13 décembre 2026 : un vote des adhérents tranchera alors entre sa candidature autonome et un soutien à un candidat extérieur au parti. Elle a critiqué la victoire de Raphaël Glucksmann à la primaire socialiste et démocratique le 11 octobre 2026, lui reprochant d'avoir refusé toute primaire élargie à l'ensemble de la gauche et des écologistes. Le 26 octobre 2026, elle a néanmoins ouvert la porte à un retrait en sa faveur « s'il y a un chemin de victoire » à gauche, à quatre conditions. Le 18 novembre 2026, sur France 2, elle s'est dite « prête » à travailler à une « coalition » autour de la candidature de Jean-Luc Mélenchon, après une semaine de négociations avec La France insoumise ; le 30 novembre, au journal de 20 heures de France 2, elle a annoncé un accord de « coalition gouvernementale, programmatique et législative » avec La France insoumise et appelé à faire campagne pour Jean-Luc Mélenchon. Selon l'AFP, l'accord prévoit 95 circonscriptions pour Les Écologistes aux prochaines législatives. Elle se retire ainsi de la course au profit de Jean-Luc Mélenchon ; les adhérents doivent valider l'accord du 10 au 13 décembre.",
+      "Marine Tondelier s'est déclarée le 22 octobre 2025. Après l'abandon de la primaire, les adhérents des Écologistes ont validé à 65 % une candidature autonome, qu'elle porte. Le conseil fédéral du parti a cependant reporté le choix final au 13 décembre 2026 : un vote des adhérents tranchera alors entre sa candidature autonome et un soutien à un candidat extérieur au parti. Elle a critiqué la victoire de Raphaël Glucksmann à la primaire socialiste et démocratique le 11 octobre 2026, lui reprochant d'avoir refusé toute primaire élargie à l'ensemble de la gauche et des écologistes. Le 26 octobre 2026, elle a néanmoins ouvert la porte à un retrait en sa faveur « s'il y a un chemin de victoire » à gauche, à quatre conditions. Le 18 novembre 2026, sur France 2, elle s'est dite « prête » à travailler à une « coalition » autour de la candidature de Jean-Luc Mélenchon, après une semaine de négociations avec La France insoumise ; le 30 novembre, au journal de 20 heures de France 2, elle a annoncé un accord de « coalition gouvernementale, programmatique et législative » avec La France insoumise et appelé à faire campagne pour Jean-Luc Mélenchon. Selon l'AFP, l'accord prévoit 95 circonscriptions pour Les Écologistes aux prochaines législatives. Elle se retire ainsi de la course au profit de Jean-Luc Mélenchon. Le 13 décembre 2026, les adhérents des Écologistes ont approuvé l'accord à 67 % des suffrages exprimés, avec une participation de 75 %, plutôt qu'une candidature autonome du parti.",
     events: [
       {
         date: '2025-10-22',
@@ -346,6 +346,19 @@ export const candidacies: Candidacy[] = [
             label: 'Le Temps (AFP)',
             url: 'https://www.letemps.ch/monde/france/en-france-la-cheffe-des-ecologistes-marine-tondelier-annonce-un-accord-avec-jean-luc-melenchon',
             date: '2026-12-01',
+          },
+        ],
+      },
+      {
+        date: '2026-12-13',
+        type: 'step',
+        label:
+          "Les adhérents des Écologistes approuvent à 67 % des suffrages exprimés l'accord de coalition avec La France insoumise, avec une participation de 75 %. Le parti fera campagne pour Jean-Luc Mélenchon.",
+        sources: [
+          {
+            label: 'LCP',
+            url: 'https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france',
+            date: '2026-12-13',
           },
         ],
       },
@@ -572,7 +585,7 @@ export const candidacies: Candidacy[] = [
     status: 'declared',
     movement: 'Nouvelle Énergie',
     summary:
-      "David Lisnard a dit vouloir « être de la compétition » dès ses vœux à la presse du 17 janvier 2025, dans le cadre d'une primaire de la droite. Faute de primaire, il a officialisé sa candidature le 31 mars 2026.",
+      "David Lisnard a dit vouloir « être de la compétition » dès ses vœux à la presse du 17 janvier 2025, dans le cadre d'une primaire de la droite. Faute de primaire, il a officialisé sa candidature le 31 mars 2026. Il tient son premier grand meeting de campagne à Lyon le 13 décembre 2026.",
     events: [
       {
         date: '2025-01-17',
@@ -614,6 +627,18 @@ export const candidacies: Candidacy[] = [
             label: 'Sud Radio (AFP)',
             url: 'https://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre',
             date: '2026-12-01',
+          },
+        ],
+      },
+      {
+        date: '2026-12-13',
+        type: 'step',
+        label: "Il tient son premier grand meeting de campagne à Lyon, où son équipe revendique 15 000 personnes.",
+        sources: [
+          {
+            label: 'LCP',
+            url: 'https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel',
+            date: '2026-12-13',
           },
         ],
       },
