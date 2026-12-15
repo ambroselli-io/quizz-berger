@@ -1,0 +1,1659 @@
+{
+  "candidate": "natacha-polony",
+  "updatedAt": "2026-12-15",
+  "positions": {
+    "question-2027-ae-01": {
+      "answerIndex": 2,
+      "note": "Elle refuse une « guerre sans fin » contre la Russie et appelle au retour de la diplomatie, sans dire clairement si le soutien militaire doit baisser (réponse 3 possible).",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/videos",
+          "title": "Le courage de la paix contre la folie de la guerre",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-10-29",
+          "kind": "declaration",
+          "quote": "La France n’a aucun intérêt à une guerre sans fin contre la Russie. Encore moins à risquer une confrontation directe entre puissances nucléaires qui pourrait conduire notre continent à une catastrophe irréversible. […] avant que la diplomatie ne reprenne"
+        }
+      ]
+    },
+    "question-2027-ae-04": {
+      "answerIndex": 3,
+      "note": "Elle veut renégocier Schengen et réformer les ressources propres de l’UE pour garder la liberté de décider, sans demander la sortie de l’Union.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/responsabilite-politique-et-souverainete-populaire",
+          "title": "Responsabilité politique et souveraineté populaire — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "La souveraineté n’est pas l’isolement. C’est la capacité à coopérer avec les autres nations tout en conservant la liberté de décider. De décider de notre politique économique, énergétique, industrielle, agricole et sociale."
+        },
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Cette politique s’accompagnera d’une renégociation des accords de Schengen"
+        }
+      ]
+    },
+    "question-2027-ae-12": {
+      "answerIndex": 2,
+      "note": "Elle défend une indépendance d’abord nationale (« parler à tous »), plus qu’une autonomie strictement européenne, mais refuse clairement de suivre Washington.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/natacha-polony/ma-vision",
+          "title": "Ma vision pour la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "La France n’a pas vocation à être le supplétif d’un empire, quel qu’il soit. Elle doit être libre. Libre de parler aux États-Unis, à la Chine, à la Russie, à l’Inde, au Brésil, à l’Afrique, au monde arabe."
+        },
+        {
+          "url": "https://www.npolony.fr/communiques",
+          "title": "Jean-Pierre Chevènement apporte son soutien à la candidature de Natacha Polony à l’élection présidentielle",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-10-29",
+          "kind": "communique",
+          "quote": "Ni Bruxelles ni Washington ne doivent se substituer à la volonté du peuple français."
+        }
+      ]
+    },
+    "question-2027-agri-02b": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 1,
+      "note": "Son plan eau combine économies (fuites, réutilisation des eaux usées) et stockage de l’eau des périodes humides « lorsque c’est nécessaire ».",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/eau",
+          "title": "L’eau ne doit plus être une politique de crise",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-11-19",
+          "kind": "programme",
+          "quote": "réparer les fuites […] réutiliser les eaux usées lorsque c’est possible […] stocker davantage l’eau des périodes humides pour traverser les périodes sèches […] en la stockant lorsque c’est nécessaire"
+        },
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Un grand plan de rénovation des canalisations et des infrastructures permettra de lutter contre le gaspillage de la ressource. Nous multiplierons par dix la réutilisation des eaux usées traitées d’ici 2030"
+        }
+      ]
+    },
+    "question-2027-agri-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/l-agriculture",
+          "title": "L’agriculture — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Dans un monde traversé par des tensions géopolitiques croissantes, la souveraineté alimentaire est aussi une question de sécurité nationale. Elle concerne notre capacité à nous nourrir"
+        },
+        {
+          "url": "https://www.npolony.fr/projet/paysans",
+          "title": "Sans paysan, il y a moins de France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-05-30",
+          "kind": "programme",
+          "quote": "Un pays qui ne maîtrise plus son alimentation devient vulnérable."
+        }
+      ]
+    },
+    "question-2027-climat-02": {
+      "answerIndex": 1,
+      "note": "Elle veut relancer le programme nucléaire et défend les six EPR2 prévus, sans chiffrer un programme de construction massif.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/l-energie-et-le-nucleaire",
+          "title": "L’énergie et le nucléaire — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Je rendrai à EDF sa vocation de grand service public national monopolistique, comme le propose Jean-Marc Jancovici, et je relancerai notre programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération, ASTRID, le thorium et la fusion."
+        },
+        {
+          "url": "https://www.npolony.fr/communiques",
+          "title": "Électricité : libérons EDF du dogme européen de la concurrence !",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-10-27",
+          "kind": "communique",
+          "quote": "la Commission européenne a ouvert une enquête sur le financement des six futurs réacteurs nucléaires EPR2. […] Tout cela pour financer une infrastructure indispensable à notre économie, à notre indépendance et à notre décarbonation."
+        }
+      ]
+    },
+    "question-2027-climat-04": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/les-transports",
+          "title": "Les transports — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Elle peut réduire la dépendance à la voiture. […] Dans de nombreux territoires, la voiture n’est pas un luxe. Elle est indispensable. La fiscalité des carburants doit tenir compte de cette réalité."
+        }
+      ]
+    },
+    "question-2027-climat-07b": {
+      "answerIndex": 2,
+      "note": "Elle veut plus de moyens (ONF, filière française de bombardiers d’eau) dans un plan national, sans parler de hausse immédiate « quel qu’en soit le coût ».",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/forets",
+          "title": "Une forêt qui ne brûle pas est un investissement",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-07-14",
+          "kind": "programme",
+          "quote": "Un grand plan national de protection des forêts […] Redonner des moyens humains et financiers à l’Office national des forêts […] Une véritable filière française de bombardiers d’eau"
+        }
+      ]
+    },
+    "question-2027-corr-01": {
+      "answerIndex": 2,
+      "note": "Éditoriaux de 2022 : elle juge le recours massif aux cabinets de conseil scandaleux et coûteux, sans demander leur interdiction ; rien de plus récent.",
+      "sources": [
+        {
+          "url": "https://shows.acast.com/vox-polony/episodes/mckinsey-lomnipresence-des-cabinets-de-conseil-est-un-scanda",
+          "title": "McKinsey : \"L'omniprésence des cabinets de conseil est un scandale démocratique\"",
+          "publisher": "Marianne (podcast Vox Polony)",
+          "date": "2022-03-30",
+          "kind": "tribune",
+          "quote": "L'omniprésence des cabinets de conseil est un scandale démocratique"
+        },
+        {
+          "url": "https://shows.acast.com/vox-polony/episodes/mckinsey-education-nationale-hopital-quest-ce-que-vous-faite",
+          "title": "\"McKinsey, Éducation nationale, hôpital… Qu’est-ce que vous faites du pognon ?\"",
+          "publisher": "Marianne (podcast Vox Polony)",
+          "date": "2022-12-14",
+          "kind": "tribune",
+          "quote": "Quand un gouvernement dépense 1 milliard d’euros en missions à des cabinets de conseil, la déperdition d’argent est vertigineuse. C’est autant d’argent qui ne sera pas consacré à des missions concrètes, à une action auprès des citoyens."
+        }
+      ]
+    },
+    "question-2027-corr-02": {
+      "answerIndex": 1,
+      "note": "Elle dénonce l'accès privilégié des intérêts privés à la décision publique sans proposer d'interdire le lobbying : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/natacha-polony/ma-vision",
+          "title": "Ma vision pour la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Ce sont des intérêts privés qui disposent d’un accès à la décision publique que le citoyen ordinaire n’aura jamais."
+        }
+      ]
+    },
+    "question-2027-corr-03": {
+      "answerIndex": 1,
+      "note": "Elle veut encadrer strictement le pantouflage, sans préciser de durée.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/natacha-polony/ma-vision",
+          "title": "Ma vision pour la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Nous lutterons contre les conflits d’intérêts. Nous protégerons les lanceurs d’alerte. Nous encadrerons strictement les passages entre fonctions publiques stratégiques et intérêts privés."
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/responsabilite-politique-et-souverainete-populaire",
+          "title": "Responsabilité politique et souveraineté populaire — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Nous devons aussi lutter contre la corruption, les conflits d’intérêts, encadrer strictement le pantouflage et protéger véritablement les lanceurs d’alerte."
+        }
+      ]
+    },
+    "question-2027-corr-04": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/natacha-polony/ma-vision",
+          "title": "Ma vision pour la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Je veux ouvrir un chantier majeur contre la corruption et les conflits d’intérêts. Car la corruption, ce n’est pas seulement une enveloppe de billets."
+        },
+        {
+          "url": "https://www.npolony.fr/natacha-polony/mes-principes",
+          "title": "Mes principes",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Je ne supporte plus ces portes tournantes entre cabinets ministériels, haute administration, banques et multinationales."
+        }
+      ]
+    },
+    "question-2027-corr-05": {
+      "answerIndex": 1,
+      "note": "Elle réclame un meilleur financement public de la vie politique, sans détailler le plafond des dons privés : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://shows.acast.com/vox-polony/episodes/proces-du-rn-il-y-a-urgence-a-financer-correctement-la-vie-p",
+          "title": "Procès du RN : « il y a urgence à financer correctement la vie politique »",
+          "publisher": "Marianne (podcast Vox Polony)",
+          "date": "2024-11-14",
+          "kind": "tribune",
+          "quote": "il y a urgence à financer correctement la vie politique"
+        }
+      ]
+    },
+    "question-2027-cult-04": {
+      "answerIndex": 3,
+      "note": "Elle parle d'un « fossé » entre le peuple et la culture, sans aller jusqu'à dire que la culture reste réservée aux privilégiés : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://shows.acast.com/vox-polony/episodes/derriere-la-polemique-triet-a-cannes-linfranchissable-fosse-",
+          "title": "Derrière la polémique Triet à Cannes, l'infranchissable fossé entre le peuple et la culture",
+          "publisher": "Marianne (podcast Vox Polony)",
+          "date": "2023-05-30",
+          "kind": "tribune",
+          "quote": "la défense nécessaire de l’exception culturelle ne suffit pas à ouvrir la culture aux classes populaires."
+        }
+      ]
+    },
+    "question-2027-immi-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France — Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Déployer un Grand Plan immigration pour maîtriser les flux migratoires et réussir l’intégration […] ce grand plan reposera sur le conditionnement du regroupement familial à cinq années de résidence"
+        },
+        {
+          "url": "https://shows.acast.com/vox-polony/episodes/controler-limmigration-cest-preserver-le-coeur-de-la-republi",
+          "title": "Contrôler l’immigration c’est préserver le cœur de la République laïque et sociale",
+          "publisher": "Marianne (podcast Vox Polony)",
+          "date": "2023-12-21",
+          "kind": "tribune",
+          "quote": "Contrôler l’immigration c’est préserver le cœur de la République laïque et sociale"
+        }
+      ]
+    },
+    "question-2027-immi-02": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France — Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "La maîtrise de l’immigration est une condition de notre souveraineté et de la réussite de l’intégration. […] une lutte contre la constitution de ghettos urbains, afin de créer les conditions d’une véritable intégration."
+        }
+      ]
+    },
+    "question-2027-immi-03b": {
+      "answerIndex": 1,
+      "note": "Elle demande une renégociation des accords de Schengen et l’externalisation de l’asile, sans parler d’en sortir.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France — Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "l’externalisation des demandes d’asile […] Cette politique s’accompagnera d’une renégociation des accords de Schengen"
+        }
+      ]
+    },
+    "question-2027-immi-07": {
+      "answerIndex": 2,
+      "note": "Éditorial de 2023 ; son programme de 2026 durcit la politique migratoire sans revenir sur ce jugement.",
+      "sources": [
+        {
+          "url": "https://shows.acast.com/vox-polony/episodes/immigration-deni-postures-et-monstrueux-gachis",
+          "title": "Immigration : déni, postures et monstrueux gâchis",
+          "publisher": "Marianne (podcast Vox Polony)",
+          "date": "2023-05-24",
+          "kind": "tribune",
+          "quote": "ni une « chance » ni un « fléau », mais un fait à gérer politiquement, c’est-à-dire selon la volonté des citoyens et en tenant compte des réalités."
+        }
+      ]
+    },
+    "question-2027-immi-09": {
+      "answerIndex": 2,
+      "note": "Elle refuse de parler de double peine pour l’expulsion d’un délinquant étranger, sans préciser jusqu’où aller : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://shows.acast.com/vox-polony/episodes/non-expulser-un-delinquant-etranger-ce-nest-pas-une-double-p",
+          "title": "« Non, expulser un délinquant étranger ce n’est pas une double peine »",
+          "publisher": "Marianne (podcast Vox Polony)",
+          "date": "2024-08-29",
+          "kind": "tribune",
+          "quote": "Non, expulser un délinquant étranger ce n’est pas une double peine"
+        }
+      ]
+    },
+    "question-2027-dep-02": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Une réforme en profondeur de l’État, pour rationaliser les dépenses de fonctionnement, simplifier l’organisation administrative et améliorer l’efficacité de l’action publique."
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-role-de-l-etat",
+          "title": "Le rôle de l’État — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Supprimer les gaspillages ? Évidemment !"
+        }
+      ]
+    },
+    "question-2027-dep-03": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/l-energie-et-le-nucleaire",
+          "title": "L’énergie et le nucléaire — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Je rendrai à EDF sa vocation de grand service public national monopolistique"
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/les-transports",
+          "title": "Les transports — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "il faut réexaminer le fonctionnement des concessions autoroutières, les conditions de rémunération des concessionnaires et les possibilités de retour de ces infrastructures dans le giron public."
+        }
+      ]
+    },
+    "question-2027-dep-04": {
+      "answerIndex": 3,
+      "note": "Elle veut ramener le déficit sous 3 % du PIB d'ici 2032 tout en protégeant les investissements : la réponse reste entre « réduire progressivement » et « s'endetter pour investir ».",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/la-trajectoire-budgetaire",
+          "title": "La trajectoire budgétaire — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Il faut donc construire une trajectoire budgétaire crédible. Distinguer les dépenses immédiates des investissements de long terme."
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/depense-publique-et-justice-fiscale",
+          "title": "Dépense publique et justice fiscale — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "L’école, l’hôpital, les infrastructures ne sont pas des charges improductives. Ce sont des investissements dans la richesse humaine et économique de la nation."
+        }
+      ]
+    },
+    "question-2027-dep-05": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "ramener le déficit public sous les 3 % du PIB d’ici 2032 et retrouver une balance commerciale à l’équilibre d’ici 2035, sans sacrifier les investissements stratégiques nécessaires à la France de demain."
+        }
+      ]
+    },
+    "question-2027-dep-06": {
+      "answerIndex": 4,
+      "previousAnswerIndex": 3,
+      "note": "Un fonds souverain de 400 milliards d'euros et un plan décennal de remise à niveau des infrastructures relèvent d'un plan d'investissement massif.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/un-new-deal-productif",
+          "title": "Un New Deal productif — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Je propose un véritable New Deal productif français. Un fonds souverain doté d’au moins 400 milliards d’euros, alimenté notamment par l’épargne des Français, permettant d’investir 40 milliards d’euros par an pendant dix ans."
+        },
+        {
+          "url": "https://www.npolony.fr/projet/entretien",
+          "title": "Une maintenance différée ne disparaît jamais",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-08-23",
+          "kind": "declaration",
+          "quote": "Un plan décennal de remise à niveau"
+        }
+      ]
+    },
+    "question-2027-dep-08": {
+      "answerIndex": 3,
+      "note": "La hausse annoncée vise les enseignants (et les internes en médecine), pas l'ensemble des fonctionnaires.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/l-ecole",
+          "title": "L’école — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Je revaloriserai leur rémunération de 20 à 30 % pendant mon quinquennat."
+        }
+      ]
+    },
+    "question-2027-eco-01": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/les-regles-du-commerce",
+          "title": "Les règles du commerce — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Nous instaurerons la réciprocité commerciale et une taxe carbone sur les importations extra-européennes dans les filières vitales, y compris sur les produits finis."
+        },
+        {
+          "url": "https://www.npolony.fr/projet/produire",
+          "title": "La France doit recommencer à produire",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-08-23",
+          "kind": "declaration",
+          "quote": "La réciprocité commerciale, comme la priorité nationale dans la production et les achats, ne sont pas du repli."
+        }
+      ]
+    },
+    "question-2027-eco-02": {
+      "answerIndex": 0,
+      "note": "L'ambition est massive (un million d'emplois industriels), mais le programme cible sept filières stratégiques : la réponse reste entre « massivement » et « de façon ciblée ».",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/un-new-deal-productif",
+          "title": "Un New Deal productif — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Avec un objectif : créer un million d’emplois industriels directs d’ici 2037."
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/les-regles-du-commerce",
+          "title": "Les règles du commerce — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Mais réindustrialiser suppose aussi de revoir les règles du commerce. Nous instaurerons la réciprocité commerciale et une taxe carbone sur les importations extra-européennes dans les filières vitales"
+        }
+      ]
+    },
+    "question-2027-eco-03b": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/communiques",
+          "title": "Électricité : libérons EDF du dogme européen de la concurrence !",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026",
+          "kind": "communique",
+          "quote": "L’électricité est un bien stratégique, pas un marché comme les autres !"
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/les-transports",
+          "title": "Les transports — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "il faut réexaminer le fonctionnement des concessions autoroutières, les conditions de rémunération des concessionnaires et les possibilités de retour de ces infrastructures dans le giron public."
+        }
+      ]
+    },
+    "question-2027-eco-04": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/produire",
+          "title": "La France doit recommencer à produire",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-08-23",
+          "kind": "declaration",
+          "quote": "prendre des participations"
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-role-de-l-etat",
+          "title": "Le rôle de l’État — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Je referai du Commissariat au Plan un véritable instrument de planification stratégique, mobilisant les compétences scientifiques, industrielles et économiques de la nation."
+        }
+      ]
+    },
+    "question-2027-eco-07": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/la-sante",
+          "title": "La santé — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Les médicaments. Le matériel médical. Les tests de diagnostic. Les technologies de demain. Tout cela, je veux que la France le fabrique à nouveau."
+        },
+        {
+          "url": "https://www.npolony.fr/natacha-polony/ma-vision",
+          "title": "Ma vision pour la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026",
+          "kind": "declaration",
+          "quote": "Produire son énergie. Ses médicaments essentiels. Les machines et les technologies dont dépend notre souveraineté. Produire une alimentation de qualité."
+        }
+      ]
+    },
+    "question-2027-fin-01": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/comment-en-sommes-nous-arrives-la",
+          "title": "Comment en sommes-nous arrivés là ? — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Nous avons confondu la richesse avec la financiarisation de l’économie."
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/un-new-deal-productif",
+          "title": "Un New Deal productif — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Je séparerai les banques de dépôt des banques d’investissement."
+        }
+      ]
+    },
+    "question-2027-fin-05": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Son programme prévoit des recettes supplémentaires sur les héritages de plusieurs millions d'euros, donc des droits alourdis sur les grosses successions.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs."
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/depense-publique-et-justice-fiscale",
+          "title": "Dépense publique et justice fiscale — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "réformer la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs."
+        }
+      ]
+    },
+    "question-2027-gouv-04": {
+      "answerIndex": 1,
+      "note": "Elle veut un RIC à la suisse, mais sans révocation des élus et sans les lois budgétaires : la réponse reste entre les deux premières options.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Inspiré du modèle suisse, le référendum d’initiative citoyenne leur permettra de proposer une modification de la Constitution avec un million de signatures en dix-huit mois"
+        },
+        {
+          "url": "https://www.npolony.fr/natacha-polony/mes-principes",
+          "title": "Mes principes",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026",
+          "kind": "declaration",
+          "quote": "Le peuple doit être consulté régulièrement par voie référendaire comme le demande notre constitution."
+        }
+      ]
+    },
+    "question-2027-gouv-05": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-role-de-l-etat",
+          "title": "Le rôle de l’État — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "La question n’est pas de savoir si l’État doit être plus gros ou plus petit. C’est de savoir ce qu’il doit faire. La puissance publique ne se mesure pas au nombre de formulaires qu’elle produit."
+        }
+      ]
+    },
+    "question-2027-gouv-06": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 1,
+      "note": "Son programme veut rétablir l'effectivité de la sanction pénale par des peines planchers : elle demande plus de fermeté, pas moins d'État.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive."
+        }
+      ]
+    },
+    "question-2027-gouv-08": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/natacha-polony/mes-principes",
+          "title": "Mes principes",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026",
+          "kind": "declaration",
+          "quote": "La démocratie ne consiste pas à demander périodiquement leur avis aux citoyens avant de leur expliquer que les décisions importantes se prennent ailleurs."
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/responsabilite-politique-et-souverainete-populaire",
+          "title": "Responsabilité politique et souveraineté populaire — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "La ratification parlementaire du traité de Lisbonne, trois ans après le non du peuple français, a laissé une fracture profonde dans notre démocratie."
+        }
+      ]
+    },
+    "question-2027-gouv-09": {
+      "answerIndex": 3,
+      "note": "Elle refuse une loi propre à la Corse et propose une reconnaissance par un discours solennel, avec plus de moyens locaux (levier fiscal, compétence générale).",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/corse",
+          "title": "Des solutions à appliquer patiemment, dans la durée, avec respect",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-06-20",
+          "kind": "declaration",
+          "quote": "Tous les citoyens étant égaux, ils ont le droit d’obéir à la même loi"
+        }
+      ]
+    },
+    "question-2027-ia-04": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 5,
+      "note": "Elle veut taxer les gains de l'automatisation pour les redistribuer, « sans pénaliser l'innovation », et non freiner le remplacement.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Une contribution sociale sur les gains issus de l’automatisation lorsqu’ils alimentent les dividendes permettra de faire bénéficier l’ensemble de la société de ces transformations. […] sans pénaliser l’innovation ni l’investissement productif."
+        }
+      ]
+    },
+    "question-2027-ia-05": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 5,
+      "note": "Elle défend le travail comme une dimension essentielle de l'existence et critique la réduction du temps de travail à 32 heures.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-travail",
+          "title": "Le travail — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Il nous permet de vivre, d’acquérir notre autonomie, mais aussi d’apprendre, de transmettre et de participer à une œuvre collective."
+        },
+        {
+          "url": "https://shows.acast.com/vox-polony/episodes/les-32-heures-ou-le-degre-zero-de-la-pensee-politique",
+          "title": "Les 32 heures ou le degré zéro de la pensée politique",
+          "publisher": "Marianne (podcast Vox Polony)",
+          "date": "2021-10-21",
+          "kind": "tribune",
+          "quote": "Une société qui a décrété collectivement que « le travail » est aliénant et qui élève ses enfants dans l’idée qu’il ne peut être qu’un élément pénible prive ses membres d’une dimension essentielle de l’existence humaine"
+        }
+      ]
+    },
+    "question-2027-ia-10": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 5,
+      "note": "Elle veut porter la recherche à 3 % du PIB et y investir notamment dans l'IA et la robotique.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/un-new-deal-productif",
+          "title": "Un New Deal productif — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Et je porterai l’effort national de recherche et développement à 3 % du PIB au cours du quinquennat. Nous investirons dans les médicaments, les semi-conducteurs, les machines-outils, l’énergie, les transports, l’intelligence artificielle et la robotique."
+        }
+      ]
+    },
+    "question-2027-ia-11": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 5,
+      "note": "Elle compte les centres de calcul pour l'IA parmi ce que la relance du nucléaire doit permettre de développer.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/l-energie-et-le-nucleaire",
+          "title": "L’énergie et le nucléaire — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Il faut de l’électricité pour produire de l’acier. Pour fabriquer des médicaments. Pour faire fonctionner des machines-outils. Pour développer les centres de calcul nécessaires à l’intelligence artificielle."
+        }
+      ]
+    },
+    "question-2027-log-02b": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Elle propose un système national de points (modèle néerlandais) fixant le loyer maximal, avec un gel de cinq ans des loyers plafonnés, et non un encadrement limité à quelques villes.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Inspiré du modèle néerlandais, un système national de points permettra de déterminer le loyer maximal des logements soumis à la réglementation […] Les loyers nouvellement plafonnés seront gelés pendant cinq ans"
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-logement",
+          "title": "Le logement — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Nous instaurerons, sur le modèle néerlandais, un plafonnement des loyers selon la qualité réelle des logements, avec un gel des loyers plafonnés pendant cinq ans, sauf amélioration du logement."
+        }
+      ]
+    },
+    "question-2027-log-03": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-logement",
+          "title": "Le logement — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Nous réglementerons strictement les Airbnb en zone tendue, mobiliserons les bureaux vacants et taxerons davantage la multipropriété dans les zones où sévit la pénurie."
+        },
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "une véritable politique de désinflation locative : contrôle extrêmement strict des « Airbnb »"
+        }
+      ]
+    },
+    "question-2027-log-04": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/ecoliers",
+          "title": "Ton avenir n’est pas écrit à ta naissance",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-09-04",
+          "kind": "declaration",
+          "quote": "« un moratoire sur les fermetures d’écoles rurales pendant que nous réorganiserons notre carte scolaire »"
+        },
+        {
+          "url": "https://www.npolony.fr/projet/train",
+          "title": "Le train doit de nouveau relier nos territoires",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-11-17",
+          "kind": "declaration",
+          "quote": "« Le train ne peut plus seulement traverser les territoires, le train doit de nouveau relier nos territoires. »"
+        }
+      ]
+    },
+    "question-2027-log-09": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Elle annonce un grand plan national de construction de logements, notamment sociaux : c'est un renforcement, pas un statu quo (elle ne parle pas des quotas SRU).",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-logement",
+          "title": "Le logement — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Je lancerai un grand plan national de construction de logements, notamment sociaux et familiaux."
+        }
+      ]
+    },
+    "question-2027-log-07": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-logement",
+          "title": "Le logement — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Nous avons progressivement laissé s’installer une situation dans laquelle le logement est devenu, pour une partie considérable de la population, le principal obstacle à l’autonomie. Des jeunes travaillent mais ne peuvent quitter le domicile de leurs parents."
+        }
+      ]
+    },
+    "question-2027-log-10": {
+      "answerIndex": 2,
+      "note": "Elle veut simplifier les procédures sans parler d'alléger les normes ni le ZAN.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-logement",
+          "title": "Le logement — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Nous simplifierons les procédures et redonnerons aux communes les moyens financiers et les incitations nécessaires pour construire."
+        }
+      ]
+    },
+    "question-2027-num-04": {
+      "answerIndex": 3,
+      "note": "Le stockage public en France concerne les œuvres numériques et la priorité aux achats publics vaut pour toute la production : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/alexandrie",
+          "title": "Alexandrie : vous achetez le jeu… mais vous appartient-il vraiment ?",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-11-18",
+          "kind": "programme",
+          "quote": "Avec Alexandrie, nous renforcerons la BnF et les institutions patrimoniales : stockage public sécurisé en France, conservation des anciennes machines, logiciels et outils d’émulation."
+        },
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Je souhaite instaurer une priorité à la production française, puis européenne, dans les achats publics."
+        }
+      ]
+    },
+    "question-2027-pol-02": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/natacha-polony/ma-vision",
+          "title": "Ma vision pour la France — Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "declaration",
+          "quote": "Vous connaissez la situation du pays. Elle est grave. […] La violence et les trafics empoisonnent des quartiers entiers."
+        }
+      ]
+    },
+    "question-2027-pol-03": {
+      "answerIndex": 0,
+      "previousAnswerIndex": 1,
+      "note": "Sa mesure justice porte sur la certitude et la sévérité de la sanction (peines planchers dès la première condamnation), pas sur les moyens de la justice.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France — Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "L’efficacité de la justice repose autant sur la certitude de la sanction que sur sa sévérité. […] L’objectif est de rétablir l’effectivité de la sanction pénale et de restaurer la confiance des citoyens dans la justice."
+        },
+        {
+          "url": "https://shows.acast.com/vox-polony/episodes/combien-delias-faudra-t-il-encore-pour-que-la-loi-retrouve-s",
+          "title": "\"Combien d’Elias faudra-t-il encore pour que la loi retrouve sa force et la civilisation, ses repères ?\"",
+          "publisher": "Marianne (podcast Vox Polony)",
+          "date": "2025-05-28",
+          "kind": "tribune",
+          "quote": "Combien d’Elias faudra-t-il encore pour que la loi retrouve sa force et la civilisation, ses repères ?"
+        }
+      ]
+    },
+    "question-2027-pol-04": {
+      "answerIndex": 1,
+      "previousAnswerIndex": 2,
+      "note": "Elle propose des peines planchers de prison ferme dès la première condamnation pour violence ou narcotrafic : une doctrine plutôt répressive.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France — Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive"
+        }
+      ]
+    },
+    "question-2027-pol-12": {
+      "answerIndex": 2,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/videos",
+          "title": "J'ai choisi Avignon pour être aux côtés de ces Français qui se mobilisent — Vidéos — Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-10-17",
+          "kind": "declaration",
+          "quote": "Je condamne les violences qui ont gâché cette journée. Le retour à l’ordre est indispensable mais ne dispense pas le gouvernement d’écouter les justes revendications des manifestants pacifiques."
+        }
+      ]
+    },
+    "question-2027-fisc-01": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/depense-publique-et-justice-fiscale",
+          "title": "Dépense publique et justice fiscale — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Je propose d’amplifier la progressivité de l’impôt sur le revenu en ajoutant de nouvelles tranches."
+        },
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines"
+        }
+      ]
+    },
+    "question-2027-fisc-02": {
+      "answerIndex": 1,
+      "note": "Le constat est sévère, mais la mesure chiffrée (250 € nets) passe par les cotisations et non par l'impôt : « diminuer un peu » est conservé.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/depense-publique-et-justice-fiscale",
+          "title": "Dépense publique et justice fiscale — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Elle s’abat sans pitié sur les classes moyennes qui n’en peuvent plus, avec des effets de seuil idiots, et elle n’atteint quasiment plus les oligarques, ces nouveaux privilégiés."
+        }
+      ]
+    },
+    "question-2027-fisc-04": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/depense-publique-et-justice-fiscale",
+          "title": "Dépense publique et justice fiscale — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "La justice fiscale suppose donc de lutter contre la fraude – qui est du vol, rappelons-le –, contre les abus de l’optimisation fiscale, qui est une forme d’égoïsme"
+        }
+      ]
+    },
+    "question-2027-fisc-05": {
+      "answerIndex": 1,
+      "note": "Elle veut taxer davantage les très hauts patrimoines hors actifs productifs, sans parler d'un retour à l'ISF d'avant 2018.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs."
+        }
+      ]
+    },
+    "question-2027-fisc-10": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/les-transports",
+          "title": "Les transports — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Dans de nombreux territoires, la voiture n’est pas un luxe. Elle est indispensable. La fiscalité des carburants doit tenir compte de cette réalité."
+        },
+        {
+          "url": "https://www.npolony.fr/projet/carburants",
+          "title": "Une taxe flottante sur les carburants",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-09-23",
+          "kind": "declaration",
+          "quote": "La France pourrait remettre en place une TICPE flottante, comme je le propose depuis des mois."
+        }
+      ]
+    },
+    "question-2027-fisc-08": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/depense-publique-et-justice-fiscale",
+          "title": "Dépense publique et justice fiscale — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Lorsque les petites entreprises sont confrontées à des obligations que les grandes multinationales peuvent contourner grâce à des montages sophistiqués."
+        }
+      ]
+    },
+    "question-2027-fisc-09": {
+      "answerIndex": 2,
+      "note": "La taxe proposée est permanente mais ne vise que les gains de l'automatisation, pas tous les profits exceptionnels.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Une contribution sociale sur les surprofits issus de l’intelligence artificielle et de la robotisation"
+        }
+      ]
+    },
+    "question-2027-pa-02b": {
+      "answerIndex": 3,
+      "note": "Elle veut sortir l'électricité de la logique de marché pour garantir un prix bas et stable (EDF monopole public), sans parler précisément d'un blocage des prix par la loi.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/communiques",
+          "title": "Électricité : libérons EDF du dogme européen de la concurrence !",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-10-27",
+          "kind": "communique",
+          "quote": "La priorité doit être d’investir dans notre production, de garantir aux Français et à nos entreprises une électricité à prix stable et bas, et enfin de retrouver la maîtrise de notre destin énergétique. L’électricité doit servir la Nation, pas les artifices d’un marché organisé pour la concurrence."
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/l-energie-et-le-nucleaire",
+          "title": "L’énergie et le nucléaire — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Je rendrai à EDF sa vocation de grand service public national monopolistique, comme le propose Jean-Marc Jancovici"
+        }
+      ]
+    },
+    "question-2027-pa-03": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/train",
+          "title": "Le train doit de nouveau relier nos territoires",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-11-17",
+          "kind": "declaration",
+          "quote": "« Encore trop souvent, pour les trajets nationaux, voire européens, l’avion est beaucoup moins cher que le train. Si on veut promouvoir l’utilisation du train, il faut le rendre plus attractif, avec des tarifs plus compétitifs et une efficacité accrue. »"
+        }
+      ]
+    },
+    "question-2027-pa-04": {
+      "answerIndex": 2,
+      "note": "Seul le programme Outre-mer demande explicitement d'encadrer les marges ; pour l'Hexagone, elle veut examiner les marges des distributeurs.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/outre-mer/programme-outre-mer.pdf",
+          "title": "Programme Outre-mer — Aux avant-postes de la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026",
+          "kind": "programme",
+          "quote": "Relocaliser et privilégier le « produit local » (clauses dans les marchés publics, soutien aux filières), encadrer les marges abusives"
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/l-agriculture",
+          "title": "L’agriculture — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Nous devons rééquilibrer les rapports de force entre producteurs, transformateurs et distributeurs. Il faut examiner la formation des prix tout au long des filières. La concentration de certains acteurs. Les marges."
+        }
+      ]
+    },
+    "question-2027-pa-05": {
+      "answerIndex": 1,
+      "note": "La hausse des salaires nets passe par un transfert de cotisations vers la CSG.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-pouvoir-d-achat",
+          "title": "Le pouvoir d’achat — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Je propose une augmentation de 250 euros du salaire net mensuel jusqu’à 4 500 euros brut, grâce à des économies sur les niches fiscales, les aides aux entreprises non conditionnées et grâce à une refonte du financement de notre protection sociale"
+        }
+      ]
+    },
+    "question-2027-pa-06": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Elle propose une TICPE flottante (la taxe baisse quand le prix monte) pour amortir les hausses, pas une baisse durable des taxes.",
+      "sources": [
+        {
+          "url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
+          "title": "Natacha Polony : \"Le Rassemblement National ne dit pas des choses fausses sur tout\"",
+          "publisher": "Sud Radio",
+          "date": "2026-09-15",
+          "kind": "interview",
+          "quote": "La taxe flottante sur les produits pétroliers est une mesure de bon sens qui s'adapte à la réalité du moment en absorbant les fluctuations internationales : quand les prix de l'essence montent, les taxes baissent."
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/les-transports",
+          "title": "Les transports — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "La fiscalité des carburants doit tenir compte de cette réalité. Nous devons étudier les mécanismes permettant d’amortir certaines variations brutales des prix."
+        }
+      ]
+    },
+    "question-2027-edu-01b": {
+      "answerIndex": 1,
+      "note": "Elle veut augmenter de 20 à 30 % le salaire des professeurs, tout en déplaçant des moyens du lycée vers le primaire.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/l-ecole",
+          "title": "L’école — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Je revaloriserai leur rémunération de 20 à 30 % pendant mon quinquennat."
+        },
+        {
+          "url": "https://www.sudradio.fr/sud-radio/no-future-et-irresponsabilite-generalisee-les-declarations-chocs-et-les-solutions-de-natacha-polony-pour-les-lycees-et-leducation",
+          "title": "Présidentielle 2027 : les propositions chocs de Natacha Polony pour sortir de la crise lycéenne et étudiante",
+          "publisher": "Sud Radio",
+          "date": "2026-10-14",
+          "kind": "interview",
+          "quote": "c'est de faire basculer les financements vers le primaire parce que c'est là que tout se joue. Nous payons beaucoup trop pour les lycées parce que nous avons pléthore d'options qui coûtent extrêmement cher."
+        }
+      ]
+    },
+    "question-2027-edu-02": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/natacha-polony/ma-vision",
+          "title": "Ma vision pour la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026",
+          "kind": "programme",
+          "quote": "Notre école ne tient plus sa promesse d’émancipation."
+        }
+      ]
+    },
+    "question-2027-edu-03": {
+      "answerIndex": 2,
+      "previousAnswerIndex": 3,
+      "note": "Audition ancienne mais seule prise de position trouvée : l'ordinateur est utile entre les mains de professeurs formés, mais le tout-numérique est une illusion, ce qui correspond à un usage modéré plutôt qu'à une limitation drastique.",
+      "sources": [
+        {
+          "url": "https://www.senat.fr/compte-rendu-commissions/20150525/ce_education.html",
+          "title": "Audition de Mme Natacha Polony, journaliste — commission d'enquête sur le service public de l'éducation",
+          "publisher": "Sénat",
+          "date": "2015-05-26",
+          "kind": "declaration",
+          "quote": "imaginer que l'on va révolutionner l'école par les technologies numériques est illusoire. [...] L'ordinateur peut être utile dès lors qu'il est utilisé à des fins pédagogiques par des enseignants bien formés."
+        }
+      ]
+    },
+    "question-2027-edu-04": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/un-new-deal-productif",
+          "title": "Un New Deal productif — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Et je porterai l’effort national de recherche et développement à 3 % du PIB au cours du quinquennat."
+        }
+      ]
+    },
+    "question-2027-edu-05": {
+      "answerIndex": 1,
+      "note": "Elle garde une sélection à l'entrée du supérieur, fondée sur des certifications nationales et sur les besoins du pays.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "À la fin du lycée, les niveaux atteints servent de repères pour l’accès aux formations du supérieur."
+        }
+      ]
+    },
+    "question-2027-edu-08": {
+      "answerIndex": 2,
+      "note": "Chronique ancienne très favorable au vêtement commun, sans dire s'il faut l'imposer partout.",
+      "sources": [
+        {
+          "url": "https://www.sudradio.fr/editorial/vers-le-retour-de-luniforme-a-lecole",
+          "title": "Vers le retour de l’uniforme à l’école ?",
+          "publisher": "Sud Radio",
+          "date": "2018-06-04",
+          "kind": "tribune",
+          "quote": "Mais quand la République en est à mesurer la longueur du tissu, elle a déjà perdu. Le vêtement commun est la seule manière de mettre un terme à ce genre de manifestation. Ça ne suffira pas, mais c’est finalement le meilleur outil d’intégration."
+        }
+      ]
+    },
+    "question-2027-edu-07": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/l-ecole",
+          "title": "L’école — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Nous créerons des certifications nationales anonymes, des groupes de compétences évolutifs et des effectifs réduits pour les élèves en difficulté."
+        }
+      ]
+    },
+    "question-2027-san-01": {
+      "answerIndex": 3,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/la-sante",
+          "title": "La santé — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Nous ouvrirons 4 000 places supplémentaires par an en médecine. Nous développerons les centres publics de santé, où les médecins pourront exercer comme salariés, et reconstruirons les capacités hospitalières."
+        }
+      ]
+    },
+    "question-2027-san-02": {
+      "answerIndex": 0,
+      "note": "Les hausses chiffrées concernent les internes et les généralistes ; rien de chiffré pour les infirmiers et aides-soignants.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "une revalorisation des rémunérations des internes de 2 500 à 3 000 € nets mensuels et des médecins généralistes"
+        }
+      ]
+    },
+    "question-2027-san-03b": {
+      "answerIndex": 4,
+      "previousAnswerIndex": 2,
+      "note": "Elle propose un service territorial obligatoire de trois ans pour les nouveaux médecins dans les territoires sous-dotés.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension permettra de déployer 10 000 généralistes et 10 000 spécialistes supplémentaires dans les territoires sous-dotés."
+        }
+      ]
+    },
+    "question-2027-san-06": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/handicap/programme-handicap.pdf",
+          "title": "Plan handicap — Programme de Natacha Polony pour 2027",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-01",
+          "kind": "programme",
+          "quote": "Je lancerai un plan d’urgence pour installer des psychiatres dans les territoires qui en manquent et garantirai la continuité des soins au passage à l’âge adulte."
+        }
+      ]
+    },
+    "question-2027-soc-06": {
+      "answerIndex": 2,
+      "note": "Éditorial de 2022 sous forme de question, sceptique sur la constitutionnalisation sans s’opposer au droit à l’IVG : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://shows.acast.com/vox-polony/episodes/constitutionnalisation-de-livg-une-basse-manoeuvre-politicie",
+          "title": "Constitutionnalisation de l’IVG : une basse manoeuvre politicienne ?",
+          "publisher": "Marianne (podcast Vox Polony)",
+          "date": "2022-06-27",
+          "kind": "tribune",
+          "quote": "Constitutionnalisation de l’IVG : une basse manoeuvre politicienne ? […] Faut-il pour autant craindre pour le droit à l’avortement en France ?"
+        }
+      ]
+    },
+    "question-2027-soc-07": {
+      "answerIndex": 1,
+      "note": "Éditoriaux de 2023-2024 : elle s’interroge sur un droit de « faire mourir » et insiste sur la lutte contre la solitude, sans trancher entre soins palliatifs seuls et aide à mourir encadrée : réponse actuelle conservée.",
+      "sources": [
+        {
+          "url": "https://shows.acast.com/vox-polony/episodes/au-dela-de-la-loi-fin-de-vie-lutter-contre-la-solitude-et-le",
+          "title": "\"Au-delà de la loi fin de vie, lutter contre la solitude et le sentiment d’inutilité\"",
+          "publisher": "Marianne (podcast Vox Polony)",
+          "date": "2024-05-30",
+          "kind": "tribune",
+          "quote": "Afin que cette loi soit bien une avancée, la société doit se donner les moyens pour que le moins possible de gens en viennent à avoir besoin d’elle."
+        }
+      ]
+    },
+    "question-2027-soc-08": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Elle a présenté un plan handicap de dix promesses (AESH fonctionnaires, congé handicap, Fonds national, loi de programmation) qui fait de l’accessibilité une priorité nationale.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/handicap",
+          "title": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-01",
+          "kind": "programme",
+          "quote": "Faire de l’accessibilité une priorité nationale à travers deux engagements concrets. Nous lancerons un plan national « Transports pour tous » […] Nous créerons également un Fonds national handicap, doté de plusieurs centaines de millions d’euros"
+        },
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-handicap",
+          "title": "Le handicap — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Nous devons faire de l’accessibilité une obligation effective, garantir l’accompagnement scolaire, favoriser l’emploi et l’autonomie financière, développer les capacités d’accueil spécialisées."
+        }
+      ]
+    },
+    "question-2027-soc-09": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Elle promet une loi de programmation sur le grand âge et l’autonomie dès la première année, avec dix ans de moyens garantis.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/handicap",
+          "title": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-01",
+          "kind": "programme",
+          "quote": "Inscrire ces engagements dans une loi de programmation sur le grand âge et l’autonomie, votée dès la première année du quinquennat, avec des moyens garantis sur dix ans."
+        }
+      ]
+    },
+    "question-2027-soc-10b": {
+      "answerIndex": 3,
+      "previousAnswerIndex": 2,
+      "note": "Pour la protection des enfants, elle veut former tous les professionnels en première ligne (policiers, magistrats, enseignants, personnels éducatifs et sociaux).",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/enfants",
+          "title": "Protéger les enfants, priorité absolue de la justice — Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-06-06",
+          "kind": "programme",
+          "quote": "Tous les professionnels en première ligne […] policiers, magistrats, enseignants, personnels éducatifs et sociaux, afin qu’ils puissent […] mieux détecter les signaux d’alerte"
+        }
+      ]
+    },
+    "question-2027-trav-12": {
+      "answerIndex": 0,
+      "note": "Elle veut consolider le financement collectif (CSG élargie, contribution sur les gains de l'automatisation) sans parler de capitalisation.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Elle contribuera au financement de nos retraites, à la réduction des prélèvements sur le travail et à la reconversion professionnelle des salariés concernés"
+        }
+      ]
+    },
+    "question-2027-trav-10": {
+      "answerIndex": 2,
+      "note": "Elle cite le Préambule de 1946, qui associe le devoir de travailler et le droit d'obtenir un emploi.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/le-travail",
+          "title": "Le travail — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "Il serait bon de rappeler au Conseil constitutionnel une disposition du Préambule de la Constitution du 27 octobre 1946, qu’il semble avoir complètement oubliée : « Chacun a le devoir de travailler et le droit d’obtenir un emploi. »"
+        }
+      ]
+    },
+    "question-2027-trav-11": {
+      "answerIndex": 1,
+      "note": "Elle baisse les cotisations patronales de toutes les entreprises en les basculant vers la CSG, mais pour augmenter les salaires, et veut supprimer les aides non conditionnées : réponse conservée faute de position nette sur les grandes entreprises.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "grâce à une refonte du financement de notre protection sociale, par un basculement d’une partie des cotisations sociales salariales et patronales vers une CSG à assiette élargie : moins taxer le travail et mieux taxer la richesse"
+        }
+      ]
+    },
+    "question-2027-trav-13": {
+      "answerIndex": 3,
+      "note": "La baisse des cotisations passe par un basculement vers la CSG, pour toutes les entreprises.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "grâce à une refonte du financement de notre protection sociale, par un basculement d’une partie des cotisations sociales salariales et patronales vers une CSG à assiette élargie : moins taxer le travail et mieux taxer la richesse"
+        }
+      ]
+    },
+    "question-2027-trav-05": {
+      "answerIndex": 1,
+      "note": "La hausse de 250 € nets vaut pour tous les salaires jusqu'à 4 500 € brut et passe par un transfert de cotisations, pas par une hausse du SMIC.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "J’augmenterai de 250 € le salaire net mensuel des Français jusqu’à 4 500 € brut"
+        }
+      ]
+    },
+    "question-2027-trav-07": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Une désindexation des pensions de retraite supérieures à 2 500 euros par mois […] afin de préserver le pouvoir d’achat des retraités les plus modestes."
+        }
+      ]
+    },
+    "question-2027-ue-01": {
+      "answerIndex": 1,
+      "note": "Elle critique durement les règles européennes mais veut les réformer de l’intérieur (ressources propres, préférence européenne), sans proposer de Frexit.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/discours/premier-meeting/les-regles-du-commerce",
+          "title": "Les règles du commerce — Discours de Natacha Polony",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12-12",
+          "kind": "declaration",
+          "quote": "J’exigerai une réforme de la décision européenne sur les ressources propres"
+        },
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "Je souhaite instaurer une priorité à la production française, puis européenne, dans les achats publics."
+        }
+      ]
+    },
+    "question-2027-ue-02": {
+      "answerIndex": 0,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/communiques",
+          "title": "Jean-Pierre Chevènement apporte son soutien à la candidature de Natacha Polony à l’élection présidentielle",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-10-29",
+          "kind": "communique",
+          "quote": "Ni Bruxelles ni Washington ne doivent se substituer à la volonté du peuple français."
+        },
+        {
+          "url": "https://www.npolony.fr/communiques",
+          "title": "Électricité : libérons EDF du dogme européen de la concurrence !",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-10-27",
+          "kind": "communique",
+          "quote": "Or, une fois encore, le dogme européen de la concurrence menace notre souveraineté énergétique."
+        }
+      ]
+    },
+    "question-2027-ue-05": {
+      "answerIndex": 1,
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/monnaie",
+          "title": "Une France qui retrouve sa place à la table",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-07-04",
+          "kind": "programme",
+          "quote": "Il doit demander à la Banque de France de porter une véritable vision française au sein de la Banque centrale européenne, dans le respect des traités."
+        }
+      ]
+    },
+    "question-2027-ue-06": {
+      "answerIndex": 3,
+      "note": "Elle veut renégocier Schengen et mener une politique nationale (méthode danoise, asile externalisé) ; le « contrôle total » des frontières n’est pas dit en ces termes.",
+      "sources": [
+        {
+          "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+          "title": "15 mesures pour changer la France",
+          "publisher": "Natacha Polony (site de campagne)",
+          "date": "2026-12",
+          "kind": "programme",
+          "quote": "La maîtrise de l’immigration est une condition de notre souveraineté et de la réussite de l’intégration. […] Cette politique s’accompagnera d’une renégociation des accords de Schengen"
+        }
+      ]
+    }
+  },
+  "unsourced": [
+    "question-2027-ae-02",
+    "question-2027-ae-03",
+    "question-2027-ae-05",
+    "question-2027-ae-06",
+    "question-2027-ae-07",
+    "question-2027-ae-08",
+    "question-2027-ae-09",
+    "question-2027-ae-10b",
+    "question-2027-ae-11",
+    "question-2027-ae-13",
+    "question-2027-ae-14",
+    "question-2027-ae-15",
+    "question-2027-agri-01",
+    "question-2027-agri-03",
+    "question-2027-agri-05",
+    "question-2027-climat-01",
+    "question-2027-climat-03",
+    "question-2027-climat-05",
+    "question-2027-climat-06",
+    "question-2027-climat-08",
+    "question-2027-corr-06",
+    "question-2027-cult-01",
+    "question-2027-cult-02",
+    "question-2027-cult-03",
+    "question-2027-cult-05",
+    "question-2027-cult-06",
+    "question-2027-immi-04",
+    "question-2027-immi-05",
+    "question-2027-immi-08",
+    "question-2027-immi-10",
+    "question-2027-immi-11",
+    "question-2027-dep-01",
+    "question-2027-dep-07",
+    "question-2027-dep-09",
+    "question-2027-eco-05",
+    "question-2027-fin-02",
+    "question-2027-fin-03",
+    "question-2027-fin-04",
+    "question-2027-fin-06",
+    "question-2027-gouv-01",
+    "question-2027-gouv-02b",
+    "question-2027-gouv-03",
+    "question-2027-gouv-07b",
+    "question-2027-ia-03",
+    "question-2027-ia-01",
+    "question-2027-ia-02",
+    "question-2027-ia-06",
+    "question-2027-ia-07",
+    "question-2027-ia-08",
+    "question-2027-ia-09b",
+    "question-2027-ia-12",
+    "question-2027-ia-13",
+    "question-2027-ia-14",
+    "question-2027-ia-15",
+    "question-2027-ia-16",
+    "question-2027-ia-17",
+    "question-2027-ia-18",
+    "question-2027-ia-19",
+    "question-2027-log-05",
+    "question-2027-log-13",
+    "question-2027-log-08",
+    "question-2027-log-11",
+    "question-2027-log-12",
+    "question-2027-log-14",
+    "question-2027-num-01",
+    "question-2027-num-02",
+    "question-2027-num-03",
+    "question-2027-num-05",
+    "question-2027-pol-01",
+    "question-2027-pol-05",
+    "question-2027-pol-06",
+    "question-2027-pol-07",
+    "question-2027-pol-17",
+    "question-2027-pol-09",
+    "question-2027-pol-10",
+    "question-2027-pol-11",
+    "question-2027-pol-13",
+    "question-2027-pol-14",
+    "question-2027-pol-19",
+    "question-2027-pol-18",
+    "question-2027-pol-15",
+    "question-2027-pol-16",
+    "question-2027-fisc-03",
+    "question-2027-fisc-06",
+    "question-2027-fisc-11",
+    "question-2027-fisc-12",
+    "question-2027-pa-01",
+    "question-2027-edu-06",
+    "question-2027-san-04",
+    "question-2027-san-05",
+    "question-2027-san-09",
+    "question-2027-san-07b",
+    "question-2027-san-08",
+    "question-2027-soc-01",
+    "question-2027-soc-02",
+    "question-2027-soc-03",
+    "question-2027-soc-04",
+    "question-2027-soc-05b",
+    "question-2027-soc-10c",
+    "question-2027-trav-01",
+    "question-2027-trav-15",
+    "question-2027-trav-16",
+    "question-2027-trav-17",
+    "question-2027-trav-02",
+    "question-2027-trav-09",
+    "question-2027-trav-04",
+    "question-2027-trav-06b",
+    "question-2027-trav-08b",
+    "question-2027-trav-14",
+    "question-2027-ue-04"
+  ]
+}

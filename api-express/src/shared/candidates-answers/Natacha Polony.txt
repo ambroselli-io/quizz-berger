@@ -57,7 +57,7 @@ question-2027-agri-01: Que pensez-vous de l'utilisation des pesticides dans l'ag
 [1] Il faut en sortir progressivement, sans mettre en danger la production alimentaire
 
 question-2027-agri-02b: Comment la France devrait-elle gérer la crise de l'eau et les sécheresses ?
-[1] Mieux partager l'eau entre les usages, recycler les eaux usées, et appliquer des restrictions plus strictes pendant les sécheresses
+[2] Économiser l'eau, mais aussi construire des retenues là où elles sont utiles
 
 question-2027-agri-03: Quelle place pour l'agriculture biologique en France ?
 [2] Il faut développer le bio progressivement, en aidant les agriculteurs à faire la transition
@@ -194,7 +194,7 @@ question-2027-dep-05: La France devrait-elle viser un budget à l'équilibre ?
 [1] On peut être en déficit tant que c'est raisonnable et que ça finance des investissements utiles
 
 question-2027-dep-06: Que devrait faire l'État avec ses dépenses d'investissement (infrastructures, transition écologique, recherche, numérique) ?
-[3] Il faut investir davantage, même si ça creuse la dette, car ça prépare l'avenir
+[4] Il faut un plan d'investissement massif : climat, transports, énergie, on a une génération de retard
 
 question-2027-dep-07: Que devrait faire l'État avec les aides sociales (RSA, allocations familiales, aides au logement, minima sociaux) ?
 [2] Il faut maintenir le niveau actuel, le filet de sécurité est correct
@@ -244,7 +244,7 @@ question-2027-fin-04: Que pensez-vous des sommets type Davos et des grands rende
 [1] Des rendez-vous qui servent surtout les plus riches et les multinationales
 
 question-2027-fin-05: Que pensez-vous des droits de succession (héritage) ?
-[2] Le système actuel est un bon compromis, il n'y a pas besoin de le changer
+[3] Il faut les alourdir pour réduire les inégalités de naissance et redistribuer les richesses
 
 question-2027-fin-06: Une entreprise qui entre en bourse lève des fonds en vendant des actions. Ensuite, ces actions s'échangent entre investisseurs : l'entreprise ne reçoit rien de plus, mais chacun peut revendre quand il veut. Que pensez-vous de la bourse ?
 [1] Elle a son utilité, mais ses inconvénients pèsent plus lourd
@@ -269,7 +269,7 @@ question-2027-gouv-05: Que pensez-vous de la bureaucratie et de l'administration
 [3] L'administration est certes lourde, mais elle protège les citoyens et garantit l'égalité
 
 question-2027-gouv-06: L'État est-il trop autoritaire ou pas assez ?
-[1] L'État empiète trop sur nos libertés individuelles, il faut le remettre à sa place
+[3] L'État n'est pas assez ferme, il faut plus d'autorité pour que les lois soient respectées
 
 question-2027-gouv-07b: Faut-il réduire le nombre de parlementaires (députés et sénateurs) ?
 [3] Non : garder le nombre actuel
@@ -294,10 +294,10 @@ question-2027-ia-02: Jusqu'où autoriser les implants cérébraux ?
 [4] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-04: Faut-il freiner ou accélérer le remplacement des salariés par l'IA et les robots ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[1] Le laisser suivre son cours
 
 question-2027-ia-05: Une société où l'on travaillerait beaucoup moins, ça vous fait envie ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[3] Plutôt non
 
 question-2027-ia-06: Si l'IA sait faire la plupart des métiers qualifiés, quelle valeur auront les diplômes sur le marché du travail par rapport à aujourd'hui ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -312,10 +312,10 @@ question-2027-ia-09b: Quel sera l'effet de l'IA sur la croissance française ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
 
 question-2027-ia-10: Combien d'argent public faut-il mettre dans l'IA et la robotique françaises ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[3] Plus
 
 question-2027-ia-11: Combien de data centers pour l'IA faut-il en France ?
-[5] Ça ne m'intéresse pas / Je n'ai pas d'avis
+[1] Davantage qu'aujourd'hui
 
 question-2027-ia-12: À quel point faut-il encadrer le développement de l'IA ?
 [5] Ça ne m'intéresse pas / Je n'ai pas d'avis
@@ -346,7 +346,7 @@ Logement:
 
 
 question-2027-log-02b: Que pensez-vous de l'encadrement des loyers ?
-[1] C'est une bonne mesure dans les zones où les loyers explosent
+[0] Il faut encadrer strictement les loyers partout en France, pas seulement dans quelques villes
 
 question-2027-log-03: Que pensez-vous des locations touristiques type Airbnb ?
 [1] Il faut les limiter strictement : nombre de jours par an, quotas par quartier
@@ -361,7 +361,7 @@ question-2027-log-13: Que faire de l'interdiction de louer les passoires thermiq
 [1] Repousser le calendrier
 
 question-2027-log-09: Quelle place pour le logement social (HLM) ?
-[2] Stable : il faut garder à peu près la part actuelle et les quotas de la loi SRU
+[3] Renforcée : il faut construire massivement des logements sociaux et relever les quotas SRU
 
 question-2027-log-07: Que pensez-vous du niveau actuel des prix du logement ?
 [3] Les prix sont déconnectés des revenus, c'est devenu invivable pour beaucoup
@@ -411,10 +411,10 @@ question-2027-pol-02: La France est-elle un pays sûr ?
 [1] Il y a de vrais problèmes d'insécurité dans certains territoires, l'État doit agir plus fermement
 
 question-2027-pol-03: Que pensez-vous de la justice en France ?
-[1] Manque de moyens (juges, tribunaux, procédures), il faut investir
+[0] Trop laxiste, il faut la durcir
 
 question-2027-pol-04: Quelle doctrine pénale faut-il privilégier ?
-[2] Équilibre entre répression et réinsertion
+[1] Plutôt répressif, avec quelques alternatives ciblées
 
 question-2027-pol-05: Comment lutter contre le terrorisme ?
 [2] Équilibre entre répression et prévention
@@ -515,7 +515,7 @@ question-2027-pa-05: Quel levier prioritaire pour améliorer le pouvoir d'achat 
 [1] Augmenter les salaires (notamment le SMIC)
 
 question-2027-pa-06: Les prix de l'essence et du diesel s'envolent : que doit faire l'État ?
-[3] Baisser durablement les taxes sur l'essence et le diesel
+[2] Garder les taxes, mais rendre aux Français ce que l'État gagne en plus grâce à la hausse
 
 
 Recherche et éducation:
@@ -528,7 +528,7 @@ question-2027-edu-02: L'école permet-elle vraiment de s'élever socialement ?
 [1] L'école aide un peu, mais les inégalités de départ pèsent encore trop lourd
 
 question-2027-edu-03: Quelle place pour les écrans et l'IA à l'école ?
-[3] Limiter drastiquement les écrans à l'école
+[2] Usage modéré, le numérique est un outil parmi d'autres
 
 question-2027-edu-04: Que pensez-vous du financement de la recherche publique ?
 [3] La France sous-investit gravement dans sa recherche, il faut rattraper le retard massivement
@@ -556,7 +556,7 @@ question-2027-san-02: Que pensez-vous de la rémunération du personnel soignant
 [0] Les revaloriser massivement
 
 question-2027-san-03b: Que pensez-vous des déserts médicaux ?
-[2] Des aides financières pour s'installer en zone sous-dotée
+[4] Obliger les jeunes médecins à exercer plusieurs années en zone sous-dotée
 
 question-2027-san-04: Que pensez-vous de la vaccination obligatoire ?
 [2] Certains vaccins essentiels doivent rester obligatoires, c'est une question de santé publique
@@ -599,19 +599,19 @@ question-2027-soc-06: L'IVG est désormais inscrite dans la Constitution. Qu'en 
 [2] C'était bien de le constitutionnaliser, mais la loi suffit, c'est avant tout symbolique
 
 question-2027-soc-07: Que pensez-vous de la fin de vie et de l'euthanasie ?
-[1] Le cadre actuel (sédation profonde) est suffisant, pas besoin d'aller vers l'euthanasie
+[1] Il fallait s'en tenir à la sédation profonde et développer les soins palliatifs, pas aller vers l'aide à mourir
 
 question-2027-soc-08: Que pensez-vous de ce que fait l'État pour les personnes handicapées (accessibilité, allocations, école, emploi, accompagnement) ?
-[2] Il faut faire beaucoup plus pour l'accessibilité, l'accompagnement et l'autonomie des personnes handicapées
+[3] Il faut en faire une priorité nationale, avec un plan massif
 
 question-2027-soc-09: Que pensez-vous de la prise en charge du grand âge (EHPAD, maintien à domicile, dépendance) ?
-[2] Il faut beaucoup plus de moyens : personnel en EHPAD, aide à domicile, soutien aux aidants
+[3] C'est une urgence nationale : il faut une grande loi Grand âge avec un plan massif
 
 question-2027-soc-10c: Que pensez-vous de la loi « intégrale » contre les violences sexistes et sexuelles, examinée à l'Assemblée depuis octobre 2026 ?
 [2] Voter le texte, avec des moyens renforcés pour les dispositifs les plus urgents (unités spécialisées, juges dédiés)
 
 question-2027-soc-10b: Jusqu'où l'État doit-il aller pour prévenir les violences sexistes et sexuelles, avant qu'elles arrivent ?
-[2] En plus, éduquer les jeunes : parler régulièrement de respect et de consentement à l'école
+[3] En plus, former les adultes en contact avec les victimes et le public : enseignants, soignants, policiers, gendarmes, magistrats, encadrants sportifs
 
 
 Travail, Chômage, Retraite:

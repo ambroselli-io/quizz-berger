@@ -599,7 +599,7 @@ question-2027-soc-06: L'IVG est désormais inscrite dans la Constitution. Qu'en 
 [3] C'est aller trop loin, l'IVG n'avait pas besoin d'être dans la Constitution
 
 question-2027-soc-07: Que pensez-vous de la fin de vie et de l'euthanasie ?
-[1] Le cadre actuel (sédation profonde) est suffisant, pas besoin d'aller vers l'euthanasie
+[1] Il fallait s'en tenir à la sédation profonde et développer les soins palliatifs, pas aller vers l'aide à mourir
 
 question-2027-soc-08: Que pensez-vous de ce que fait l'État pour les personnes handicapées (accessibilité, allocations, école, emploi, accompagnement) ?
 [2] Il faut faire beaucoup plus pour l'accessibilité, l'accompagnement et l'autonomie des personnes handicapées

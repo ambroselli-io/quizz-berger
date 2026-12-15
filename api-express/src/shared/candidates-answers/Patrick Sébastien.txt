@@ -599,7 +599,7 @@ question-2027-soc-06: L'IVG est désormais inscrite dans la Constitution. Qu'en 
 [2] C'était bien de le constitutionnaliser, mais la loi suffit, c'est avant tout symbolique
 
 question-2027-soc-07: Que pensez-vous de la fin de vie et de l'euthanasie ?
-[2] Il faut aller vers une légalisation très encadrée de l'aide à mourir pour les malades en fin de vie
+[2] L'aide à mourir très encadrée, réservée aux malades en fin de vie, comme le prévoit la loi de 2026, c'est le bon équilibre
 
 question-2027-soc-08: Que pensez-vous de ce que fait l'État pour les personnes handicapées (accessibilité, allocations, école, emploi, accompagnement) ?
 [3] Il faut en faire une priorité nationale, avec un plan massif

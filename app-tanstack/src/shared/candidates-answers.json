@@ -46581,7 +46581,7 @@
       {
         "themeId": "theme-2027-agriculture",
         "questionId": "question-2027-agri-02b",
-        "answerIndex": 1
+        "answerIndex": 2
       },
       {
         "themeId": "theme-2027-agriculture",
@@ -46776,7 +46776,7 @@
       {
         "themeId": "theme-2027-depenses",
         "questionId": "question-2027-dep-06",
-        "answerIndex": 3
+        "answerIndex": 4
       },
       {
         "themeId": "theme-2027-depenses",
@@ -46846,7 +46846,7 @@
       {
         "themeId": "theme-2027-finance",
         "questionId": "question-2027-fin-05",
-        "answerIndex": 2
+        "answerIndex": 3
       },
       {
         "themeId": "theme-2027-finance",
@@ -46881,7 +46881,7 @@
       {
         "themeId": "theme-2027-gouvernance",
         "questionId": "question-2027-gouv-06",
-        "answerIndex": 1
+        "answerIndex": 3
       },
       {
         "themeId": "theme-2027-gouvernance",
@@ -46916,12 +46916,12 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-04",
-        "answerIndex": 5
+        "answerIndex": 1
       },
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-05",
-        "answerIndex": 5
+        "answerIndex": 3
       },
       {
         "themeId": "theme-2027-ia",
@@ -46946,12 +46946,12 @@
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-10",
-        "answerIndex": 5
+        "answerIndex": 3
       },
       {
         "themeId": "theme-2027-ia",
         "questionId": "question-2027-ia-11",
-        "answerIndex": 5
+        "answerIndex": 1
       },
       {
         "themeId": "theme-2027-ia",
@@ -46996,7 +46996,7 @@
       {
         "themeId": "theme-2027-logement",
         "questionId": "question-2027-log-02b",
-        "answerIndex": 1
+        "answerIndex": 0
       },
       {
         "themeId": "theme-2027-logement",
@@ -47016,7 +47016,7 @@
       {
         "themeId": "theme-2027-logement",
         "questionId": "question-2027-log-09",
-        "answerIndex": 2
+        "answerIndex": 3
       },
       {
         "themeId": "theme-2027-logement",
@@ -47076,12 +47076,12 @@
       {
         "themeId": "theme-2027-police",
         "questionId": "question-2027-pol-03",
-        "answerIndex": 1
+        "answerIndex": 0
       },
       {
         "themeId": "theme-2027-police",
         "questionId": "question-2027-pol-04",
-        "answerIndex": 2
+        "answerIndex": 1
       },
       {
         "themeId": "theme-2027-police",
@@ -47226,7 +47226,7 @@
       {
         "themeId": "theme-2027-pouvoir-achat",
         "questionId": "question-2027-pa-06",
-        "answerIndex": 3
+        "answerIndex": 2
       },
       {
         "themeId": "theme-2027-education",
@@ -47241,7 +47241,7 @@
       {
         "themeId": "theme-2027-education",
         "questionId": "question-2027-edu-03",
-        "answerIndex": 3
+        "answerIndex": 2
       },
       {
         "themeId": "theme-2027-education",
@@ -47281,7 +47281,7 @@
       {
         "themeId": "theme-2027-sante",
         "questionId": "question-2027-san-03b",
-        "answerIndex": 2
+        "answerIndex": 4
       },
       {
         "themeId": "theme-2027-sante",
@@ -47351,12 +47351,12 @@
       {
         "themeId": "theme-2027-societe",
         "questionId": "question-2027-soc-08",
-        "answerIndex": 2
+        "answerIndex": 3
       },
       {
         "themeId": "theme-2027-societe",
         "questionId": "question-2027-soc-09",
-        "answerIndex": 2
+        "answerIndex": 3
       },
       {
         "themeId": "theme-2027-societe",
@@ -47366,7 +47366,7 @@
       {
         "themeId": "theme-2027-societe",
         "questionId": "question-2027-soc-10b",
-        "answerIndex": 2
+        "answerIndex": 3
       },
       {
         "themeId": "theme-travail-chomage-retraite-2027",
