@@ -3717,13 +3717,13 @@
       {
         "_id": "question-2027-soc-07",
         "fr": "Que pensez-vous de la fin de vie et de l'euthanasie ?",
-        "help": "Depuis la loi du 18 août 2026, un adulte atteint d'une maladie grave et incurable en phase avancée ou terminale, qui souffre de façon insupportable et peut exprimer librement sa volonté, peut demander une aide à mourir. Il prend lui-même le produit létal, sauf s'il n'en est pas capable. Avant, la loi permettait seulement une sédation profonde en toute fin de vie. Les opposants craignent des pressions sur les personnes fragiles et demandent d'abord plus de soins palliatifs.",
+        "help": "Depuis la loi du 18 août 2026, un adulte atteint d'une maladie grave et incurable en phase avancée ou terminale, qui souffre de façon insupportable et peut exprimer librement sa volonté, peut demander une aide à mourir. Il prend lui-même le produit létal, sauf s'il n'en est pas capable. Avant, la loi permettait seulement une sédation profonde en toute fin de vie. Les personnes concernées sont divisées : des malades et l'ADMD réclamaient ce droit, beaucoup de soignants en soins palliatifs et des associations de personnes handicapées craignent des pressions sur les plus fragiles et demandent d'abord plus de soins palliatifs.",
         "helpUrl": "https://fr.wikipedia.org/wiki/Euthanasie_en_France",
         "answers": [
           "La vie est sacrée, on ne doit jamais aider quelqu'un à mourir",
-          "Le cadre actuel (sédation profonde) est suffisant, pas besoin d'aller vers l'euthanasie",
-          "Il faut aller vers une légalisation très encadrée de l'aide à mourir pour les malades en fin de vie",
-          "Mourir dans la dignité est un droit fondamental, il faut légaliser l'euthanasie et le suicide assisté",
+          "Il fallait s'en tenir à la sédation profonde et développer les soins palliatifs, pas aller vers l'aide à mourir",
+          "L'aide à mourir très encadrée, réservée aux malades en fin de vie, comme le prévoit la loi de 2026, c'est le bon équilibre",
+          "Mourir dans la dignité est un droit fondamental, il faut aller plus loin et légaliser pleinement l'euthanasie et le suicide assisté",
           "Ça ne m'intéresse pas / Je n'ai pas d'avis"
         ],
         "scores": [
