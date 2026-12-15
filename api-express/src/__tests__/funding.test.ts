@@ -1,14 +1,15 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import prisma from "~/prisma";
+import { mailer } from "~/utils/admin-email";
 import { api, bearer, signup } from "./helpers";
 
-let sentEmails: Array<{ msg: { subject: string; text: string } }>;
+let sentEmails: Array<{ subject: string; text: string }>;
 
 beforeEach(() => {
   sentEmails = [];
-  vi.spyOn(globalThis, "fetch").mockImplementation(async (_url, init) => {
-    sentEmails.push(JSON.parse(init!.body as string));
-    return new Response("{}", { status: 200 });
+  vi.spyOn(mailer, "send").mockImplementation(async (message) => {
+    sentEmails.push(message as { subject: string; text: string });
+    return { envelope: { from: "", to: [] }, messageId: "" };
   });
 });
 
@@ -67,7 +68,7 @@ describe("validating a Tipeee donation", () => {
   it("records the amount typed by the admin in the ledger, once even if validated twice", async () => {
     const user = await signup("genereux");
     await api().post("/supporter/claim").set(bearer(user.token)).send({ tipeeePseudo: "berger75", amount: "5,50 €" });
-    const token = decodeURIComponent(sentEmails[0].msg.text.match(/token=(\S+)/)![1]);
+    const token = decodeURIComponent(sentEmails[0].text.match(/token=(\S+)/)![1]);
 
     const page = await api().get(`/supporter/validate?token=${encodeURIComponent(token)}`);
     expect(page.text).toContain('value="5.5"');
@@ -81,7 +82,7 @@ describe("validating a Tipeee donation", () => {
   it("records nothing when the amount is left empty", async () => {
     const user = await signup("genereux");
     await api().post("/supporter/claim").set(bearer(user.token)).send({ tipeeePseudo: "berger75", amount: "un café" });
-    const token = decodeURIComponent(sentEmails[0].msg.text.match(/token=(\S+)/)![1]);
+    const token = decodeURIComponent(sentEmails[0].text.match(/token=(\S+)/)![1]);
 
     await api().post("/supporter/validate").type("form").send({ token, amountEur: "" });
 
@@ -98,7 +99,7 @@ describe("/ideas", () => {
     const res = await propose(author.token, "Un comparateur de programmes", "Thème par thème");
 
     expect(res.status).toBe(200);
-    expect(sentEmails[0].msg.subject).toBe("Nouvelle idée de auteur : Un comparateur de programmes");
+    expect(sentEmails[0].subject).toBe("Nouvelle idée de auteur : Un comparateur de programmes");
     expect((await api().get("/ideas")).body.data).toEqual([]);
     expect((await api().get("/ideas").set(bearer(other.token))).body.data).toEqual([]);
     expect((await api().get("/ideas").set(bearer(author.token))).body.data).toMatchObject([

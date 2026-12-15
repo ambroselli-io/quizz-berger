@@ -21,8 +21,8 @@ module.exports = {
         EMAIL_1: process.env.EMAIL_1,
         SECRET: process.env.SECRET,
         SENTRY_DSN: process.env.SENTRY_DSN,
-        TIPIMAIL_API_KEY: process.env.TIPIMAIL_API_KEY,
-        TIPIMAIL_API_USER: process.env.TIPIMAIL_API_USER,
+        SMTP_USER: process.env.SMTP_USER,
+        SMTP_PASSWORD: process.env.SMTP_PASSWORD,
         WHITE_LIST_DOMAINS: process.env.WHITE_LIST_DOMAINS,
         // Shared with app-tanstack: authenticates the crawler batches posted by server.mjs to POST /visit/bots.
         ANALYTICS_BOT_TOKEN: process.env.ANALYTICS_BOT_TOKEN,

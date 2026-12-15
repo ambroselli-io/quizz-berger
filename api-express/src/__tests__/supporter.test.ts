@@ -2,15 +2,16 @@ import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import jwt from "jsonwebtoken";
 import prisma from "~/prisma";
 import { MAX_CHATS_PER_DAY } from "~/controllers/chat";
+import { mailer } from "~/utils/admin-email";
 import { api, bearer, signup } from "./helpers";
 
-let sentEmails: Array<{ msg: { subject: string; text: string } }>;
+let sentEmails: Array<{ subject: string; text: string }>;
 
 beforeEach(() => {
   sentEmails = [];
-  vi.spyOn(globalThis, "fetch").mockImplementation(async (_url, init) => {
-    sentEmails.push(JSON.parse(init!.body as string));
-    return new Response("{}", { status: 200 });
+  vi.spyOn(mailer, "send").mockImplementation(async (message) => {
+    sentEmails.push(message as { subject: string; text: string });
+    return { envelope: { from: "", to: [] }, messageId: "" };
   });
 });
 
@@ -22,7 +23,7 @@ const claim = (token: string, body: Record<string, unknown> = { tipeeePseudo: "b
   api().post("/supporter/claim").set(bearer(token)).send(body);
 
 const validationToken = () => {
-  const link = sentEmails[0].msg.text.match(/token=(\S+)/)![1];
+  const link = sentEmails[0].text.match(/token=(\S+)/)![1];
   return decodeURIComponent(link);
 };
 
@@ -34,9 +35,9 @@ describe("POST /supporter/claim", () => {
 
     expect(res.status).toBe(200);
     expect(sentEmails).toHaveLength(1);
-    expect(sentEmails[0].msg.subject).toBe("Don Tipeee déclaré par genereux (5 €)");
-    expect(sentEmails[0].msg.text).toContain("Pseudo Tipeee : berger75");
-    expect(sentEmails[0].msg.text).toContain("/supporter/validate?token=");
+    expect(sentEmails[0].subject).toBe("Don Tipeee déclaré par genereux (5 €)");
+    expect(sentEmails[0].text).toContain("Pseudo Tipeee : berger75");
+    expect(sentEmails[0].text).toContain("/supporter/validate?token=");
     expect(res.body.token).toBeUndefined();
     expect((await prisma.user.findUniqueOrThrow({ where: { id: user.id } })).supporterUntil).toBeNull();
   });

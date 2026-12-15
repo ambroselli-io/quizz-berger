@@ -65,8 +65,8 @@ export default function Confidentialite() {
               corriger les bugs&nbsp;;
             </li>
             <li>
-              <b>Tipimail</b> — utilisé uniquement pour nous transmettre les messages que vous nous envoyez via le
-              formulaire de contact.
+              <b>OVH</b> — notre messagerie, utilisée uniquement pour nous transmettre les messages que vous nous
+              envoyez via le formulaire de contact.
             </li>
           </ul>
           <p>
