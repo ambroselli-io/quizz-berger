@@ -875,7 +875,7 @@ export const candidacies: Candidacy[] = [
     status: 'declared',
     movement: 'Renaissance',
     summary:
-      "Gabriel Attal a officialisé sa candidature le 22 mai 2026 à Mur-de-Barrez, dans l'Aveyron, sous le slogan « La force d'agir ». Le 28 octobre 2026, il appelle à une « grande primaire des démocrates » pour désigner un candidat commun du centre et de la droite, ce qu'Édouard Philippe refuse.",
+      "Gabriel Attal a officialisé sa candidature le 22 mai 2026 à Mur-de-Barrez, dans l'Aveyron, sous le slogan « La force d'agir ». Le 28 octobre 2026, il appelle à une « grande primaire des démocrates » pour désigner un candidat commun du centre et de la droite, ce qu'Édouard Philippe refuse. Le 14 décembre, il prend acte que cette primaire n'aura pas lieu et maintient sa candidature jusqu'au premier tour.",
     quote: {
       text: "J'ai décidé d'être candidat.",
       source: {
@@ -937,6 +937,19 @@ export const candidacies: Candidacy[] = [
             label: 'Sud Radio (AFP)',
             url: 'https://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre',
             date: '2026-12-01',
+          },
+        ],
+      },
+      {
+        date: '2026-12-14',
+        type: 'step',
+        label:
+          "Dans un entretien au Figaro, il prend acte que la primaire de la droite et du centre n'aura pas lieu, en impute la responsabilité à Édouard Philippe et maintient sa candidature, sans ralliement en février.",
+        sources: [
+          {
+            label: 'LCP',
+            url: 'https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa',
+            date: '2026-12-14',
           },
         ],
       },
