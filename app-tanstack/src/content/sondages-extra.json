@@ -2305,6 +2305,161 @@
           "intentions": 49.5
         }
       ]
+    },
+    {
+      "poll_id": "extra-opinionway-cnews-2026-12-15-t1",
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "debut_enquete": "2026-12-14",
+      "fin_enquete": "2026-12-15",
+      "echantillon": 1001,
+      "source": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-CNEWS-Intentions-de-vote-presidentielle-2027-vague-6-15-decembre-2026.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2462",
+      "hypothese": "OpinionWay-2026-12-15-H1",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "1er Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 32
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 19
+        },
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 18
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 12
+        },
+        {
+          "candidat": "Édouard Philippe",
+          "parti": "Horizon",
+          "intentions": 7
+        },
+        {
+          "candidat": "Bruno Retailleau",
+          "parti": "Les Républicains",
+          "intentions": 3
+        },
+        {
+          "candidat": "Gabriel Attal",
+          "parti": "Renaissance",
+          "intentions": 2
+        },
+        {
+          "candidat": "Dominique de Villepin",
+          "parti": null,
+          "intentions": 2
+        },
+        {
+          "candidat": "Éric Zemmour",
+          "parti": "Reconquête",
+          "intentions": 2
+        },
+        {
+          "candidat": "Fabien Roussel",
+          "parti": "Parti Communiste Français",
+          "intentions": 1
+        },
+        {
+          "candidat": "Teddy Riner",
+          "parti": null,
+          "intentions": 1
+        },
+        {
+          "candidat": "Nicolas Dupont-Aignan",
+          "parti": "Debout la France",
+          "intentions": 1
+        },
+        {
+          "candidat": "Nathalie Arthaud",
+          "parti": "Lutte Ouvrière",
+          "intentions": 0.5
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-opinionway-cnews-2026-12-15-t2-melenchon",
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "debut_enquete": "2026-12-14",
+      "fin_enquete": "2026-12-15",
+      "echantillon": 1001,
+      "source": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-CNEWS-Intentions-de-vote-presidentielle-2027-vague-6-15-decembre-2026.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2462",
+      "hypothese": "OpinionWay-2026-12-15-H2_1",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 68
+        },
+        {
+          "candidat": "Jean-Luc Mélenchon",
+          "parti": "La France Insoumise",
+          "intentions": 32
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-opinionway-cnews-2026-12-15-t2-glucksmann",
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "debut_enquete": "2026-12-14",
+      "fin_enquete": "2026-12-15",
+      "echantillon": 1001,
+      "source": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-CNEWS-Intentions-de-vote-presidentielle-2027-vague-6-15-decembre-2026.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2462",
+      "hypothese": "OpinionWay-2026-12-15-H2_2",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 55
+        },
+        {
+          "candidat": "Raphaël Glucksmann",
+          "parti": "Place Publique",
+          "intentions": 45
+        }
+      ]
+    },
+    {
+      "poll_id": "extra-opinionway-cnews-2026-12-15-t2-lisnard",
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "debut_enquete": "2026-12-14",
+      "fin_enquete": "2026-12-15",
+      "echantillon": 1001,
+      "source": "https://www.opinion-way.com/wp-content/uploads/2026/12/OpinionWay-pour-CNEWS-Intentions-de-vote-presidentielle-2027-vague-6-15-decembre-2026.pdf",
+      "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2462",
+      "hypothese": "OpinionWay-2026-12-15-H2_3",
+      "population": "représentatif de la population française âgée de 18 ans et plus",
+      "tour": "2nd Tour",
+      "candidats": [
+        {
+          "candidat": "David Lisnard",
+          "parti": "Nouvelle Énergie",
+          "intentions": 51
+        },
+        {
+          "candidat": "Marine Le Pen",
+          "parti": "Rassemblement National",
+          "intentions": 49
+        }
+      ]
     }
   ]
 }
