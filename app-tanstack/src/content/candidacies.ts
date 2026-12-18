@@ -1077,6 +1077,19 @@ export const candidacies: Candidacy[] = [
           },
         ],
       },
+      {
+        date: '2026-12-16',
+        type: 'step',
+        label:
+          'La Cour de cassation refuse de transmettre sa QPC au Conseil constitutionnel : rien ne retarde plus l’examen de son pourvoi, prévu le 4 mars 2027.',
+        sources: [
+          {
+            label: 'Public Sénat',
+            url: 'https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite',
+            date: '2026-12-16',
+          },
+        ],
+      },
     ],
   },
   {
