@@ -5,6 +5,8 @@ import type { RouteProp } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '~/types/navigation';
 import getUserThemes from '~/utils/getUserThemes';
+import { shortName } from '~/utils/shortName';
+import { SKIPPED_ANSWER_INDEX } from '~/shared/utils/score';
 import useQuizz from '~/hooks/useQuizz';
 import useUser from '~/hooks/useUser';
 import useUserAnswers from '~/hooks/useUserAnswers';
@@ -23,6 +25,12 @@ interface Section {
   questions: { question: QuizzQuestion; theme: QuizzTheme; label: string }[];
 }
 
+const AnswerTag = ({ label, className }: { label: string; className: string }) => (
+  <View className={`rounded-full px-2 py-0.5 ${className}`}>
+    <Text className="text-xs font-semibold text-white">{label}</Text>
+  </View>
+);
+
 export default function AllQuestionsScreen() {
   const route = useRoute<Route>();
   const navigation = useNavigation<NativeStackNavigationProp<RootStackParamList, 'AllQuestions'>>();
@@ -38,6 +46,12 @@ export default function AllQuestionsScreen() {
 
   const [candidateAnswers, setCandidateAnswers] = useState<Candidate | null>(null);
   const userThemes = useMemo(() => getUserThemes(userAnswers, quizz), [userAnswers, quizz]);
+  const answeredIds = useMemo(
+    () => new Set(userAnswers.filter((a) => a.answerIndex !== SKIPPED_ANSWER_INDEX).map((a) => a.questionId)),
+    [userAnswers],
+  );
+  const isUnanswered = (question: QuizzQuestion) =>
+    forCandidate && userAnswers.length > 0 && !answeredIds.has(question._id);
   const isLoading = forCandidate && !candidateAnswers?.pseudo;
 
   useEffect(() => {
@@ -139,19 +153,22 @@ export default function AllQuestionsScreen() {
                   const isUserAnswer = forCandidate && !!userAnswers.find(isSameAnswer);
                   const isCandidateAnswer = forCandidate && !!candidateAnswers?.answers?.find(isSameAnswer);
                   return (
-                    <Text
+                    <View
                       key={answerIndex}
-                      className="rounded px-2 py-0.5 text-xs"
-                      style={{
-                        borderWidth: isUserAnswer ? 2 : 0,
-                        borderColor: 'black',
-                        color: isCandidateAnswer ? 'red' : '#374151',
-                      }}
+                      className="flex-row flex-wrap items-center gap-x-2 gap-y-1 rounded px-2 py-0.5"
+                      style={{ borderWidth: isUserAnswer ? 2 : 0, borderColor: 'black' }}
                     >
-                      {answerIndex + 1}. {answer}
-                    </Text>
+                      <Text className="shrink text-xs" style={{ color: isCandidateAnswer ? 'red' : '#374151' }}>
+                        {answerIndex + 1}. {answer}
+                      </Text>
+                      {isUserAnswer && <AnswerTag label="Vous" className="bg-quizz-dark" />}
+                      {isCandidateAnswer && <AnswerTag label={shortName(candidatePseudo)} className="bg-red-600" />}
+                    </View>
                   );
                 })}
+                {isUnanswered(question) && (
+                  <Text className="px-2 text-xs italic text-gray-600">Vous n'avez pas répondu à cette question.</Text>
+                )}
               </View>
             </View>
           ))}

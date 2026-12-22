@@ -5,6 +5,7 @@ import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import type { RootStackParamList } from "~/types/navigation";
 import type { Answer, QuizzQuestion, QuizzTheme } from "~/types/quizz";
 import CandidateAvatar from "~/components/CandidateAvatar";
+import { shortName } from "~/utils/shortName";
 import { isInQuickQuizz } from "~/utils/quickQuizz";
 import { SKIPPED_ANSWER_INDEX } from "~/shared/utils/score";
 
@@ -28,12 +29,6 @@ const FIRST_COUNT = 1;
 const STEP = 5;
 // From "nothing in common" (0) to "same answer" (5).
 const SCORE_COLORS = ["#dc2626", "#f97316", "#f59e0b", "#a3c94a", "#4ade80", "#16a34a"];
-
-const shortName = (pseudo: string) => {
-  const space = pseudo.indexOf(" ");
-  if (space < 1) return pseudo;
-  return `${pseudo[0]}. ${pseudo.slice(space + 1)}`;
-};
 
 const points = (score: number) => `${score > 0 ? "+" : ""}${score} pt${score > 1 ? "s" : ""}`;
 

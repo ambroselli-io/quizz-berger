@@ -11,6 +11,8 @@ import useFriends from '@app/hooks/useFriends';
 import type { Candidate, QuizzQuestion, QuizzTheme } from '@app/types/quizz';
 import { readableTextColor } from '@app/utils/contrast';
 import { candidateSlugMap } from '@app/utils/seo-light';
+import { shortName } from '@app/utils/short-name';
+import { SKIPPED_ANSWER_INDEX } from '@app/shared/utils/score';
 
 const API_URL = import.meta.env.DEV ? 'http://localhost:5179' : 'https://api.quizz-du-berger.com';
 
@@ -36,6 +38,21 @@ const themeSections: Section[] = quizz.map((theme, index) => ({
   })),
 }));
 
+const AnswerTags = ({ isUser, candidate }: { isUser: boolean; candidate?: string | null }) => (
+  <>
+    {isUser && (
+      <span className="ml-2 inline-block whitespace-nowrap rounded-full bg-quizz-dark px-2 py-0.5 text-xs font-semibold text-white">
+        Vous
+      </span>
+    )}
+    {candidate && (
+      <span className="ml-2 inline-block whitespace-nowrap rounded-full bg-red-600 px-2 py-0.5 text-xs font-semibold text-white">
+        {shortName(candidate)}
+      </span>
+    )}
+  </>
+);
+
 export default function AllQuestions() {
   const { candidatePseudo } = useParams<{ candidatePseudo?: string }>();
   const forCandidate = !!candidatePseudo;
@@ -52,6 +69,12 @@ export default function AllQuestions() {
   const [userThemes, setUserThemes] = useState<string[]>([]);
 
   const userAnswersId = userAnswers.map((a) => a.questionId);
+
+  const answeredIds = new Set(
+    userAnswers.filter((a) => a.answerIndex !== SKIPPED_ANSWER_INDEX).map((a) => a.questionId),
+  );
+  const isUnanswered = (question: QuizzQuestion) =>
+    forCandidate && userAnswers.length > 0 && !answeredIds.has(question._id);
 
   const [isLoading, setIsLoading] = useState(forCandidate);
 
@@ -174,10 +197,14 @@ export default function AllQuestions() {
                                 }}
                               >
                                 {answerIndex + 1}. {answer}
+                                <AnswerTags isUser={isUserAnswer} candidate={isCandidateAnswer ? candidateName : null} />
                               </li>
                             );
                           })}
                         </ol>
+                        {isUnanswered(question) && (
+                          <p className="mt-2 px-2 text-sm italic text-gray-600">Vous n'avez pas répondu à cette question.</p>
+                        )}
                       </AccordionContent>
                     </AccordionItem>
                   ))}
@@ -269,10 +296,14 @@ export default function AllQuestions() {
                             }}
                           >
                             {answerIndex + 1}. {answer}{' '}
+                            <AnswerTags isUser={isUserAnswer} candidate={isCandidateAnswer ? candidateName : null} />
                           </li>
                         );
                       })}
                     </ol>
+                    {isUnanswered(question) && (
+                      <p className="ml-[60px] mt-2 px-2.5 text-sm italic text-gray-600">Vous n'avez pas répondu à cette question.</p>
+                    )}
                   </details>
                 ))}
               </div>

@@ -3,6 +3,7 @@ import { ChevronDown, ChevronUp } from 'lucide-react';
 import { Link } from '@app/lib/router';
 import { quizz } from '@app/utils/quizz';
 import { getQuestionHelp, helpLinkLabel } from '@app/utils/quizz-help';
+import { shortName } from '@app/utils/short-name';
 import { isInQuickQuizz } from '@app/utils/quick-quizz';
 import { Avatar } from '@app/components/result/VerticalPodium';
 import type { Answer, QuizzQuestion, QuizzTheme } from '@app/types/quizz';
@@ -24,12 +25,6 @@ const FIRST_COUNT = 1;
 const STEP = 5;
 // From "nothing in common" (0) to "same answer" (5).
 const SCORE_COLORS = ['#dc2626', '#f97316', '#f59e0b', '#a3c94a', '#4ade80', '#16a34a'];
-
-const shortName = (pseudo: string) => {
-  const space = pseudo.indexOf(' ');
-  if (space < 1) return pseudo;
-  return `${pseudo[0]}. ${pseudo.slice(space + 1)}`;
-};
 
 const points = (score: number) => `${score > 0 ? '+' : ''}${score} pt${score > 1 ? 's' : ''}`;
 
