@@ -49,6 +49,9 @@ export const getCandidatesScorePerThemes = (
   userAnswers: Array<Answer>,
   candidatesAnswers: Array<CandidateAnswer>,
   quizzQuestions: Array<Question>,
+  // How much each answered question counts. It depends on the user only, never on the candidate: every candidate
+  // keeps the same maximum, so totals stay comparable.
+  getWeight: (answer: Answer) => number = () => 1,
 ): Array<UserAnswerWithScorePerThemeAndMax> => {
   const userAnswersWithScoreLines: Array<UserAnswerWithScoreLine> = userAnswers
     .filter((answer) => answer.answerIndex !== SKIPPED_ANSWER_INDEX)
@@ -57,12 +60,12 @@ export const getCandidatesScorePerThemes = (
   return candidatesAnswers
     .map((candidate) => {
       const candidateScores = addScoreToCandidateAnswer(userAnswersWithScoreLines, candidate.answers);
-      const scorePerThemes = getScorePerTheme(candidateScores).map((theme) => {
-        const max = theme.numberOfAnswers * maxScorePerAnswer;
+      const scorePerThemes = getScorePerTheme(candidateScores, getWeight).map((theme) => {
+        const max = theme.totalWeight * maxScorePerAnswer;
         return {
           themeId: theme.themeId,
           score: theme.score,
-          percent: Math.round((theme.score / max) * 100),
+          percent: max === 0 ? 0 : Math.round((theme.score / max) * 100),
           max,
         };
       });
@@ -111,7 +114,7 @@ const addScoreToCandidateAnswer = (
   return toReturn;
 };
 
-const getScorePerTheme = (candidateScores: Array<UserAnswerWithScore>): Array<UserAnswerWithScorePerTheme> => {
+const getScorePerTheme = (candidateScores: Array<UserAnswerWithScore>, getWeight: (answer: Answer) => number): Array<UserAnswerWithScorePerTheme> => {
   return candidateScores.reduce((scoresPerTheme: Array<UserAnswerWithScorePerTheme>, currentAnswer: UserAnswerWithScore) => {
     const existingThemeScore = scoresPerTheme.find((scorePerTheme) => scorePerTheme.themeId === currentAnswer.themeId);
 
@@ -120,8 +123,8 @@ const getScorePerTheme = (candidateScores: Array<UserAnswerWithScore>): Array<Us
         if (themeScore.themeId === currentAnswer.themeId) {
           return {
             ...themeScore,
-            score: themeScore.score + currentAnswer.score,
-            numberOfAnswers: themeScore.numberOfAnswers + 1,
+            score: themeScore.score + currentAnswer.score * getWeight(currentAnswer),
+            totalWeight: themeScore.totalWeight + getWeight(currentAnswer),
           };
         }
         return themeScore;
@@ -129,8 +132,8 @@ const getScorePerTheme = (candidateScores: Array<UserAnswerWithScore>): Array<Us
     }
     scoresPerTheme.push({
       themeId: currentAnswer.themeId,
-      score: currentAnswer.score,
-      numberOfAnswers: 1,
+      score: currentAnswer.score * getWeight(currentAnswer),
+      totalWeight: getWeight(currentAnswer),
     });
 
     return scoresPerTheme;

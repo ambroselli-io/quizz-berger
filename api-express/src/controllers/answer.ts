@@ -21,6 +21,8 @@ import {
 
 const router = express.Router();
 
+const isImportance = (value: unknown): value is number => Number.isInteger(value) && Number(value) >= 0 && Number(value) <= 3;
+
 const quizzQuestions = quizz.reduce((questions, theme) => {
   return [...questions, ...theme.questions];
 }, [] as Array<Question>);
@@ -35,7 +37,7 @@ router.post(
   "/",
   passport.authenticate("user-id", { session: false }),
   catchErrors(async (req: RequestWithUserId, res: express.Response, next: express.NextFunction) => {
-    const { themeId, questionId, answerIndex, isImportant } = req.body;
+    const { themeId, questionId, answerIndex, isImportant, importance } = req.body;
     // Raw SQL below: Prisma no longer checks the types, so they are checked here.
     if (typeof themeId !== "string" || !themeId) {
       res.status(409).send({ ok: false, error: "themeId is not provided" });
@@ -53,8 +55,12 @@ router.post(
       res.status(409).send({ ok: false, error: "isImportant must be a boolean" });
       return;
     }
-    // Absent: an existing answer keeps its flag.
-    const importantFlag = isImportant ?? null;
+    if (importance !== undefined && !isImportance(importance)) {
+      res.status(409).send({ ok: false, error: "importance must be an integer from 0 to 3" });
+      return;
+    }
+    // Absent: an existing answer keeps its importance. The star of the mobile apps means "important" (2).
+    const newImportance: number | null = importance ?? (isImportant === undefined ? null : isImportant ? 2 : 1);
     const userId = req.user.id;
 
     // The hottest route under load, so one round trip instead of four (user lookup, findFirst, create or update,
@@ -64,12 +70,12 @@ router.post(
     try {
       answers = await prisma.$queryRaw<Array<Answer>>`
         WITH updated AS (
-          UPDATE "Answer" SET "answerIndex" = ${answerIndex}, "isImportant" = COALESCE(${importantFlag}::boolean, "isImportant"), "updatedAt" = timezone('UTC', now())
+          UPDATE "Answer" SET "answerIndex" = ${answerIndex}, "importance" = COALESCE(${newImportance}::int, "importance"), "isImportant" = COALESCE(${newImportance}::int, "importance") >= 2, "updatedAt" = timezone('UTC', now())
           WHERE "userId" = ${userId} AND "themeId" = ${themeId} AND "questionId" = ${questionId}
           RETURNING *
         ), inserted AS (
-          INSERT INTO "Answer" ("id", "createdAt", "updatedAt", "themeId", "questionId", "answerIndex", "isImportant", "userId")
-          SELECT gen_random_uuid()::text, timezone('UTC', now()), timezone('UTC', now()), ${themeId}, ${questionId}, ${answerIndex}, COALESCE(${importantFlag}::boolean, false), ${userId}
+          INSERT INTO "Answer" ("id", "createdAt", "updatedAt", "themeId", "questionId", "answerIndex", "importance", "isImportant", "userId")
+          SELECT gen_random_uuid()::text, timezone('UTC', now()), timezone('UTC', now()), ${themeId}, ${questionId}, ${answerIndex}, COALESCE(${newImportance}::int, 1), COALESCE(${newImportance}::int, 1) >= 2, ${userId}
           WHERE NOT EXISTS (SELECT 1 FROM updated)
           RETURNING *
         ), themes AS (
@@ -96,18 +102,18 @@ router.post(
   }),
 );
 
-// "Question importante pour moi": only flags a question already answered, the answer itself is untouched.
+// Importance of a question for the user, or the star (isImportant) of the mobile apps: only flags a question already answered, the answer itself is untouched.
 router.put(
   "/important",
   passport.authenticate("user-id", { session: false }),
   catchErrors(async (req: RequestWithUserId, res: express.Response, next: express.NextFunction) => {
-    const { questionId, isImportant } = req.body;
+    const { questionId, isImportant, importance } = req.body;
     if (typeof questionId !== "string" || !questionId) {
       res.status(409).send({ ok: false, error: "questionId is not provided" });
       return;
     }
-    if (typeof isImportant !== "boolean") {
-      res.status(409).send({ ok: false, error: "isImportant must be a boolean" });
+    if (importance !== undefined ? !isImportance(importance) : typeof isImportant !== "boolean") {
+      res.status(409).send({ ok: false, error: "importance must be an integer from 0 to 3, or isImportant a boolean" });
       return;
     }
     const answer = await prisma.answer.findFirst({ where: { userId: req.user.id, questionId } });
@@ -115,7 +121,12 @@ router.put(
       res.status(404).send({ ok: false, error: "answer the question first" });
       return;
     }
-    const updated = await prisma.answer.update({ where: { id: answer.id }, data: { isImportant } });
+    // The star does not know the other levels: starring keeps an "essential", unstarring keeps a "not important".
+    const newImportance: number = importance ?? (isImportant ? Math.max(answer.importance, 2) : Math.min(answer.importance, 1));
+    const updated = await prisma.answer.update({
+      where: { id: answer.id },
+      data: { importance: newImportance, isImportant: newImportance >= 2 },
+    });
     res.status(200).send({ ok: true, data: updated });
   }),
 );

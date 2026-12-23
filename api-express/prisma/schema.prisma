@@ -46,7 +46,10 @@ model Answer {
   themeId     String
   questionId  String
   answerIndex Int
+  // Kept in step with importance (importance >= 2) for the installed mobile apps, which only know the star.
   isImportant Boolean  @default(false)
+  // 0 not important, 1 normal, 2 important, 3 essential: the weight of the question in the weighted ranking.
+  importance  Int      @default(1)
 
   // Relations
   user   User   @relation(fields: [userId], references: [id])

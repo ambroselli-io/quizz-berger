@@ -7,12 +7,13 @@ import { QUICK_QUIZZ_SEARCH, isInQuickQuizz, nextQuickQuizzStep, quickQuizzPath 
 import useUser from '@app/hooks/useUser';
 import useUserAnswers from '@app/hooks/useUserAnswers';
 import ModalQuestionFeedback from '@app/components/modals/ModalQuestionFeedback';
-import { Star } from 'lucide-react';
+import ImportancePicker from '@app/components/ImportancePicker';
+import { DEFAULT_IMPORTANCE, getImportance } from '@app/utils/importance';
 import { SKIPPED_ANSWER_INDEX } from '@app/shared/utils/score';
 
 export default function Question() {
   useUser({ redirectOnLoggedOut: '/' });
-  const { userAnswers, setAnswer, setImportant } = useUserAnswers();
+  const { userAnswers, setAnswer, setImportance } = useUserAnswers();
   const navigate = useNavigate();
   const { themeId, questionId } = useParams<{ themeId: string; questionId: string }>();
 
@@ -56,15 +57,15 @@ export default function Question() {
   }, [questionId, userAnswers]);
 
   const currentAnswer = userAnswers.find((a) => a.questionId === questionId);
-  // Before the question is answered, the flag waits here and goes out with the answer.
-  const [pendingImportant, setPendingImportant] = useState(false);
+  // Before the question is answered, the importance waits here and goes out with the answer.
+  const [pendingImportance, setPendingImportance] = useState(DEFAULT_IMPORTANCE);
   useEffect(() => {
-    setPendingImportant(false);
+    setPendingImportance(DEFAULT_IMPORTANCE);
   }, [questionId]);
-  const isImportant = currentAnswer ? Boolean(currentAnswer.isImportant) : pendingImportant;
-  const toggleImportant = () => {
-    if (currentAnswer) return setImportant(currentAnswer.questionId, !isImportant);
-    setPendingImportant(!isImportant);
+  const importance = currentAnswer ? getImportance(currentAnswer) : pendingImportance;
+  const changeImportance = (newImportance: number) => {
+    if (currentAnswer) return setImportance(currentAnswer.questionId, newImportance);
+    setPendingImportance(newImportance);
   };
 
   const [showHelpText, setShowHelpText] = useState(false);
@@ -106,7 +107,7 @@ export default function Question() {
       themeId: theme._id,
       questionId: questionId ?? '',
       answerIndex,
-      ...(currentAnswer ? {} : { isImportant: pendingImportant }),
+      ...(currentAnswer ? {} : { importance: pendingImportance }),
     });
     goToNextQuestion();
   };
@@ -174,15 +175,7 @@ export default function Question() {
             )}
           </div>
         )}
-        <button
-          type="button"
-          onClick={toggleImportant}
-          aria-pressed={isImportant}
-          className={`mb-8 inline-flex cursor-pointer items-center gap-2 rounded-full border px-4 py-2 text-sm ${isImportant ? 'border-yellow-400 bg-yellow-400 font-semibold text-black' : 'border-gray-300 bg-white text-gray-700'}`}
-        >
-          <Star size={16} fill={isImportant ? 'currentColor' : 'none'} />
-          {isImportant ? 'Question importante pour moi' : 'Marquer comme importante pour moi'}
-        </button>
+        <ImportancePicker value={importance} onChange={changeImportance} />
         <div className="flex w-full max-w-prose flex-col items-center gap-4 font-sans">
           {question?.answers.map((answer, index) => (
             <button

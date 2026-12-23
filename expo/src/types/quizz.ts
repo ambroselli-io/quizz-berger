@@ -106,7 +106,7 @@ export interface UserAnswerWithScore extends UserAnswerWithScoreLine {
 export interface UserAnswerWithScorePerTheme {
   themeId: string;
   score: number;
-  numberOfAnswers: number;
+  totalWeight: number;
 }
 
 export interface UserAnswerWithScorePerThemeAndMax extends CandidateAnswer {

@@ -27,7 +27,8 @@ import Filter from '@app/components/Filter';
 import type { Answer } from '@app/types/quizz';
 import { Users, Save, Star, Download, ChevronDown } from 'lucide-react';
 
-import { getCandidatesScorePerThemes } from '~/shared/utils/score';
+import { SKIPPED_ANSWER_INDEX, getCandidatesScorePerThemes } from '~/shared/utils/score';
+import { DEFAULT_IMPORTANCE, getImportance, importanceLabel } from '@app/utils/importance';
 import { getPodium } from '~/shared/utils/podium';
 import { UserAnswerWithScorePerThemeAndMax } from '@api/src/types/answer';
 
@@ -83,7 +84,7 @@ export default function Result() {
           .map((question) => {
             const answer = answersByQuestion.get(question._id)!;
             const answerText = question.answers[answer.answerIndex] ?? 'Question passée';
-            return `${question.fr}${answer.isImportant ? ' (question importante pour moi)' : ''}\n→ ${answerText}`;
+            return `${question.fr}${getImportance(answer) !== DEFAULT_IMPORTANCE ? ` (${importanceLabel(answer).toLowerCase()} pour moi)` : ''}\n→ ${answerText}`;
           });
         return lines.length ? `${theme.fr.toUpperCase()}\n\n${lines.join('\n\n')}` : '';
       })
@@ -279,6 +280,32 @@ export default function Result() {
     ];
   }, [importantAnswers, candidates, friends, selectedCandidates, selectedFriends]);
 
+  // "Selon mes priorités": same scoring over the same questions, each one counting as much as the user said.
+  const hasPriorities = answersToShow.some(
+    (a) =>
+      selectedThemes.includes(a.themeId) &&
+      a.answerIndex !== SKIPPED_ANSWER_INDEX &&
+      getImportance(a) !== DEFAULT_IMPORTANCE,
+  );
+  const [showWeighted, setShowWeighted] = useState(false);
+  const isWeighted = hasPriorities && showWeighted;
+  const weightedPersons = useMemo(() => {
+    if (!isWeighted) return [];
+    const score = (persons: typeof candidates | typeof friends) =>
+      getCandidatesScorePerThemes(
+        answersToShow.filter((a) => selectedThemes.includes(a.themeId)) as Parameters<
+          typeof getCandidatesScorePerThemes
+        >[0],
+        persons as unknown as Parameters<typeof getCandidatesScorePerThemes>[1],
+        quizzQuestions,
+        getImportance,
+      );
+    return [
+      ...score(candidates).filter((candidate) => selectedCandidates.includes(candidate?.pseudo)),
+      ...score(friends).filter((friend) => selectedFriends.includes(friend?.pseudo)),
+    ];
+  }, [isWeighted, answersToShow, selectedThemes, candidates, friends, selectedCandidates, selectedFriends]);
+
   const podiumsPerTheme = useMemo(
     () =>
       selectedThemes.map((themeId) => ({
@@ -436,8 +463,33 @@ export default function Result() {
           <section className={card}>
             <h2 className="mb-1 font-[Merriweather] text-2xl font-bold text-quizz-dark">Votre classement général</h2>
             <p className="mb-4 text-sm text-gray-600">Appuyez sur le nom d'un candidat pour voir ses réponses.</p>
+            {hasPriorities && (
+              <div className="mb-4">
+                <div role="group" aria-label="Mode de calcul" className="inline-flex rounded-lg border border-gray-300 p-1">
+                  {[
+                    { weighted: false, label: 'Classique' },
+                    { weighted: true, label: publicPage ? 'Selon ses priorités' : 'Selon mes priorités' },
+                  ].map(({ weighted, label }) => (
+                    <button
+                      key={label}
+                      type="button"
+                      aria-pressed={isWeighted === weighted}
+                      onClick={() => setShowWeighted(weighted)}
+                      className={`cursor-pointer rounded-md px-3 py-1.5 text-sm ${isWeighted === weighted ? 'bg-gray-900 font-semibold text-white' : 'bg-white text-gray-700'}`}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
+                <p className="mt-2 text-xs text-gray-600">
+                  {isWeighted
+                    ? 'Une question « Essentielle » compte triple, « Importante » double, « Pas importante » ne compte pas.'
+                    : 'Toutes les questions comptent autant.'}
+                </p>
+              </div>
+            )}
             <main>
-              <VerticalPodium podiumised={globalPodium} />
+              <VerticalPodium podiumised={isWeighted ? getPodium(weightedPersons, true) : globalPodium} />
             </main>
             <div className="mt-5 flex flex-wrap gap-2 border-t border-gray-100 pt-4">
               {!publicPage && (
@@ -585,7 +637,7 @@ export default function Result() {
                 <p className="text-sm text-gray-600">
                   {publicPage
                     ? 'Aucune question marquée comme importante.'
-                    : "Sur chaque question, appuyez sur « Marquer comme importante pour moi » : vous verrez ici avec qui vous êtes d'accord sur ce qui compte le plus pour vous."}
+                    : "Sur chaque question, choisissez « Importante » ou « Essentielle » : vous verrez ici avec qui vous êtes d'accord sur ce qui compte le plus pour vous."}
                 </p>
               )}
             </div>
