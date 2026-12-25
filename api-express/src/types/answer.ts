@@ -39,7 +39,7 @@ export type UserAnswerWithScore = UserAnswerWithScoreLine & {
 export type UserAnswerWithScorePerTheme = {
   themeId: string;
   score: number;
-  numberOfAnswers: number;
+  totalWeight: number;
 };
 
 export type UserAnswerWithScorePerThemeAndMax = CandidateAnswer & {

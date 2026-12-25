@@ -21,6 +21,8 @@ export interface Answer {
   answerIndex: number;
   /** "Question importante pour moi": gets its own podium on the results page. */
   isImportant?: boolean;
+  /** 0 not important, 1 normal (default), 2 important, 3 essential: weight in the ranking "selon mes priorités". */
+  importance?: number;
 }
 
 export interface User {

@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { screen, waitFor, within } from '@testing-library/react';
+import { fireEvent, screen, waitFor, within } from '@testing-library/react';
 import Result from '@app/pages/Result';
 import { renderWithRouter } from '@app/test/renderWithRouter';
 import { mockApi } from '@app/test/mockApi';
@@ -109,6 +109,42 @@ describe('Result (/result)', () => {
     });
     const mainPodium = document.querySelector('main') as HTMLElement;
     expect(within(mainPodium).queryAllByText(withdrawn!.pseudo)).toHaveLength(0);
+  });
+
+  it('offers the ranking by priorities once a question is weighted, the classic one staying the default', async () => {
+    const other = allTestCandidates.find((c) => c.pseudo !== pinnedCandidate.pseudo && !c.withdrawn)!;
+    const agreed = other.answers.find(
+      (a) => pinnedUserAnswers.find((u) => u.questionId === a.questionId)?.answerIndex === a.answerIndex,
+    )!;
+    mockApi({
+      POST: { '/user/me': { ok: false } },
+      GET: {
+        // Only the question they agree on matters: that candidate reaches 100% too.
+        '/answer': {
+          ok: true,
+          data: pinnedUserAnswers.map((a) => ({ ...a, importance: a.questionId === agreed.questionId ? 3 : 0 })),
+        },
+        '/answer/candidates': { ok: true, data: allTestCandidates },
+        '/answer/friends': { ok: true, data: [] },
+      },
+    });
+
+    renderWithRouter(<Result />, { path: '/result' });
+
+    const weighted = await screen.findByRole('button', { name: 'Selon mes priorités' });
+    expect(weighted).toHaveAttribute('aria-pressed', 'false');
+    const firstStep = () => within(document.querySelector('main') as HTMLElement).getAllByRole('link').map((l) => l.textContent);
+    const classic = firstStep();
+    fireEvent.click(weighted);
+    expect(weighted).toHaveAttribute('aria-pressed', 'true');
+    expect(firstStep()).not.toEqual(classic);
+  });
+
+  it('does not offer the ranking by priorities when nothing is weighted', async () => {
+    setupResult();
+    renderWithRouter(<Result />, { path: '/result' });
+    await waitFor(() => expect(screen.getAllByText(pinnedCandidate.pseudo).length).toBeGreaterThan(0));
+    expect(screen.queryByRole('button', { name: 'Selon mes priorités' })).toBeNull();
   });
 
   it('offers the full version only while every answer belongs to the quick quiz', async () => {

@@ -92,6 +92,38 @@ describe("POST /answer", () => {
   });
 });
 
+describe("importance of a question", () => {
+  const questionId = "question-2027-immi-01";
+  const post = (token: string, body: object) =>
+    api().post("/answer").set(bearer(token)).send({ themeId: "theme-2027-immigration", questionId, answerIndex: 1, ...body });
+  const put = (token: string, body: object) => api().put("/answer/important").set(bearer(token)).send({ questionId, ...body });
+
+  it("is normal by default, saved with the answer, and kept when the answer changes", async () => {
+    const user = await signup("weigher");
+    expect((await post(user.token, {})).body.data).toMatchObject({ importance: 1, isImportant: false });
+    expect((await post(user.token, { importance: 3 })).body.data).toMatchObject({ importance: 3, isImportant: true });
+    expect((await post(user.token, { answerIndex: 2 })).body.data).toMatchObject({ answerIndex: 2, importance: 3, isImportant: true });
+    expect((await put(user.token, { importance: 0 })).body.data).toMatchObject({ answerIndex: 2, importance: 0, isImportant: false });
+  });
+
+  it("understands the star of the mobile apps without losing a finer level", async () => {
+    const user = await signup("mobile");
+    expect((await post(user.token, { isImportant: true })).body.data).toMatchObject({ importance: 2, isImportant: true });
+    expect((await put(user.token, { isImportant: false })).body.data).toMatchObject({ importance: 1, isImportant: false });
+    await put(user.token, { importance: 3 });
+    expect((await put(user.token, { isImportant: true })).body.data).toMatchObject({ importance: 3, isImportant: true });
+  });
+
+  it("rejects a level out of range", async () => {
+    const user = await signup("sloppyweight");
+    await post(user.token, {});
+    for (const importance of [-1, 4, 1.5, "2", null]) {
+      expect((await post(user.token, { importance })).status).toBe(409);
+      expect((await put(user.token, { importance })).status).toBe(409);
+    }
+  });
+});
+
 describe("GET /answer/candidates", () => {
   it("serves every candidate's answers, gzipped or not", async () => {
     const gzipped = await api().get("/answer/candidates").set("Accept-Encoding", "gzip");

@@ -28,14 +28,14 @@ const useUserAnswers = () => {
     }
   }, []);
 
-  const setImportant = useCallback(async (questionId: string, isImportant: boolean) => {
-    const response = await API.put({ path: '/answer/important', body: { questionId, isImportant } });
+  const setImportance = useCallback(async (questionId: string, importance: number) => {
+    const response = await API.put({ path: '/answer/important', body: { questionId, importance } });
     if (response?.ok) {
       setUserAnswers((prev) => prev.map((a) => (a.questionId === questionId ? response.data : a)));
     }
   }, []);
 
-  return { userAnswers, setAnswer, setImportant };
+  return { userAnswers, setAnswer, setImportance };
 };
 
 export default useUserAnswers;
