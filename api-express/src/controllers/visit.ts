@@ -93,6 +93,17 @@ router.post(
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 const local = Prisma.sql`("createdAt" AT TIME ZONE 'UTC' AT TIME ZONE 'Europe/Paris')`;
 
+// Meta opens every link we post in a real browser, within minutes: the page view looks human.
+// Two signatures: a referrer no browser sends (no trailing slash), and desktop "www.facebook.com" visitors who never browse
+// (a person who reads more than 3 further pages is kept). Filtered here, not on write: the rows stay and the past is fixed too.
+const notMetaLinkCheck = (range: Prisma.Sql) => Prisma.sql`("source" IS DISTINCT FROM 'Facebook' OR NOT (
+      COALESCE("referrer", '') = 'http://m.facebook.com'
+      OR "visitorId" IN (
+        SELECT "visitorId" FROM "PageView"
+        WHERE ${range} AND "source" = 'Facebook' AND "device" = 'desktop' AND "referrer" = 'https://www.facebook.com/'
+        GROUP BY 1 HAVING COUNT(*) FILTER (WHERE NOT "isEntry") <= 3
+      )))`;
+
 router.get(
   "/stats",
   passport.authenticate("admin", { session: false }),
@@ -106,7 +117,7 @@ router.get(
 
     const range = Prisma.sql`"createdAt" >= (${from}::date::timestamp AT TIME ZONE 'Europe/Paris' AT TIME ZONE 'UTC')
       AND "createdAt" < ((${to}::date + 1)::timestamp AT TIME ZONE 'Europe/Paris' AT TIME ZONE 'UTC')`;
-    const filters = [range];
+    const filters = [range, notMetaLinkCheck(range)];
     if (source) filters.push(source === "Direct" ? Prisma.sql`"source" IS NULL` : Prisma.sql`"source" = ${source}`);
     if (path) filters.push(Prisma.sql`"path" = ${path}`);
     const where = Prisma.join(filters, " AND ");

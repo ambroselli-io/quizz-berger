@@ -101,4 +101,37 @@ describe("GET /visit/stats", () => {
     ]);
     expect(instagram.body.data.pages.map((p: { name: string }) => p.name).sort()).toEqual(["/", "/themes"]);
   });
+
+  it("leaves out Meta's link checks but keeps the people who come from Facebook", async () => {
+    const admin = await signup("admin");
+    await prisma.user.update({ where: { id: admin.id }, data: { isAdmin: true } });
+    const view = (visitorId: string, device: string, referrer: string | null, path: string, isEntry: boolean) => ({
+      visitorId,
+      device,
+      referrer,
+      path,
+      isEntry,
+      source: "Facebook",
+    });
+    await prisma.pageView.createMany({
+      data: [
+        view("robot-mobile", "mobile", "http://m.facebook.com", "/partis", true),
+        view("robot-desktop", "desktop", "https://www.facebook.com/", "/partis", true),
+        view("robot-desktop", "desktop", "https://www.facebook.com/", "/", false),
+        view("mobile", "mobile", "http://m.facebook.com/", "/", true),
+        view("utm-seul", "desktop", null, "/", true),
+        view("lecteur", "desktop", "https://www.facebook.com/", "/", true),
+        ...["/a", "/b", "/c", "/d"].map((path) => view("lecteur", "desktop", "https://www.facebook.com/", path, false)),
+        { visitorId: "direct", device: "mobile", path: "/", isEntry: true },
+      ],
+    });
+
+    const res = await api().get("/visit/stats").set(bearer(admin.token));
+
+    expect(res.body.data.totals).toEqual({ pageviews: 8, visits: 4, visitors: 4 });
+    expect(res.body.data.sources).toEqual([
+      { name: "Facebook", count: 3 },
+      { name: "Direct", count: 1 },
+    ]);
+  });
 });
