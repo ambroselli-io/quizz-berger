@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-25",
   "source": {
     "name": "MieuxVoter / presidentielle2027",
     "url": "https://github.com/MieuxVoter/presidentielle2027",
@@ -18,7 +18,7 @@
     "Verian",
     "YouGov"
   ],
-  "hypothesesCount": 171,
+  "hypothesesCount": 165,
   "spreadExample": {
     "institut": "Harris Interactive",
     "debut": "2026-12-15",
@@ -1873,9 +1873,9 @@
       "commanditaire": "M6, RTL, L'Express",
       "debut": "2026-12-15",
       "fin": "2026-12-17",
-      "echantillon": 2059,
-      "hypothese": "Harris-2026-12-17-H3",
-      "source": "https://www.commission-des-sondages.fr/medias/fichiers/add/2470",
+      "echantillon": 2388,
+      "hypothese": "H152",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -1932,9 +1932,9 @@
       "commanditaire": "M6, RTL, L'Express",
       "debut": "2026-12-15",
       "fin": "2026-12-17",
-      "echantillon": 2059,
-      "hypothese": "Harris-2026-12-17-H2",
-      "source": "https://www.commission-des-sondages.fr/medias/fichiers/add/2470",
+      "echantillon": 2388,
+      "hypothese": "H151",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
@@ -1991,9 +1991,9 @@
       "commanditaire": "M6, RTL, L'Express",
       "debut": "2026-12-15",
       "fin": "2026-12-17",
-      "echantillon": 2059,
-      "hypothese": "Harris-2026-12-17-H1",
-      "source": "https://www.commission-des-sondages.fr/medias/fichiers/add/2470",
+      "echantillon": 2388,
+      "hypothese": "H150",
+      "source": null,
       "resultats": [
         {
           "candidat": "Marine Le Pen",
