@@ -53,7 +53,7 @@ export const Route = createFileRoute('/qui-est-candidat-2027')({
               name: 'Combien y a-t-il de candidats à la présidentielle 2027 ?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: `À ce jour, ${declaredCount} personnes ont annoncé publiquement leur candidature à l'élection présidentielle de 2027. La liste officielle sera arrêtée par le Conseil constitutionnel après le dépôt des 500 parrainages, quelques semaines avant le premier tour du 18 avril 2027.`,
+                text: `À ce jour, ${declaredCount} personnes ont annoncé publiquement leur candidature à l'élection présidentielle de 2027. La liste officielle sera arrêtée par le Conseil constitutionnel après le dépôt des 500 parrainages, quelques semaines avant le premier tour du 11 avril 2027.`,
               },
             },
             {
