@@ -2229,7 +2229,7 @@ export const candidacies: Candidacy[] = [
     status: 'withdrawn',
     movement: 'La Convention',
     summary:
-      "Bernard Cazeneuve avait annoncé sa candidature le 16 juillet 2026 dans un entretien au Parisien, sans passer par la primaire socialiste. Le 12 octobre 2026, au lendemain de la victoire de Raphaël Glucksmann à cette primaire, il le félicite et appelle à rassembler largement autour de lui.",
+      "Bernard Cazeneuve avait annoncé sa candidature le 16 juillet 2026 dans un entretien au Parisien, sans passer par la primaire socialiste. Le 12 octobre 2026, au lendemain de la victoire de Raphaël Glucksmann à cette primaire, il le félicite et appelle à rassembler largement autour de lui. Le 18 décembre, il officialise son soutien lors d'une conférence de presse commune avec le candidat.",
     quote: {
       text: "Il importe désormais de rassembler largement autour d'un projet pour la Nation.",
       source: {
@@ -2255,6 +2255,19 @@ export const candidacies: Candidacy[] = [
             label: 'X (Bernard Cazeneuve)',
             url: 'https://x.com/BCazeneuve/status/2109555265859109197',
             date: '2026-10-12',
+          },
+        ],
+      },
+      {
+        date: '2026-12-18',
+        type: 'step',
+        label:
+          'Il officialise son soutien à Raphaël Glucksmann lors d’une conférence de presse commune à Paris et appelle à « un large rassemblement ».',
+        sources: [
+          {
+            label: 'LCP',
+            url: 'https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de',
+            date: '2026-12-18',
           },
         ],
       },

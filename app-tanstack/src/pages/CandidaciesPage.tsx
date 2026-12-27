@@ -259,7 +259,7 @@ export default function CandidaciesPage() {
                 À ce jour, {declaredCount} personnes ont annoncé publiquement leur candidature. Ce
                 nombre n'est pas définitif : la liste officielle sera arrêtée par le Conseil
                 constitutionnel après le dépôt des 500 parrainages, quelques semaines avant le
-                premier tour du 18 avril 2027.
+                premier tour du 11 avril 2027.
               </p>
             </details>
             <details className="rounded-lg border border-gray-200 p-5">
