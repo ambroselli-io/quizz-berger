@@ -1029,7 +1029,7 @@ export const candidacies: Candidacy[] = [
     status: 'declared',
     movement: 'Rassemblement national',
     summary:
-      "La cour d'appel de Paris a ramené le 7 juillet 2026 sa peine d'inéligibilité ferme à 15 mois, échue au 30 juin 2026, ce qui la rend éligible au scrutin. Elle a annoncé sa candidature le soir même sur TF1. Jordan Bardella s'est rangé derrière elle le lendemain. Son pourvoi en cassation pourrait être tranché début avril 2027, avant le premier tour du 18 avril.",
+      "La cour d'appel de Paris a ramené le 7 juillet 2026 sa peine d'inéligibilité ferme à 15 mois, échue au 30 juin 2026, ce qui la rend éligible au scrutin. Elle a annoncé sa candidature le soir même sur TF1. Jordan Bardella s'est rangé derrière elle le lendemain. Son pourvoi en cassation pourrait être tranché début avril 2027, avant le premier tour du 11 avril.",
     quote: {
       text: "Je suis candidate à l'élection présidentielle.",
       source: {

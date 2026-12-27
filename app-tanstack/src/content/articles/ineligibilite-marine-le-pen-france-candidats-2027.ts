@@ -13,7 +13,7 @@ export const article: Article = {
 
 <h2>Ce que la cour d'appel a décidé le 7 juillet</h2>
 <p>La cour d'appel de Paris a reconnu Marine Le Pen coupable de <strong>détournement de fonds publics</strong> dans l'affaire des assistants d'eurodéputés du Front national, des collaborateurs rémunérés par le Parlement européen mais employés au service du parti. Elle a prononcé <strong>trois ans de prison</strong>, dont deux avec sursis et un an aménagé sous bracelet électronique, <strong>100 000 euros d'amende</strong>, et <strong>45 mois d'inéligibilité dont 30 avec sursis</strong>.</p>
-<p>Les <strong>15 mois ferme</strong> d'inéligibilité sont considérés comme déjà purgés. L'exécution provisoire ordonnée en première instance le 31 mars 2025 avait rendu Marine Le Pen inéligible immédiatement ; ces 15 mois ont expiré le <strong>30 juin 2026</strong>. Elle est donc <strong>éligible pour la présidentielle 2027</strong> (prévue les 18 avril et 2 mai 2027).</p>
+<p>Les <strong>15 mois ferme</strong> d'inéligibilité sont considérés comme déjà purgés. L'exécution provisoire ordonnée en première instance le 31 mars 2025 avait rendu Marine Le Pen inéligible immédiatement ; ces 15 mois ont expiré le <strong>30 juin 2026</strong>. Elle est donc <strong>éligible pour la présidentielle 2027</strong> (prévue les 11 et 25 avril 2027).</p>
 <p>La peine est nettement réduite par rapport à la première instance, qui avait prononcé quatre ans de prison dont deux ferme, 100 000 euros d'amende et <strong>cinq ans d'inéligibilité avec exécution provisoire</strong>.</p>
 
 <h2>Chronologie</h2>
