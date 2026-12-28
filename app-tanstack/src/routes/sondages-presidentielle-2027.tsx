@@ -29,7 +29,7 @@ export const Route = createFileRoute('/sondages-presidentielle-2027')({
   },
   head: ({ loaderData }) =>
     seoHead({
-      title: `Sondage présidentielle 2027 : classement au ${loaderData?.lastPollDayMonth}`,
+      title: `Sondage présidentielle 2027 au ${loaderData?.lastPollDayMonth} : courbe et classement`,
       description: `Dernier sondage présidentielle 2027 et moyenne des 45 derniers jours : ${loaderData?.summary} Mis à jour chaque semaine.`,
       canonicalPath: '/sondages-presidentielle-2027',
       jsonLd: [

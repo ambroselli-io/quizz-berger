@@ -30,6 +30,11 @@ export default function CandidaciesPage() {
               renoncé, {potentialCount} sont citées sans s'être déclarées. Chaque entrée et chaque
               sortie est datée et sourcée ci-dessous, de la plus récente à la plus ancienne.
             </p>
+            <p className="mt-4 text-sm text-white/70">
+              <Link to="/candidats" className="text-white underline">
+                La liste des candidats à la présidentielle 2027, avec leur programme →
+              </Link>
+            </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <span className="rounded-full bg-white/10 px-4 py-2 text-sm">
                 <strong>{declaredCount}</strong> candidats déclarés

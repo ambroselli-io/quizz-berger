@@ -28,7 +28,7 @@ export const Route = createFileRoute('/qui-est-candidat-2027')({
     if (!loaderData) return {};
     const { declaredCount, withdrawnCount, potentialCount, lastMove, declared } = loaderData;
     return seoHead({
-      title: `Qui est candidat à la présidentielle 2027 ? La liste à jour | Le Quizz du Berger`,
+      title: `Qui est candidat en 2027 ? Déclarations et renoncements`,
       description: `${declaredCount} candidats déclarés, ${withdrawnCount} qui ont renoncé, ${potentialCount} pas encore déclarés : la chronologie datée et sourcée des candidatures à la présidentielle 2027.${lastMove}`,
       canonicalPath: '/qui-est-candidat-2027',
       jsonLd: [

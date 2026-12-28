@@ -7,6 +7,11 @@ const REDIRECTS = [
   // AI agents check /about and /privacy to verify legitimacy; the French pages are the canonical ones.
   ['/about', '/qui-sommes-nous'],
   ['/privacy', '/confidentialite'],
+  // Paths that crawlers and AI agents guess (BotHit 404s, Dec 2026).
+  ['/a-propos', '/qui-sommes-nous'],
+  ['/candidat', '/candidats'],
+  ['/candidature', '/qui-est-candidat-2027'],
+  ['/question-politique/immigration', '/question-politique/immigration-france-2027'],
   // Merged into the home page, which now answers "pour qui voter en 2027" itself.
   ['/pour-qui-voter-2027', '/'],
   // "Numérique et IA" became "Numérique" when the "IA et robotisation" theme was added.

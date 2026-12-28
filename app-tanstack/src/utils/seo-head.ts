@@ -36,8 +36,17 @@ export function canonicalUrl(path: string): string {
   return `${BASE_URL}${path === '/' ? '' : path}`;
 }
 
+const BRAND_SUFFIX = ' | Le Quizz du Berger';
+const MAX_TITLE_LENGTH = 70;
+
+/** Drops the brand suffix when it pushes the title past what Bing and Google display (Bing flags > 70 chars). */
+export function fitTitle(title: string): string {
+  if (title.length <= MAX_TITLE_LENGTH || !title.endsWith(BRAND_SUFFIX)) return title;
+  return title.slice(0, -BRAND_SUFFIX.length);
+}
+
 export function seoHead({
-  title,
+  title: rawTitle,
   description,
   canonicalPath,
   ogImage,
@@ -45,6 +54,7 @@ export function seoHead({
   jsonLd,
   robots,
 }: SeoInput) {
+  const title = fitTitle(rawTitle);
   const canonical = canonicalPath ? canonicalUrl(canonicalPath) : undefined;
   const image = ogImage || DEFAULT_OG_IMAGE;
 

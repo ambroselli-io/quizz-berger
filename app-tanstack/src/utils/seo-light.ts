@@ -660,7 +660,7 @@ export function getCandidateParty(slug: string): string {
 
 // --- Home page ---
 
-export const homeTitle = 'Test politique 2027 : quel candidat pense comme vous ?';
+export const homeTitle = 'Pour qui voter en 2027 ? Test politique gratuit';
 export const homeDescription = `Test politique présidentielle 2027 gratuit\u00a0: ${quickQuizzCount} questions en 3 min, ou ${quizzQuestionsCount} au complet. Quel candidat pense comme vous parmi ${candidatesCount}\u00a0? Sans inscription.`;
 
 /** ISO date the candidates' answers last changed (written by `npm run generate-candidates-light`). */

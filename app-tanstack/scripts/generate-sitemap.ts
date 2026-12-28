@@ -166,7 +166,7 @@ function generateLlmsTxt(): string {
     `Agent entry point: send the user to ${BASE_URL}/ to take the quiz, or to a specific candidate page (${BASE_URL}/candidat/{slug}) for their positions.`,
     '',
     '## Commencer',
-    link('/', `Test politique 2027 : quel candidat pense comme vous ?`, `page d'accueil, ${quizzQuestionsCount} questions sur ${quizzThemesCount} thèmes, ${candidatesCount} candidats`),
+    link('/', `Pour qui voter en 2027 ? Test politique gratuit`, `page d'accueil, ${quizzQuestionsCount} questions sur ${quizzThemesCount} thèmes, ${candidatesCount} candidats`),
     link('/themes', 'Choisir un thème', 'répondre thème par thème, dans l\'ordre que l\'on veut'),
     link('/all-questions', `Les ${quizzQuestionsCount} questions`, 'la liste complète des questions et de leurs réponses possibles'),
     link('/comparer', 'Comparer deux candidats', 'accords et désaccords entre deux candidats, thème par thème'),
